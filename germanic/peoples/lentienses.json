@@ -1,0 +1,91 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "lentienses",
+  "order": 94,
+  "name": "Lentienses",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 47.75,
+   "lon": 9.2
+  },
+  "years": [
+   350,
+   450
+  ],
+  "forms": [
+   "Lentienses (Ammianus)",
+   "Linzgau (the district that keeps the name)"
+  ],
+  "span": "Named between 355 and 378",
+  "lands": "The north shore of Lake Constance, the Linzgau.",
+  "summary": "The Lentienses lived north of Lake Constance, and the Linzgau has their name. They fought the Romans in 355 and again in 378, when a guardsman of their people at the emperor's court let slip at home that the army was going east. They crossed the frozen Rhine in February, some forty thousand strong, and were beaten at Argentaria. The survivors withdrew to steep heights and held out there until they made terms. Their king Priarius fell in the battle. What is recorded of the religion of the Alemanni round the lake, at Bregenz, belongs to their country and their neighbours.",
+  "witnesses": [
+   "Ammianus Marcellinus XV.4, XXXI.10 (c. 390)."
+  ],
+  "timeline": [
+   {
+    "when": "355",
+    "year": 355,
+    "text": "Constantius II sends an army against the Lentienses."
+   },
+   {
+    "when": "378",
+    "year": 378,
+    "text": "Gratian defeats them at Argentaria."
+   }
+  ],
+  "territory": {
+   "around": 370,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      8.89,
+      47.94
+     ],
+     [
+      9.26,
+      48.01
+     ],
+     [
+      9.57,
+      47.95
+     ],
+     [
+      9.72,
+      47.82
+     ],
+     [
+      9.71,
+      47.67
+     ],
+     [
+      9.41,
+      47.6
+     ],
+     [
+      8.89,
+      47.69
+     ],
+     [
+      8.79,
+      47.8
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Lentienses is named in the sources. The gods of their kin are told on the page of the Alemanni.",
+   "festival": "No feast of the Lentienses is described in the sources. The year of their kin is told on the page of the Alemanni.",
+   "site": "No holy place of the Lentienses is named in the sources. Holy places of their kin are told on the page of the Alemanni.",
+   "rite": "No rite of the Lentienses is described in the sources. The rites of their kin are told on the page of the Alemanni.",
+   "lore": "No old account of how the Lentienses pictured the world has come down. What their kin told is on the page of the Germans."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

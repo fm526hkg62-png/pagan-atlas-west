@@ -1,0 +1,148 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "eleuteti",
+  "order": 215,
+  "name": "Eleuteti",
+  "native": "Eleuteti",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.9,
+   "lon": 2.45
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Eleuteti (Caesar); Eleutheri (some manuscripts)"
+  ],
+  "span": "First century BCE",
+  "lands": "In the uplands under the rule of the Arverni. The place is not known, and the map sets them in the south of the Auvergne.",
+  "summary": "The Eleuteti are named with the Cadurci, Gabali and Vellavi among the peoples 'who are accustomed to be under the rule of the Arverni' and who were called up with them for the relief of Alesia. Nothing else is recorded of them.",
+  "witnesses": [
+   "Caesar, Gallic War VII.75."
+  ],
+  "timeline": [
+   {
+    "when": "52 BCE",
+    "year": -52,
+    "text": "The Eleuteti are called up with the Arverni."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      2.55,
+      44.62
+     ],
+     [
+      2.32,
+      44.55
+     ],
+     [
+      2.25,
+      44.54
+     ],
+     [
+      2.2,
+      44.55
+     ],
+     [
+      2.17,
+      44.56
+     ],
+     [
+      2.06,
+      44.9
+     ],
+     [
+      2.05,
+      44.96
+     ],
+     [
+      2.05,
+      45.03
+     ],
+     [
+      2.06,
+      45.06
+     ],
+     [
+      2.1,
+      45.13
+     ],
+     [
+      2.21,
+      45.29
+     ],
+     [
+      2.25,
+      45.29
+     ],
+     [
+      2.33,
+      45.27
+     ],
+     [
+      2.37,
+      45.25
+     ],
+     [
+      2.4,
+      45.22
+     ],
+     [
+      2.51,
+      45.03
+     ],
+     [
+      2.63,
+      44.88
+     ],
+     [
+      2.72,
+      44.78
+     ],
+     [
+      2.74,
+      44.76
+     ],
+     [
+      2.74,
+      44.73
+     ],
+     [
+      2.74,
+      44.71
+     ],
+     [
+      2.73,
+      44.68
+     ],
+     [
+      2.71,
+      44.66
+     ],
+     [
+      2.65,
+      44.63
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Eleuteti is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Eleuteti is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Eleuteti is told here.",
+   "rite": "No rite peculiar to the Eleuteti is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Eleuteti is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

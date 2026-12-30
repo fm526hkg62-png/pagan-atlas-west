@@ -1,0 +1,123 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "nantuates",
+  "order": 92,
+  "name": "Nantuates",
+  "native": "Nantuates",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 46.3,
+   "lon": 6.9
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "god": "The god Sedatus and the Nymphs of the spring are told at the head of this page.",
+   "site": "The stones of Saint-Maurice and Massongex, to Sedatus, the Nymphs of the spring and Jupiter, are told at the head of this page.",
+   "festival": "No feast peculiar to the Nantuates is told here. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite peculiar to the Nantuates is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Nantuates is told here. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Nantuates (Caesar, Strabo)",
+   "Tarnaiae (Massongex); Acaunus (Saint-Maurice)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "The Rhône valley from the head of Lake Geneva to the narrows of Saint-Maurice.",
+  "summary": "The Nantuates, 'the people of the valley', held the lower Valais. Their chief place was Tarnaiae, whose name is thought to hold that of the Thunderer, and beside it the rock narrows of Acaunus, 'the stone', where the abbey of Saint-Maurice was later founded. Stones from Saint-Maurice honour the god Sedatus and the Nymphs of the spring, and one from Massongex Jupiter.",
+  "witnesses": [
+   "Caesar, Gallic War III.1, 6.",
+   "Strabo IV.6.6.",
+   "The trophy of the Alps."
+  ],
+  "timeline": [
+   {
+    "when": "57 BCE",
+    "year": -57,
+    "text": "Caesar's legate Galba garrisons the land of the Nantuates."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.99,
+      46.19
+     ],
+     [
+      6.9,
+      46.12
+     ],
+     [
+      6.78,
+      46.06
+     ],
+     [
+      6.74,
+      46.05
+     ],
+     [
+      6.62,
+      46.28
+     ],
+     [
+      6.59,
+      46.34
+     ],
+     [
+      6.58,
+      46.39
+     ],
+     [
+      6.59,
+      46.43
+     ],
+     [
+      6.68,
+      46.48
+     ],
+     [
+      6.83,
+      46.48
+     ],
+     [
+      6.95,
+      46.49
+     ],
+     [
+      7.08,
+      46.47
+     ],
+     [
+      7.16,
+      46.44
+     ],
+     [
+      7.18,
+      46.43
+     ],
+     [
+      7.2,
+      46.4
+     ],
+     [
+      7.2,
+      46.38
+     ],
+     [
+      7.14,
+      46.26
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

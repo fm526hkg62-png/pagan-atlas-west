@@ -1,0 +1,85 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "calucones",
+  "order": 146,
+  "name": "Calucones",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 51.85,
+   "lon": 12.9
+  },
+  "years": [
+   50,
+   200
+  ],
+  "forms": [
+   "Kaloukones (Ptolemy)"
+  ],
+  "span": "Named by Ptolemy about 150 CE",
+  "lands": "Both banks of the middle Elbe.",
+  "summary": "Ptolemy sets the Calucones 'on either side of the river Albis', south of the Silingi, who live south of the Semnones, and north of the Cherusci and Chamavi. A people of almost the same name, the Calucones of Raetia, stand on the monument of Augustus's Alpine victory, and the two are not held to be one. Of the Elbe people nothing else is known.",
+  "witnesses": [
+   "Ptolemy, Geography II.11."
+  ],
+  "timeline": [
+   {
+    "when": "c. 150",
+    "year": 150,
+    "text": "Ptolemy names the Calucones."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      12.62,
+      51.55
+     ],
+     [
+      12.85,
+      52.06
+     ],
+     [
+      13.15,
+      52.14
+     ],
+     [
+      13.44,
+      51.8
+     ],
+     [
+      13.58,
+      51.29
+     ],
+     [
+      13.48,
+      51.18
+     ],
+     [
+      13.15,
+      51.19
+     ],
+     [
+      12.77,
+      51.33
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Calucones is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Calucones is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Calucones is named in the sources.",
+   "rite": "No rite of the Calucones is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Calucones pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

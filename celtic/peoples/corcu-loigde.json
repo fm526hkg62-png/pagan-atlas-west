@@ -1,0 +1,339 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "corcu-loigde",
+  "order": 202,
+  "name": "Corcu Loígde",
+  "native": "Corcu Loígde",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 51.6,
+   "lon": -9.2
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "forms": [
+   "Corcu Loígde (Old Irish, 'the people of the calf goddess')",
+   "Dáirine",
+   "Corca Laoighdhe"
+  ],
+  "span": "From the fifth century to the Norman period",
+  "lands": "The south-west coast of Cork, from Kinsale to the Beara peninsula.",
+  "summary": "The Corcu Loígde were the chief line of the Érainn, the old people of Munster, and are said to have ruled the province before the Eóganachta. Their ancestor Lugaid Loígde won the kingship by embracing the hag who was the Sovereignty. Their name has been explained as that of a goddess, Loígde, 'she of the calf'. Along their coast lie the wave of Clíodhna, the stone hag of Beara and, off the last headland, the rock of Donn, where the dead gather.",
+  "witnesses": [
+   "The genealogies of the Corcu Loígde.",
+   "The Dindshenchas of Tonn Chlíodhna and Tech Duinn.",
+   "The Lament of the Old Woman of Beare.",
+   "Folklore of west Cork."
+  ],
+  "timeline": [
+   {
+    "when": "c. 400 CE",
+    "year": 400,
+    "text": "The Corcu Loígde lose the kingship of Munster."
+   },
+   {
+    "when": "c. 530",
+    "year": 530,
+    "text": "Ciarán of Saigir, of their blood, is counted the first saint born in Ireland."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -9.86,
+      51.78
+     ],
+     [
+      -9.75,
+      51.71
+     ],
+     [
+      -9.71,
+      51.7
+     ],
+     [
+      -9.66,
+      51.71
+     ],
+     [
+      -9.62,
+      51.73
+     ],
+     [
+      -9.57,
+      51.78
+     ],
+     [
+      -9.53,
+      51.81
+     ],
+     [
+      -9.49,
+      51.82
+     ],
+     [
+      -9.46,
+      51.82
+     ],
+     [
+      -9.38,
+      51.78
+     ],
+     [
+      -9.15,
+      51.77
+     ],
+     [
+      -9.1,
+      51.76
+     ],
+     [
+      -9.07,
+      51.74
+     ],
+     [
+      -8.98,
+      51.77
+     ],
+     [
+      -8.88,
+      51.77
+     ],
+     [
+      -8.75,
+      51.75
+     ],
+     [
+      -8.68,
+      51.72
+     ],
+     [
+      -8.61,
+      51.66
+     ],
+     [
+      -8.57,
+      51.62
+     ],
+     [
+      -8.76,
+      51.64
+     ],
+     [
+      -8.69,
+      51.63
+     ],
+     [
+      -8.7,
+      51.58
+     ],
+     [
+      -9.12,
+      51.56
+     ],
+     [
+      -9.35,
+      51.47
+     ],
+     [
+      -9.33,
+      51.54
+     ],
+     [
+      -9.4,
+      51.5
+     ],
+     [
+      -9.44,
+      51.56
+     ],
+     [
+      -9.82,
+      51.45
+     ],
+     [
+      -9.83,
+      51.49
+     ],
+     [
+      -9.55,
+      51.61
+     ],
+     [
+      -9.85,
+      51.55
+     ],
+     [
+      -9.46,
+      51.68
+     ],
+     [
+      -9.44,
+      51.72
+     ],
+     [
+      -9.56,
+      51.76
+     ],
+     [
+      -9.55,
+      51.72
+     ],
+     [
+      -9.63,
+      51.69
+     ],
+     [
+      -10.16,
+      51.59
+     ],
+     [
+      -9.98,
+      51.73
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Corcu Loígde has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish.",
+   "rite": "No rite of the Corcu Loígde has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "9th-20th century",
+   "sources": [
+    "dindshenchas: Tech Duinn",
+    "irishfolk: west Cork and Kerry"
+   ],
+   "scholarship": [
+    "Müller-Lisowski 1948",
+    "Mac Cana 1970"
+   ],
+   "place": {
+    "name": "The Bull Rock off Dursey Island",
+    "lat": 51.591,
+    "lon": -10.301,
+    "exact": true
+   },
+   "id": "oh-tech-duinn",
+   "name": "Tech Duinn, the House of Donn",
+   "forms": [
+    "Tech Duinn",
+    "the Bull Rock"
+   ],
+   "line": "A rock pierced by a sea arch at the south-western end of Ireland, where the dead assemble.",
+   "text": "Off the tip of the Beara peninsula, beyond Dursey Island, rises the Bull Rock, ninety metres high, with a natural tunnel through which the sea runs and the setting sun shines. This is Tech Duinn, the house of Donn, eldest of the sons of Míl, who drowned here and called all his descendants to him after death. 'To me, to my house, you shall all come.' A poem of the eighth century speaks of a king ruling 'as far as the House of Donn where the dead have their tryst'. Fishermen of the coast told of hearing boats pass in the night and names called out on the way to the rock.",
+   "links": [
+    "ir-donn"
+   ],
+   "short": "Tech Duinn"
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "9th-20th century",
+   "sources": [
+    "dindshenchas: Tonn Chlídna",
+    "irishfolk: Cork"
+   ],
+   "scholarship": [
+    "Müller-Lisowski 1948",
+    "Mac Cana 1970"
+   ],
+   "place": {
+    "name": "The strand of Glandore",
+    "lat": 51.56,
+    "lon": -9.11,
+    "exact": true
+   },
+   "id": "oh-clidna",
+   "name": "Clíodhna and her wave",
+   "forms": [
+    "Clídna",
+    "Clíodhna",
+    "Tonn Chlíodhna"
+   ],
+   "line": "The woman of the other world drowned on the strand of Glandore, queen of the fairies of south Munster.",
+   "text": "Clíodhna of the Fair Hair left the Land of Promise with a mortal lover, Ciabhán of the Curling Locks. He went ashore at Glandore to hunt and left her sleeping in the boat, and a great wave came in and drowned her. It is Tonn Chlíodhna, one of the three great waves of Ireland, which roar to announce the death of a king. She has three bright birds that eat the apples of the other world and sing the sick to sleep. In later belief she is queen of the fairy women of Munster, with her palace in a rock near Mallow, and banshee to the MacCarthys and other families of Cork.",
+   "links": [
+    "ir-banshee",
+    "ir-tir-na-nog"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "9th-20th century",
+   "sources": [
+    "kingtales: Lament of the Old Woman of Beare",
+    "irishfolk: Beara"
+   ],
+   "scholarship": [
+    "Ó Crualaoich 2003",
+    "Ó hAodha 1989"
+   ],
+   "place": {
+    "name": "The Hag of Beara rock at Kilcatherine",
+    "lat": 51.727,
+    "lon": -9.975,
+    "exact": true
+   },
+   "id": "oh-cailleach",
+   "name": "The Old Woman of Beare",
+   "forms": [
+    "Caillech Bérri",
+    "An Chailleach Bhéarra",
+    "Buí"
+   ],
+   "line": "The goddess of the peninsula in old age, who had seven youths and outlived all her kings.",
+   "text": "'Ebb tide to me as to the sea. Old age makes me yellow. It is riches you love, not people. When we were alive it was people we loved.' So the Old Woman of Beare laments in a poem of about 900. The note before it says she passed through seven periods of youth, so that every husband died of age before her, and that her grandsons and great-grandsons were tribes and races. Her other name is Buí, and she was wife of Lug. The poem makes her take the veil at last, but she remembers the kings whose wine she drank on the plain of Femen. A weathered rock on the shore at Kilcatherine is she herself, turned to stone and facing the sea, and people leave coins on it. The genealogists say she was of the Corcu Duibne across the bay.",
+   "links": [
+    "ir-cailleach",
+    "ir-sovereignty",
+    "so-cailleach"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    1200
+   ],
+   "recorded": "11th-12th century",
+   "sources": [
+    "kingtales: Cóir Anmann and the Corcu Loígde genealogy"
+   ],
+   "scholarship": [
+    "Mac Cana 1970"
+   ],
+   "id": "oh-lugaid",
+   "name": "Lugaid Loígde and the fawn",
+   "kind": "tale",
+   "line": "Five brothers named Lugaid hunt a golden fawn, and the one who catches it wins the Sovereignty.",
+   "text": "Dáire had five sons and named each of them Lugaid, because it was foretold that a son of his named Lugaid would be king of Ireland. A druid told him the one who caught a fawn with a golden lustre would be the king. The fawn came into the assembly, the brothers hunted it, and a magic mist parted them from everyone else. Lugaid Loígde caught it. Snow fell, and they found a great house with a fire, food, silver dishes and a hideous hag, who offered a bed to any who would share it with her. Only Lugaid Loígde consented, and she became a woman bright as the sun in May. 'I am the Sovereignty, and the kingship of Ireland will be taken by you.' His people bear the name of the goddess Loígde, 'calf-like', and the fawn is her beast.",
+   "links": [
+    "ir-sovereignty"
+   ]
+  }
+ ]
+}

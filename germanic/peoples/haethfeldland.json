@@ -1,0 +1,86 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "haethfeldland",
+  "order": 150,
+  "name": "People of Hatfield",
+  "native": "Hæþfeldland",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 53.55,
+   "lon": -0.95
+  },
+  "years": [
+   600,
+   800
+  ],
+  "forms": [
+   "Hæþfeldland (Tribal Hidage), 'the heath field land'",
+   "Haethfelth (Bede)"
+  ],
+  "span": "Named in the seventh and eighth centuries",
+  "lands": "The marsh and heath of Hatfield Chase, between the Don, the Trent and the Humber.",
+  "summary": "The Tribal Hidage counts Hatfield land together with Lindsey at seven thousand hides. It was the border country between Northumbria, Lindsey and Mercia. Here, on the twelfth of October 633, the heathen Penda of Mercia and the British king Cadwallon killed Edwin, the first Christian king of Northumbria, and his army was destroyed. Bede gives the same name to the place of a church council in 680, but that is usually held to be Hatfield in Hertfordshire. No holy place of the people is named.",
+  "witnesses": [
+   "Bede, Ecclesiastical History II.20.",
+   "The Tribal Hidage."
+  ],
+  "timeline": [
+   {
+    "when": "633",
+    "year": 633,
+    "text": "Edwin of Northumbria falls at Hatfield."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.31,
+      53.42
+     ],
+     [
+      -1.24,
+      53.59
+     ],
+     [
+      -1.08,
+      53.73
+     ],
+     [
+      -0.89,
+      53.77
+     ],
+     [
+      -0.73,
+      53.7
+     ],
+     [
+      -0.79,
+      53.56
+     ],
+     [
+      -1.02,
+      53.35
+     ],
+     [
+      -1.29,
+      53.33
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the people of Hatfield is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the people of Hatfield is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "site": "No holy place of the people of Hatfield is named in the sources. Holy places of their kin are told on the page of the Anglo-Saxons and English.",
+   "rite": "No rite of the people of Hatfield is described in the sources. The rites of their kin are told on the page of the Anglo-Saxons and English.",
+   "lore": "No old account of how the people of Hatfield pictured the world has come down. What their kin told is on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,622 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "lombards",
+  "order": 100,
+  "name": "Lombards",
+  "native": "Langobardi",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 45.2,
+   "lon": 9.2
+  },
+  "years": [
+   489,
+   774
+  ],
+  "forms": [
+   "Langobardi (Latin)",
+   "Winnili (their older name)",
+   "Lombardi (the later Italian form)"
+  ],
+  "span": "From their arrival on the Danube in 489 to the Frankish conquest of their Italian kingdom in 774",
+  "lands": "Rugiland and Pannonia on the middle Danube until 568, then northern Italy with Pavia as its capital and the duchies of Spoleto and Benevento. The light on the map shows Pannonia and Italy together, though they came to Italy only in 568.",
+  "summary": "The Lombards entered Italy in 568 under King Alboin. Some were Arian Christians, some Catholics, and many held to the old ways. Pope Gregory the Great tells of Lombards who offered the head of a goat to the devil with dancing and song and killed the captives who would not bow to it. Their law fixed the assembly of armed men who clashed spears on shields to make a king or a law. At Pavia poles topped with wooden doves stood for men who had died far from home. As late as 663 the Lombards of Benevento, though baptised, honoured a golden viper and rode at full gallop to snatch at a hide hung on a sacred tree. Their historian Paul the Deacon kept the tale of how Godan named them.",
+  "witnesses": [
+   "Origo gentis Langobardorum (c. 670); Paul the Deacon, History of the Lombards (c. 790).",
+   "Gregory the Great, Dialogues III.27-28 (593).",
+   "Edict of Rothari (643); Laws of Liutprand (727).",
+   "Life of Barbatus of Benevento (9th century)."
+  ],
+  "timeline": [
+   {
+    "when": "489",
+    "year": 489,
+    "text": "The Lombards occupy Rugiland on the Danube."
+   },
+   {
+    "when": "c. 526-547",
+    "year": 540,
+    "text": "They move into Pannonia."
+   },
+   {
+    "when": "568",
+    "year": 568,
+    "text": "Alboin leads the people into Italy."
+   },
+   {
+    "when": "643",
+    "year": 643,
+    "text": "King Rothari has the laws written down."
+   },
+   {
+    "when": "663",
+    "year": 663,
+    "text": "Barbatus has the sacred tree of Benevento felled."
+   },
+   {
+    "when": "774",
+    "year": 774,
+    "text": "Charlemagne takes Pavia."
+   }
+  ],
+  "territory": {
+   "around": 650,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      9.18,
+      46.44
+     ],
+     [
+      12.6,
+      46.56
+     ],
+     [
+      13.3,
+      46.48
+     ],
+     [
+      13.6,
+      46.24
+     ],
+     [
+      13.6,
+      46.06
+     ],
+     [
+      13.38,
+      45.81
+     ],
+     [
+      12.1,
+      45.41
+     ],
+     [
+      11.15,
+      44.66
+     ],
+     [
+      11.22,
+      44.41
+     ],
+     [
+      11.75,
+      43.91
+     ],
+     [
+      12.12,
+      43.29
+     ],
+     [
+      12.09,
+      42.88
+     ],
+     [
+      11.79,
+      42.5
+     ],
+     [
+      11.46,
+      42.38
+     ],
+     [
+      11.09,
+      42.42
+     ],
+     [
+      11.19,
+      42.52
+     ],
+     [
+      10.73,
+      42.8
+     ],
+     [
+      10.76,
+      42.92
+     ],
+     [
+      10.5,
+      42.94
+     ],
+     [
+      10.53,
+      43.25
+     ],
+     [
+      10.32,
+      43.49
+     ],
+     [
+      10.21,
+      43.92
+     ],
+     [
+      10.04,
+      44.05
+     ],
+     [
+      8.76,
+      44.43
+     ],
+     [
+      8.47,
+      44.3
+     ],
+     [
+      8.17,
+      43.96
+     ],
+     [
+      7.77,
+      43.81
+     ],
+     [
+      7.09,
+      44.38
+     ],
+     [
+      6.93,
+      44.81
+     ],
+     [
+      6.9,
+      45.41
+     ],
+     [
+      7.2,
+      45.91
+     ],
+     [
+      7.9,
+      46.21
+     ]
+    ],
+    [
+     [
+      17.61,
+      47.92
+     ],
+     [
+      18.34,
+      47.72
+     ],
+     [
+      18.68,
+      47.49
+     ],
+     [
+      18.86,
+      46.96
+     ],
+     [
+      18.71,
+      46.37
+     ],
+     [
+      18.49,
+      46.12
+     ],
+     [
+      18.09,
+      45.97
+     ],
+     [
+      17.19,
+      45.94
+     ],
+     [
+      16.7,
+      46.09
+     ],
+     [
+      16.34,
+      46.35
+     ],
+     [
+      16.12,
+      46.66
+     ],
+     [
+      16.05,
+      47.02
+     ],
+     [
+      16.12,
+      47.57
+     ],
+     [
+      16.57,
+      47.91
+     ]
+    ],
+    [
+     [
+      13.36,
+      43.0
+     ],
+     [
+      14.46,
+      42.23
+     ],
+     [
+      15.89,
+      41.49
+     ],
+     [
+      16.11,
+      40.99
+     ],
+     [
+      15.82,
+      40.46
+     ],
+     [
+      15.51,
+      40.26
+     ],
+     [
+      15.01,
+      40.32
+     ],
+     [
+      14.86,
+      40.61
+     ],
+     [
+      14.49,
+      40.92
+     ],
+     [
+      13.83,
+      41.27
+     ],
+     [
+      12.86,
+      42.08
+     ],
+     [
+      12.56,
+      42.56
+     ],
+     [
+      12.57,
+      42.88
+     ],
+     [
+      12.8,
+      43.04
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Lombards is described in the sources. The year of their kin is told on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    570,
+    663
+   ],
+   "recorded": "9th century",
+   "sources": [
+    "barbatus"
+   ],
+   "scholarship": [
+    "Gasparri 1983",
+    "Simek 1993",
+    "Pohl 2000"
+   ],
+   "id": "lb-benevento",
+   "name": "The sacred tree of Benevento",
+   "forms": [
+    "sacra arbor; Votum (the name of the place)",
+    "the walnut tree of Benevento (in later legend)"
+   ],
+   "line": "A tree outside the walls of Benevento on which a hide was hung, and at which the Lombard horsemen paid their vows.",
+   "text": "The Life of Barbatus says that in the days of Duke Romuald the Lombards, though washed in baptism, held to the old rite of the heathen. 'Not far from the walls of Benevento they worshipped, as on a solemn day, a sacred tree, on which they hung a hide. All who were there turned their backs to the tree and rode off hard, spurring their horses to outdo one another, and in the middle of this course they turned and threw their javelins backward at the hide, and each took a small piece of it to eat, for the sake of their superstition. And because they paid foolish vows there, they gave that place the name Votum, as it is called to this day.' When the emperor besieged the city in 663 the priest Barbatus promised deliverance if the tree was given up, and he cut it down with his own hands and dug out the roots. In later centuries the witches of all Italy were said to meet under the walnut tree of Benevento.",
+   "place": {
+    "name": "Outside the walls of Benevento, by the river Sabato",
+    "lat": 41.13,
+    "lon": 14.78,
+    "exact": false
+   },
+   "links": [
+    "lb-viper",
+    "gm-groves",
+    "hn-geismar",
+    "gm-horse-omens"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    570,
+    663
+   ],
+   "recorded": "9th century",
+   "sources": [
+    "barbatus"
+   ],
+   "scholarship": [
+    "Gasparri 1983",
+    "Simek 1993"
+   ],
+   "id": "lb-viper",
+   "name": "The golden viper",
+   "forms": [
+    "simulacrum viperae ('the image of a viper')"
+   ],
+   "line": "An image of a serpent in gold that Duke Romuald kept in his palace and honoured in secret after the tree had fallen.",
+   "text": "Besides the tree, the Life says, the Lombards worshipped the image of a beast, a viper. After the siege Romuald kept his vow in public, but in the inner rooms of his palace he still bowed to the golden viper. Barbatus learnt of it from the duchess Theoderada, who was a devout Christian. While the duke was out hunting she gave him the image, and he had it melted and made into a chalice and paten. When the duke came home a courtier denounced the bishop, and was struck down. Serpents are the commonest figure in Lombard ornament, twisted in pairs on brooches and belt plates, and snakes kept in the house as bringers of luck are known from the Baltic to the Alps. The golden viper was the luck of the ducal house.",
+   "links": [
+    "lb-benevento",
+    "gm-wodan"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    489,
+    774
+   ],
+   "recorded": "593-790",
+   "sources": [
+    "gregorygreat III.28",
+    "paul V.34"
+   ],
+   "scholarship": [
+    "Gasparri 1983",
+    "Pohl 2000",
+    "Simek 1993"
+   ],
+   "place": {
+    "name": "The Lombard kingdom in Italy",
+    "lat": 45.2,
+    "lon": 9.2,
+    "exact": false
+   },
+   "id": "lb-goat-head",
+   "name": "The offering of the goat's head",
+   "forms": [
+    "caput caprae diabolo immolaverunt (Gregory)"
+   ],
+   "line": "Lombards offered a goat's head with a round dance and a song, bowed to it and required their captives to do the same.",
+   "text": "Gregory the Great wrote in 593, within a few years of the event. The Lombards held some four hundred captives. 'After their custom they sacrificed the head of a goat to the devil, running round it in a circle and dedicating it with an abominable song. And when they themselves had first adored it with bowed necks, they tried to force those whom they had taken to adore it likewise.' Most of the captives refused and were killed. In another place he tells of forty peasants killed for refusing to eat meat that had been offered. The goat is the beast of the thunder god in the north, whose car is drawn by two of them, and a round dance with a sung charm is the form of worship that the church councils condemn again and again.",
+   "quotes": [
+    {
+     "src": "gregorygreat",
+     "at": "III.28",
+     "lang": "Latin",
+     "orig": "more suo immolaverunt caput caprae diabolo, hoc ei currentes per circuitum et carmine nefando dedicantes",
+     "en": "after their custom they sacrificed the head of a goat to the devil, running round it in a circle and dedicating it to him with an unspeakable song",
+     "checked": false
+    }
+   ],
+   "links": [
+    "gm-donar",
+    "tg-sacrifice-meal"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    489,
+    774
+   ],
+   "recorded": "643; c. 790",
+   "sources": [
+    "lawcodes 224; 386",
+    "paul VI.55"
+   ],
+   "scholarship": [
+    "Gasparri 1983",
+    "Pohl 2000",
+    "Simek 1993"
+   ],
+   "place": {
+    "name": "Pavia",
+    "lat": 45.185,
+    "lon": 9.155,
+    "exact": false
+   },
+   "id": "lb-gairethinx",
+   "name": "The assembly of the spears",
+   "forms": [
+    "gairethinx ('spear assembly'); thingare (to give or free before the assembly)"
+   ],
+   "line": "Laws, gifts and the freeing of slaves were made valid before the armed people, who struck their spears on their shields.",
+   "text": "King Rothari ends his law book of 643 by saying that he has confirmed it 'by gairethinx, according to the custom of our people'. The word joins ger, a spear, with thing. A gift of land was made 'in the thing', and a slave was freed by being passed through the hands of four free men and led to a place where four roads meet, with the words, 'You are free to go by whichever of the four ways you will.' A king was made by handing him a spear. When Hildeprand was raised in 735 a cuckoo settled on the spear he held, and the wise men took it for a sign that his rule would come to nothing. The spear was the weapon of Godan, who had given the people its name.",
+   "links": [
+    "gm-thing",
+    "la-godan",
+    "gm-wodan"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    489,
+    774
+   ],
+   "recorded": "c. 790",
+   "sources": [
+    "paul V.34"
+   ],
+   "scholarship": [
+    "Gasparri 1983",
+    "Pohl 2000",
+    "Simek 1993"
+   ],
+   "place": {
+    "name": "Pavia, the site of Santa Maria alle Pertiche",
+    "lat": 45.191,
+    "lon": 9.158,
+    "exact": false
+   },
+   "id": "lb-perticae",
+   "name": "The poles of the absent dead",
+   "forms": [
+    "perticae ('poles'); Santa Maria ad Perticas, Pavia"
+   ],
+   "line": "When a man died in war or abroad, his kin set up a pole among the graves with a wooden dove on top that faced the place where he lay.",
+   "text": "Paul the Deacon explains the name of a church at Pavia. 'The poles, that is, beams, had been set up there after the manner of the Lombards for this reason: if anyone was killed somewhere, in war or in any other way, his kinsmen fixed a pole among their graves, on the top of which they placed a dove made of wood, turned toward the place where their loved one had died, so that it might be known where he who had died was resting.' The bird on the post is the soul, which needs a place to settle among its own. Queen Rodelinda built the church of Saint Mary at the Poles on the burial ground in the seventh century.",
+   "links": [
+    "gm-burial",
+    "fb-radbod"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    489,
+    774
+   ],
+   "recorded": "643",
+   "sources": [
+    "lawcodes 197; 376"
+   ],
+   "scholarship": [
+    "Gasparri 1983",
+    "Pohl 2000",
+    "Simek 1993"
+   ],
+   "place": {
+    "name": "The Lombard kingdom in Italy",
+    "lat": 45.2,
+    "lon": 9.2,
+    "exact": false
+   },
+   "id": "lb-striga",
+   "name": "The witch who cannot be",
+   "forms": [
+    "striga, quod est masca ('a witch, which is a masca'; Edict of Rothari)"
+   ],
+   "line": "Lombard law forbade the killing of a woman as a man-eating witch, and in doing so recorded the belief.",
+   "text": "Chapter 376 of the Edict reads, 'Let no one presume to kill another's half-free woman or maid as a witch, which they call masca, because it is in no way to be believed by Christian minds that a woman can eat a living man from within.' Chapter 197 fines a guardian who calls his ward a witch. The people thus held that certain women devour the insides of the living by unseen means. The Frankish and Alemannic laws name the same being, and Charlemagne's law for Saxony punishes with death those who burn a woman as an eater of men or eat her flesh themselves. Masca is the first record of the word that became 'mask'.",
+   "links": [
+    "fn-salic-law",
+    "ax-capitulary",
+    "ga-hexe"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    489,
+    800
+   ],
+   "recorded": "c. 790",
+   "sources": [
+    "paul I.2-20",
+    "origo 2-4"
+   ],
+   "scholarship": [
+    "Pohl 2000",
+    "Gasparri 1983",
+    "Wolfram 1994"
+   ],
+   "id": "lb-origin",
+   "name": "The wandering of the Lombards",
+   "kind": "tale",
+   "forms": [
+    "Scoringa, Mauringa, Golaida, Anthaib, Bainaib, Burgundaib (the lands of the wandering)"
+   ],
+   "line": "From the northern island by many named lands to the Danube, with a king found in a fish pond and an army said to have men with dogs' heads.",
+   "text": "Paul follows the old song of the wandering. A third of the people left the island of Scandinavia by lot under Ybor and Agio and came to Scoringa, where Godan named them. Hunger drove them on to Mauringa. The people there barred the way, and the Lombards spread the tale that they had men with dogs' heads in their camp who drank human blood, and their own if they could find no enemy's. A single combat opened the road. Their second king, Agelmund, found seven infants thrown into a pond by a harlot. He reached out his spear, and one child grasped it. The king had him raised and named him Lamissio, 'of the pond'. Lamissio became the strongest of men, fought an Amazon in a river for the right to cross, and reigned after his foster father. The spear held out to the child and taken by him is the sign of adoption by Godan's weapon.",
+   "links": [
+    "la-godan",
+    "lb-gairethinx",
+    "gu-berig"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    489,
+    800
+   ],
+   "recorded": "c. 790",
+   "sources": [
+    "paul I.23-24",
+    "paul I.27",
+    "paul II.28"
+   ],
+   "scholarship": [
+    "Pohl 2000",
+    "Gasparri 1983",
+    "Wolfram 1994"
+   ],
+   "id": "lb-skull-cup",
+   "name": "Alboin and the cup of Cunimund",
+   "kind": "tale",
+   "forms": [
+    "scala (the Lombard word for the cup; Paul)"
+   ],
+   "line": "King Alboin killed the king of the Gepids, made a drinking cup of his skull and married his daughter, who avenged her father.",
+   "text": "In 567 Alboin destroyed the Gepids and killed their king Cunimund. 'He took his head and made of it a drinking cup, which kind of cup is called among them scala.' He married Cunimund's daughter Rosamund. At a feast in Verona in 572, merry with wine, he had the cup filled and bade the queen 'drink gladly with her father'. She had him murdered in his bed, where his sword had been tied fast to the bedhead. Paul swears that he saw the cup himself, shown to guests by a later king. As a young prince Alboin had not been allowed to sit at his father's table until he had received his arms from the king of another people, and he went for them to the very king whose son he had killed. Songs of him, Paul says, were sung among the Bavarians and Saxons.",
+   "links": [
+    "lb-origin",
+    "gh-ermanaric"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    568,
+    750
+   ],
+   "recorded": "727",
+   "sources": [
+    "lawcodes Liutprand 84"
+   ],
+   "scholarship": [
+    "Gasparri 1983"
+   ],
+   "place": {
+    "name": "Pavia",
+    "lat": 45.185,
+    "lon": 9.155,
+    "exact": false
+   },
+   "id": "lb-liutprand",
+   "name": "The tree called holy and the springs",
+   "forms": [
+    "arbor quam rustici sanctivum vocant ('the tree that the country people call holy')"
+   ],
+   "line": "A law of 727 fines anyone who goes to a soothsayer or worships at a tree 'that the country people call holy', or at springs.",
+   "text": "King Liutprand's law reads, 'If anyone, unmindful of the fear of God, goes to soothsayers, men or women, to receive divinations or any answers from them, he shall pay half his worth to the sacred palace. In the same way whoever worships at a tree that the country people call holy, and at springs, or makes a sacrilegious rite or incantation, shall pay half his worth.' Judges who fail to seek out such people are fined too. A century and a half after the Lombards came to Italy, and two generations after the tree of Benevento was felled, the king still had to forbid the same worship.",
+   "links": [
+    "lb-benevento"
+   ]
+  }
+ ]
+}

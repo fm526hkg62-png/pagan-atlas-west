@@ -1,0 +1,213 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "esuvii",
+  "order": 88,
+  "name": "Esuvii",
+  "native": "Esuvii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 48.6,
+   "lon": 0.1
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "god": "Their name is held to be built on that of the god Esus, who is told with the gods of the Gauls.",
+   "festival": "No feast peculiar to the Esuvii is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Esuvii is told here. Holy places of their kin are told on the page of the Armorican peoples.",
+   "rite": "No rite peculiar to the Esuvii is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Esuvii is told here. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Esuvii; Esubii; Sesuvii (Caesar)",
+   "Sagii (later; Sées)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "The upper Orne round Sées.",
+  "summary": "The Esuvii appear only in Caesar, who quartered a legion among them. Their name is held to be built on that of the god Esus, 'the people of Esus'. They are held to be the same as the Sagii of later lists, whose town was Sées.",
+  "witnesses": [
+   "Caesar, Gallic War II.34, III.7, V.24."
+  ],
+  "timeline": [
+   {
+    "when": "54 BCE",
+    "year": -54,
+    "text": "A legion winters among the Esuvii."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      0.06,
+      48.23
+     ],
+     [
+      -0.01,
+      48.2
+     ],
+     [
+      -0.03,
+      48.2
+     ],
+     [
+      -0.09,
+      48.22
+     ],
+     [
+      -0.21,
+      48.28
+     ],
+     [
+      -0.33,
+      48.52
+     ],
+     [
+      -0.36,
+      48.57
+     ],
+     [
+      -0.39,
+      48.62
+     ],
+     [
+      -0.38,
+      48.65
+     ],
+     [
+      -0.36,
+      48.69
+     ],
+     [
+      -0.32,
+      48.73
+     ],
+     [
+      -0.23,
+      48.82
+     ],
+     [
+      -0.17,
+      48.87
+     ],
+     [
+      -0.13,
+      48.88
+     ],
+     [
+      -0.05,
+      48.86
+     ],
+     [
+      -0.01,
+      48.86
+     ],
+     [
+      0.16,
+      48.88
+     ],
+     [
+      0.21,
+      48.87
+     ],
+     [
+      0.24,
+      48.86
+     ],
+     [
+      0.27,
+      48.83
+     ],
+     [
+      0.3,
+      48.82
+     ],
+     [
+      0.36,
+      48.81
+     ],
+     [
+      0.43,
+      48.82
+     ],
+     [
+      0.52,
+      48.83
+     ],
+     [
+      0.59,
+      48.83
+     ],
+     [
+      0.64,
+      48.82
+     ],
+     [
+      0.68,
+      48.79
+     ],
+     [
+      0.75,
+      48.67
+     ],
+     [
+      0.78,
+      48.61
+     ],
+     [
+      0.76,
+      48.57
+     ],
+     [
+      0.72,
+      48.54
+     ],
+     [
+      0.66,
+      48.5
+     ],
+     [
+      0.49,
+      48.41
+     ],
+     [
+      0.43,
+      48.37
+     ],
+     [
+      0.39,
+      48.34
+     ],
+     [
+      0.36,
+      48.3
+     ],
+     [
+      0.33,
+      48.27
+     ],
+     [
+      0.29,
+      48.26
+     ],
+     [
+      0.23,
+      48.25
+     ],
+     [
+      0.08,
+      48.24
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

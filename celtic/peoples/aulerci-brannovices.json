@@ -1,0 +1,172 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "aulerci-brannovices",
+  "order": 233,
+  "name": "Aulerci Brannovices",
+  "native": "Brannovices",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 46.25,
+   "lon": 4.1
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Aulerci Brannovices (Caesar)"
+  ],
+  "span": "First century BCE",
+  "lands": "In the country of the Aedui. The place is not known, and the map sets them in the Brionnais on the upper Loire.",
+  "summary": "The Aulerci Brannovices were a branch of the Aulerci who lived far from the others, as dependants of the Aedui. They sent men with them to Alesia in 52 BCE. Their name is held to mean 'the raven fighters', from branno-, the raven.",
+  "witnesses": [
+   "Caesar, Gallic War VII.75."
+  ],
+  "timeline": [
+   {
+    "when": "52 BCE",
+    "year": -52,
+    "text": "The Brannovices send men with the Aedui to Alesia."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      4.32,
+      46.03
+     ],
+     [
+      4.27,
+      46.02
+     ],
+     [
+      4.23,
+      46.03
+     ],
+     [
+      4.2,
+      46.04
+     ],
+     [
+      4.11,
+      46.05
+     ],
+     [
+      4.05,
+      46.04
+     ],
+     [
+      3.85,
+      46.0
+     ],
+     [
+      3.74,
+      46.0
+     ],
+     [
+      3.67,
+      46.03
+     ],
+     [
+      3.64,
+      46.06
+     ],
+     [
+      3.58,
+      46.17
+     ],
+     [
+      3.56,
+      46.24
+     ],
+     [
+      3.57,
+      46.28
+     ],
+     [
+      3.61,
+      46.31
+     ],
+     [
+      3.67,
+      46.35
+     ],
+     [
+      3.81,
+      46.42
+     ],
+     [
+      3.88,
+      46.47
+     ],
+     [
+      3.98,
+      46.56
+     ],
+     [
+      4.02,
+      46.59
+     ],
+     [
+      4.06,
+      46.59
+     ],
+     [
+      4.09,
+      46.56
+     ],
+     [
+      4.12,
+      46.52
+     ],
+     [
+      4.16,
+      46.47
+     ],
+     [
+      4.21,
+      46.43
+     ],
+     [
+      4.44,
+      46.31
+     ],
+     [
+      4.47,
+      46.29
+     ],
+     [
+      4.51,
+      46.2
+     ],
+     [
+      4.53,
+      46.15
+     ],
+     [
+      4.51,
+      46.13
+     ],
+     [
+      4.43,
+      46.08
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Aulerci Brannovices is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Aulerci Brannovices is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Aulerci Brannovices is told here.",
+   "rite": "No rite peculiar to the Aulerci Brannovices is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Aulerci Brannovices is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

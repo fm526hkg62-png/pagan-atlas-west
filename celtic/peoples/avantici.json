@@ -1,0 +1,112 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "avantici",
+  "order": 241,
+  "name": "Avantici",
+  "native": "Avantici",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.45,
+   "lon": 6.15
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Avantici"
+  ],
+  "span": "First century BCE to the Roman age",
+  "lands": "The valley of the Avance and the country south of Gap.",
+  "summary": "The Avantici were a small mountain people beside the Caturiges. Pliny says that Galba added them to the province of Narbonne with the Bodiontici. The little river Avance keeps their name.",
+  "witnesses": [
+   "Pliny, Natural History III.37."
+  ],
+  "timeline": [
+   {
+    "when": "69 CE",
+    "year": 69,
+    "text": "Galba joins the Avantici to the province of Narbonne."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.19,
+      44.28
+     ],
+     [
+      6.04,
+      44.25
+     ],
+     [
+      6.03,
+      44.26
+     ],
+     [
+      5.96,
+      44.48
+     ],
+     [
+      5.94,
+      44.58
+     ],
+     [
+      5.95,
+      44.6
+     ],
+     [
+      6.07,
+      44.67
+     ],
+     [
+      6.23,
+      44.73
+     ],
+     [
+      6.33,
+      44.47
+     ],
+     [
+      6.36,
+      44.42
+     ],
+     [
+      6.39,
+      44.36
+     ],
+     [
+      6.4,
+      44.34
+     ],
+     [
+      6.39,
+      44.33
+     ],
+     [
+      6.33,
+      44.3
+     ],
+     [
+      6.26,
+      44.28
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Avantici is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Avantici is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Avantici is told here.",
+   "rite": "No rite peculiar to the Avantici is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Avantici is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

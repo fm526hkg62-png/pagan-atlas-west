@@ -1,0 +1,194 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "hermunduri",
+  "order": 41,
+  "name": "Hermunduri",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 51.0,
+   "lon": 11.6
+  },
+  "years": [
+   -20,
+   400
+  ],
+  "forms": [
+   "Hermunduri, Ermunduri (Tacitus, Strabo)",
+   "Hermunduli"
+  ],
+  "span": "From the first reports about 5 BCE to the fourth century, when the Thuringians take their place",
+  "lands": "From the upper Elbe and the Saale to the Main and the Danube.",
+  "summary": "The Hermunduri were friends of Rome, the only Germans, Tacitus says, who traded freely inside the province and saw the houses of the Romans without wanting them. In 58 CE they fought the Chatti for the salt river and, having vowed the enemy army to Mars and Mercury, destroyed men, horses and everything alive. In their land, at Oberdorla in the middle of Thuringia, lay a shallow lake where offerings were brought for a thousand years to altars of turf and to rough wooden images. The Thuringians are held to be their heirs.",
+  "witnesses": [
+   "Tacitus, Germania 41-42; Annals II.63, XII.29-30, XIII.57.",
+   "Strabo VII.1.3; Cassius Dio LV.10a.",
+   "Excavation of the offering bog of Oberdorla (1957-1964)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 3 BCE",
+    "year": -3,
+    "text": "Domitius Ahenobarbus settles wandering Hermunduri."
+   },
+   {
+    "when": "58 CE",
+    "year": 58,
+    "text": "They defeat the Chatti at the salt river."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      10.03,
+      50.96
+     ],
+     [
+      9.78,
+      51.39
+     ],
+     [
+      10.57,
+      51.55
+     ],
+     [
+      11.32,
+      52.01
+     ],
+     [
+      11.98,
+      51.88
+     ],
+     [
+      12.69,
+      51.39
+     ],
+     [
+      12.1,
+      50.71
+     ],
+     [
+      11.29,
+      49.08
+     ],
+     [
+      9.88,
+      48.9
+     ],
+     [
+      9.59,
+      49.07
+     ],
+     [
+      9.45,
+      49.55
+     ],
+     [
+      9.59,
+      49.86
+     ],
+     [
+      9.93,
+      50.16
+     ],
+     [
+      10.04,
+      50.45
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Hermunduri is named in the sources. The gods of their kin are told on the page of the Suebi.",
+   "festival": "No feast of the Hermunduri is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Hermunduri pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    -20,
+    400
+   ],
+   "recorded": "c. 115 CE",
+   "sources": [
+    "tacitusann XIII.57"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Simek 1993"
+   ],
+   "place": {
+    "name": "The salt river between Hermunduri and Chatti",
+    "lat": 50.81,
+    "lon": 10.23,
+    "exact": false
+   },
+   "id": "hm-vow",
+   "name": "The vow to Mars and Mercury",
+   "forms": [
+    "diversam aciem Marti ac Mercurio sacravere ('they consecrated the opposing line to Mars and Mercury')"
+   ],
+   "line": "The victors had vowed the enemy army to the gods before the battle, and so had to destroy everything they took.",
+   "text": "The war went well for the Hermunduri and ruinously for the Chatti, 'because the victors had consecrated the opposing line to Mars and Mercury, by which vow horses, men and all things are given to destruction.' Tiu and Wodan are named together as the gods of war. Nothing could be kept as booty or sold as slaves, for all belonged to the gods. The bog finds of the north show the same act, with swords bent double, shields hacked and horses killed. Orosius tells it of the Cimbri at Arausio: clothing torn, gold and silver thrown in the river, armour cut to pieces, horses drowned and men hanged.",
+   "quotes": [
+    {
+     "src": "tacitusann",
+     "at": "XIII.57",
+     "lang": "Latin",
+     "orig": "quia victores diversam aciem Marti ac Mercurio sacravere, quo voto equi viri, cuncta viva occidioni dantur",
+     "en": "because the victors had consecrated the opposing line to Mars and Mercury, by which vow horses, men, all living things are given over to slaughter",
+     "checked": true
+    }
+   ],
+   "links": [
+    "cb-salt-river",
+    "gm-human-offering",
+    "gm-tiu",
+    "gm-wodan"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -550,
+    1100
+   ],
+   "recorded": "excavated 1957-1964",
+   "sources": [
+    "archaeology: Oberdorla, the Opfermoor"
+   ],
+   "scholarship": [
+    "Behm-Blancke 2003",
+    "Simek 1993"
+   ],
+   "id": "hm-oberdorla",
+   "name": "The offering lake of Oberdorla",
+   "forms": [
+    "Opfermoor Vogtei, Niederdorla"
+   ],
+   "line": "A small lake in the heart of Thuringia where enclosures with altars and wooden images were set up on the shore from the sixth century BCE into the Middle Ages.",
+   "text": "A sinkhole lake near the middle of Germany was used as a holy place for some sixteen hundred years. Günter Behm-Blancke found the remains of about ninety small sacred enclosures on its banks, fenced with wattle, each with an altar of turf or stones and often an image. The images are forked branches and posts roughly shaped as human figures, some clearly women and some men, one with a bronze neck ring. Offerings were mostly cattle, with goats, sheep, dogs and horses, pots of food, and hammers and tools. The remains of some forty people were found, a few of them cut up. In the first century BCE a great round enclosure was built, and in the third century CE a shrine shaped like a ship held the image of a goddess. Offerings went on, more thinly, until the eleventh century. Rebuilt shrines and a museum stand at the lake.",
+   "place": {
+    "name": "Opfermoor, Niederdorla",
+    "lat": 51.166,
+    "lon": 10.44,
+    "exact": true
+   },
+   "links": [
+    "gm-human-offering",
+    "gm-groves",
+    "uu-isis",
+    "an-thorsberg"
+   ]
+  }
+ ]
+}

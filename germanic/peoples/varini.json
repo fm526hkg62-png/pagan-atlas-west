@@ -1,0 +1,174 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "varini",
+  "order": 52,
+  "name": "Varini",
+  "native": "",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 53.9,
+   "lon": 12.0
+  },
+  "years": [
+   1,
+   600
+  ],
+  "forms": [
+   "Varini (Tacitus), Varinnae (Pliny)",
+   "Varni (Procopius)",
+   "Wernas (Widsith), Werini (the law code)"
+  ],
+  "span": "From the first century to the end of their kingdom about 595",
+  "lands": "Mecklenburg, round the river Warnow, and later a kingdom said to reach from the Danube to the northern Ocean.",
+  "summary": "The Varini were one of the peoples of Nerthus. Unlike most of the seven they kept their name. In the sixth century Procopius knew them as a kingdom east of the Rhine whose king Hermegisclus, having seen a bird on a tree and understood its croaking, foretold his own death in forty days. The Franks destroyed them about 595. A law code of Charlemagne's time is headed 'the law of the Angles and Werini, that is, the Thuringians'. Procopius places beside their story the strangest tale told of any northern coast, of the fishermen who ferry the souls of the dead by night to the island of Brittia.",
+  "witnesses": [
+   "Tacitus, Germania 40; Pliny, Natural History IV.99.",
+   "Procopius, Wars VIII.20 (c. 553); Fredegar IV.15."
+  ],
+  "timeline": [
+   {
+    "when": "c. 545-550",
+    "year": 548,
+    "text": "King Hermegisclus reads his death from the cry of a bird."
+   },
+   {
+    "when": "c. 595",
+    "year": 595,
+    "text": "The Franks under Childebert II crush the Varni."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      12.1,
+      53.25
+     ],
+     [
+      11.56,
+      54.03
+     ],
+     [
+      11.69,
+      54.16
+     ],
+     [
+      12.09,
+      54.19
+     ],
+     [
+      12.09,
+      54.11
+     ],
+     [
+      12.12,
+      54.1
+     ],
+     [
+      12.11,
+      54.18
+     ],
+     [
+      12.53,
+      54.49
+     ],
+     [
+      12.56,
+      54.39
+     ],
+     [
+      12.36,
+      54.31
+     ],
+     [
+      12.37,
+      54.27
+     ],
+     [
+      12.44,
+      54.25
+     ],
+     [
+      12.56,
+      54.36
+     ],
+     [
+      12.29,
+      53.37
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Varini is named in the sources. The gods of their kin are told on the page of the Peoples of Nerthus.",
+   "festival": "No feast of the Varini is described in the sources. The year of their kin is told on the page of the Peoples of Nerthus.",
+   "site": "No holy place of the Varini is named in the sources. Holy places of their kin are told on the page of the Peoples of Nerthus."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    600
+   ],
+   "recorded": "c. 553",
+   "sources": [
+    "procopius VIII.20"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Thompson 1980"
+   ],
+   "id": "vr-soul-ferry",
+   "name": "The ferrying of the dead to Brittia",
+   "kind": "otherworld",
+   "forms": [
+    "Brittia (Procopius)"
+   ],
+   "line": "Fishermen of the coast facing Brittia were called at midnight to row unseen passengers across in boats that lay deep in the water.",
+   "text": "Procopius says he tells it because so many swore they had done it themselves. Along the coast opposite the island of Brittia are villages of fishermen and farmers who are subject to the Franks but pay no tribute, because of a service they perform in turn. Those whose turn it is go to bed at dusk. Late in the night there is a knock and a muffled voice. They rise, go down to the shore, and find strange boats, empty to the eye, lying so low that the water is within a finger of the gunwale. They row, and in one hour they reach Brittia, a crossing that takes a night and a day in their own boats. There they see no one, but they hear a voice call out the name and rank of each passenger and the name of his father, and for women the name of the husband. The boats rise light, and they go home. The dead who cross the western sea to an island is a belief of the whole North Sea coast.",
+   "links": [
+    "vr-bird-omen",
+    "gm-burial"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    600
+   ],
+   "recorded": "c. 553",
+   "sources": [
+    "procopius VIII.20"
+   ],
+   "scholarship": [
+    "Thompson 1980"
+   ],
+   "place": {
+    "name": "The kingdom of the Varni",
+    "lat": 53.9,
+    "lon": 12.0,
+    "exact": false
+   },
+   "id": "vr-bird-omen",
+   "name": "The king who understood the bird",
+   "forms": [
+    "Hermegisklos (Procopius)"
+   ],
+   "line": "King Hermegisclus heard a bird croak from a tree, read it as the news of his death and set his house in order.",
+   "text": "The king was riding in the country with his nobles when a bird on a tree croaked loudly. 'Whether he really understood the bird's voice or knew it in some other way', Procopius writes, he told those with him that he would die in forty days, for the bird had said so. He advised that his son should put away his betrothed, a princess of the Angles in Brittia, and marry his stepmother, a sister of the Frankish king, as the custom of the fathers allowed. On the fortieth day he died. The watching of birds is the first kind of augury Tacitus names among the Germani, and the hero who understands the speech of birds is known from the tale of Sigurd.",
+   "links": [
+    "gm-lots",
+    "gm-horse-omens"
+   ]
+  }
+ ]
+}

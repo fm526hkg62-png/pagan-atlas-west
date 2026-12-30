@@ -1,0 +1,87 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "caerosi",
+  "order": 130,
+  "name": "Caerosi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Germani on the left bank of the Rhine",
+  "centre": {
+   "lat": 50.2,
+   "lon": 6.45
+  },
+  "years": [
+   -100,
+   300
+  ],
+  "forms": [
+   "Caerosi, Caeroesi (Caesar)",
+   "pagus Carucum (a boundary stone of the Roman age)"
+  ],
+  "span": "Named by Caesar in 57 BCE; their district is named on a stone of the Roman age",
+  "lands": "The western Eifel round Prüm, between the Eburones and the Treveri.",
+  "summary": "Caesar names the Caerosi with the Condrusi, Eburones and Paemani as the peoples on the left bank 'who are called by the one name Germani'. Together they promised forty thousand men against him in 57 BCE. A boundary stone found near Neidenbach in the Eifel marks 'the end of the district of the Caruces', and the medieval county of the Carosgau round Prüm kept the name. Nothing is told of their gods.",
+  "witnesses": [
+   "Caesar, Gallic War II.4.",
+   "Boundary stone of the pagus Carucum (CIL XIII 4143)."
+  ],
+  "timeline": [
+   {
+    "when": "57 BCE",
+    "year": -57,
+    "text": "The Caerosi join the league of the Belgae against Caesar."
+   }
+  ],
+  "territory": {
+   "around": -55,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.22,
+      50.3
+     ],
+     [
+      6.39,
+      50.37
+     ],
+     [
+      6.61,
+      50.37
+     ],
+     [
+      6.74,
+      50.31
+     ],
+     [
+      6.77,
+      50.18
+     ],
+     [
+      6.64,
+      50.02
+     ],
+     [
+      6.4,
+      49.99
+     ],
+     [
+      6.18,
+      50.1
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Caerosi is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Caerosi is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Caerosi is named in the sources.",
+   "rite": "No rite of the Caerosi is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Caerosi pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

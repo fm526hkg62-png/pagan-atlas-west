@@ -1,0 +1,497 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "batavi",
+  "order": 13,
+  "name": "Batavi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Weser-Rhine Germanic",
+  "centre": {
+   "lat": 51.87,
+   "lon": 5.75
+  },
+  "years": [
+   -50,
+   400
+  ],
+  "forms": [
+   "Batavi (Caesar, Tacitus)",
+   "insula Batavorum ('the island of the Batavi')"
+  ],
+  "span": "From their settlement in the Rhine delta about 50 BCE to the Frankish age",
+  "lands": "The island between the Rhine and the Waal and the river land south of it, round Nijmegen, Tiel and the Betuwe, which keeps their name.",
+  "summary": "The Batavi were a branch of the Chatti who left their home after a quarrel and settled the empty island in the Rhine delta. Tacitus calls them the bravest of all the tribes of that region. They paid no tax and gave Rome only soldiers, horsemen who could swim rivers in full armour and who formed the emperor's guard. Their great god was Hercules Magusanus, to whom they built stone temples at Empel, Elst and Kessel on the sites of older open-air offering places. In 69 CE their prince Julius Civilis gathered the leaders in a sacred grove by night, swore them to war and let his hair grow long, dyed red, until the legions were beaten.",
+  "witnesses": [
+   "Tacitus, Germania 29; Histories IV.12-37, 54-79; V.14-26 (c. 105 CE).",
+   "Votive inscriptions to Hercules Magusanus (1st-3rd century).",
+   "Excavations at Empel (1989-1991), Elst (1947, 2002-2003) and Kessel-Lith (dredged finds)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 50 BCE",
+    "year": -50,
+    "text": "The Batavi part from the Chatti and settle the island."
+   },
+   {
+    "when": "12 BCE",
+    "year": -12,
+    "text": "Drusus makes the island his base."
+   },
+   {
+    "when": "c. 50",
+    "year": 50,
+    "text": "The first stone temple of Elst is built."
+   },
+   {
+    "when": "69-70 CE",
+    "year": 69,
+    "text": "The revolt of Civilis."
+   },
+   {
+    "when": "c. 100",
+    "year": 100,
+    "text": "The temple of Empel and the great second temple of Elst are built."
+   },
+   {
+    "when": "c. 235",
+    "year": 235,
+    "text": "The temple of Empel burns down."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.49,
+      51.57
+     ],
+     [
+      5.11,
+      51.62
+     ],
+     [
+      4.95,
+      51.7
+     ],
+     [
+      4.77,
+      51.88
+     ],
+     [
+      4.85,
+      52.09
+     ],
+     [
+      4.94,
+      52.12
+     ],
+     [
+      5.74,
+      52.0
+     ],
+     [
+      6.12,
+      51.84
+     ],
+     [
+      6.04,
+      51.68
+     ],
+     [
+      5.8,
+      51.51
+     ],
+     [
+      5.65,
+      51.47
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Batavi is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Batavi pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Derks 1998",
+    "Simek 1993"
+   ],
+   "id": "bv-magusanus",
+   "name": "Hercules Magusanus",
+   "forms": [
+    "Hercules Magusanus",
+    "Magusenus (on coins of Postumus)"
+   ],
+   "line": "The chief god of the Batavi, a strong wanderer and guardian of cattle and young warriors, in whom the thunderer is seen.",
+   "text": "Some twenty inscriptions name Hercules Magusanus, most from the land of the Batavi and their neighbours and the rest from places where their soldiers served, from Scotland to Rome and Dacia. The oldest, from Ruimel, was given by Flavus son of Vihirmas, 'highest magistrate of the state of the Batavi'. At Empel a veteran of the Tenth Legion dedicated a bronze tablet to him. Tacitus says that the Germani tell of a Hercules who once came among them and sing of him before battle, and that they honour Hercules with Mars by offerings of animals. The second name is native. It is usually read as 'the mighty one' or 'the old youth'. Hercules with his club stood for the god whom the tribes knew as Donar, and at the same time for the model of the young men who left home, herded, raided and came back as heroes. Bronze figures, the club and the cup, and arm rings given by men at the end of their service mark his shrines.",
+   "links": [
+    "gm-donar",
+    "bv-empel",
+    "bv-elst",
+    "bv-kessel",
+    "bv-soldiers-vow"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Derks 1998",
+    "Simek 1993"
+   ],
+   "id": "bv-haeva",
+   "name": "Haeva",
+   "forms": [
+    "Haeva (altar from Malburgen, now lost)"
+   ],
+   "line": "The companion of Hercules Magusanus on one altar, to whom parents prayed for their children.",
+   "text": "An altar found in the seventeenth century at Malburgen near Arnhem was dedicated by Ulpius Lupio and Ulpia Ammava 'to Hercules Magusanus and Haeva, for their children'. The name is set beside the Germanic word for marriage and household, hiwa, so that she would be the lady of the home beside the god of the men's world. Since the gift was made for children, she was the one asked for their health and number.",
+   "links": [
+    "bv-magusanus",
+    "gm-frija"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Derks 1998",
+    "Simek 1993"
+   ],
+   "id": "bv-hurstrga",
+   "name": "Hurstrga and Exomna",
+   "forms": [
+    "Dea Hurstrga (Kapel-Avezaath)",
+    "Exomna (Kessel)"
+   ],
+   "line": "Two goddesses each known from a single stone of the river land.",
+   "text": "At Kapel-Avezaath near Tiel a town councillor of the Batavi paid his vow to the goddess Hurstrga. The name holds the word horst, a wooded rise in wet land, so that she was the lady of some such grove on a height. A stone from the river sanctuary region names Exomna. Small local powers of this kind stood beside the great god, as the many groups of Mothers did among the Ubii.",
+   "links": [
+    "bv-magusanus",
+    "gm-groves"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    400
+   ],
+   "recorded": "excavated 20th century",
+   "sources": [
+    "archaeology: Empel, Elst and Kessel-Lith",
+    "inscriptions"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Derks 1998",
+    "Roymans & Derks 1994"
+   ],
+   "id": "bv-empel",
+   "name": "The temple of Empel",
+   "forms": [
+    "Empel, De Werf"
+   ],
+   "line": "A sanctuary of Hercules Magusanus on a sand ridge by the Meuse, where warriors left weapons and gear for two centuries before a temple was built.",
+   "text": "On a low rise where the Dieze meets the Meuse offerings began about 100 BCE: brooches, Celtic coins by the hundred, swords, spearheads, belt hooks and horse gear. Many had been bent or broken first. From the time of Augustus Roman helmets, mail and seal boxes join them, the gifts of men home from service. About 100 CE a stone temple with a colonnade and a walled court replaced the open place. A bronze statuette of Hercules with his cup and the tablet of the veteran Julius Genialis give the god's name. The temple burnt about 235 and was not rebuilt.",
+   "place": {
+    "name": "Empel near 's-Hertogenbosch",
+    "lat": 51.731,
+    "lon": 5.327,
+    "exact": true
+   },
+   "links": [
+    "bv-magusanus",
+    "bv-soldiers-vow",
+    "bv-kessel"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    400
+   ],
+   "recorded": "excavated 20th century",
+   "sources": [
+    "archaeology: Empel, Elst and Kessel-Lith",
+    "inscriptions"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Derks 1998",
+    "Roymans & Derks 1994"
+   ],
+   "id": "bv-elst",
+   "name": "The temples of Elst",
+   "forms": [
+    "Elst, Grote Kerk"
+   ],
+   "line": "Two great temples, one above the other, under the village church in the middle of the Batavian island.",
+   "text": "When the church of Elst was bombed in 1944 and its floor was dug, the walls of two Roman temples came to light beneath it. The first was built about 50 CE and the second, one of the largest of its kind north of the Alps, about 100. Under both lay a layer of the bones of young cattle, sheep and pigs from the feasts of an older open-air place. A set of offerings of a boar, a ram and a bull, the Roman suovetaurilia, was buried at the founding. The god is not named on a stone, but the place and the cattle point to Hercules Magusanus. A Christian church was set on the ruin in the eighth century.",
+   "place": {
+    "name": "Elst in the Betuwe, the Grote Kerk",
+    "lat": 51.919,
+    "lon": 5.849,
+    "exact": true
+   },
+   "links": [
+    "bv-magusanus",
+    "bv-empel"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    400
+   ],
+   "recorded": "excavated 20th century",
+   "sources": [
+    "archaeology: Empel, Elst and Kessel-Lith",
+    "inscriptions"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Derks 1998",
+    "Roymans & Derks 1994"
+   ],
+   "id": "bv-kessel",
+   "name": "The river sanctuary of Kessel-Lith",
+   "forms": [
+    "Kessel, Lith; perhaps Caesar's meeting of Meuse and Waal"
+   ],
+   "line": "A holy place at the old meeting of the Meuse and the Waal, known from weapons, bones and temple stones dredged from the river.",
+   "text": "Sand dredging between Kessel and Lith has brought up swords in their scabbards, many bent, spearheads, bronze cauldrons, belt hooks and a great number of human bones with wounds, dating from about 120 to 50 BCE, and above them blocks of a monumental temple of the Roman age. The place lay where the two great rivers then joined. It looks like the central sanctuary of the people who became the Batavi, used first for the offering of spoils and of the dead of battle and then given a stone temple like Empel and Elst.",
+   "place": {
+    "name": "The Meuse between Kessel and Lith",
+    "lat": 51.81,
+    "lon": 5.5,
+    "exact": false
+   },
+   "links": [
+    "bv-empel",
+    "bv-magusanus",
+    "gm-human-offering"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    400
+   ],
+   "recorded": "c. 105 CE",
+   "sources": [
+    "tacitushist IV.14",
+    "tacitushist IV.22"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Derks 1998",
+    "Roymans & Derks 1994"
+   ],
+   "id": "bv-grove",
+   "name": "The sacred grove of Civilis's oath",
+   "forms": [
+    "sacrum nemus (Tacitus)"
+   ],
+   "line": "The wood where the chiefs of the Batavi were called to a feast by night and sworn to war.",
+   "text": "Tacitus does not say where the grove lay. It was within the island, near enough for the leading men and the boldest of the commons to gather in one night. The standards that the Batavi carried against the legions, images of wild beasts, were brought out of woods and groves, he says, as each people was used to do when it went to battle.",
+   "place": {
+    "name": "The island of the Batavi; the spot is not known",
+    "lat": 51.85,
+    "lon": 5.85,
+    "exact": false
+   },
+   "links": [
+    "bv-civilis-oath",
+    "gm-groves"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -50,
+    300
+   ],
+   "recorded": "c. 105 CE",
+   "sources": [
+    "tacitushist IV.14-15",
+    "tacitushist IV.61"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Rives 1999"
+   ],
+   "place": {
+    "name": "The island of the Batavi",
+    "lat": 51.87,
+    "lon": 5.75,
+    "exact": false
+   },
+   "id": "bv-civilis-oath",
+   "name": "The oath in the grove and the vow of the hair",
+   "forms": [
+    "barbaro ritu et patriis exsecrationibus ('by the barbarian rite and the curses of their fathers')"
+   ],
+   "line": "Civilis bound his people by a night feast and the ancestral curses, and wore his hair long and dyed red until his vow was paid.",
+   "text": "Civilis called the nobles and the readiest of the people into a sacred grove under colour of a banquet. When night and feasting had warmed them he spoke of the wrongs of the levy, and then bound them all 'by the barbarian rite and the curses of their fathers'. Brinno of the Cananefates was raised on a shield and rocked on the shoulders of the bearers as leader, after the custom of the people. Civilis himself had vowed when he took up arms to let his hair grow, and he dyed it red. He cut it only when the legions at Vetera had been destroyed. Tacitus tells the same of the young men of the Chatti, the mother people of the Batavi, who keep hair and beard uncut until they have killed an enemy. The spoils and a captured legate were sent as gifts to the seeress Veleda.",
+   "links": [
+    "bv-grove",
+    "cb-iron-ring",
+    "bc-veleda",
+    "cn-brinno"
+   ],
+   "short": "The oath in the grove"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -50,
+    300
+   ],
+   "recorded": "excavated 1989-1991",
+   "sources": [
+    "archaeology: Empel",
+    "inscriptions"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Rives 1999"
+   ],
+   "place": {
+    "name": "Empel",
+    "lat": 51.731,
+    "lon": 5.327,
+    "exact": true
+   },
+   "id": "bv-soldiers-vow",
+   "name": "The warrior's gift at the end of service",
+   "forms": [
+    "votum"
+   ],
+   "line": "Men who came home from the army laid their arms, their discharge and their seal boxes before the god.",
+   "text": "The finds of Empel show a custom that the texts do not mention. A young Batavian went away to serve for twenty-five years, and his family vowed gifts for his return. When he came back he gave the god his helmet or his sword, or a piece of his armour, and often the small bronze box that had sealed a letter or a document. Seal boxes are found in dozens at the Batavian temples. The gift closed the years of the warrior band and opened those of the householder, under the same god who watched both.",
+   "links": [
+    "bv-empel",
+    "bv-magusanus"
+   ],
+   "short": "The warrior's gift"
+  },
+  {
+   "cat": "god",
+   "years": [
+    50,
+    270
+   ],
+   "recorded": "altar of the 2nd-3rd century",
+   "sources": [
+    "inscriptions altar from Zennewijnen"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Simek 1993"
+   ],
+   "id": "bv-iseneucaega",
+   "name": "Iseneucaega",
+   "forms": [
+    "Dea Iseneucaega"
+   ],
+   "line": "A goddess named on one altar from Zennewijnen on the Waal.",
+   "text": "An altar found at Zennewijnen near Tiel, in the middle of the Batavian island, is dedicated 'to the goddess Iseneucaega' by Ulfenus, in payment of a vow. The dedicator bears a Germanic name. The name of the goddess is unexplained, though its first part may be the word for iron. She was honoured on the bank of the Waal, as Nehalennia was at the mouth of the Scheldt and Hurstrga at Tiel.",
+   "links": [
+    "bv-hurstrga",
+    "fr-nehalennia"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    320
+   ],
+   "recorded": "excavated 2021-2022",
+   "sources": [
+    "archaeology: Herwen-Hemeling"
+   ],
+   "scholarship": [
+    "Derks 1998"
+   ],
+   "place": {
+    "name": "Herwen-Hemeling near Zevenaar",
+    "lat": 51.88,
+    "lon": 6.1,
+    "exact": true
+   },
+   "id": "bv-herwen",
+   "name": "The sanctuary of Herwen-Hemeling",
+   "line": "A sanctuary of soldiers on the bank of the Rhine where it divides, found in a clay pit in 2021 with the remains of dozens of altars.",
+   "text": "The site lies where the Rhine parted into Rhine and Waal, the head of the Batavian island, near the fort of Carvium. Excavation found the footings of at least two temples, a stone well with steps down to the water, great pits where fires had burnt, and the fragments of dozens of altars. They were set up by officers and soldiers in payment of vows, to Hercules Magusanus above all, and to Jupiter Serapis and Mercury. Painted plaster, roof tiles with army stamps, horse gear and spearheads lay about. The sanctuary was used from the first century into the fourth. It is the most complete holy place of the Roman frontier found in the Netherlands, and it stood at the spot where the Rhine divides.",
+   "links": [
+    "bv-magusanus",
+    "bv-empel",
+    "bv-elst"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    50,
+    270
+   ],
+   "recorded": "coins of 260-269",
+   "sources": [
+    "inscriptions coins of Postumus"
+   ],
+   "scholarship": [
+    "Roymans 2004",
+    "Simek 1993"
+   ],
+   "id": "bv-deusoniensis",
+   "name": "Hercules Deusoniensis",
+   "forms": [
+    "Hercules Deusoniensis"
+   ],
+   "line": "The Hercules of Deuso, whom the emperor Postumus put on his coins beside Hercules Magusanus.",
+   "text": "Postumus, who ruled Gaul, Britain and the Rhine from 260 to 269, struck coins for two local forms of Hercules. One is Magusanus, the god of the Batavi. The other is Hercules Deusoniensis, named from a place Deuso, which Jerome's chronicle mentions as lying 'in the region of the Franks'. It is sought at Diessen in Brabant or Doesburg on the IJssel. Some of the coins show him in a temple of four columns. Postumus may have been a man of this country himself, and that would explain why he chose these gods.",
+   "links": [
+    "bv-magusanus"
+   ]
+  }
+ ]
+}

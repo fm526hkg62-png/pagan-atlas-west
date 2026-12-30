@@ -1,0 +1,77 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "hicca",
+  "order": 117,
+  "name": "Hicca",
+  "native": "Hicca",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 51.95,
+   "lon": -0.28
+  },
+  "years": [
+   550,
+   800
+  ],
+  "forms": [
+   "Hicca (Tribal Hidage)",
+   "Hicce; Hitchin ('among the Hicce')"
+  ],
+  "span": "Named in the Tribal Hidage of the seventh or eighth century",
+  "lands": "The country round Hitchin in northern Hertfordshire.",
+  "summary": "The Hicce, three hundred hides in the Tribal Hidage, gave their name to Hitchin. Their land lay at the northern foot of the Chilterns, where the Icknield Way passes. Nothing is recorded of them beyond the name. They were among the small peoples whom Mercia gathered under the name of Middle Angles.",
+  "witnesses": [
+   "The Tribal Hidage; place names."
+  ],
+  "timeline": [
+   {
+    "when": "7th-8th century",
+    "year": 680,
+    "text": "The Tribal Hidage counts the Hicce at 300 hides."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.33,
+      52.0
+     ],
+     [
+      -0.05,
+      52.02
+     ],
+     [
+      -0.02,
+      51.96
+     ],
+     [
+      -0.14,
+      51.84
+     ],
+     [
+      -0.26,
+      51.84
+     ],
+     [
+      -0.36,
+      51.95
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Hicce is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Hicce is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "site": "No holy place of the Hicce is named in the sources. Holy places of their kin are told on the page of the Anglo-Saxons and English.",
+   "rite": "No rite of the Hicce is described in the sources. The rites of their kin are told on the page of the Anglo-Saxons and English.",
+   "lore": "No old account of how the Hicce pictured the world has come down. What their kin told is on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": []
+}

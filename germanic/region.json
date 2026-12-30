@@ -1,0 +1,4011 @@
+{
+ "schema": "atlas-region-pack/1",
+ "id": "germanic",
+ "name": "The Germanic lands and Britain",
+ "note": "The Germanic peoples of the continent and of Britain, from the tribes that Caesar and Tacitus knew on the Rhine, the Elbe and the Vistula to the Goths on the Black Sea and the kingdoms of the Anglo-Saxons, each tribe and people on a page of its own, with the folk religion that the villages kept into the nineteenth and twentieth centuries.",
+ "families": {
+  "Germanic": "Indo-European, Germanic branch",
+  "Prehistoric": "Before any language is recorded"
+ },
+ "eras": [
+  {
+   "id": "prehistory",
+   "name": "Before the Romans",
+   "years": [
+    -3000,
+    -60
+   ]
+  },
+  {
+   "id": "roman",
+   "name": "The tribes in the Roman age",
+   "years": [
+    -60,
+    250
+   ]
+  },
+  {
+   "id": "migration",
+   "name": "Leagues and migrations",
+   "years": [
+    250,
+    570
+   ]
+  },
+  {
+   "id": "conversion",
+   "name": "Kingdoms and conversion",
+   "years": [
+    570,
+    800
+   ]
+  },
+  {
+   "id": "memory",
+   "name": "The last heathens and the memory of the gods",
+   "years": [
+    800,
+    1250
+   ]
+  },
+  {
+   "id": "persistence",
+   "name": "Persistence under Christianity",
+   "years": [
+    1250,
+    1800
+   ]
+  },
+  {
+   "id": "ethnographic",
+   "name": "The ethnographic record",
+   "years": [
+    1800,
+    1950
+   ]
+  }
+ ],
+ "categories": {
+  "god": "Gods",
+  "festival": "Festivals",
+  "site": "Sacred Sites",
+  "rite": "Mysteries and Rites",
+  "lore": "Cosmos and Lore"
+ },
+ "lore_kinds": {
+  "cosmos": "The shape of the world",
+  "otherworld": "The land of the dead",
+  "object": "Sacred objects and signs",
+  "tale": "Founders, heroes and tales"
+ },
+ "sources": "sources.json",
+ "peoples": [
+  {
+   "id": "germani",
+   "name": "Germanic peoples",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Common Germanic",
+   "centre": {
+    "lat": 51.5,
+    "lon": 10.0
+   },
+   "years": [
+    -100,
+    1950
+   ],
+   "file": "peoples/germani.json",
+   "counts": {
+    "god": 12,
+    "festival": 1,
+    "rite": 7,
+    "lore": 8
+   },
+   "covers": [
+    "bastarnae",
+    "sciri",
+    "eburones",
+    "condrusi",
+    "tungri",
+    "texuandri",
+    "sunuci",
+    "baetasii",
+    "ubii",
+    "cugerni",
+    "batavi",
+    "cananefates",
+    "frisiavones",
+    "marsaci",
+    "frisii",
+    "chauci",
+    "tubantes",
+    "usipetes",
+    "tencteri",
+    "sugambri",
+    "marsi",
+    "angrivarii",
+    "dulgubnii",
+    "cherusci",
+    "fosi",
+    "chatti",
+    "mattiaci",
+    "nemetes",
+    "vangiones",
+    "triboci",
+    "suebi",
+    "nerthus-peoples",
+    "lugii",
+    "vandals",
+    "burgundians",
+    "rugii",
+    "lemovii",
+    "gepids",
+    "goths",
+    "franks",
+    "frisians",
+    "dutch",
+    "flemings",
+    "germans",
+    "lombards",
+    "anglo-saxons",
+    "caerosi",
+    "paemani",
+    "segni",
+    "atuatuci",
+    "caracates",
+    "harudes",
+    "sidini",
+    "teuriochaemae",
+    "corconti",
+    "calucones",
+    "danube-small-peoples",
+    "ptolemy-names"
+   ]
+  },
+  {
+   "id": "bastarnae",
+   "name": "Bastarnae and Peucini",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Early Germanic, as most scholars hold",
+   "centre": {
+    "lat": 46.6,
+    "lon": 28.6
+   },
+   "years": [
+    -230,
+    300
+   ],
+   "file": "peoples/bastarnae.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "sciri",
+   "name": "Sciri",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 49.9,
+    "lon": 22.8
+   },
+   "years": [
+    -200,
+    470
+   ],
+   "file": "peoples/sciri.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "eburones",
+   "name": "Eburones",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Germani on the left bank of the Rhine",
+   "centre": {
+    "lat": 50.75,
+    "lon": 5.6
+   },
+   "years": [
+    -100,
+    -50
+   ],
+   "file": "peoples/eburones.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "condrusi",
+   "name": "Condrusi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Germani on the left bank of the Rhine",
+   "centre": {
+    "lat": 50.4,
+    "lon": 5.3
+   },
+   "years": [
+    -100,
+    300
+   ],
+   "file": "peoples/condrusi.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "tungri",
+   "name": "Tungri",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Germani on the left bank of the Rhine",
+   "centre": {
+    "lat": 50.78,
+    "lon": 5.46
+   },
+   "years": [
+    -20,
+    450
+   ],
+   "file": "peoples/tungri.json",
+   "counts": {
+    "god": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "texuandri",
+   "name": "Texuandri",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.35,
+    "lon": 5.2
+   },
+   "years": [
+    1,
+    400
+   ],
+   "file": "peoples/texuandri.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "sunuci",
+   "name": "Sunuci",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 50.8,
+    "lon": 6.2
+   },
+   "years": [
+    1,
+    300
+   ],
+   "file": "peoples/sunuci.json",
+   "counts": {
+    "god": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "baetasii",
+   "name": "Baetasii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.3,
+    "lon": 6.1
+   },
+   "years": [
+    1,
+    300
+   ],
+   "file": "peoples/baetasii.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "ubii",
+   "name": "Ubii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 50.85,
+    "lon": 6.75
+   },
+   "years": [
+    -60,
+    450
+   ],
+   "file": "peoples/ubii.json",
+   "counts": {
+    "god": 11,
+    "site": 5,
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "cugerni",
+   "name": "Cugerni",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.55,
+    "lon": 6.4
+   },
+   "years": [
+    -8,
+    300
+   ],
+   "file": "peoples/cugerni.json",
+   "counts": {
+    "god": 2,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "batavi",
+   "name": "Batavi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.87,
+    "lon": 5.75
+   },
+   "years": [
+    -50,
+    400
+   ],
+   "file": "peoples/batavi.json",
+   "counts": {
+    "god": 5,
+    "site": 5,
+    "rite": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "cananefates",
+   "name": "Cananefates",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 52.08,
+    "lon": 4.4
+   },
+   "years": [
+    -10,
+    300
+   ],
+   "file": "peoples/cananefates.json",
+   "counts": {
+    "rite": 1,
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "frisiavones",
+   "name": "Frisiavones",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.58,
+    "lon": 4.3
+   },
+   "years": [
+    1,
+    300
+   ],
+   "file": "peoples/frisiavones.json",
+   "counts": {
+    "god": 3,
+    "site": 2,
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "marsaci",
+   "name": "Marsaci and Sturii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.85,
+    "lon": 4.2
+   },
+   "years": [
+    1,
+    300
+   ],
+   "file": "peoples/marsaci.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "frisii",
+   "name": "Frisii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.15,
+    "lon": 5.8
+   },
+   "years": [
+    -50,
+    400
+   ],
+   "file": "peoples/frisii.json",
+   "counts": {
+    "god": 2,
+    "site": 2,
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "chauci",
+   "name": "Chauci",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.45,
+    "lon": 8.4
+   },
+   "years": [
+    -50,
+    300
+   ],
+   "file": "peoples/chauci.json",
+   "counts": {
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "tubantes",
+   "name": "Tubantes",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 52.35,
+    "lon": 6.75
+   },
+   "years": [
+    1,
+    400
+   ],
+   "file": "peoples/tubantes.json",
+   "counts": {
+    "god": 2,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "chamavi",
+   "name": "Chamavi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 52.1,
+    "lon": 6.3
+   },
+   "years": [
+    1,
+    450
+   ],
+   "file": "peoples/chamavi.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "chattuarii",
+   "name": "Chattuarii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.4,
+    "lon": 7.15
+   },
+   "years": [
+    1,
+    750
+   ],
+   "file": "peoples/chattuarii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "bructeri",
+   "name": "Bructeri",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.95,
+    "lon": 7.6
+   },
+   "years": [
+    -20,
+    700
+   ],
+   "file": "peoples/bructeri.json",
+   "counts": {
+    "rite": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "ampsivarii",
+   "name": "Ampsivarii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 52.75,
+    "lon": 7.4
+   },
+   "years": [
+    1,
+    400
+   ],
+   "file": "peoples/ampsivarii.json",
+   "counts": {
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "chasuarii",
+   "name": "Chasuarii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 52.65,
+    "lon": 7.9
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/chasuarii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "usipetes",
+   "name": "Usipetes",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.55,
+    "lon": 6.9
+   },
+   "years": [
+    -60,
+    250
+   ],
+   "file": "peoples/usipetes.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "tencteri",
+   "name": "Tencteri",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.0,
+    "lon": 7.3
+   },
+   "years": [
+    -60,
+    300
+   ],
+   "file": "peoples/tencteri.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "sugambri",
+   "name": "Sugambri",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.3,
+    "lon": 7.6
+   },
+   "years": [
+    -60,
+    20
+   ],
+   "file": "peoples/sugambri.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "marsi",
+   "name": "Marsi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.45,
+    "lon": 7.9
+   },
+   "years": [
+    -20,
+    100
+   ],
+   "file": "peoples/marsi.json",
+   "counts": {
+    "god": 1,
+    "site": 1,
+    "festival": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "angrivarii",
+   "name": "Angrivarii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 52.5,
+    "lon": 9.0
+   },
+   "years": [
+    1,
+    300
+   ],
+   "file": "peoples/angrivarii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "dulgubnii",
+   "name": "Dulgubnii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 52.6,
+    "lon": 10.1
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/dulgubnii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "cherusci",
+   "name": "Cherusci",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.95,
+    "lon": 9.6
+   },
+   "years": [
+    -20,
+    200
+   ],
+   "file": "peoples/cherusci.json",
+   "counts": {
+    "site": 3,
+    "rite": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "fosi",
+   "name": "Fosi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 52.3,
+    "lon": 10.3
+   },
+   "years": [
+    1,
+    150
+   ],
+   "file": "peoples/fosi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "chatti",
+   "name": "Chatti",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.15,
+    "lon": 9.3
+   },
+   "years": [
+    -20,
+    400
+   ],
+   "file": "peoples/chatti.json",
+   "counts": {
+    "rite": 2,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "mattiaci",
+   "name": "Mattiaci",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 50.08,
+    "lon": 8.24
+   },
+   "years": [
+    1,
+    400
+   ],
+   "file": "peoples/mattiaci.json",
+   "counts": {
+    "god": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "nemetes",
+   "name": "Nemetes",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Upper Rhine Germanic",
+   "centre": {
+    "lat": 49.32,
+    "lon": 8.43
+   },
+   "years": [
+    -60,
+    400
+   ],
+   "file": "peoples/nemetes.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "vangiones",
+   "name": "Vangiones",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Upper Rhine Germanic",
+   "centre": {
+    "lat": 49.63,
+    "lon": 8.36
+   },
+   "years": [
+    -60,
+    400
+   ],
+   "file": "peoples/vangiones.json",
+   "counts": {
+    "god": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "triboci",
+   "name": "Triboci",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Upper Rhine Germanic",
+   "centre": {
+    "lat": 48.75,
+    "lon": 7.75
+   },
+   "years": [
+    -60,
+    400
+   ],
+   "file": "peoples/triboci.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "suebi",
+   "name": "Suebi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 52.3,
+    "lon": 12.9
+   },
+   "years": [
+    -70,
+    500
+   ],
+   "file": "peoples/suebi.json",
+   "counts": {
+    "god": 3,
+    "rite": 2
+   },
+   "covers": [
+    "semnones",
+    "langobardi",
+    "hermunduri",
+    "naristi",
+    "marcomanni",
+    "quadi",
+    "marsigni",
+    "buri",
+    "suebi-danube",
+    "suebi-gallaecia",
+    "suebi-nicrenses",
+    "armalausi",
+    "north-suebi"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "semnones",
+   "name": "Semnones",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 52.5,
+    "lon": 13.0
+   },
+   "years": [
+    -50,
+    260
+   ],
+   "file": "peoples/semnones.json",
+   "counts": {
+    "god": 1,
+    "site": 1,
+    "rite": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "langobardi",
+   "name": "Langobardi on the Elbe",
+   "native": "Winnili",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 53.25,
+    "lon": 10.5
+   },
+   "years": [
+    -50,
+    400
+   ],
+   "file": "peoples/langobardi.json",
+   "counts": {
+    "lore": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "hermunduri",
+   "name": "Hermunduri",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 51.0,
+    "lon": 11.6
+   },
+   "years": [
+    -20,
+    400
+   ],
+   "file": "peoples/hermunduri.json",
+   "counts": {
+    "rite": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "naristi",
+   "name": "Naristi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 49.4,
+    "lon": 12.3
+   },
+   "years": [
+    1,
+    300
+   ],
+   "file": "peoples/naristi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "marcomanni",
+   "name": "Marcomanni",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 49.9,
+    "lon": 14.4
+   },
+   "years": [
+    -70,
+    480
+   ],
+   "file": "peoples/marcomanni.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "quadi",
+   "name": "Quadi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 48.7,
+    "lon": 17.6
+   },
+   "years": [
+    -20,
+    480
+   ],
+   "file": "peoples/quadi.json",
+   "counts": {
+    "rite": 1,
+    "site": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "marsigni",
+   "name": "Marsigni",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 50.6,
+    "lon": 15.6
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/marsigni.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "buri",
+   "name": "Buri",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 49.8,
+    "lon": 18.9
+   },
+   "years": [
+    1,
+    300
+   ],
+   "file": "peoples/buri.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "suebi-danube",
+   "name": "Suebi of the Danube",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 47.9,
+    "lon": 18.0
+   },
+   "years": [
+    400,
+    568
+   ],
+   "file": "peoples/suebi-danube.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "suebi-gallaecia",
+   "name": "Suebi of Gallaecia",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 41.55,
+    "lon": -8.42
+   },
+   "years": [
+    409,
+    585
+   ],
+   "file": "peoples/suebi-gallaecia.json",
+   "counts": {
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "nerthus-peoples",
+   "name": "Peoples of Nerthus",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.8,
+    "lon": 11.6
+   },
+   "years": [
+    1,
+    300
+   ],
+   "file": "peoples/nerthus-peoples.json",
+   "counts": {
+    "god": 1,
+    "festival": 1,
+    "site": 1,
+    "rite": 1
+   },
+   "covers": [
+    "reudigni",
+    "aviones",
+    "varini",
+    "suardones",
+    "nuitones"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "reudigni",
+   "name": "Reudigni",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.8,
+    "lon": 10.2
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/reudigni.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "aviones",
+   "name": "Aviones",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 54.55,
+    "lon": 8.95
+   },
+   "years": [
+    1,
+    300
+   ],
+   "file": "peoples/aviones.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "varini",
+   "name": "Varini",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.9,
+    "lon": 12.0
+   },
+   "years": [
+    1,
+    600
+   ],
+   "file": "peoples/varini.json",
+   "counts": {
+    "lore": 1,
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "suardones",
+   "name": "Suardones",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.6,
+    "lon": 11.4
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/suardones.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "nuitones",
+   "name": "Nuitones",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.7,
+    "lon": 12.9
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/nuitones.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "lugii",
+   "name": "Lugii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic, as most scholars hold",
+   "centre": {
+    "lat": 52.2,
+    "lon": 17.4
+   },
+   "years": [
+    -50,
+    300
+   ],
+   "file": "peoples/lugii.json",
+   "counts": {},
+   "covers": [
+    "harii",
+    "helveconae",
+    "manimi",
+    "helisii",
+    "nahanarvali",
+    "lugii-diduni"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "harii",
+   "name": "Harii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 52.2,
+    "lon": 17.4
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/harii.json",
+   "counts": {
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "helveconae",
+   "name": "Helveconae",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 52.4,
+    "lon": 16.3
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/helveconae.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "manimi",
+   "name": "Manimi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 51.3,
+    "lon": 18.9
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/manimi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "helisii",
+   "name": "Helisii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 51.75,
+    "lon": 18.1
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/helisii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "nahanarvali",
+   "name": "Nahanarvali",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 50.85,
+    "lon": 16.9
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/nahanarvali.json",
+   "counts": {
+    "god": 1,
+    "site": 1,
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "vandals",
+   "name": "Vandals",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 50.95,
+    "lon": 16.6
+   },
+   "years": [
+    -50,
+    430
+   ],
+   "file": "peoples/vandals.json",
+   "counts": {
+    "lore": 1
+   },
+   "covers": [
+    "silingi",
+    "hasdingi",
+    "lacringi",
+    "victohali",
+    "vandals-africa"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "silingi",
+   "name": "Silingi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 51.0,
+    "lon": 16.6
+   },
+   "years": [
+    100,
+    420
+   ],
+   "file": "peoples/silingi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "hasdingi",
+   "name": "Hasdingi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 48.2,
+    "lon": 21.6
+   },
+   "years": [
+    170,
+    430
+   ],
+   "file": "peoples/hasdingi.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "burgundians",
+   "name": "Burgundians",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 49.9,
+    "lon": 9.2
+   },
+   "years": [
+    1,
+    534
+   ],
+   "file": "peoples/burgundians.json",
+   "counts": {
+    "rite": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "rugii",
+   "name": "Rugii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 54.2,
+    "lon": 16.2
+   },
+   "years": [
+    1,
+    490
+   ],
+   "file": "peoples/rugii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "lemovii",
+   "name": "Lemovii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 54.0,
+    "lon": 15.0
+   },
+   "years": [
+    1,
+    200
+   ],
+   "file": "peoples/lemovii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "gepids",
+   "name": "Gepids",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 46.6,
+    "lon": 22.0
+   },
+   "years": [
+    250,
+    570
+   ],
+   "file": "peoples/gepids.json",
+   "counts": {
+    "lore": 1,
+    "festival": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "goths",
+   "name": "Goths",
+   "native": "Gutþiuda",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 48.0,
+    "lon": 28.0
+   },
+   "years": [
+    1,
+    1600
+   ],
+   "file": "peoples/goths.json",
+   "counts": {
+    "god": 2,
+    "lore": 2
+   },
+   "covers": [
+    "gutones",
+    "tervingi",
+    "greuthungi",
+    "taifali",
+    "crimean-goths",
+    "vidivarii",
+    "ostrogoths",
+    "visigoths"
+   ]
+  },
+  {
+   "id": "gutones",
+   "name": "Gutones",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 54.1,
+    "lon": 18.9
+   },
+   "years": [
+    1,
+    250
+   ],
+   "file": "peoples/gutones.json",
+   "counts": {
+    "site": 3,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "tervingi",
+   "name": "Tervingi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 45.7,
+    "lon": 26.8
+   },
+   "years": [
+    250,
+    400
+   ],
+   "file": "peoples/tervingi.json",
+   "counts": {
+    "rite": 4,
+    "site": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "greuthungi",
+   "name": "Greuthungi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 48.2,
+    "lon": 33.0
+   },
+   "years": [
+    250,
+    400
+   ],
+   "file": "peoples/greuthungi.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "taifali",
+   "name": "Taifali",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic, as most scholars hold",
+   "centre": {
+    "lat": 44.5,
+    "lon": 24.0
+   },
+   "years": [
+    250,
+    400
+   ],
+   "file": "peoples/taifali.json",
+   "counts": {
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "crimean-goths",
+   "name": "Crimean Goths",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 44.6,
+    "lon": 33.9
+   },
+   "years": [
+    250,
+    1600
+   ],
+   "file": "peoples/crimean-goths.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "franks",
+   "name": "Franks",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.2,
+    "lon": 5.5
+   },
+   "years": [
+    250,
+    800
+   ],
+   "file": "peoples/franks.json",
+   "counts": {
+    "god": 1,
+    "rite": 3,
+    "lore": 1
+   },
+   "covers": [
+    "salian-franks",
+    "chamavi",
+    "chattuarii",
+    "bructeri",
+    "ampsivarii",
+    "chasuarii"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "salian-franks",
+   "name": "Salian Franks",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 50.9,
+    "lon": 4.2
+   },
+   "years": [
+    290,
+    750
+   ],
+   "file": "peoples/salian-franks.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "frisians",
+   "name": "Frisians",
+   "native": "Frisa",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.25,
+    "lon": 6.3
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/frisians.json",
+   "counts": {
+    "god": 1,
+    "site": 4,
+    "rite": 5,
+    "lore": 4,
+    "festival": 1
+   }
+  },
+  {
+   "id": "dutch",
+   "name": "Dutch",
+   "native": "Nederlanders",
+   "family": "Germanic",
+   "branch": "Low Franconian",
+   "centre": {
+    "lat": 52.0,
+    "lon": 5.1
+   },
+   "years": [
+    1000,
+    1950
+   ],
+   "file": "peoples/dutch.json",
+   "counts": {
+    "god": 3,
+    "festival": 2,
+    "lore": 2,
+    "site": 1
+   }
+  },
+  {
+   "id": "flemings",
+   "name": "Flemings",
+   "native": "Vlamingen",
+   "family": "Germanic",
+   "branch": "Low Franconian",
+   "centre": {
+    "lat": 51.0,
+    "lon": 3.9
+   },
+   "years": [
+    630,
+    1950
+   ],
+   "file": "peoples/flemings.json",
+   "counts": {
+    "rite": 1,
+    "god": 2,
+    "festival": 1
+   }
+  },
+  {
+   "id": "germans",
+   "name": "Germans",
+   "native": "Deutsche",
+   "family": "Germanic",
+   "branch": "West Germanic",
+   "centre": {
+    "lat": 50.9,
+    "lon": 10.3
+   },
+   "years": [
+    700,
+    1950
+   ],
+   "file": "peoples/germans.json",
+   "counts": {
+    "god": 20,
+    "festival": 8,
+    "rite": 3,
+    "lore": 3
+   },
+   "covers": [
+    "rhineland-franks",
+    "hessians",
+    "thuringians",
+    "saxons",
+    "alemanni",
+    "swiss-germans",
+    "bavarians",
+    "austrians",
+    "silesian-germans",
+    "alsatians",
+    "luxembourgers",
+    "transylvanian-saxons"
+   ]
+  },
+  {
+   "id": "rhineland-franks",
+   "name": "Franks of the Rhine and Main",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 50.2,
+    "lon": 8.3
+   },
+   "years": [
+    300,
+    1950
+   ],
+   "file": "peoples/rhineland-franks.json",
+   "counts": {
+    "site": 1,
+    "festival": 1,
+    "rite": 2
+   }
+  },
+  {
+   "id": "hessians",
+   "name": "Hessians",
+   "native": "Hessi",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic",
+   "centre": {
+    "lat": 51.1,
+    "lon": 9.35
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/hessians.json",
+   "counts": {
+    "site": 3,
+    "rite": 1
+   }
+  },
+  {
+   "id": "thuringians",
+   "name": "Thuringians",
+   "native": "Thuringi",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 51.0,
+    "lon": 11.0
+   },
+   "years": [
+    400,
+    1950
+   ],
+   "file": "peoples/thuringians.json",
+   "counts": {
+    "site": 2,
+    "god": 1,
+    "rite": 1,
+    "festival": 1
+   }
+  },
+  {
+   "id": "saxons",
+   "name": "Saxons",
+   "native": "Sahson",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.6,
+    "lon": 9.3
+   },
+   "years": [
+    150,
+    1950
+   ],
+   "file": "peoples/saxons.json",
+   "counts": {
+    "god": 5,
+    "site": 3,
+    "rite": 5,
+    "lore": 2,
+    "festival": 1
+   },
+   "covers": [
+    "westphalians",
+    "angrians",
+    "eastphalians",
+    "nordalbingians"
+   ]
+  },
+  {
+   "id": "westphalians",
+   "name": "Westphalians",
+   "native": "Westfalahi",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.0,
+    "lon": 7.8
+   },
+   "years": [
+    700,
+    1950
+   ],
+   "file": "peoples/westphalians.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "angrians",
+   "name": "Angrians",
+   "native": "Angarii",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.2,
+    "lon": 9.1
+   },
+   "years": [
+    700,
+    1200
+   ],
+   "file": "peoples/angrians.json",
+   "counts": {
+    "site": 1,
+    "festival": 1
+   }
+  },
+  {
+   "id": "eastphalians",
+   "name": "Eastphalians",
+   "native": "Ostfalahi",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.2,
+    "lon": 10.6
+   },
+   "years": [
+    700,
+    1950
+   ],
+   "file": "peoples/eastphalians.json",
+   "counts": {
+    "site": 2,
+    "festival": 1
+   }
+  },
+  {
+   "id": "nordalbingians",
+   "name": "Nordalbingians",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 54.0,
+    "lon": 9.7
+   },
+   "years": [
+    700,
+    1200
+   ],
+   "file": "peoples/nordalbingians.json",
+   "counts": {},
+   "covers": [
+    "dithmarsians",
+    "holsati",
+    "sturmarii"
+   ]
+  },
+  {
+   "id": "dithmarsians",
+   "name": "Dithmarsians",
+   "native": "Thiadmariska",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 54.15,
+    "lon": 9.1
+   },
+   "years": [
+    700,
+    1950
+   ],
+   "file": "peoples/dithmarsians.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "holsati",
+   "name": "Holsati",
+   "native": "Holtsati",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 54.05,
+    "lon": 9.75
+   },
+   "years": [
+    700,
+    1200
+   ],
+   "file": "peoples/holsati.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "sturmarii",
+   "name": "Sturmarii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.65,
+    "lon": 10.2
+   },
+   "years": [
+    700,
+    1200
+   ],
+   "file": "peoples/sturmarii.json",
+   "counts": {}
+  },
+  {
+   "id": "alemanni",
+   "name": "Alemanni",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 48.3,
+    "lon": 8.9
+   },
+   "years": [
+    289,
+    1950
+   ],
+   "file": "peoples/alemanni.json",
+   "counts": {
+    "god": 3,
+    "site": 2,
+    "rite": 3,
+    "festival": 1
+   },
+   "covers": [
+    "juthungi",
+    "bucinobantes",
+    "lentienses",
+    "brisgavi",
+    "raetovarii"
+   ]
+  },
+  {
+   "id": "juthungi",
+   "name": "Juthungi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 49.4,
+    "lon": 10.5
+   },
+   "years": [
+    260,
+    430
+   ],
+   "file": "peoples/juthungi.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "bucinobantes",
+   "name": "Bucinobantes",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 50.0,
+    "lon": 8.6
+   },
+   "years": [
+    350,
+    450
+   ],
+   "file": "peoples/bucinobantes.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "lentienses",
+   "name": "Lentienses",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 47.75,
+    "lon": 9.2
+   },
+   "years": [
+    350,
+    450
+   ],
+   "file": "peoples/lentienses.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "brisgavi",
+   "name": "Brisigavi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 47.95,
+    "lon": 7.75
+   },
+   "years": [
+    350,
+    450
+   ],
+   "file": "peoples/brisgavi.json",
+   "counts": {
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "raetovarii",
+   "name": "Raetovarii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 48.85,
+    "lon": 10.5
+   },
+   "years": [
+    350,
+    450
+   ],
+   "file": "peoples/raetovarii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "swiss-germans",
+   "name": "Swiss Alemanni",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Alemannic",
+   "centre": {
+    "lat": 47.0,
+    "lon": 8.3
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/swiss-germans.json",
+   "counts": {
+    "site": 1,
+    "festival": 3,
+    "rite": 1,
+    "lore": 2
+   }
+  },
+  {
+   "id": "bavarians",
+   "name": "Bavarians",
+   "native": "Baiuvarii",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 48.4,
+    "lon": 12.2
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/bavarians.json",
+   "counts": {
+    "god": 3,
+    "festival": 1,
+    "site": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "austrians",
+   "name": "Alpine Bavarians of Austria and Tyrol",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Bavarian",
+   "centre": {
+    "lat": 47.3,
+    "lon": 13.0
+   },
+   "years": [
+    700,
+    1950
+   ],
+   "file": "peoples/austrians.json",
+   "counts": {
+    "god": 3,
+    "festival": 3
+   }
+  },
+  {
+   "id": "lombards",
+   "name": "Lombards",
+   "native": "Langobardi",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 45.2,
+    "lon": 9.2
+   },
+   "years": [
+    489,
+    774
+   ],
+   "file": "peoples/lombards.json",
+   "counts": {
+    "site": 1,
+    "god": 1,
+    "rite": 5,
+    "lore": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "anglo-saxons",
+   "name": "Anglo-Saxons and English",
+   "native": "Angelcynn",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.3,
+    "lon": -1.2
+   },
+   "years": [
+    430,
+    1950
+   ],
+   "file": "peoples/anglo-saxons.json",
+   "counts": {
+    "god": 17,
+    "festival": 10,
+    "rite": 8,
+    "lore": 5,
+    "site": 1
+   },
+   "covers": [
+    "cantware",
+    "wihtware",
+    "meonware",
+    "south-saxons",
+    "haestingas",
+    "suthrige",
+    "east-saxons",
+    "middle-saxons",
+    "west-saxons",
+    "cilternsaete",
+    "east-angles",
+    "gyrwe",
+    "spalda",
+    "sweordora",
+    "gifla",
+    "hicca",
+    "middle-angles",
+    "mercians",
+    "tomsaete",
+    "pecsaete",
+    "wreocensaete",
+    "magonsaete",
+    "hwicce",
+    "arosaete",
+    "lindsey",
+    "northumbrians",
+    "elmetsaete",
+    "haethfeldland",
+    "faerpingas",
+    "wixna",
+    "hidage-peoples",
+    "dorsaete",
+    "sumorsaete",
+    "wilsaete",
+    "defnas"
+   ]
+  },
+  {
+   "id": "cantware",
+   "name": "Cantware of Kent",
+   "native": "Cantware",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.27,
+    "lon": 0.9
+   },
+   "years": [
+    450,
+    800
+   ],
+   "file": "peoples/cantware.json",
+   "counts": {
+    "site": 5,
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "wihtware",
+   "name": "Wihtware of Wight",
+   "native": "Wihtware",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 50.68,
+    "lon": -1.3
+   },
+   "years": [
+    480,
+    700
+   ],
+   "file": "peoples/wihtware.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "meonware",
+   "name": "Meonware",
+   "native": "Meonware",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 50.95,
+    "lon": -1.15
+   },
+   "years": [
+    480,
+    700
+   ],
+   "file": "peoples/meonware.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "south-saxons",
+   "name": "South Saxons",
+   "native": "Suþseaxe",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 50.9,
+    "lon": -0.4
+   },
+   "years": [
+    470,
+    800
+   ],
+   "file": "peoples/south-saxons.json",
+   "counts": {
+    "site": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "haestingas",
+   "name": "Hæstingas",
+   "native": "Hæstingas",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 50.9,
+    "lon": 0.55
+   },
+   "years": [
+    500,
+    800
+   ],
+   "file": "peoples/haestingas.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "suthrige",
+   "name": "Suthrige of Surrey",
+   "native": "Suþrige",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.25,
+    "lon": -0.4
+   },
+   "years": [
+    500,
+    800
+   ],
+   "file": "peoples/suthrige.json",
+   "counts": {
+    "site": 3
+   }
+  },
+  {
+   "id": "east-saxons",
+   "name": "East Saxons",
+   "native": "Eastseaxe",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.8,
+    "lon": 0.6
+   },
+   "years": [
+    450,
+    800
+   ],
+   "file": "peoples/east-saxons.json",
+   "counts": {
+    "god": 1,
+    "site": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "middle-saxons",
+   "name": "Middle Saxons",
+   "native": "Middelseaxe",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.58,
+    "lon": -0.25
+   },
+   "years": [
+    500,
+    800
+   ],
+   "file": "peoples/middle-saxons.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "west-saxons",
+   "name": "West Saxons",
+   "native": "Westseaxe, Gewisse",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.2,
+    "lon": -1.6
+   },
+   "years": [
+    490,
+    900
+   ],
+   "file": "peoples/west-saxons.json",
+   "counts": {}
+  },
+  {
+   "id": "cilternsaete",
+   "name": "Cilternsæte",
+   "native": "Cilternsæte",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.75,
+    "lon": -0.85
+   },
+   "years": [
+    550,
+    800
+   ],
+   "file": "peoples/cilternsaete.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "east-angles",
+   "name": "East Angles",
+   "native": "Eastengle",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.45,
+    "lon": 1.1
+   },
+   "years": [
+    480,
+    870
+   ],
+   "file": "peoples/east-angles.json",
+   "counts": {
+    "site": 4
+   }
+  },
+  {
+   "id": "gyrwe",
+   "name": "Gyrwe",
+   "native": "Gyrwe",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.55,
+    "lon": -0.15
+   },
+   "years": [
+    550,
+    800
+   ],
+   "file": "peoples/gyrwe.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "spalda",
+   "name": "Spalda",
+   "native": "Spalda",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.8,
+    "lon": -0.15
+   },
+   "years": [
+    550,
+    800
+   ],
+   "file": "peoples/spalda.json",
+   "counts": {}
+  },
+  {
+   "id": "sweordora",
+   "name": "Sweordora",
+   "native": "Sweordora",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.5,
+    "lon": -0.3
+   },
+   "years": [
+    550,
+    800
+   ],
+   "file": "peoples/sweordora.json",
+   "counts": {}
+  },
+  {
+   "id": "gifla",
+   "name": "Gifla",
+   "native": "Gifla",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.08,
+    "lon": -0.3
+   },
+   "years": [
+    550,
+    800
+   ],
+   "file": "peoples/gifla.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "hicca",
+   "name": "Hicca",
+   "native": "Hicca",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.95,
+    "lon": -0.28
+   },
+   "years": [
+    550,
+    800
+   ],
+   "file": "peoples/hicca.json",
+   "counts": {}
+  },
+  {
+   "id": "middle-angles",
+   "name": "Middle Angles",
+   "native": "Middelengle",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.5,
+    "lon": -0.9
+   },
+   "years": [
+    500,
+    800
+   ],
+   "file": "peoples/middle-angles.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "mercians",
+   "name": "Mercians",
+   "native": "Mierce",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.68,
+    "lon": -1.78
+   },
+   "years": [
+    520,
+    900
+   ],
+   "file": "peoples/mercians.json",
+   "counts": {
+    "site": 2,
+    "lore": 1
+   }
+  },
+  {
+   "id": "tomsaete",
+   "name": "Tomsæte",
+   "native": "Tomsæte",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.63,
+    "lon": -1.7
+   },
+   "years": [
+    550,
+    850
+   ],
+   "file": "peoples/tomsaete.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "pecsaete",
+   "name": "Pecsæte",
+   "native": "Pecsæte",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.28,
+    "lon": -1.75
+   },
+   "years": [
+    550,
+    850
+   ],
+   "file": "peoples/pecsaete.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "wreocensaete",
+   "name": "Wreocensæte",
+   "native": "Wreocensæte",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.7,
+    "lon": -2.6
+   },
+   "years": [
+    600,
+    850
+   ],
+   "file": "peoples/wreocensaete.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "magonsaete",
+   "name": "Magonsæte",
+   "native": "Magonsæte",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.15,
+    "lon": -2.75
+   },
+   "years": [
+    600,
+    850
+   ],
+   "file": "peoples/magonsaete.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "hwicce",
+   "name": "Hwicce",
+   "native": "Hwicce",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.0,
+    "lon": -2.1
+   },
+   "years": [
+    570,
+    800
+   ],
+   "file": "peoples/hwicce.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "arosaete",
+   "name": "Arosæte",
+   "native": "Arosæte",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.22,
+    "lon": -1.87
+   },
+   "years": [
+    550,
+    800
+   ],
+   "file": "peoples/arosaete.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "lindsey",
+   "name": "Lindisfaras of Lindsey",
+   "native": "Lindisfaras",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.3,
+    "lon": -0.35
+   },
+   "years": [
+    480,
+    870
+   ],
+   "file": "peoples/lindsey.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "northumbrians",
+   "name": "Northumbrians",
+   "native": "Norþhymbre",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 54.6,
+    "lon": -1.6
+   },
+   "years": [
+    500,
+    900
+   ],
+   "file": "peoples/northumbrians.json",
+   "counts": {
+    "lore": 2
+   },
+   "covers": [
+    "deirans",
+    "bernicians"
+   ]
+  },
+  {
+   "id": "deirans",
+   "name": "Deirans",
+   "native": "Dere",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 54.0,
+    "lon": -0.8
+   },
+   "years": [
+    480,
+    700
+   ],
+   "file": "peoples/deirans.json",
+   "counts": {
+    "site": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "bernicians",
+   "name": "Bernicians",
+   "native": "Beornice",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 55.4,
+    "lon": -1.9
+   },
+   "years": [
+    547,
+    700
+   ],
+   "file": "peoples/bernicians.json",
+   "counts": {
+    "site": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "caerosi",
+   "name": "Caerosi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Germani on the left bank of the Rhine",
+   "centre": {
+    "lat": 50.2,
+    "lon": 6.45
+   },
+   "years": [
+    -100,
+    300
+   ],
+   "file": "peoples/caerosi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "paemani",
+   "name": "Paemani",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Germani on the left bank of the Rhine",
+   "centre": {
+    "lat": 50.22,
+    "lon": 5.3
+   },
+   "years": [
+    -100,
+    -50
+   ],
+   "file": "peoples/paemani.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "segni",
+   "name": "Segni",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Germani on the left bank of the Rhine",
+   "centre": {
+    "lat": 50.3,
+    "lon": 5.85
+   },
+   "years": [
+    -100,
+    -50
+   ],
+   "file": "peoples/segni.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "atuatuci",
+   "name": "Atuatuci",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Counted as Germanic for the descent Caesar gives them; many hold their language to have been Celtic",
+   "centre": {
+    "lat": 50.46,
+    "lon": 4.87
+   },
+   "years": [
+    -105,
+    -50
+   ],
+   "file": "peoples/atuatuci.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "suebi-nicrenses",
+   "name": "Suebi of the Neckar",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 49.47,
+    "lon": 8.61
+   },
+   "years": [
+    20,
+    260
+   ],
+   "file": "peoples/suebi-nicrenses.json",
+   "counts": {
+    "god": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "caracates",
+   "name": "Caracates",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Weser-Rhine Germanic, as is held",
+   "centre": {
+    "lat": 49.85,
+    "lon": 7.95
+   },
+   "years": [
+    1,
+    100
+   ],
+   "file": "peoples/caracates.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "harudes",
+   "name": "Harudes",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Early Germanic",
+   "centre": {
+    "lat": 48.3,
+    "lon": 7.75
+   },
+   "years": [
+    -70,
+    -50
+   ],
+   "file": "peoples/harudes.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "lacringi",
+   "name": "Lacringi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 48.3,
+    "lon": 23.6
+   },
+   "years": [
+    160,
+    280
+   ],
+   "file": "peoples/lacringi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "victohali",
+   "name": "Victohali",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 47.3,
+    "lon": 22.6
+   },
+   "years": [
+    160,
+    380
+   ],
+   "file": "peoples/victohali.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "armalausi",
+   "name": "Armalausi",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 49.35,
+    "lon": 12.1
+   },
+   "years": [
+    200,
+    400
+   ],
+   "file": "peoples/armalausi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "vidivarii",
+   "name": "Vidivarii",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Mixed, with Gothic and Gepid remnants",
+   "centre": {
+    "lat": 54.2,
+    "lon": 19.15
+   },
+   "years": [
+    400,
+    600
+   ],
+   "file": "peoples/vidivarii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "north-suebi",
+   "name": "North Swabians",
+   "native": "Nordsuavi",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 51.8,
+    "lon": 11.45
+   },
+   "years": [
+    568,
+    900
+   ],
+   "file": "peoples/north-suebi.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "sidini",
+   "name": "Sidini",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic, as is held",
+   "centre": {
+    "lat": 53.75,
+    "lon": 14.6
+   },
+   "years": [
+    50,
+    200
+   ],
+   "file": "peoples/sidini.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "teuriochaemae",
+   "name": "Teuriochaemae",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 50.75,
+    "lon": 12.6
+   },
+   "years": [
+    50,
+    200
+   ],
+   "file": "peoples/teuriochaemae.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "corconti",
+   "name": "Corconti",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic, as is held",
+   "centre": {
+    "lat": 50.75,
+    "lon": 15.6
+   },
+   "years": [
+    50,
+    200
+   ],
+   "file": "peoples/corconti.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "lugii-diduni",
+   "name": "Lugii Diduni",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic, as most scholars hold",
+   "centre": {
+    "lat": 51.3,
+    "lon": 16.3
+   },
+   "years": [
+    50,
+    200
+   ],
+   "file": "peoples/lugii-diduni.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "calucones",
+   "name": "Calucones",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic",
+   "centre": {
+    "lat": 51.85,
+    "lon": 12.9
+   },
+   "years": [
+    50,
+    200
+   ],
+   "file": "peoples/calucones.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "danube-small-peoples",
+   "name": "Racatae, Baemi and the peoples of the Danube bank",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Elbe Germanic and others",
+   "centre": {
+    "lat": 48.55,
+    "lon": 15.6
+   },
+   "years": [
+    50,
+    200
+   ],
+   "file": "peoples/danube-small-peoples.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "ptolemy-names",
+   "name": "Small peoples of inner Germania",
+   "native": "",
+   "family": "Germanic",
+   "branch": "Germanic",
+   "centre": {
+    "lat": 49.95,
+    "lon": 10.3
+   },
+   "years": [
+    -60,
+    480
+   ],
+   "file": "peoples/ptolemy-names.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "elmetsaete",
+   "name": "Elmetsæte",
+   "native": "Elmedsætna",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.8,
+    "lon": -1.45
+   },
+   "years": [
+    617,
+    800
+   ],
+   "file": "peoples/elmetsaete.json",
+   "counts": {}
+  },
+  {
+   "id": "haethfeldland",
+   "name": "People of Hatfield",
+   "native": "Hæþfeldland",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 53.55,
+    "lon": -0.95
+   },
+   "years": [
+    600,
+    800
+   ],
+   "file": "peoples/haethfeldland.json",
+   "counts": {}
+  },
+  {
+   "id": "faerpingas",
+   "name": "Færpingas",
+   "native": "Færpinga",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.87,
+    "lon": -1.48
+   },
+   "years": [
+    600,
+    800
+   ],
+   "file": "peoples/faerpingas.json",
+   "counts": {}
+  },
+  {
+   "id": "wixna",
+   "name": "East and West Wixna",
+   "native": "Wixna",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.62,
+    "lon": 0.1
+   },
+   "years": [
+    600,
+    800
+   ],
+   "file": "peoples/wixna.json",
+   "counts": {}
+  },
+  {
+   "id": "hidage-peoples",
+   "name": "Unplaced peoples of the Tribal Hidage",
+   "native": "",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 52.34,
+    "lon": -0.17
+   },
+   "years": [
+    600,
+    800
+   ],
+   "file": "peoples/hidage-peoples.json",
+   "counts": {}
+  },
+  {
+   "id": "dorsaete",
+   "name": "Dorsæte",
+   "native": "Dornsæte",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 50.75,
+    "lon": -2.4
+   },
+   "years": [
+    650,
+    900
+   ],
+   "file": "peoples/dorsaete.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "sumorsaete",
+   "name": "Sumorsæte",
+   "native": "Sumorsæte",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.1,
+    "lon": -2.9
+   },
+   "years": [
+    650,
+    900
+   ],
+   "file": "peoples/sumorsaete.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "wilsaete",
+   "name": "Wilsæte",
+   "native": "Wilsæte",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 51.2,
+    "lon": -1.95
+   },
+   "years": [
+    550,
+    900
+   ],
+   "file": "peoples/wilsaete.json",
+   "counts": {
+    "site": 3,
+    "rite": 1
+   }
+  },
+  {
+   "id": "defnas",
+   "name": "Defnas",
+   "native": "Defnas",
+   "family": "Germanic",
+   "branch": "North Sea Germanic",
+   "centre": {
+    "lat": 50.72,
+    "lon": -3.55
+   },
+   "years": [
+    680,
+    900
+   ],
+   "file": "peoples/defnas.json",
+   "counts": {}
+  },
+  {
+   "id": "silesian-germans",
+   "name": "Silesian Germans",
+   "native": "Schlesier",
+   "family": "Germanic",
+   "branch": "High German",
+   "centre": {
+    "lat": 50.9,
+    "lon": 16.2
+   },
+   "years": [
+    1200,
+    1945
+   ],
+   "file": "peoples/silesian-germans.json",
+   "counts": {
+    "god": 2
+   }
+  },
+  {
+   "id": "alsatians",
+   "name": "Alsatians",
+   "native": "Elsässer",
+   "family": "Germanic",
+   "branch": "High German",
+   "centre": {
+    "lat": 48.5,
+    "lon": 7.5
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/alsatians.json",
+   "counts": {
+    "site": 1,
+    "festival": 1
+   }
+  },
+  {
+   "id": "luxembourgers",
+   "name": "Luxembourgers",
+   "native": "Lëtzebuerger",
+   "family": "Germanic",
+   "branch": "High German",
+   "centre": {
+    "lat": 49.7,
+    "lon": 6.15
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/luxembourgers.json",
+   "counts": {
+    "festival": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "transylvanian-saxons",
+   "name": "Transylvanian Saxons",
+   "native": "Siweberjer Sachsen",
+   "family": "Germanic",
+   "branch": "High German",
+   "centre": {
+    "lat": 46.05,
+    "lon": 24.7
+   },
+   "years": [
+    1150,
+    1945
+   ],
+   "file": "peoples/transylvanian-saxons.json",
+   "counts": {
+    "festival": 1
+   }
+  },
+  {
+   "id": "ostrogoths",
+   "name": "Ostrogoths",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 44.42,
+    "lon": 12.2
+   },
+   "years": [
+    400,
+    553
+   ],
+   "file": "peoples/ostrogoths.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "visigoths",
+   "name": "Visigoths",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 39.86,
+    "lon": -4.03
+   },
+   "years": [
+    400,
+    711
+   ],
+   "file": "peoples/visigoths.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "vandals-africa",
+   "name": "Vandals in Africa",
+   "native": "",
+   "family": "Germanic",
+   "branch": "East Germanic",
+   "centre": {
+    "lat": 36.6,
+    "lon": 9.6
+   },
+   "years": [
+    429,
+    534
+   ],
+   "file": "peoples/vandals-africa.json",
+   "counts": {},
+   "earlier": true
+  }
+ ],
+ "labels": [
+  {
+   "kind": "sea",
+   "name": "Oceanus Germanicus",
+   "modern": "North Sea",
+   "lat": 55.2,
+   "lon": 4.5,
+   "years": [
+    1,
+    500
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "sea",
+   "name": "Mare Suebicum",
+   "modern": "Baltic Sea",
+   "lat": 55.2,
+   "lon": 15.8,
+   "years": [
+    1,
+    400
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "sea",
+   "name": "Westsæ",
+   "modern": "North Sea",
+   "lat": 55.0,
+   "lon": 3.0,
+   "years": [
+    800,
+    1100
+   ]
+  },
+  {
+   "kind": "sea",
+   "name": "Mare Fresicum",
+   "modern": "North Sea off Frisia",
+   "lat": 54.0,
+   "lon": 6.3,
+   "years": [
+    700,
+    1200
+   ],
+   "source": "adam"
+  },
+  {
+   "kind": "sea",
+   "name": "Lacus Flevo",
+   "modern": "IJsselmeer",
+   "lat": 52.75,
+   "lon": 5.35,
+   "years": [
+    1,
+    400
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "sea",
+   "name": "Almere",
+   "modern": "IJsselmeer",
+   "lat": 52.6,
+   "lon": 5.4,
+   "years": [
+    700,
+    1250
+   ],
+   "source": "vitae"
+  },
+  {
+   "kind": "river",
+   "name": "Rhenus",
+   "modern": "Rhine",
+   "lat": 50.35,
+   "lon": 7.6,
+   "years": [
+    -60,
+    500
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "river",
+   "name": "Rin",
+   "modern": "Rhine",
+   "lat": 49.0,
+   "lon": 8.3,
+   "years": [
+    700,
+    1500
+   ]
+  },
+  {
+   "kind": "river",
+   "name": "Vahalis",
+   "modern": "Waal",
+   "lat": 51.85,
+   "lon": 5.5,
+   "years": [
+    -50,
+    400
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "river",
+   "name": "Mosa",
+   "modern": "Meuse",
+   "lat": 51.0,
+   "lon": 5.75,
+   "years": [
+    -60,
+    800
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "river",
+   "name": "Scaldis",
+   "modern": "Scheldt",
+   "lat": 51.05,
+   "lon": 3.75,
+   "years": [
+    -60,
+    800
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "river",
+   "name": "Amisia",
+   "modern": "Ems",
+   "lat": 52.9,
+   "lon": 7.3,
+   "years": [
+    -20,
+    400
+   ],
+   "source": "tacitusann"
+  },
+  {
+   "kind": "river",
+   "name": "Lupia",
+   "modern": "Lippe",
+   "lat": 51.67,
+   "lon": 7.8,
+   "years": [
+    -20,
+    400
+   ],
+   "source": "tacitusann"
+  },
+  {
+   "kind": "river",
+   "name": "Visurgis",
+   "modern": "Weser",
+   "lat": 52.3,
+   "lon": 9.0,
+   "years": [
+    -20,
+    400
+   ],
+   "source": "tacitusann"
+  },
+  {
+   "kind": "river",
+   "name": "Wisura",
+   "modern": "Weser",
+   "lat": 52.75,
+   "lon": 9.2,
+   "years": [
+    700,
+    1200
+   ],
+   "source": "annalsfranks"
+  },
+  {
+   "kind": "river",
+   "name": "Moenus",
+   "modern": "Main",
+   "lat": 49.95,
+   "lon": 9.6,
+   "years": [
+    1,
+    500
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "river",
+   "name": "Nicer",
+   "modern": "Neckar",
+   "lat": 48.9,
+   "lon": 9.2,
+   "years": [
+    200,
+    500
+   ],
+   "source": "ammianus"
+  },
+  {
+   "kind": "river",
+   "name": "Adrana",
+   "modern": "Eder",
+   "lat": 51.15,
+   "lon": 9.2,
+   "years": [
+    1,
+    200
+   ],
+   "source": "tacitusann"
+  },
+  {
+   "kind": "river",
+   "name": "Danuvius",
+   "modern": "Danube",
+   "lat": 48.35,
+   "lon": 14.6,
+   "years": [
+    -60,
+    600
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "river",
+   "name": "Hister",
+   "modern": "Lower Danube",
+   "lat": 44.0,
+   "lon": 26.0,
+   "years": [
+    -200,
+    600
+   ],
+   "source": "jordanes"
+  },
+  {
+   "kind": "river",
+   "name": "Vistula",
+   "modern": "Vistula",
+   "lat": 53.2,
+   "lon": 18.5,
+   "years": [
+    1,
+    600
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "river",
+   "name": "Tyras; Danaster",
+   "modern": "Dniester",
+   "lat": 47.6,
+   "lon": 29.0,
+   "years": [
+    -200,
+    600
+   ],
+   "source": "jordanes"
+  },
+  {
+   "kind": "river",
+   "name": "Borysthenes; Danaper",
+   "modern": "Dnieper",
+   "lat": 48.3,
+   "lon": 35.0,
+   "years": [
+    -200,
+    600
+   ],
+   "source": "jordanes"
+  },
+  {
+   "kind": "river",
+   "name": "Unstrod",
+   "modern": "Unstrut",
+   "lat": 51.25,
+   "lon": 11.4,
+   "years": [
+    500,
+    1000
+   ],
+   "source": "widukind"
+  },
+  {
+   "kind": "river",
+   "name": "Padus",
+   "modern": "Po",
+   "lat": 45.05,
+   "lon": 10.5,
+   "years": [
+    500,
+    800
+   ],
+   "source": "paul"
+  },
+  {
+   "kind": "river",
+   "name": "Temes",
+   "modern": "Thames",
+   "lat": 51.5,
+   "lon": -0.9,
+   "years": [
+    450,
+    1100
+   ],
+   "source": "asc"
+  },
+  {
+   "kind": "river",
+   "name": "Sæfern",
+   "modern": "Severn",
+   "lat": 52.1,
+   "lon": -2.25,
+   "years": [
+    550,
+    1100
+   ],
+   "source": "asc"
+  },
+  {
+   "kind": "river",
+   "name": "Treanta",
+   "modern": "Trent",
+   "lat": 53.2,
+   "lon": -0.8,
+   "years": [
+    600,
+    1100
+   ],
+   "source": "bede"
+  },
+  {
+   "kind": "river",
+   "name": "Humbre",
+   "modern": "Humber",
+   "lat": 53.65,
+   "lon": -0.4,
+   "years": [
+    550,
+    1100
+   ],
+   "source": "bede"
+  },
+  {
+   "kind": "river",
+   "name": "Tina",
+   "modern": "Tyne",
+   "lat": 54.98,
+   "lon": -1.8,
+   "years": [
+    550,
+    1100
+   ],
+   "source": "bede"
+  },
+  {
+   "kind": "river",
+   "name": "Tuidi",
+   "modern": "Tweed",
+   "lat": 55.65,
+   "lon": -2.3,
+   "years": [
+    550,
+    1100
+   ],
+   "source": "bede"
+  },
+  {
+   "kind": "island",
+   "name": "Insula Batavorum",
+   "modern": "Betuwe",
+   "lat": 51.92,
+   "lon": 5.6,
+   "years": [
+    -50,
+    400
+   ],
+   "source": "tacitushist"
+  },
+  {
+   "kind": "island",
+   "name": "Fositesland",
+   "modern": "Heligoland",
+   "lat": 54.18,
+   "lon": 7.89,
+   "years": [
+    600,
+    800
+   ],
+   "source": "vitae"
+  },
+  {
+   "kind": "island",
+   "name": "Heiligland; Farria",
+   "modern": "Heligoland",
+   "lat": 54.18,
+   "lon": 7.89,
+   "years": [
+    1000,
+    1300
+   ],
+   "source": "adam"
+  },
+  {
+   "kind": "island",
+   "name": "Walacria",
+   "modern": "Walcheren",
+   "lat": 51.52,
+   "lon": 3.58,
+   "years": [
+    600,
+    1200
+   ],
+   "source": "vitae"
+  },
+  {
+   "kind": "island",
+   "name": "Tenet",
+   "modern": "Isle of Thanet",
+   "lat": 51.36,
+   "lon": 1.35,
+   "years": [
+    450,
+    1100
+   ],
+   "source": "bede"
+  },
+  {
+   "kind": "island",
+   "name": "Wiht; Vecta",
+   "modern": "Isle of Wight",
+   "lat": 50.67,
+   "lon": -1.3,
+   "years": [
+    450,
+    1100
+   ],
+   "source": "bede"
+  },
+  {
+   "kind": "island",
+   "name": "Lindisfarena ea",
+   "modern": "Holy Island",
+   "lat": 55.68,
+   "lon": -1.8,
+   "years": [
+    600,
+    1100
+   ],
+   "source": "bede"
+  },
+  {
+   "kind": "island",
+   "name": "Gothiscandza",
+   "modern": "Vistula delta coast",
+   "lat": 54.3,
+   "lon": 19.0,
+   "years": [
+    1,
+    250
+   ],
+   "source": "jordanes"
+  },
+  {
+   "kind": "lake",
+   "name": "Lacus Brigantinus",
+   "modern": "Lake Constance",
+   "lat": 47.6,
+   "lon": 9.4,
+   "years": [
+    1,
+    800
+   ],
+   "source": "ammianus"
+  },
+  {
+   "kind": "lake",
+   "name": "Bodamicus lacus",
+   "modern": "Lake Constance",
+   "lat": 47.65,
+   "lon": 9.3,
+   "years": [
+    800,
+    1300
+   ],
+   "source": "vitae"
+  },
+  {
+   "kind": "coast",
+   "name": "Litus Saxonicum",
+   "modern": "The coasts of the Channel and south-east Britain",
+   "lat": 51.1,
+   "lon": 1.5,
+   "years": [
+    280,
+    450
+   ]
+  },
+  {
+   "kind": "coast",
+   "name": "Hercynia silva",
+   "modern": "The central German uplands",
+   "lat": 50.4,
+   "lon": 11.5,
+   "years": [
+    -60,
+    300
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "coast",
+   "name": "Abnoba mons",
+   "modern": "Black Forest",
+   "lat": 48.2,
+   "lon": 8.15,
+   "years": [
+    1,
+    400
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "coast",
+   "name": "Saltus Teutoburgiensis",
+   "modern": "Teutoburg Forest and the hills about Kalkriese",
+   "lat": 52.2,
+   "lon": 8.3,
+   "years": [
+    1,
+    100
+   ],
+   "source": "tacitusann"
+  },
+  {
+   "kind": "coast",
+   "name": "Andredesweald",
+   "modern": "The Weald",
+   "lat": 51.05,
+   "lon": 0.2,
+   "years": [
+    450,
+    1100
+   ],
+   "source": "asc"
+  },
+  {
+   "kind": "coast",
+   "name": "Dorestad",
+   "modern": "Wijk bij Duurstede",
+   "lat": 51.97,
+   "lon": 5.34,
+   "years": [
+    650,
+    870
+   ]
+  }
+ ]
+}

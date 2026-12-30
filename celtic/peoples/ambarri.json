@@ -1,0 +1,149 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "ambarri",
+  "order": 46,
+  "name": "Ambarri",
+  "native": "Ambarri",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 46.0,
+   "lon": 5.15
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Ambarri (Caesar, Livy)"
+  ],
+  "span": "From the fourth century BCE, as tradition tells, to the Roman age",
+  "lands": "Both banks of the Saône above Lyon, in the Dombes and the southern Bresse.",
+  "summary": "The name Ambarri means 'those on both sides of the Arar', the Saône. Caesar calls them 'kinsmen and blood relations of the Aedui', and Livy lists them among the peoples who followed Bellovesus into Italy. They had no city of their own under Rome. The bronze calendar of Coligny was found on the northern edge of their country, where it meets the land of the Sequani.",
+  "witnesses": [
+   "Caesar, Gallic War I.11, 14.",
+   "Livy V.34."
+  ],
+  "timeline": [
+   {
+    "when": "58 BCE",
+    "year": -58,
+    "text": "The Ambarri tell Caesar that the Helvetii have laid their fields waste."
+   }
+  ],
+  "absences": {
+   "lore": "The calendar of Coligny, found on the border of their land, is told on the page of the Gauls.",
+   "god": "No god or spirit peculiar to the Ambarri is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Ambarri is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Ambarri is told here.",
+   "rite": "No rite peculiar to the Ambarri is told here. The rites of their kin are told on the page of the Gauls."
+  },
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.13,
+      45.8
+     ],
+     [
+      5.08,
+      45.84
+     ],
+     [
+      5.03,
+      45.88
+     ],
+     [
+      4.92,
+      45.92
+     ],
+     [
+      4.87,
+      45.94
+     ],
+     [
+      4.8,
+      46.0
+     ],
+     [
+      4.8,
+      46.03
+     ],
+     [
+      4.83,
+      46.08
+     ],
+     [
+      4.88,
+      46.13
+     ],
+     [
+      5.05,
+      46.3
+     ],
+     [
+      5.15,
+      46.41
+     ],
+     [
+      5.18,
+      46.44
+     ],
+     [
+      5.21,
+      46.44
+     ],
+     [
+      5.24,
+      46.42
+     ],
+     [
+      5.27,
+      46.38
+     ],
+     [
+      5.33,
+      46.24
+     ],
+     [
+      5.37,
+      46.17
+     ],
+     [
+      5.53,
+      45.93
+     ],
+     [
+      5.54,
+      45.9
+     ],
+     [
+      5.54,
+      45.88
+     ],
+     [
+      5.5,
+      45.83
+     ],
+     [
+      5.42,
+      45.76
+     ],
+     [
+      5.27,
+      45.61
+     ],
+     [
+      5.17,
+      45.75
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

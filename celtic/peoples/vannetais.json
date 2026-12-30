@@ -1,0 +1,481 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "vannetais",
+  "order": 191,
+  "name": "Vannetais",
+  "native": "Bro-Gwened",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 47.75,
+   "lon": -2.8
+  },
+  "years": [
+   450,
+   1950
+  ],
+  "forms": [
+   "Bro-Gwened (Breton)",
+   "Vannetais",
+   "Bro-Ereg, 'the land of Waroch'"
+  ],
+  "span": "From the sixth century to the beliefs recorded up to 1950",
+  "lands": "The south coast of Brittany round Vannes, the Gulf of Morbihan and the valley of the Blavet.",
+  "summary": "The Vannetais is the old country of the Veneti, conquered from the Gallo-Roman city of Vannes by the Breton chief Waroch about 578 and called after him. Its Breton is a dialect apart. Round the Gulf of Morbihan and at Carnac stand the greatest gatherings of megaliths in the world, which the people explained as an army turned to stone, and at Baud a stone goddess with a great basin drew women until the bishops had her thrown in the river.",
+  "witnesses": [
+   "Gregory of Tours, Histories V.26, X.9.",
+   "Folklore of Carnac.",
+   "The records of the Venus of Quinipily, 1661-1701."
+  ],
+  "timeline": [
+   {
+    "when": "578",
+    "year": 578,
+    "text": "Waroch takes Vannes."
+   },
+   {
+    "when": "1661",
+    "year": 1661,
+    "text": "The statue of Castennec is first thrown in the Blavet."
+   },
+   {
+    "when": "1696",
+    "year": 1696,
+    "text": "The Count of Lannion sets up the Venus at Quinipily."
+   }
+  ],
+  "territory": {
+   "around": 1500,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.5,
+      47.75
+     ],
+     [
+      -3.26,
+      48.01
+     ],
+     [
+      -3.27,
+      48.05
+     ],
+     [
+      -3.3,
+      48.11
+     ],
+     [
+      -3.31,
+      48.15
+     ],
+     [
+      -3.28,
+      48.29
+     ],
+     [
+      -3.25,
+      48.35
+     ],
+     [
+      -3.15,
+      48.45
+     ],
+     [
+      -3.04,
+      48.42
+     ],
+     [
+      -2.96,
+      48.39
+     ],
+     [
+      -2.85,
+      48.31
+     ],
+     [
+      -2.76,
+      48.22
+     ],
+     [
+      -2.75,
+      48.21
+     ],
+     [
+      -2.75,
+      48.17
+     ],
+     [
+      -2.73,
+      48.09
+     ],
+     [
+      -2.68,
+      47.98
+     ],
+     [
+      -2.62,
+      47.9
+     ],
+     [
+      -2.57,
+      47.86
+     ],
+     [
+      -2.55,
+      47.83
+     ],
+     [
+      -2.49,
+      47.51
+     ],
+     [
+      -2.63,
+      47.52
+     ],
+     [
+      -2.6,
+      47.53
+     ],
+     [
+      -2.58,
+      47.55
+     ],
+     [
+      -2.64,
+      47.54
+     ],
+     [
+      -2.62,
+      47.53
+     ],
+     [
+      -2.67,
+      47.53
+     ],
+     [
+      -2.68,
+      47.5
+     ],
+     [
+      -2.82,
+      47.5
+     ],
+     [
+      -2.91,
+      47.56
+     ],
+     [
+      -2.74,
+      47.55
+     ],
+     [
+      -2.69,
+      47.6
+     ],
+     [
+      -2.68,
+      47.62
+     ],
+     [
+      -2.71,
+      47.64
+     ],
+     [
+      -2.71,
+      47.6
+     ],
+     [
+      -2.78,
+      47.63
+     ],
+     [
+      -2.73,
+      47.62
+     ],
+     [
+      -2.75,
+      47.63
+     ],
+     [
+      -2.78,
+      47.64
+     ],
+     [
+      -2.92,
+      47.6
+     ],
+     [
+      -2.91,
+      47.61
+     ],
+     [
+      -2.94,
+      47.6
+     ],
+     [
+      -2.93,
+      47.64
+     ],
+     [
+      -2.97,
+      47.66
+     ],
+     [
+      -2.94,
+      47.56
+     ],
+     [
+      -2.99,
+      47.6
+     ],
+     [
+      -3.0,
+      47.58
+     ],
+     [
+      -3.01,
+      47.61
+     ],
+     [
+      -3.02,
+      47.58
+     ],
+     [
+      -3.07,
+      47.58
+     ],
+     [
+      -3.12,
+      47.6
+     ],
+     [
+      -3.12,
+      47.52
+     ],
+     [
+      -3.08,
+      47.48
+     ],
+     [
+      -3.13,
+      47.48
+     ],
+     [
+      -3.14,
+      47.6
+     ],
+     [
+      -3.2,
+      47.64
+     ],
+     [
+      -3.19,
+      47.68
+     ],
+     [
+      -3.22,
+      47.66
+     ],
+     [
+      -3.26,
+      47.68
+     ],
+     [
+      -3.36,
+      47.7
+     ],
+     [
+      -3.28,
+      47.69
+     ],
+     [
+      -3.36,
+      47.71
+     ],
+     [
+      -3.28,
+      47.79
+     ],
+     [
+      -3.38,
+      47.74
+     ],
+     [
+      -3.36,
+      47.72
+     ],
+     [
+      -3.45,
+      47.7
+     ]
+    ],
+    [
+     [
+      -3.07,
+      47.3
+     ],
+     [
+      -3.22,
+      47.31
+     ],
+     [
+      -3.26,
+      47.38
+     ],
+     [
+      -3.24,
+      47.4
+     ],
+     [
+      -3.07,
+      47.33
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Vannetais has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Bretons.",
+   "festival": "No feast of the Vannetais has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Bretons.",
+   "rite": "No rite of the Vannetais has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Bretons."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "lebraz: Sébillot and local tradition",
+    "archaeology: Carnac"
+   ],
+   "scholarship": [
+    "Sébillot 1904",
+    "Burl 2000"
+   ],
+   "place": {
+    "name": "The alignments of Le Ménec at Carnac",
+    "lat": 47.5925,
+    "lon": -3.0845,
+    "exact": true
+   },
+   "id": "vx-carnac",
+   "name": "The stones of Carnac and Saint Cornély",
+   "forms": [
+    "soudarded sant Korneli, 'Saint Cornély's soldiers'"
+   ],
+   "short": "Carnac",
+   "line": "Three thousand stones in rows, a pagan army petrified by the saint of horned cattle.",
+   "text": "At Carnac nearly three thousand standing stones run in parallel rows for four kilometres, set up between 4500 and 3300 BCE. The people call them the soldiers of Saint Cornély. Cornelius, pope of Rome, fled from pagan soldiers with a yoke of oxen that carried his baggage. At Carnac he had the sea before him. He turned, and changed the whole army to stone where it stood in its ranks. He is the patron of horned beasts. At his pardon in September the cattle of the country were brought to the church, led round it and to his fountain, where water was thrown over them, and beasts given to the saint were sold under his banner. On certain nights the stones go down to drink at the stream, and the korrigans dance among them. People walked there at night to honour the dead, and it was said a soul stood by each stone.",
+   "links": [
+    "bb-korrigans",
+    "hd-callanish",
+    "ch-stones"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    500,
+    1701
+   ],
+   "recorded": "1661-1701",
+   "sources": [
+    "lebraz: the records of the diocese of Vannes",
+    "archaeology: Quinipily"
+   ],
+   "scholarship": [
+    "Sébillot 1904",
+    "Burl 2000"
+   ],
+   "place": {
+    "name": "Quinipily near Baud",
+    "lat": 47.868,
+    "lon": -3.036,
+    "exact": true
+   },
+   "id": "vx-quinipily",
+   "name": "The Venus of Quinipily",
+   "forms": [
+    "Groah Hoart, 'the old woman of the guard'",
+    "Gwreg Houarn, 'the iron woman'"
+   ],
+   "line": "A granite woman over two metres high, honoured by the sick and the childless at a great stone trough.",
+   "text": "On the hill of Castennec above the Blavet, the site of a Roman station, stood a naked woman of granite, 2.2 metres high, with a band round her head and a stole hanging from her shoulders, beside a huge basin cut from one block. The country people called her Groah Hoart, 'the old woman of the guard'. The sick touched her, women after childbirth bathed in the trough, and couples came to her to have children, with rites the missionaries called indecent. In 1661 the bishop had her thrown into the river. Floods followed, and the peasants dragged her out in 1664. She was thrown in again in 1670 and mutilated. In 1696 the Count of Lannion took her to his castle at Quinipily and set her on a pedestal over the basin, where she stands. Her origin is not known: a Roman Isis, a native goddess, or a figure recut in the seventeenth century.",
+   "contested": "Some hold that the statue seen today was recarved or replaced in 1696. The cult of 1661 is certain.",
+   "links": [
+    "bb-fountains",
+    "gl-matres"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1100
+   ],
+   "recorded": "c. 590 and 11th century",
+   "sources": [
+    "gregory: IV.4, 20",
+    "samson: Gildas"
+   ],
+   "scholarship": [
+    "Giot 1995"
+   ],
+   "place": {
+    "name": "Castel-Finans above the Blavet",
+    "lat": 48.19,
+    "lon": -3.03,
+    "exact": false
+   },
+   "id": "vx-conomor",
+   "name": "Conomor and Tryphine",
+   "forms": [
+    "Conomor",
+    "Chonomor",
+    "Trifin"
+   ],
+   "kind": "tale",
+   "line": "A prince who killed each wife when she was with child.",
+   "text": "Conomor was a Breton chief of the sixth century, whom Gregory of Tours names. In the Life of Saint Gildas he has become a prince who killed each of his wives as soon as she conceived, because it was foretold that his son would kill him. He cut off the head of Tryphine, daughter of the count of Vannes. Gildas set it back on her neck, and she lived and bore Saint Trémeur. The saint threw a handful of earth at the tyrant's castle and it fell. The story is one of the roots of the tale of Bluebeard.",
+   "links": [
+    "fk-domnonee-kings"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1625,
+    1950
+   ],
+   "recorded": "1625",
+   "sources": [
+    "lebraz: Sébillot, and the inquiry of 1625"
+   ],
+   "scholarship": [
+    "Sébillot 1904"
+   ],
+   "place": {
+    "name": "Sainte-Anne d'Auray",
+    "lat": 47.703,
+    "lon": -2.953,
+    "exact": true
+   },
+   "id": "vx-anne",
+   "name": "Sainte-Anne d'Auray",
+   "forms": [
+    "Keranna"
+   ],
+   "line": "An old wooden figure dug from a field, and the greatest pilgrimage of Brittany.",
+   "text": "In 1625 the ploughman Yves Nicolazic, led by lights and by a lady in white, dug up an old wooden figure in a field called Keranna, 'the village of Anne'. The greatest pilgrimage of Brittany began there. Some have thought the figure an ancient goddess of the country, kin to Ana of the Irish. Its age is not known, for it was recarved at once and was burned in 1793.",
+   "links": [
+    "ir-danu"
+   ]
+  }
+ ]
+}

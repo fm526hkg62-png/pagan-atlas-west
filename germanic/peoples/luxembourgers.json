@@ -1,0 +1,153 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "luxembourgers",
+  "order": 160,
+  "name": "Luxembourgers",
+  "native": "Lëtzebuerger",
+  "family": "Germanic",
+  "branch": "High German",
+  "centre": {
+   "lat": 49.7,
+   "lon": 6.15
+  },
+  "years": [
+   500,
+   1950
+  ],
+  "forms": [
+   "Lëtzebuerger"
+  ],
+  "span": "From the Frankish settlement of the fifth century",
+  "lands": "The country of the Sauer and the Alzette, between the Ardennes and the Moselle.",
+  "summary": "The Luxembourgers are Franks of the Moselle, whose speech became a language of its own. Saint Willibrord founded his abbey at Echternach in 698, and every Whit Tuesday thousands still go to his grave in a leaping dance. The rock of the city has its water woman, Melusina, wife of the first count. The older gods of the Frankish country are told on the pages of the Franks and of the Germans.",
+  "witnesses": [
+   "Abbey records of Echternach (from 1497 for the procession).",
+   "Folk record of the 19th century (Gredt, Sagenschatz, 1883)."
+  ],
+  "timeline": [
+   {
+    "when": "698",
+    "year": 698,
+    "text": "Willibrord founds Echternach."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.78,
+      50.02
+     ],
+     [
+      5.9,
+      50.17
+     ],
+     [
+      6.19,
+      50.13
+     ],
+     [
+      6.37,
+      49.98
+     ],
+     [
+      6.48,
+      49.82
+     ],
+     [
+      6.47,
+      49.55
+     ],
+     [
+      6.41,
+      49.49
+     ],
+     [
+      6.25,
+      49.46
+     ],
+     [
+      5.97,
+      49.45
+     ],
+     [
+      5.86,
+      49.49
+     ],
+     [
+      5.75,
+      49.71
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Luxembourgers is named in the sources. The gods of their kin are told on the page of the Germans.",
+   "site": "No holy place of the Luxembourgers is named in the sources.",
+   "rite": "No rite of the Luxembourgers is described in the sources. The rites of their kin are told on the page of the Germans."
+  }
+ },
+ "entries": [
+  {
+   "cat": "festival",
+   "recorded": "from 1497",
+   "place": {
+    "name": "Echternach, the basilica",
+    "lat": 49.8135,
+    "lon": 6.4225,
+    "exact": true
+   },
+   "years": [
+    1497,
+    1950
+   ],
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Sartori 1922"
+   ],
+   "id": "lx-echternach",
+   "name": "The leaping procession of Echternach",
+   "forms": [
+    "Sprangprëssioun; Springprozession"
+   ],
+   "when": "Whit Tuesday",
+   "line": "A procession in which the pilgrims go leaping in rows through the town to the grave of Saint Willibrord.",
+   "text": "The dancers stand five or six abreast, joined by white handkerchiefs held between them, and move forward in a slow hop from the left foot to the right to one polka tune that the bands play without ceasing. Today they go straight on. Older accounts tell of three steps forward and two back, or of a leap to the left and to the right. The way leads over the Sauer bridge, through the streets and round the tomb of the saint in the crypt. People leapt for the healing of the falling sickness and of cattle, for themselves or as a vow for another. The archbishop of Trier forbade the dance in 1777 and the emperor in 1786, and the people went on.",
+   "contested": "The procession is first surely recorded in 1497, and church accounts of about 1100 speak of crowds at the tomb at Whitsun. Writers since the eighteenth century have held it for a baptised heathen dance. Nothing in the records shows that, and others explain it from the healing dances of the later Middle Ages.",
+   "links": []
+  },
+  {
+   "cat": "lore",
+   "kind": "tale",
+   "recorded": "folk record 19th century",
+   "years": [
+    1200,
+    1945
+   ],
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Sartori 1922"
+   ],
+   "id": "lx-melusina",
+   "name": "Melusina of the Bock",
+   "forms": [
+    "Melusina; Melusin"
+   ],
+   "line": "The water woman who married the first count of Luxembourg and vanished into the rock when he saw her in her bath.",
+   "text": "Count Siegfried, who built the castle on the Bock rock in 963, found a beautiful woman singing in the valley of the Alzette and asked her to marry him. She agreed on condition that she might be alone and unseen every Saturday. After many years his friends mocked him, and he looked through the keyhole and saw her in the bath with the tail of a fish. She cried out and sank into the rock. There she sits and sews at a shirt, one stitch every seven years, and when it is finished before she is freed, the city will fall with her into the ground. Every seven years she comes up, as a woman or as a snake with a golden key in its mouth, and whoever takes the key with his lips will free her. The tale is that of the French house of Lusignan, told here of the river and the rock.",
+   "links": [
+    "ga-nix"
+   ]
+  }
+ ]
+}

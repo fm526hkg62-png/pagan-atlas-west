@@ -1,0 +1,652 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "treveri",
+  "order": 65,
+  "name": "Treveri",
+  "native": "Treveri",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 49.8,
+   "lon": 6.7
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Treveri; Treviri (Caesar, Tacitus)"
+  ],
+  "span": "From the second century BCE to the fifth century",
+  "lands": "The valley of the Moselle from the Ardennes to the Rhine, with the Eifel and the Hunsrück. Their city was Trier.",
+  "summary": "The Treveri had the strongest cavalry in Gaul and were proud, Tacitus says, of a Germanic strain in their blood. Their noble Indutiomarus fought Caesar, and their descendants rose again in 21 and 70. Trier became an imperial capital, and Jerome, who lived there, said the Galatians of Anatolia spoke nearly the same tongue. No people of Gaul has left a fuller record of its gods: a temple quarter with seventy shrines, a healing Mars with his own priest, and a dozen deities known nowhere else. The gods Loucetius and Nemetona, honoured by Treveri at Mainz and Bath, are told with the Vangiones and Nemetes in the Germanic lands.",
+  "witnesses": [
+   "Caesar, Gallic War V.3-4, 55-58, VI.8.",
+   "Tacitus, Germania 28 and Histories IV.",
+   "Jerome, Commentary on Galatians II.3.",
+   "Inscriptions and excavations of Trier, the Altbachtal, Möhn, Hochscheid and the Martberg."
+  ],
+  "timeline": [
+   {
+    "when": "54-53 BCE",
+    "year": -54,
+    "text": "Indutiomarus calls the armed assembly and is killed."
+   },
+   {
+    "when": "c. 17 BCE",
+    "year": -17,
+    "text": "Augusta Treverorum (Trier) is founded."
+   },
+   {
+    "when": "70 CE",
+    "year": 70,
+    "text": "The Treveri Classicus and Tutor proclaim an 'empire of the Gauls'."
+   },
+   {
+    "when": "c. 293",
+    "year": 293,
+    "text": "Trier becomes an imperial residence."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.41,
+      49.72
+     ],
+     [
+      5.37,
+      49.78
+     ],
+     [
+      5.28,
+      49.99
+     ],
+     [
+      5.29,
+      50.08
+     ],
+     [
+      5.34,
+      50.14
+     ],
+     [
+      5.43,
+      50.18
+     ],
+     [
+      5.58,
+      50.19
+     ],
+     [
+      5.69,
+      50.18
+     ],
+     [
+      5.76,
+      50.16
+     ],
+     [
+      5.8,
+      50.12
+     ],
+     [
+      5.8,
+      50.08
+     ],
+     [
+      5.82,
+      50.03
+     ],
+     [
+      5.86,
+      50.0
+     ],
+     [
+      5.91,
+      49.98
+     ],
+     [
+      5.99,
+      49.97
+     ],
+     [
+      6.11,
+      49.97
+     ],
+     [
+      6.16,
+      49.97
+     ],
+     [
+      6.86,
+      50.28
+     ],
+     [
+      7.2,
+      50.45
+     ],
+     [
+      7.27,
+      50.47
+     ],
+     [
+      7.34,
+      50.47
+     ],
+     [
+      7.41,
+      50.45
+     ],
+     [
+      7.59,
+      50.35
+     ],
+     [
+      7.69,
+      50.13
+     ],
+     [
+      7.72,
+      50.06
+     ],
+     [
+      7.73,
+      50.0
+     ],
+     [
+      7.73,
+      49.96
+     ],
+     [
+      7.72,
+      49.94
+     ],
+     [
+      7.7,
+      49.85
+     ],
+     [
+      7.7,
+      49.64
+     ],
+     [
+      7.68,
+      49.57
+     ],
+     [
+      7.67,
+      49.5
+     ],
+     [
+      7.59,
+      49.29
+     ],
+     [
+      7.49,
+      49.31
+     ],
+     [
+      7.24,
+      49.36
+     ],
+     [
+      7.12,
+      49.38
+     ],
+     [
+      7.02,
+      49.38
+     ],
+     [
+      6.95,
+      49.38
+     ],
+     [
+      6.89,
+      49.35
+     ],
+     [
+      6.83,
+      49.34
+     ],
+     [
+      6.78,
+      49.34
+     ],
+     [
+      6.73,
+      49.35
+     ],
+     [
+      6.58,
+      49.4
+     ],
+     [
+      6.55,
+      49.41
+     ],
+     [
+      6.5,
+      49.4
+     ],
+     [
+      6.38,
+      49.34
+     ],
+     [
+      6.32,
+      49.32
+     ],
+     [
+      6.25,
+      49.31
+     ],
+     [
+      6.06,
+      49.32
+     ],
+     [
+      5.91,
+      49.33
+     ],
+     [
+      5.56,
+      49.6
+     ],
+     [
+      5.43,
+      49.69
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Treveri has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Treveri has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Wightman 1970",
+    "Derks 1998"
+   ],
+   "id": "tv-lenus",
+   "name": "Lenus Mars",
+   "forms": [
+    "Lenus",
+    "Lenus Mars",
+    "Iovantucarus"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 3654, 3970, 4030, 4137, 7661 Trier, Pommern and others"
+   ],
+   "place": {
+    "name": "The temple of Lenus Mars on the Irminenwingert at Trier",
+    "lat": 49.751,
+    "lon": 6.62,
+    "exact": true
+   },
+   "line": "The great god of the Treveri, a healer and guardian of the young.",
+   "text": "Lenus Mars had his chief temple on the slope across the Moselle from Trier, beside a spring that fed a bath house, with a theatre for his festivals and rows of seats for the districts of the people. His priest, the flamen of Lenus Mars, was one of the first men of the state. He was called Iovantucarus, 'he who loves the young', and parents set up images of children holding birds as gifts to him. A second great sanctuary stood on the Martberg above Pommern, where a Greek left verses of thanks for being healed. The name of the god stands before that of Mars, which is rare: he was Lenus first.",
+   "links": [
+    "tv-ancamna",
+    "tv-xulsigiae",
+    "tv-martberg"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Wightman 1970",
+    "Derks 1998"
+   ],
+   "id": "tv-ancamna",
+   "name": "Ancamna",
+   "forms": [
+    "Ancamna"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 4119 Möhn, 3654 Trier, 7778 Ripsdorf"
+   ],
+   "line": "The consort of the Mars of the Treveri.",
+   "text": "Ancamna stands beside Lenus Mars at Trier and beside Mars Smertrius at the spring shrine of Möhn in the hills to the north, where a temple, a theatre and clay figures of a mother goddess were found. At Ripsdorf she is paired with Mars and the genius of a district. The god changes his byname from place to place and she remains, so that she seems to be the abiding lady of the land to whom the protector of each community is wed.",
+   "links": [
+    "tv-lenus",
+    "gl-smertrios"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Wightman 1970",
+    "Derks 1998"
+   ],
+   "id": "tv-ritona",
+   "name": "Ritona",
+   "forms": [
+    "Ritona",
+    "Pritona"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 3657 Trier, AE 1959, 76 Pachten"
+   ],
+   "line": "The goddess of fords and crossings.",
+   "text": "Ritona, also written Pritona, had a small temple in the Altbachtal at Trier and another at Pachten on the Saar, where a river crossing was guarded. Her name comes from ritu-, the Gaulish word for ford, which is also in many place names such as Augustoritum, Limoges. For a people whose roads ran along and across the Moselle and Saar she was the power that made crossings safe.",
+   "links": [
+    "tv-altbachtal"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Wightman 1970",
+    "Derks 1998"
+   ],
+   "id": "tv-intarabus",
+   "name": "Intarabus",
+   "forms": [
+    "Intarabus",
+    "Entarabus"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 3632, 3653, 4128 Trier, Ernzen, Niersbach, and AE 1965, 28 Foy"
+   ],
+   "line": "A god of the Treveri in a wolf skin.",
+   "text": "Intarabus is named on nine stones, all from the land of the Treveri and its western edge. At Trier he had a shrine in the Altbachtal and another outside the walls, at Ernzen a little temple was built for him by a private man, and at Echternach a theatre was dedicated to him. A bronze from Foy in the Ardennes shows him as a beardless youth with long hair, a wolf skin knotted over his shoulder, his hand raised to hold a spear. Twice he is joined with Mars.",
+   "links": []
+  },
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Wightman 1970",
+    "Derks 1998"
+   ],
+   "id": "tv-xulsigiae",
+   "name": "The Xulsigiae",
+   "forms": [
+    "Xulsigiae"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 3662 Trier"
+   ],
+   "line": "Triple ladies of the spring at the temple of Lenus Mars.",
+   "text": "At the sanctuary of Lenus Mars in Trier a small shrine by the spring was given to the Xulsigiae together with the god. Clay figures of three seated women were found there. They were the Mothers of that spring. Their strange name has been joined to that of the Suleviae and to the Sul of Bath.",
+   "links": [
+    "gl-suleviae",
+    "gl-matres",
+    "dc-sulis"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Wightman 1970",
+    "Derks 1998"
+   ],
+   "id": "tv-arduinna",
+   "name": "Arduinna",
+   "forms": [
+    "Arduinna",
+    "Ardbinna"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 7848 Gey, CIL VI 46 Rome",
+    "caesar: V.3, VI.29"
+   ],
+   "line": "The goddess of the forest of the Ardennes.",
+   "text": "The Arduenna was the greatest forest of Gaul and ran, Caesar says, from the Rhine through the land of the Treveri to the Nervii. Its goddess is named on an altar from Gey near Düren and on a relief set up in Rome by a soldier of the Remi, where she stands beside Camulus, Jupiter, Mercury and Hercules. Her name means 'the high one', the upland. A bronze of a woman in a short tunic riding a boar, long held to be her portrait, comes from the Jura, and its link with her is a scholar's guess.",
+   "links": [
+    "gl-camulus",
+    "mm-donon"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Wightman 1970",
+    "Derks 1998"
+   ],
+   "id": "tv-vercana",
+   "name": "Vercana and Meduna",
+   "forms": [
+    "Vercana",
+    "Meduna"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 7667 Bad Bertrich, 4511 Ernstweiler"
+   ],
+   "place": {
+    "name": "The warm spring of Bad Bertrich",
+    "lat": 50.07,
+    "lon": 7.033,
+    "exact": true
+   },
+   "line": "Two goddesses of a warm spring in the Eifel.",
+   "text": "At Bad Bertrich, where a spring rises at thirty-two degrees in a volcanic valley, a stone is dedicated 'to the goddesses Vercana and Meduna'. Vercana has a second altar at Ernstweiler. Meduna's name holds the word medu-, mead, the drink of rulers, like the name of Medb of Connacht, 'she who makes drunk'. Vercana's may mean 'anger' or 'ardour'. Small clay figures of goddesses were left at the spring.",
+   "links": [
+    "ok-medb"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Wightman 1970",
+    "Derks 1998"
+   ],
+   "id": "tv-veraudunus",
+   "name": "Veraudunus and Inciona",
+   "forms": [
+    "Veraudunus",
+    "Lenus Mars Veraudunus",
+    "Inciona"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 4143 Widdenberg, and AE 1967, 320"
+   ],
+   "place": {
+    "name": "The Widdebierg near Mensdorf",
+    "lat": 49.652,
+    "lon": 6.303,
+    "exact": false
+   },
+   "line": "A god and goddess of a hill in Luxembourg.",
+   "text": "On the Widdebierg, a wooded hill east of Luxembourg, two inscriptions were found to 'Lenus Mars Veraudunus and Inciona', one on a stone and one on a small bronze plate, both given by the same family in payment of a vow. Veraudunus was the god of that hill, here joined to the great Mars of the people. Inciona is known from nowhere else.",
+   "links": [
+    "tv-lenus"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "scholarship": [
+    "Wightman 1970",
+    "Gose 1972",
+    "Derks 1998"
+   ],
+   "id": "tv-altbachtal",
+   "name": "The temple quarter of the Altbach valley",
+   "place": {
+    "name": "The Altbachtal at Trier",
+    "lat": 49.748,
+    "lon": 6.648,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Trier, Altbachtal",
+    "inscriptions: CIL XIII 3632-3663"
+   ],
+   "short": "The Altbach temple quarter",
+   "line": "Seventy shrines in a hollow beside the city, from before the Romans to the end of the temples.",
+   "text": "In a marshy valley on the edge of Trier more than seventy temples, chapels and precincts were crowded within a wall, with a theatre for sacred plays and houses for priests. The oldest are post-built shrines of the years round the conquest, and the latest were in use in the fourth century, when the emperors lived half a mile away. Most are square tower shrines of the native kind. Inscriptions and images name Ritona, Intarabus, Icovellauna, Epona, the Mothers, a bull god, Mercury with Rosmerta, and Jupiter. Thousands of clay figures of mother goddesses were given by poorer worshippers. It is the largest sacred quarter known in Gaul.",
+   "links": [
+    "tv-ritona",
+    "tv-intarabus",
+    "mm-icovellauna",
+    "gl-rosmerta"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "scholarship": [
+    "Wightman 1970",
+    "Gose 1972",
+    "Derks 1998"
+   ],
+   "id": "tv-hochscheid",
+   "name": "The spring of Sirona at Hochscheid",
+   "place": {
+    "name": "Hochscheid in the Hunsrück",
+    "lat": 49.885,
+    "lon": 7.222,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: AE 1941, 89",
+    "archaeology: Hochscheid"
+   ],
+   "line": "A hill shrine of Apollo and Sirona over a spring, with a hostel and baths.",
+   "text": "High in the Hunsrück a spring was walled into the floor of a small square temple, so that the water rose inside the god's house. Life-size statues of Apollo with his lyre and griffin and of Sirona with her serpent and bowl of eggs stood there. Beside it were a bath house and a lodging for pilgrims. The offerings were modest, coins and clay figures of the goddess and of women with dogs in their laps, the gifts of farmers and foresters.",
+   "links": [
+    "gl-sirona",
+    "gl-grannus"
+   ],
+   "short": "Hochscheid"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "scholarship": [
+    "Wightman 1970",
+    "Gose 1972",
+    "Derks 1998"
+   ],
+   "id": "tv-martberg",
+   "name": "The Martberg",
+   "place": {
+    "name": "The Martberg above Pommern on the Moselle",
+    "lat": 50.173,
+    "lon": 7.268,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: CIL XIII 7661",
+    "archaeology: Martberg"
+   ],
+   "line": "A hill fort of the Treveri that became a mountain sanctuary of Lenus Mars.",
+   "text": "The Martberg rises 180 metres above the Moselle. Before the conquest it carried a town of the Treveri with a sacred enclosure at its centre, where thousands of coins, many cut or struck through, and miniature weapons were offered. When the town was left, the sanctuary grew: a large tower temple with a colonnade, lesser shrines and a wall. A Greek named Tychikos set up a stone with verses thanking Lenus Mars for deliverance from long sickness. The name of the hill is often held to keep that of Mars.",
+   "links": [
+    "tv-lenus"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -80,
+    -10
+   ],
+   "recorded": "1st century BCE (excavated in 1966, 1987 and 1993)",
+   "scholarship": [
+    "Wightman 1970",
+    "Gose 1972",
+    "Derks 1998"
+   ],
+   "id": "tv-goeblingen",
+   "name": "The nobles' graves of Goeblange-Nospelt",
+   "place": {
+    "name": "Goeblange-Nospelt",
+    "lat": 49.672,
+    "lon": 5.965,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Goeblange-Nospelt and Clemency"
+   ],
+   "line": "Horsemen of the Treveri buried in wooden chambers with wine, hearth gear and the feast laid out.",
+   "text": "North-east of the Titelberg, the first town of the Treveri, five chamber graves of the generation after Caesar lay under mounds. The dead had been burned. In each wooden chamber stood rows of Italian wine jars, bronze basins and jugs, drinking horns, a gridiron and fire tools, long swords and spurs. At Clemency, a little earlier, a nobleman's chamber held ten jars of wine and a bearskin, and the ground about it was trodden by a crowd who came back to feast there for years. It is the funeral that Caesar describes, with everything dear to the living given to the dead.",
+   "links": [
+    "gl-funeral",
+    "gl-feast"
+   ],
+   "short": "Goeblange-Nospelt"
+  }
+ ]
+}

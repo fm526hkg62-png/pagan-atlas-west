@@ -1,0 +1,176 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "helvii",
+  "order": 55,
+  "name": "Helvii",
+  "native": "Helvii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.6,
+   "lon": 4.45
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "site": "The sanctuary of their town Alba is known from its remains. Its god is not named.",
+   "god": "No god or spirit peculiar to the Helvii is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Helvii is told here. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite peculiar to the Helvii is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Helvii is told here. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Helvii (Caesar)",
+   "Alba Helviorum (Alba-la-Romaine)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "The right bank of the Rhône in the Vivarais, between the river and the Cévennes.",
+  "summary": "The Helvii lay inside the Roman province and held to Caesar in the great revolt, when the Gabali and Arverni attacked them. Their chief Caburus received Roman citizenship, and his son Procillus was Caesar's interpreter and friend. Their town of Alba had a sanctuary and a theatre, and their wine was praised by Pliny. No god peculiar to them is recorded.",
+  "witnesses": [
+   "Caesar, Gallic War I.47, VII.7-8, 64-65.",
+   "Pliny, Natural History XIV.43.",
+   "Excavations at Alba-la-Romaine."
+  ],
+  "timeline": [
+   {
+    "when": "58 BCE",
+    "year": -58,
+    "text": "Procillus the Helvian is sent to Ariovistus and narrowly escapes being burned."
+   },
+   {
+    "when": "52 BCE",
+    "year": -52,
+    "text": "The Helvii are defeated defending the province."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      4.46,
+      44.18
+     ],
+     [
+      4.17,
+      44.22
+     ],
+     [
+      4.1,
+      44.23
+     ],
+     [
+      4.05,
+      44.27
+     ],
+     [
+      4.02,
+      44.31
+     ],
+     [
+      4.01,
+      44.37
+     ],
+     [
+      4.03,
+      44.59
+     ],
+     [
+      4.01,
+      44.68
+     ],
+     [
+      4.02,
+      44.71
+     ],
+     [
+      4.07,
+      44.81
+     ],
+     [
+      4.11,
+      44.88
+     ],
+     [
+      4.16,
+      44.94
+     ],
+     [
+      4.23,
+      45.01
+     ],
+     [
+      4.3,
+      45.07
+     ],
+     [
+      4.45,
+      45.17
+     ],
+     [
+      4.5,
+      45.18
+     ],
+     [
+      4.52,
+      45.17
+     ],
+     [
+      4.54,
+      45.07
+     ],
+     [
+      4.63,
+      44.88
+     ],
+     [
+      4.7,
+      44.77
+     ],
+     [
+      4.79,
+      44.68
+     ],
+     [
+      4.8,
+      44.66
+     ],
+     [
+      4.8,
+      44.64
+     ],
+     [
+      4.78,
+      44.61
+     ],
+     [
+      4.68,
+      44.52
+     ],
+     [
+      4.62,
+      44.44
+     ],
+     [
+      4.53,
+      44.27
+     ],
+     [
+      4.49,
+      44.2
+     ],
+     [
+      4.47,
+      44.18
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

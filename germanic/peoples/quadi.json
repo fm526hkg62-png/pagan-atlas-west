@@ -1,0 +1,202 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "quadi",
+  "order": 44,
+  "name": "Quadi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 48.7,
+   "lon": 17.6
+  },
+  "years": [
+   -20,
+   480
+  ],
+  "forms": [
+   "Quadi (Tacitus)",
+   "Kouadoi (Strabo, Ptolemy)"
+  ],
+  "span": "From the time of Augustus to the fifth century",
+  "lands": "Moravia and the west of the later Slovakia, north of the Danube between the Morava and the Hron.",
+  "summary": "The Quadi were the eastern neighbours and constant allies of the Marcomanni. A king's chamber grave at Mušov, with Roman silver and a bronze cauldron whose handles are heads of men with the Suebian knot, shows the wealth of their chiefs. When they surrendered to the emperor Constantius in 358, Ammianus saw them draw their swords, 'which they revere as divinities', and swear on them to keep faith. In 375 the emperor Valentinian died of a stroke in rage at the excuses of their envoys.",
+  "witnesses": [
+   "Tacitus, Germania 42-43; Annals II.63, XII.29-30.",
+   "Cassius Dio LXXI.8-10; Ammianus Marcellinus XVII.12, XXIX.6, XXX.5-6.",
+   "The king's grave of Mušov (found 1988)."
+  ],
+  "timeline": [
+   {
+    "when": "19 CE",
+    "year": 19,
+    "text": "Rome sets Vannius as king over the followers of Maroboduus."
+   },
+   {
+    "when": "c. 172",
+    "year": 172,
+    "text": "The Rain Miracle saves a Roman army in the land of the Quadi."
+   },
+   {
+    "when": "358",
+    "year": 358,
+    "text": "The Quadi swear peace on their swords."
+   },
+   {
+    "when": "375",
+    "year": 375,
+    "text": "Valentinian dies while receiving their envoys."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      19.04,
+      47.87
+     ],
+     [
+      17.84,
+      47.78
+     ],
+     [
+      17.11,
+      48.09
+     ],
+     [
+      16.21,
+      48.28
+     ],
+     [
+      15.83,
+      48.85
+     ],
+     [
+      15.77,
+      49.21
+     ],
+     [
+      16.44,
+      49.92
+     ],
+     [
+      17.05,
+      50.01
+     ],
+     [
+      17.47,
+      49.92
+     ],
+     [
+      17.77,
+      49.8
+     ],
+     [
+      18.25,
+      49.32
+     ],
+     [
+      19.39,
+      48.7
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Quadi is named in the sources. The gods of their kin are told on the page of the Suebi.",
+   "festival": "No feast of the Quadi is described in the sources. The year of their kin is told on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    1,
+    480
+   ],
+   "recorded": "c. 390",
+   "sources": [
+    "ammianus XVII.12.21"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956"
+   ],
+   "place": {
+    "name": "The Danube bank opposite Brigetio",
+    "lat": 47.75,
+    "lon": 18.2,
+    "exact": false
+   },
+   "id": "qu-sword-oath",
+   "name": "The oath on the drawn swords",
+   "forms": [
+    "eductis mucronibus, quos pro numinibus colunt ('with drawn blades, which they worship as divinities')"
+   ],
+   "line": "The Quadi swore faith with naked swords in their hands, holding the blades to be divine.",
+   "text": "In 358 the chiefs of the Quadi came before Constantius to ask for peace. Their leader Vitrodorus, with the under-king Agilimundus and other nobles, were admitted and given terms. 'And with drawn swords, which they revere as divinities, they swore that they would remain faithful.' The oath on weapons was the common Germanic form. The Saxons swore by their long knives, the Franks by their arms, and the old law codes let a free man clear himself on his sword. The sword may have stood for the god of war and of the sworn word, whom the Romans called Mars.",
+   "links": [
+    "gm-tiu",
+    "gm-thing"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    150,
+    200
+   ],
+   "recorded": "found 1988",
+   "sources": [
+    "archaeology: Mušov, the king's grave"
+   ],
+   "scholarship": [
+    "Peška & Tejral 2002"
+   ],
+   "id": "qu-musov",
+   "name": "The king's grave of Mušov",
+   "forms": [
+    "Mušov, Königsgrab"
+   ],
+   "line": "A chamber grave of about 170 CE with nearly two hundred objects, among them a cauldron with four heads of Suebian men.",
+   "text": "Road builders cut into the chamber in 1988 below the Roman camp on the Hradisko hill. It had been robbed in antiquity and still held Roman silver and bronze vessels, glass, gilded belt fittings, sixteen spurs, weapons, a folding iron table and fire dogs with bulls' heads. The bronze cauldron has four attached busts of bearded men with the hair twisted into a knot over the right temple, the best likeness of a Suebian chief that exists. Meat of a pig, a goat, a calf and geese lay ready for the feast in the other world.",
+   "place": {
+    "name": "Mušov, by the Thaya",
+    "lat": 48.9,
+    "lon": 16.6,
+    "exact": true
+   },
+   "links": [
+    "uu-knot",
+    "gm-burial"
+   ]
+  },
+  {
+   "cat": "lore",
+   "kind": "tale",
+   "years": [
+    172,
+    174
+   ],
+   "recorded": "c. 193; c. 220",
+   "sources": [
+    "dio LXXII.8-10"
+   ],
+   "scholarship": [
+    "Simek 1993"
+   ],
+   "id": "qu-rain",
+   "name": "The Rain Miracle",
+   "line": "In the war of Marcus Aurelius a storm of rain and lightning saved a Roman army that the Quadi had surrounded without water.",
+   "text": "The Quadi had shut a Roman force into a dry valley in the heat of summer and waited for thirst to end the fight. Then clouds gathered, rain poured down on the Romans, who drank from their shields and helmets as they fought, and hail and thunderbolts fell on the Quadi. The column of Marcus in Rome shows it: a huge winged god of rain with water streaming from his arms and beard, and barbarians and horses swept away below. The Romans argued about whose prayer had done it, an Egyptian priest who called on Hermes of the air, the emperor himself, or the Christian soldiers of the Twelfth Legion. What the Quadi made of it no one wrote down. They made peace with Rome soon after.",
+   "links": [
+    "qu-sword-oath"
+   ]
+  }
+ ]
+}

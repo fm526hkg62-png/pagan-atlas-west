@@ -1,0 +1,151 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "mattiaci",
+  "order": 34,
+  "name": "Mattiaci",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Weser-Rhine Germanic",
+  "centre": {
+   "lat": 50.08,
+   "lon": 8.24
+  },
+  "years": [
+   1,
+   400
+  ],
+  "forms": [
+   "Mattiaci (Tacitus, Pliny)",
+   "Aquae Mattiacorum (Wiesbaden)"
+  ],
+  "span": "From the first century to the fifth",
+  "lands": "The Taunus and the right bank of the Rhine opposite Mainz, round Wiesbaden.",
+  "summary": "The Mattiaci were a branch of the Chatti who lived under Roman protection on the right bank of the Rhine. Tacitus says they were like the Batavi, except that the soil and air of their land made them livelier still. Their hot springs at Wiesbaden were known to Pliny. A stone from that town honours Diana Mattiaca, the lady of the people and of its healing waters.",
+  "witnesses": [
+   "Tacitus, Germania 29; Annals XI.20; Pliny, Natural History XXXI.20.",
+   "Inscriptions from Wiesbaden."
+  ],
+  "timeline": [
+   {
+    "when": "c. 6-15 CE",
+    "year": 10,
+    "text": "A Roman fort is built by the hot springs."
+   },
+   {
+    "when": "69",
+    "year": 69,
+    "text": "The Mattiaci join the Chatti in besieging Mainz."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.93,
+      50.04
+     ],
+     [
+      7.96,
+      50.17
+     ],
+     [
+      8.08,
+      50.24
+     ],
+     [
+      8.58,
+      50.33
+     ],
+     [
+      8.66,
+      50.33
+     ],
+     [
+      8.73,
+      50.26
+     ],
+     [
+      8.68,
+      50.14
+     ],
+     [
+      8.55,
+      50.06
+     ],
+     [
+      8.15,
+      50.0
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Mattiaci is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "rite": "No rite of the Mattiaci is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Mattiaci pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "inscriptions CIL XIII 7565"
+   ],
+   "scholarship": [
+    "Simek 1993"
+   ],
+   "id": "mt-diana",
+   "name": "Diana Mattiaca",
+   "forms": [
+    "Diana Mattiaca"
+   ],
+   "line": "The goddess of the Mattiaci and of their hot springs, to whom the wife of a legate paid a vow for her daughter's health.",
+   "text": "An altar from Wiesbaden was set up to Diana Mattiaca by Antonia, wife of the legate Titus Porcius Rufianus, in fulfilment of a vow for the health of her daughter Porcia Rufiana. The goddess bears the name of the people. The Roman Diana lends her the woods and the care of women, and the place lends her the healing of the hot water.",
+   "links": [
+    "mt-wiesbaden",
+    "sf-sunuxsal"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "c. 77 CE",
+   "sources": [
+    "pliny XXXI.20",
+    "archaeology: Wiesbaden, the Kochbrunnen and the Roman baths"
+   ],
+   "scholarship": [
+    "Simek 1993"
+   ],
+   "id": "mt-wiesbaden",
+   "name": "The hot springs of the Mattiaci",
+   "forms": [
+    "Aquae Mattiacorum; fontes Mattiaci calidi (Pliny)"
+   ],
+   "line": "Springs that stay hot for three days, as Pliny wrote, where the people and the Roman army sought healing.",
+   "text": "Pliny notes that the Mattiacan springs beyond the Rhine keep their heat for three days and leave a crust like pumice round their rims. Twenty-six hot springs rise in the middle of Wiesbaden, the largest at sixty-six degrees. Soldiers from Mainz bathed there from the first century, and baths and a small town grew round them. Offerings of coins and the altar of Diana Mattiaca show that the waters were holy as well as useful.",
+   "place": {
+    "name": "Wiesbaden, the Kochbrunnen",
+    "lat": 50.083,
+    "lon": 8.24,
+    "exact": true
+   },
+   "links": [
+    "mt-diana"
+   ]
+  }
+ ]
+}

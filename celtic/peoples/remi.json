@@ -1,0 +1,341 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "remi",
+  "order": 66,
+  "name": "Remi",
+  "native": "Remi",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 49.3,
+   "lon": 4.1
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Remi (Caesar)",
+   "Durocortorum (Reims)"
+  ],
+  "span": "From the third century BCE to the fourth century",
+  "lands": "The Champagne on the Aisne and the Vesle, with their city at Reims.",
+  "summary": "The Remi were the first of the Belgae to join Caesar and never left him, and their city became the capital of Belgica. Their stones show an antlered god pouring out wealth and a god with three faces, and their war god Camulus was carried by their soldiers to Rome and the Rhine. A village of theirs in the Ardennes has shown how a small community honoured its own dead as holy.",
+  "witnesses": [
+   "Caesar, Gallic War II.3-12, VI.12.",
+   "The reliefs of Reims.",
+   "Excavations at Acy-Romance."
+  ],
+  "timeline": [
+   {
+    "when": "57 BCE",
+    "year": -57,
+    "text": "The Remi place themselves under Rome's protection."
+   },
+   {
+    "when": "70 CE",
+    "year": 70,
+    "text": "The council of Gaul meets at Reims and votes for peace."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      3.79,
+      49.0
+     ],
+     [
+      3.74,
+      49.5
+     ],
+     [
+      3.73,
+      49.6
+     ],
+     [
+      3.75,
+      49.66
+     ],
+     [
+      3.82,
+      49.76
+     ],
+     [
+      3.9,
+      49.79
+     ],
+     [
+      4.11,
+      49.92
+     ],
+     [
+      4.22,
+      49.98
+     ],
+     [
+      4.33,
+      50.05
+     ],
+     [
+      4.4,
+      50.08
+     ],
+     [
+      4.58,
+      50.14
+     ],
+     [
+      4.85,
+      50.19
+     ],
+     [
+      4.91,
+      50.22
+     ],
+     [
+      4.94,
+      50.22
+     ],
+     [
+      4.98,
+      50.18
+     ],
+     [
+      5.0,
+      50.17
+     ],
+     [
+      5.04,
+      50.16
+     ],
+     [
+      5.13,
+      50.16
+     ],
+     [
+      5.19,
+      50.13
+     ],
+     [
+      5.24,
+      50.08
+     ],
+     [
+      5.28,
+      49.99
+     ],
+     [
+      5.33,
+      49.87
+     ],
+     [
+      5.35,
+      49.75
+     ],
+     [
+      5.34,
+      49.62
+     ],
+     [
+      5.3,
+      49.48
+     ],
+     [
+      5.24,
+      49.33
+     ],
+     [
+      5.16,
+      49.23
+     ],
+     [
+      5.07,
+      49.19
+     ],
+     [
+      4.96,
+      49.21
+     ],
+     [
+      4.74,
+      49.32
+     ],
+     [
+      4.67,
+      49.35
+     ],
+     [
+      4.62,
+      49.36
+     ],
+     [
+      4.53,
+      49.32
+     ],
+     [
+      4.42,
+      49.24
+     ],
+     [
+      4.37,
+      49.22
+     ],
+     [
+      4.3,
+      49.18
+     ],
+     [
+      4.16,
+      49.06
+     ],
+     [
+      3.99,
+      48.89
+     ],
+     [
+      3.95,
+      48.86
+     ],
+     [
+      3.92,
+      48.85
+     ],
+     [
+      3.83,
+      48.89
+     ],
+     [
+      3.82,
+      48.9
+     ],
+     [
+      3.81,
+      48.92
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Remi has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Remi has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "re-cernunnos",
+   "name": "The Cernunnos of Reims",
+   "place": {
+    "name": "Reims",
+    "lat": 49.254,
+    "lon": 4.033,
+    "exact": false
+   },
+   "sources": [
+    "archaeology: Reims"
+   ],
+   "line": "The antlered god enthroned between Apollo and Mercury, pouring out a stream of plenty.",
+   "text": "A stone from Reims shows a bearded god with antlers, a torc at his neck, seated cross-legged on a throne. From a sack on his lap he pours a flood of coins or grain down to a bull and a stag who stand below. Apollo stands at his right and Mercury at his left, both smaller than he. In the gable above is a rat. The Roman gods attend him as lesser powers, and the wealth of both herds and wild game flows from him.",
+   "links": [
+    "gl-cernunnos"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "re-tricephalus",
+   "name": "The three-faced god of Reims",
+   "place": {
+    "name": "Reims",
+    "lat": 49.254,
+    "lon": 4.033,
+    "exact": false
+   },
+   "sources": [
+    "archaeology: Reims and Soissons"
+   ],
+   "line": "A bearded head with three faces, carved on a dozen stones of the Remi.",
+   "text": "More than a dozen small pillars from Reims and the country round it carry a single head with three bearded faces, one to the front and one to each side, sharing eyes between them. Above it are often a ram's head and a cock, the creatures of Mercury. The god who sees all ways at once was a special devotion of the Remi. He is taken to be their form of the Gaulish Mercury, Lugus, threefold in power.",
+   "links": [
+    "ct-three",
+    "gl-lugus"
+   ],
+   "short": "Reims"
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "re-camulus",
+   "name": "Mars Camulus of the Remi",
+   "sources": [
+    "inscriptions: CIL XIII 8701 Rindern, CIL VI 46 Rome, CIL XIII 3980 Arlon"
+   ],
+   "line": "The war god of the people, honoured by citizens of Reims far from home.",
+   "text": "At Rindern on the lower Rhine 'the citizens of the Remi who founded the temple' set up a stone to Mars Camulus for the safety of Nero. Men of the Remi kept their god far from home.",
+   "links": [
+    "gl-camulus",
+    "tv-arduinna"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -200,
+    -50
+   ],
+   "recorded": "2nd-1st century BCE",
+   "sources": [
+    "archaeology: Acy-Romance"
+   ],
+   "scholarship": [
+    "Lambot and Méniel 2000"
+   ],
+   "place": {
+    "name": "Acy-Romance in the Ardennes",
+    "lat": 49.503,
+    "lon": 4.34,
+    "exact": true
+   },
+   "id": "re-acy",
+   "name": "The seated dead of Acy-Romance",
+   "line": "A village whose open space held temples, feasting and young men buried sitting in boxes.",
+   "text": "At Acy-Romance a village of the Remi was built round an open space with a row of small temples. Hundreds of sheep were killed there at feasts held at the same season each year. Along one side nineteen young men had been buried in a way found nowhere else. Each had been lowered seated in a wooden box into a shaft, left until the body dried, then brought up and buried sitting upright, facing the sunrise. One man, killed by an axe blow, lay apart. They are held to be chosen dead who watched over the community, or men who served its gods.",
+   "contested": "Whether the seated men were honoured servants of the gods or victims given to them is debated.",
+   "links": [
+    "gl-sacrifice"
+   ],
+   "short": "Acy-Romance"
+  }
+ ]
+}

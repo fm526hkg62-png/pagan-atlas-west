@@ -1,0 +1,342 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "austrians",
+  "order": 99,
+  "name": "Alpine Bavarians of Austria and Tyrol",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Bavarian",
+  "centre": {
+   "lat": 47.3,
+   "lon": 13.0
+  },
+  "years": [
+   700,
+   1950
+  ],
+  "forms": [
+   "Ostarrîchi (996); Österreicher",
+   "Tyroleans, Styrians, Carinthians, Salzburgers (the people of the several lands)"
+  ],
+  "span": "From the Bavarian settlement of the eastern Alps in the eighth to twelfth centuries to the folk record of the nineteenth and twentieth centuries",
+  "lands": "The Danube valley below the Enns and the eastern Alps, with Tyrol, Salzburg, Styria and Carinthia.",
+  "summary": "Bavarian settlers moved down the Danube and into the Alpine valleys from the eighth century, among Slavs and Romance speakers. In the high valleys they kept, and partly took over from those before them, a world of mountain beings. The Salige Fräulein, the blessed maidens, live in the ice and guard the chamois. The Kasermandl moves into the alpine hut when the herds go down. In the Gastein valley Perchta's train still runs with the tall headdresses. On midsummer night fires burn on every summit of Tyrol. The Krampus goes with Saint Nicholas in chains and fur.",
+  "witnesses": [
+   "Sermons and confession books of the fourteenth and fifteenth centuries (Thesaurus pauperum, 1468).",
+   "The collectors of the nineteenth century (Zingerle, Alpenburg, Vernaleken)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 700-800",
+    "year": 750,
+    "text": "Bavarian settlement reaches the eastern Alps."
+   },
+   {
+    "when": "996",
+    "year": 996,
+    "text": "The name Ostarrîchi is first written."
+   }
+  ],
+  "absences": {
+   "lore": "No old account of how the Germans of the eastern Alps pictured the world has come down. Their legends are told in the other parts of this page, and what they shared with their kin is on the page of the Germans.",
+   "site": "No holy place of the old religion is named in the sources from the eastern Alps. The Untersberg, on the border with Bavaria, is on the page of the Bavarians.",
+   "rite": "No rite of the Germans of the eastern Alps is described in the sources. The rites of their kin are told on the page of the Germans."
+  },
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      12.56,
+      47.44
+     ],
+     [
+      13.9,
+      47.48
+     ],
+     [
+      12.59,
+      47.91
+     ],
+     [
+      12.75,
+      48.28
+     ],
+     [
+      13.71,
+      48.11
+     ],
+     [
+      14.05,
+      48.65
+     ],
+     [
+      14.56,
+      48.67
+     ],
+     [
+      15.01,
+      48.95
+     ],
+     [
+      16.59,
+      48.67
+     ],
+     [
+      16.92,
+      48.5
+     ],
+     [
+      17.04,
+      48.23
+     ],
+     [
+      17.0,
+      47.96
+     ],
+     [
+      16.11,
+      46.84
+     ],
+     [
+      14.75,
+      46.48
+     ],
+     [
+      12.41,
+      46.62
+     ],
+     [
+      11.26,
+      46.23
+     ],
+     [
+      10.53,
+      46.58
+     ],
+     [
+      10.44,
+      46.76
+     ],
+     [
+      10.19,
+      46.73
+     ],
+     [
+      10.07,
+      46.91
+     ],
+     [
+      10.11,
+      47.21
+     ],
+     [
+      10.35,
+      47.4
+     ],
+     [
+      10.61,
+      47.47
+     ],
+     [
+      11.07,
+      47.22
+     ],
+     [
+      11.56,
+      47.69
+     ],
+     [
+      12.13,
+      47.2
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "folk record 19th century",
+   "sources": [
+    "germanfolk Zingerle 1859; Alpenburg 1857"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Rumpf 1991"
+   ],
+   "id": "au-wild-women",
+   "name": "The Salige Fräulein",
+   "forms": [
+    "Salige Fräulein, Salgfräulein, Saligen ('the blessed maidens'); wilde Frauen"
+   ],
+   "line": "Fair women in white who live in caves of crystal and ice in the high Alps, own the chamois and help the farmers who keep faith with them.",
+   "text": "In Tyrol the blessed maidens live behind the glaciers of the Ötztal and in rock halls whose doors are waterfalls. The chamois are their cattle, and they punish the hunter who kills too many. They come down to the farms to spin, to bind sheaves and to nurse the sick, and where they work everything prospers. One may marry a farmer on condition that he never ask her name, strike her or speak a certain word, and she leaves for ever when he forgets it. They taught the people to grow flax. They flee from the wild men, who hunt them through the woods, and are safe when they reach a tree stump on which the woodcutter has cut three crosses.",
+   "links": [
+    "gm-idisi",
+    "bd-untersberg",
+    "bd-perchta"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "folk record 19th century",
+   "sources": [
+    "germanfolk Zingerle 1859; Alpenburg 1857"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Rumpf 1991"
+   ],
+   "id": "au-kasermandl",
+   "name": "The Kasermandl",
+   "forms": [
+    "Kasermandl, Kasermanndl, Almputz; Alberer"
+   ],
+   "line": "The spirit who takes over the alpine hut from the autumn cattle drive until spring and does the herdsman's work there through the winter.",
+   "text": "When the cattle leave the high pasture at Michaelmas, the herdsman lays out a little food and leaves the hut tidy, for now the Kasermandl comes. All winter he can be heard milking, churning and calling invisible cows. He is a small grey old man, often the ghost of a herdsman who wasted the gift of God, treading cheese underfoot or leaving milk to spoil, and must make it good. A traveller who shelters in the hut and accepts the food he offers with a blessing may release him. One who mocks him is found with his neck wrung. On Saint Martin's eve in the Tyrol he drives down the valley with his ghostly herd.",
+   "links": [
+    "ga-kobold",
+    "ww-betruf"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "from the 17th century; folk record 19th century",
+   "sources": [
+    "germanfolk Zingerle 1859; Alpenburg 1857"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Rumpf 1991"
+   ],
+   "id": "au-krampus",
+   "name": "The Krampus",
+   "forms": [
+    "Krampus, Kramperl; Klaubauf; Bartl (Styria)"
+   ],
+   "line": "The horned, fur-clad companion of Saint Nicholas, who carries a birch rod, chains and a basket for bad children.",
+   "text": "On the evening of the fifth of December the bishop goes from house to house to question the children, and behind him come the Krampuses, young men of the village in sheepskins with carved masks, goat horns and a long red tongue, rattling chains and cow bells. They strike with birch rods, and a blow from the rod was held to bring health and fruitfulness. In the Gastein valley the troops, called Passen, are bound by old rules, and when two meet they wrestle. Church and government forbade the custom many times. The figures are of one kind with the ugly Perchten of the weeks that follow.",
+   "when": "The fifth of December",
+   "links": [
+    "bd-perchten-run",
+    "ga-twelve-nights"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "from 1730; folk record 19th century",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Rumpf 1991"
+   ],
+   "id": "au-gastein",
+   "name": "The Perchten of Gastein",
+   "forms": [
+    "Gasteiner Perchtenlauf"
+   ],
+   "line": "Every fourth year a train of more than a hundred figures goes through the Gastein valley at Epiphany, led by Perchta with her two faces.",
+   "when": "Around the sixth of January, every fourth year",
+   "text": "The captain leads with a drawn sabre. After him stride the cap-bearers under headdresses that weigh up to fifty kilograms, each with his partner, and round them swarm the Schiachperchten, bear and bear leader, the witch with her broom, the basket woman who carries a child in her pannier, hunters, the Habergeiss, and Frau Perchta herself in a mask with a fair face in front and an ugly one behind. They visit every farm and bow three times before it for luck. The oldest known record of it in this valley is of 1730. Bans in the land of Salzburg are older.",
+   "place": {
+    "name": "Bad Gastein and Bad Hofgastein",
+    "lat": 47.17,
+    "lon": 13.1,
+    "exact": false
+   },
+   "links": [
+    "bd-perchten-run",
+    "bd-perchta",
+    "bd-habergeiss"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "1090 (Lorsch, burning discs); in the Alps from the 14th century",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Rumpf 1991"
+   ],
+   "id": "au-mountain-fires",
+   "name": "The mountain fires of midsummer",
+   "forms": [
+    "Sonnwendfeuer, Bergfeuer; Herz-Jesu-Feuer (their church name in Tyrol since 1796)"
+   ],
+   "line": "On midsummer night fires are lit along the ridges and summits of the Alps, and burning discs are flung into the valley.",
+   "when": "The eve of the twenty-fourth of June; in Tyrol also the third Sunday after Whitsun",
+   "text": "The young men carry wood to the peaks days ahead. At dark the fires spring up along the whole chain, hundreds within sight of one valley. Couples leap the low fires hand in hand, and the height of the leap is the height of the flax. In parts of Tyrol, Carinthia and the Vinschgau thin discs of wood with a hole in the middle are made red hot, set on a hazel rod and struck from a sloping board, so that they fly glowing far out over the slope, each with a spoken verse for a named girl or a couple. The chronicle of Lorsch abbey reports that the monastery burnt down on the twenty-first of March 1090 from such a disc, thrown 'as is the custom'.",
+   "place": {
+    "name": "The Tyrolean Alps",
+    "lat": 47.2,
+    "lon": 11.3,
+    "exact": false
+   },
+   "links": [
+    "ga-midsummer-fire",
+    "ga-spark-sunday",
+    "we-easter-fire"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "1582 (Diessen); folk record 18th-19th century",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Rumpf 1991",
+    "Grimm 1835"
+   ],
+   "id": "bd-perchten-run",
+   "name": "The running of the Perchten",
+   "forms": [
+    "Perchtenlauf, Perchtenspringen; Schiachperchten and Schönperchten (the ugly and the beautiful)"
+   ],
+   "line": "In the nights of Epiphany troops of masked men, some in fur and horns and some under tall jewelled headdresses, leap and ring bells through the mountain villages.",
+   "when": "The eves of the sixth of January and the other 'rough nights', above all in the Pongau and Pinzgau",
+   "text": "The ugly Perchten wear wooden masks with fangs and goat or ram horns, pelts and heavy bells, and run with noise to drive out winter and harm. The beautiful Perchten of the Pongau carry on their heads boards up to three metres high, covered in red cloth and hung with silver chains, mirrors, watches and stuffed birds, the borrowed wealth of the valley, and they stride and bow with a companion dressed as a woman. Where they leap the crop will stand high. The oldest record is of 1582, from Diessen on the Ammersee in Upper Bavaria. The archbishops of Salzburg forbade the run again and again from the seventeenth century, and the farmers kept it. In the Berchtesgaden country the Buttnmandl, men bound in straw with cow bells, run on Saint Nicholas's eve.",
+   "place": {
+    "name": "The Pongau, Sankt Johann and Gastein",
+    "lat": 47.35,
+    "lon": 13.2,
+    "exact": false
+   },
+   "links": [
+    "bd-perchta",
+    "ww-tschaeggaettae",
+    "ga-twelve-nights"
+   ]
+  }
+ ]
+}

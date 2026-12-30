@@ -1,0 +1,322 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "strathclyde",
+  "order": 185,
+  "name": "Strathclyde",
+  "native": "Alt Clut; Ystrad Clud",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 55.85,
+   "lon": -4.5
+  },
+  "years": [
+   400,
+   1100
+  ],
+  "forms": [
+   "Alt Clut (Old Welsh, 'the rock of the Clyde')",
+   "Ystrad Clud; Strathclyde",
+   "Cumbria (Latin, from the tenth century)"
+  ],
+  "span": "From the fifth century to about 1070",
+  "lands": "The valley of the Clyde, from Dumbarton Rock to the Southern Uplands, and in the tenth century south to the Lake District.",
+  "summary": "The Britons of the Clyde, heirs of the Damnonii, kept their kingdom for six hundred years, longer than any other in the north. Their fortress was the twin-peaked rock of Dumbarton, 'the fort of the Britons'. Saint Patrick wrote an angry letter to their king Coroticus. Under Rhydderch the Generous, who fought at Arfderydd, Saint Kentigern founded his church at Glasgow, and the wild prophet Lailoken haunted the edge of the court.",
+  "witnesses": [
+   "Patrick's Letter to the soldiers of Coroticus.",
+   "Adomnán I.15; Bede I.1.",
+   "Jocelin's Life of Kentigern and the Lailoken fragments.",
+   "The Govan stones."
+  ],
+  "timeline": [
+   {
+    "when": "c. 460",
+    "year": 460,
+    "text": "Patrick writes to Coroticus."
+   },
+   {
+    "when": "c. 580",
+    "year": 580,
+    "text": "Rhydderch the Generous rules."
+   },
+   {
+    "when": "870",
+    "year": 870,
+    "text": "Dumbarton Rock falls to the Vikings after a siege of four months."
+   },
+   {
+    "when": "c. 1070",
+    "year": 1070,
+    "text": "The kingdom ends."
+   }
+  ],
+  "territory": {
+   "around": 580,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.94,
+      55.24
+     ],
+     [
+      -4.1,
+      55.2
+     ],
+     [
+      -4.16,
+      55.24
+     ],
+     [
+      -4.24,
+      55.24
+     ],
+     [
+      -4.6,
+      55.19
+     ],
+     [
+      -5.01,
+      55.12
+     ],
+     [
+      -5.01,
+      55.14
+     ],
+     [
+      -4.62,
+      55.5
+     ],
+     [
+      -4.69,
+      55.61
+     ],
+     [
+      -4.92,
+      55.71
+     ],
+     [
+      -4.86,
+      55.76
+     ],
+     [
+      -4.89,
+      55.92
+     ],
+     [
+      -4.83,
+      55.94
+     ],
+     [
+      -4.78,
+      55.94
+     ],
+     [
+      -4.76,
+      55.95
+     ],
+     [
+      -4.48,
+      55.93
+     ],
+     [
+      -4.67,
+      55.96
+     ],
+     [
+      -4.75,
+      56.02
+     ],
+     [
+      -4.76,
+      56.03
+     ],
+     [
+      -4.54,
+      56.09
+     ],
+     [
+      -4.44,
+      56.1
+     ],
+     [
+      -4.14,
+      56.13
+     ],
+     [
+      -4.08,
+      56.12
+     ],
+     [
+      -4.03,
+      56.11
+     ],
+     [
+      -4.01,
+      56.08
+     ],
+     [
+      -4.0,
+      56.04
+     ],
+     [
+      -3.95,
+      55.96
+     ],
+     [
+      -3.88,
+      55.88
+     ],
+     [
+      -3.83,
+      55.84
+     ],
+     [
+      -3.76,
+      55.81
+     ],
+     [
+      -3.69,
+      55.78
+     ],
+     [
+      -3.6,
+      55.76
+     ],
+     [
+      -3.53,
+      55.73
+     ],
+     [
+      -3.47,
+      55.69
+     ],
+     [
+      -3.42,
+      55.63
+     ],
+     [
+      -3.38,
+      55.56
+     ],
+     [
+      -3.4,
+      55.5
+     ],
+     [
+      -3.47,
+      55.43
+     ],
+     [
+      -3.61,
+      55.36
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Britons of Strathclyde has an entry of its own. What is known of their gods stands under the other headings of this page.",
+   "festival": "No feast of the Britons of Strathclyde has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Britons of Strathclyde has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Celtic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    400,
+    870
+   ],
+   "recorded": "5th-9th century",
+   "sources": [
+    "bede: I.1, I.12",
+    "annals: 870",
+    "archaeology: Dumbarton Rock"
+   ],
+   "scholarship": [
+    "Clarkson 2014",
+    "Alcock 1990"
+   ],
+   "place": {
+    "name": "Dumbarton Rock",
+    "lat": 55.936,
+    "lon": -4.563,
+    "exact": true
+   },
+   "id": "rv-dumbarton",
+   "name": "Dumbarton Rock",
+   "forms": [
+    "Alt Clut",
+    "Dùn Breatann"
+   ],
+   "line": "The double-headed volcanic rock in the Clyde, royal seat of the northern Britons.",
+   "text": "Dumbarton Rock is a plug of basalt seventy-four metres high with two summits, standing in the water where the Leven meets the Clyde. Bede calls it 'a very strongly fortified city of the Britons'. Excavation found a timber and rubble rampart of the early Middle Ages, wine jars from the Mediterranean and glass from Gaul. Its name in Gaelic, Dùn Breatann, 'the fort of the Britons', became Dumbarton. In the tradition Rhydderch Hael kept at his court the sword Dyrnwyn, one of the Thirteen Treasures, which burst into flame from hilt to tip if any but he drew it. In 870 the Vikings of Dublin took the rock when its well ran dry.",
+   "links": [
+    "wh-treasures"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    550,
+    1200
+   ],
+   "recorded": "12th century",
+   "sources": [
+    "samson: Jocelin, Life of Kentigern, and the Lailoken fragments"
+   ],
+   "scholarship": [
+    "Clarkson 2016",
+    "Jackson 1958"
+   ],
+   "place": {
+    "name": "Glasgow cathedral",
+    "lat": 55.863,
+    "lon": -4.235,
+    "exact": true
+   },
+   "id": "rv-kentigern",
+   "name": "Kentigern, the queen's ring and the wild man",
+   "kind": "tale",
+   "line": "The saint of Glasgow recovers a ring from a salmon, and a hairy prophet foretells his own threefold death.",
+   "text": "Queen Languoreth gave her husband's ring to a soldier. The king found it on the sleeper's finger, threw it into the Clyde and demanded it of her. She appealed to Kentigern, who sent a man to fish, and the ring was in the first salmon taken. The fish and the ring are on the arms of Glasgow. In the saint's day a naked, hairy madman named Lailoken lived in the woods and used to sit on a rock above the church and shout prophecies during the service. He said he had caused a great battle on the plain between Liddel and Carwannok, and had seen an army in the sky and heard a voice condemn him to live among the beasts. He asked for the sacrament and foretold he would die that day in three ways. Shepherds stoned him, he fell on a stake in the Tweed and drowned with his head under water. 'Some say he was Merlin.'",
+   "links": [
+    "nb-myrddin",
+    "ir-salmon"
+   ],
+   "short": "Kentigern"
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1150
+   ],
+   "recorded": "c. 829 and c. 1138",
+   "sources": [
+    "nennius: 67",
+    "geoffrey: IX.6"
+   ],
+   "scholarship": [
+    "Clarkson 2014"
+   ],
+   "place": {
+    "name": "Loch Lomond",
+    "lat": 56.1,
+    "lon": -4.62,
+    "exact": false
+   },
+   "id": "rv-lomond",
+   "name": "The wonder of Loch Lomond",
+   "kind": "cosmos",
+   "line": "Sixty islands, sixty rocks and sixty eagles.",
+   "text": "The list of the wonders of Britain begins with Loch Lomond. 'In it are sixty islands, and men live there, and it is ringed by sixty rocks, and there is an eagle's nest on every rock, and sixty rivers flow into it, and only one river goes from it to the sea.' Geoffrey of Monmouth adds that the eagles gather each year and foretell with a shrill cry what is to happen in the kingdom.",
+   "links": [
+    "gd-wonders"
+   ]
+  }
+ ]
+}

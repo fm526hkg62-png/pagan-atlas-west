@@ -1,0 +1,129 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "cassi",
+  "order": 247,
+  "name": "Cassi",
+  "native": "Cassi",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 51.75,
+   "lon": -0.45
+  },
+  "years": [
+   -100,
+   43
+  ],
+  "forms": [
+   "Cassi (Caesar)"
+  ],
+  "span": "First century BCE",
+  "lands": "North of the Thames. The place is not known, and the map sets them in Hertfordshire.",
+  "summary": "The Cassi were one of the five peoples who gave themselves up to Caesar in 54 BCE. Their name is the first part of that of Cassivellaunus, the war leader of the Britons, and they may have been his own people. It is the same word as in the Veliocasses and Baiocasses of Gaul.",
+  "witnesses": [
+   "Caesar, Gallic War V.21."
+  ],
+  "timeline": [
+   {
+    "when": "54 BCE",
+    "year": -54,
+    "text": "The Cassi send envoys to Caesar."
+   }
+  ],
+  "territory": {
+   "around": -54,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.65,
+      51.78
+     ],
+     [
+      -0.58,
+      51.85
+     ],
+     [
+      -0.54,
+      51.87
+     ],
+     [
+      -0.47,
+      51.9
+     ],
+     [
+      -0.37,
+      51.91
+     ],
+     [
+      -0.32,
+      51.9
+     ],
+     [
+      -0.27,
+      51.87
+     ],
+     [
+      -0.24,
+      51.84
+     ],
+     [
+      -0.23,
+      51.67
+     ],
+     [
+      -0.24,
+      51.65
+     ],
+     [
+      -0.25,
+      51.63
+     ],
+     [
+      -0.3,
+      51.6
+     ],
+     [
+      -0.36,
+      51.59
+     ],
+     [
+      -0.46,
+      51.6
+     ],
+     [
+      -0.51,
+      51.61
+     ],
+     [
+      -0.59,
+      51.63
+     ],
+     [
+      -0.65,
+      51.67
+     ],
+     [
+      -0.67,
+      51.7
+     ],
+     [
+      -0.67,
+      51.75
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Cassi is told here. The gods of their kin are told on the page of the Britons.",
+   "festival": "No feast peculiar to the Cassi is told here.",
+   "site": "No holy place in the land of the Cassi is told here. Holy places of their kin are told on the page of the Britons.",
+   "rite": "No rite peculiar to the Cassi is told here. The rites of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world peculiar to the Cassi is told here. What their kin told is on the page of the Britons."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

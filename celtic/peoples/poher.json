@@ -1,0 +1,133 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "poher",
+  "order": 292,
+  "name": "Poher",
+  "native": "Poc'her",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 48.28,
+   "lon": -3.57
+  },
+  "years": [
+   450,
+   1950
+  ],
+  "absences": {
+   "lore": "The tale of Ahès, the old woman who built the roads, is told at the head of this page.",
+   "site": "No holy place is told here. Holy places of their kin are told on the pages of Léon, Trégor, Cornouaille and Vannetais.",
+   "god": "No god or spirit peculiar to Poher is told here. The gods of their kin are told on the page of the Bretons.",
+   "festival": "No feast peculiar to Poher is told here. The year of their kin is told on the page of the Bretons.",
+   "rite": "No rite peculiar to Poher is told here. The rites of their kin are told on the page of the Bretons."
+  },
+  "forms": [
+   "Poc'her; Pou Caer, 'the country of the fort'"
+  ],
+  "span": "From the sixth century to modern times",
+  "lands": "The inland basin round Carhaix, between the Arrée and the Black Mountains.",
+  "summary": "Poher is the old heart of inland Brittany. Its name means the country of the fort, the Roman town of Carhaix. Conomor is called its count. In the songs and tales Carhaix is the town of Ahès, the old woman of the roads, who is said to have built the Roman highways that meet there.",
+  "witnesses": [
+   "The Lives of the Breton saints.",
+   "The cartulary of Redon."
+  ],
+  "timeline": [
+   {
+    "when": "c. 550",
+    "year": 550,
+    "text": "Conomor holds Poher in the Lives."
+   }
+  ],
+  "territory": {
+   "around": 1500,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.51,
+      48.13
+     ],
+     [
+      -3.58,
+      48.24
+     ],
+     [
+      -3.61,
+      48.27
+     ],
+     [
+      -3.67,
+      48.29
+     ],
+     [
+      -3.69,
+      48.31
+     ],
+     [
+      -3.7,
+      48.33
+     ],
+     [
+      -3.69,
+      48.36
+     ],
+     [
+      -3.66,
+      48.46
+     ],
+     [
+      -3.65,
+      48.47
+     ],
+     [
+      -3.55,
+      48.48
+     ],
+     [
+      -3.36,
+      48.38
+     ],
+     [
+      -3.32,
+      48.35
+     ],
+     [
+      -3.29,
+      48.33
+     ],
+     [
+      -3.28,
+      48.29
+     ],
+     [
+      -3.31,
+      48.15
+     ],
+     [
+      -3.32,
+      48.13
+     ],
+     [
+      -3.34,
+      48.12
+     ],
+     [
+      -3.42,
+      48.1
+     ],
+     [
+      -3.46,
+      48.1
+     ],
+     [
+      -3.49,
+      48.12
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

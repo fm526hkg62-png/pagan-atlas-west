@@ -1,0 +1,378 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "brigantian-peoples",
+  "order": 154,
+  "name": "Smaller peoples of the Brigantian land",
+  "native": "",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 54.0,
+   "lon": -2.75
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "forms": [
+   "Setantii; Gabrantovices (Ptolemy)",
+   "Textoverdi; Corionototae; Lopocares (inscriptions and scholars' readings)"
+  ],
+  "span": "From the first to the third century",
+  "lands": "Parts of the wide Brigantian country: the Lancashire coast, the Yorkshire coast and the valleys of the Tyne.",
+  "summary": "The Brigantes were a league, and several smaller peoples within it are known by name alone. They share this page because no more can be said of each. Ptolemy names a harbour of the Setantii on the Lancashire coast and a bay of the Gabrantovices, 'the horse-riding fighters', on the coast of Yorkshire. Inscriptions from the Tyne name the Textoverdi and the Corionototae. The hero of Ulster, Cú Chulainn, was called Sétanta as a boy, a name some have joined to that of the Setantii.",
+  "witnesses": [
+   "Ptolemy II.3.2, 6.",
+   "RIB 1695 from Beltingham and RIB 1142 from Corbridge."
+  ],
+  "timeline": [
+   {
+    "when": "c. 150 CE",
+    "year": 150,
+    "text": "Ptolemy records the harbour of the Setantii."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.22,
+      54.22
+     ],
+     [
+      -3.09,
+      54.36
+     ],
+     [
+      -3.05,
+      54.4
+     ],
+     [
+      -3.04,
+      54.4
+     ],
+     [
+      -2.73,
+      54.37
+     ],
+     [
+      -2.64,
+      54.35
+     ],
+     [
+      -2.57,
+      54.33
+     ],
+     [
+      -2.53,
+      54.29
+     ],
+     [
+      -2.48,
+      54.15
+     ],
+     [
+      -2.39,
+      53.99
+     ],
+     [
+      -2.34,
+      53.92
+     ],
+     [
+      -2.35,
+      53.89
+     ],
+     [
+      -2.43,
+      53.73
+     ],
+     [
+      -2.58,
+      53.52
+     ],
+     [
+      -2.63,
+      53.45
+     ],
+     [
+      -2.68,
+      53.42
+     ],
+     [
+      -2.71,
+      53.42
+     ],
+     [
+      -2.77,
+      53.4
+     ],
+     [
+      -2.78,
+      53.38
+     ],
+     [
+      -2.79,
+      53.35
+     ],
+     [
+      -2.92,
+      53.35
+     ],
+     [
+      -3.1,
+      53.56
+     ],
+     [
+      -2.9,
+      53.74
+     ],
+     [
+      -3.05,
+      53.77
+     ],
+     [
+      -3.06,
+      53.91
+     ],
+     [
+      -2.86,
+      53.97
+     ],
+     [
+      -2.83,
+      54.02
+     ],
+     [
+      -2.92,
+      54.03
+     ],
+     [
+      -2.8,
+      54.13
+     ],
+     [
+      -2.85,
+      54.19
+     ],
+     [
+      -2.81,
+      54.21
+     ],
+     [
+      -2.8,
+      54.25
+     ],
+     [
+      -2.94,
+      54.16
+     ],
+     [
+      -3.05,
+      54.22
+     ],
+     [
+      -3.15,
+      54.06
+     ],
+     [
+      -3.24,
+      54.11
+     ]
+    ],
+    [
+     [
+      -2.44,
+      55.23
+     ],
+     [
+      -2.38,
+      55.17
+     ],
+     [
+      -2.28,
+      55.02
+     ],
+     [
+      -2.25,
+      54.95
+     ],
+     [
+      -2.23,
+      54.89
+     ],
+     [
+      -2.22,
+      54.83
+     ],
+     [
+      -2.24,
+      54.73
+     ],
+     [
+      -2.25,
+      54.69
+     ],
+     [
+      -2.27,
+      54.66
+     ],
+     [
+      -2.3,
+      54.65
+     ],
+     [
+      -2.33,
+      54.62
+     ],
+     [
+      -2.37,
+      54.61
+     ],
+     [
+      -2.4,
+      54.62
+     ],
+     [
+      -2.44,
+      54.65
+     ],
+     [
+      -2.55,
+      54.75
+     ],
+     [
+      -2.59,
+      54.82
+     ],
+     [
+      -2.59,
+      54.9
+     ],
+     [
+      -2.57,
+      54.99
+     ],
+     [
+      -2.48,
+      55.16
+     ],
+     [
+      -2.46,
+      55.21
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the smaller peoples of the Brigantian land has an entry of its own. See the other headings of this page.",
+   "site": "No holy place of the smaller peoples of the Brigantian land has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page. Holy places of their kin are told on the page of the Brigantes.",
+   "rite": "No rite of the smaller peoples of the Brigantian land has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "inscriptions: RIB 1695 Beltingham"
+   ],
+   "scholarship": [
+    "Ross 1967",
+    "Birley 1986"
+   ],
+   "place": {
+    "name": "Beltingham on the South Tyne",
+    "lat": 54.97,
+    "lon": -2.32,
+    "exact": true
+   },
+   "id": "rk-saitada",
+   "name": "Saitada",
+   "forms": [
+    "Dea Sattada",
+    "Saitada"
+   ],
+   "line": "The goddess of the Textoverdi of the South Tyne.",
+   "text": "An altar found in the churchyard of Beltingham, near Vindolanda, reads, 'To the goddess Saitada, the assembly of the Textoverdi willingly and deservedly fulfilled its vow.' It is the only record of the people and of their goddess. The word for their assembly, curia, is used in Britain and Gaul for the gathering of a native community. Her name has been read as 'lady of grief', and she was the protector to whom the whole people, acting together, made its vow.",
+   "links": [
+    "rj-brigantia"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "inscriptions: RIB 600 Lancaster, 610 Overborough"
+   ],
+   "scholarship": [
+    "Ross 1967",
+    "Birley 1986"
+   ],
+   "place": {
+    "name": "Lancaster",
+    "lat": 54.05,
+    "lon": -2.806,
+    "exact": true
+   },
+   "id": "rk-ialonus",
+   "name": "Ialonus Contrebis",
+   "forms": [
+    "Ialonus",
+    "Contrebis"
+   ],
+   "line": "'The god of the glade, who dwells among us.'",
+   "text": "An altar at Lancaster is given to the most holy god Ialonus Contrebis, and one at Overborough on the Lune, set up by Vatta, to the holy god Contrebis alone. The first name is the god of the clearing or the cultivated glade. The second means 'he who dwells among us'. He is the god of the settled land of the Lune valley, in the country of the Setantii.",
+   "links": [
+    "rk-nodons"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "inscriptions: RIB 616-617 Cockersand Moss",
+    "ptolemy: II.3.2"
+   ],
+   "scholarship": [
+    "Ross 1967",
+    "Birley 1986"
+   ],
+   "place": {
+    "name": "Cockersand Moss",
+    "lat": 53.98,
+    "lon": -2.86,
+    "exact": false
+   },
+   "id": "rk-nodons",
+   "name": "Nodens on Cockersand Moss",
+   "forms": [
+    "Mars Nodons"
+   ],
+   "line": "Two silver statuettes of the god of Lydney, far to the north.",
+   "text": "Two silver statuettes with dedications to Mars Nodons were found on Cockersand Moss near Lancaster in 1718. They show that the god of the great temple of Lydney on the Severn was honoured on the coast of Lancashire too. Ptolemy names an estuary on this coast Belisama, most likely the Ribble. It is the name of the goddess whom the Gauls joined with Minerva.",
+   "links": [
+    "dc-nodens",
+    "gl-belisama"
+   ]
+  }
+ ]
+}

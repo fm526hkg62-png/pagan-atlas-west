@@ -1,0 +1,415 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "mediomatrici",
+  "order": 64,
+  "name": "Mediomatrici",
+  "native": "Mediomatrici",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 49.1,
+   "lon": 6.4
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "god": "Icovellauna, Sucellus, Nantosuelta and Vosegus are told under Sacred Sites with their holy places.",
+   "festival": "No feast of the Mediomatrici has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Mediomatrici has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Mediomatrici (Caesar, Tacitus)",
+   "Divodurum (Metz)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "Northern Lorraine on the Moselle and Saar, and at first as far as the Rhine. Their city was Divodurum, 'the divine fort', now Metz.",
+  "summary": "The Mediomatrici, 'those between the mother rivers' Marne and Moselle, once reached to the Rhine, where the Triboci later took their land. Their capital bore a holy name, and their country has given the only stones that name Nantosuelta, the well of the water goddess Icovellauna, and the mountain sanctuary of the Donon on their border.",
+  "witnesses": [
+   "Caesar, Gallic War IV.10, VII.75.",
+   "Strabo IV.3.4.",
+   "Inscriptions of Metz, Sarrebourg and the Donon."
+  ],
+  "timeline": [
+   {
+    "when": "52 BCE",
+    "year": -52,
+    "text": "The Mediomatrici send five thousand men to Alesia."
+   },
+   {
+    "when": "69 CE",
+    "year": 69,
+    "text": "The troops of Vitellius massacre four thousand people at Divodurum."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.19,
+      47.98
+     ],
+     [
+      7.12,
+      47.96
+     ],
+     [
+      7.07,
+      47.95
+     ],
+     [
+      7.06,
+      47.95
+     ],
+     [
+      7.04,
+      47.99
+     ],
+     [
+      7.02,
+      48.07
+     ],
+     [
+      6.98,
+      48.32
+     ],
+     [
+      6.95,
+      48.44
+     ],
+     [
+      6.91,
+      48.54
+     ],
+     [
+      6.87,
+      48.61
+     ],
+     [
+      6.83,
+      48.66
+     ],
+     [
+      6.75,
+      48.73
+     ],
+     [
+      6.68,
+      48.78
+     ],
+     [
+      6.64,
+      48.78
+     ],
+     [
+      6.6,
+      48.78
+     ],
+     [
+      6.44,
+      48.71
+     ],
+     [
+      6.4,
+      48.7
+     ],
+     [
+      6.36,
+      48.71
+     ],
+     [
+      6.24,
+      48.76
+     ],
+     [
+      6.01,
+      48.91
+     ],
+     [
+      5.91,
+      48.94
+     ],
+     [
+      5.82,
+      48.95
+     ],
+     [
+      5.73,
+      48.93
+     ],
+     [
+      5.64,
+      48.88
+     ],
+     [
+      5.56,
+      48.84
+     ],
+     [
+      5.47,
+      48.83
+     ],
+     [
+      5.39,
+      48.82
+     ],
+     [
+      5.3,
+      48.83
+     ],
+     [
+      5.24,
+      48.85
+     ],
+     [
+      5.19,
+      48.89
+     ],
+     [
+      5.16,
+      48.94
+     ],
+     [
+      5.14,
+      49.1
+     ],
+     [
+      5.3,
+      49.48
+     ],
+     [
+      5.36,
+      49.59
+     ],
+     [
+      5.4,
+      49.66
+     ],
+     [
+      5.43,
+      49.69
+     ],
+     [
+      5.5,
+      49.65
+     ],
+     [
+      5.75,
+      49.46
+     ],
+     [
+      5.91,
+      49.33
+     ],
+     [
+      6.06,
+      49.32
+     ],
+     [
+      6.25,
+      49.31
+     ],
+     [
+      6.32,
+      49.32
+     ],
+     [
+      6.38,
+      49.34
+     ],
+     [
+      6.5,
+      49.4
+     ],
+     [
+      6.55,
+      49.41
+     ],
+     [
+      6.58,
+      49.4
+     ],
+     [
+      6.73,
+      49.35
+     ],
+     [
+      6.78,
+      49.34
+     ],
+     [
+      6.83,
+      49.34
+     ],
+     [
+      6.89,
+      49.35
+     ],
+     [
+      6.95,
+      49.38
+     ],
+     [
+      7.02,
+      49.38
+     ],
+     [
+      7.12,
+      49.38
+     ],
+     [
+      7.24,
+      49.36
+     ],
+     [
+      7.38,
+      49.33
+     ],
+     [
+      7.47,
+      49.29
+     ],
+     [
+      7.52,
+      49.25
+     ],
+     [
+      7.52,
+      49.2
+     ],
+     [
+      7.31,
+      48.92
+     ],
+     [
+      7.18,
+      48.73
+     ],
+     [
+      7.15,
+      48.68
+     ],
+     [
+      7.18,
+      48.37
+     ],
+     [
+      7.22,
+      48.28
+     ],
+     [
+      7.27,
+      48.22
+     ],
+     [
+      7.35,
+      48.18
+     ],
+     [
+      7.6,
+      48.15
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "1st-4th century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "mm-icovellauna",
+   "name": "The well of Icovellauna",
+   "place": {
+    "name": "Le Sablon at Metz",
+    "lat": 49.099,
+    "lon": 6.166,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: CIL XIII 4294-4298 Metz, 3644 Trier"
+   ],
+   "line": "An eight-sided well house with a stair going down to the goddess of the water.",
+   "text": "In the Sablon quarter south of Metz a spring was enclosed in the Roman age by an eight-sided building of stone. A spiral stair led down inside it to the water, six metres below. Five dedications to the goddess Icovellauna were found there, one of them on a bronze plate. Her name ends in the word for 'good' or 'chief' and may begin with a word for water or for healing. She has one more altar in the temple quarter of Trier.",
+   "links": [
+    "tv-altbachtal"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "1st-4th century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "mm-sarrebourg",
+   "name": "The altars of Sucellus and Nantosuelta",
+   "place": {
+    "name": "Sarrebourg",
+    "lat": 48.735,
+    "lon": 7.053,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: CIL XIII 4542-4543"
+   ],
+   "line": "The two stones that give the hammer god and his lady their names.",
+   "text": "In 1895 two altars were found at Sarrebourg near a shrine of Mithras. The larger shows a bearded god in a tunic with a long mallet and a pot, and beside him a goddess who holds a staff topped by a little house, with a raven at their feet. The inscription reads, 'To the god Sucellus and to Nantosuelta, Bellausus son of Massa willingly and deservedly paid his vow'. The second stone shows the goddess alone. Without them the hammer god of two hundred images would have no name.",
+   "links": [
+    "gl-sucellus",
+    "gl-nantosuelta"
+   ],
+   "short": "Sarrebourg"
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "1st-4th century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "mm-donon",
+   "name": "The Donon",
+   "forms": [
+    "Vosegus"
+   ],
+   "place": {
+    "name": "The summit of the Donon",
+    "lat": 48.513,
+    "lon": 7.165,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: CIL XIII 4550, 6027, 6059",
+    "archaeology: Donon"
+   ],
+   "line": "A mountain top sanctuary of the Vosges where three peoples met.",
+   "text": "The Donon, 1,009 metres high, stands where the lands of the Mediomatrici, the Leuci and the Triboci came together. On its bare summit were three small temples and many reliefs of Mercury. One stone shows a bearded god in a wolf skin with a stag beside him, a knife in his belt and fruit of the forest in a fold of his cloak. He is taken to be Vosegus, the god of the Vosges, who is named on altars at the foot of the range. A stone with the words Bellicus Surbur shows a lion and a boar face to face, perhaps the boundary of two peoples.",
+   "links": [
+    "gl-cernunnos"
+   ]
+  }
+ ]
+}

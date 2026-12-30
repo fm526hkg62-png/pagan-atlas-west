@@ -1,0 +1,274 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "thuringians",
+  "order": 82,
+  "name": "Thuringians",
+  "native": "Thuringi",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 51.0,
+   "lon": 11.0
+  },
+  "years": [
+   400,
+   1950
+  ],
+  "forms": [
+   "Thuringi, Toringi (from c. 400)",
+   "Thüringer"
+  ],
+  "span": "From the first mention of the name about 400 to the folk record of the nineteenth and twentieth centuries",
+  "lands": "The basin between the Harz and the Thuringian Forest, on the Unstrut, Saale and Ilm.",
+  "summary": "The Thuringians appear about 400 in the old land of the Hermunduri and built a kingdom that reached from the Danube to the lower Elbe. The Franks destroyed it in 531 at the Unstrut. Gregory of Tours names the Franks alone, and the Saxons' own tradition tells that they shared the victory. Their kings and nobles were buried with their horses, at Weimar, Stössen and Erfurt. Boniface found the people half converted and wrote of chiefs who had gone back to idols. The hills of the country hold the best known legends of the German lands. In the Hörselberg dwells Frau Holle with the Furious Host, and the old faithful Eckhart sits at the door to warn people away. In the Kyffhäuser the emperor sleeps at a stone table while ravens circle the summit. In the valley of the Orla Perchta leads the souls of unbaptised children across the fields.",
+  "witnesses": [
+   "Gregory of Tours, Histories III.4, 7-8; Venantius Fortunatus, On the Ruin of Thuringia.",
+   "Boniface, Letters; Gregory II to the Thuringians (722).",
+   "Horse burials of the fifth and sixth centuries.",
+   "Grimm, German Legends (1816); Börner, Folk Legends of the Orlagau (1838); Bechstein (1835-1838)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 400",
+    "year": 400,
+    "text": "The Thuringians are first named, for their horses."
+   },
+   {
+    "when": "531",
+    "year": 531,
+    "text": "The Franks destroy the kingdom at the Unstrut."
+   },
+   {
+    "when": "c. 725",
+    "year": 725,
+    "text": "Boniface preaches in Thuringia."
+   }
+  ],
+  "absences": {
+   "lore": "No old account of how the Thuringians pictured the world has come down. Their legends are told in the other parts of this page, and what they shared with their kin is on the page of the Germans."
+  },
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      11.31,
+      51.35
+     ],
+     [
+      12.0,
+      51.42
+     ],
+     [
+      12.17,
+      50.84
+     ],
+     [
+      12.1,
+      50.28
+     ],
+     [
+      11.62,
+      50.09
+     ],
+     [
+      10.99,
+      50.32
+     ],
+     [
+      10.36,
+      50.11
+     ],
+     [
+      10.12,
+      50.25
+     ],
+     [
+      10.0,
+      51.14
+     ],
+     [
+      10.32,
+      51.53
+     ],
+     [
+      10.8,
+      51.75
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "15th-19th century",
+   "sources": [
+    "grimm Sagen",
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Timm 2003",
+    "Lecouteux 1999"
+   ],
+   "id": "th-hoerselberg",
+   "name": "The Hörselberg",
+   "forms": [
+    "Hörselberg, Hörseelenberg ('hear the souls mountain', a folk reading of the name); Venusberg"
+   ],
+   "line": "A long bare ridge near Eisenach, in whose cave Frau Holle keeps the dead, and from which the Furious Host rides out.",
+   "text": "The ridge rises steeply from the Hörsel valley, and from a cleft in its rock comes a rushing and wailing of wind that the people took for the cries of souls. Writers of the fifteenth and sixteenth centuries say that it is a mouth of purgatory and the seat of Frau Venus or Frau Holle, and that the Furious Host comes out of it. Johann Agricola tells that at Eisleben, in the Mansfeld country, the host passed on the Thursday before Shrovetide, with the faithful Eckhart walking ahead with a white staff to tell people to stand aside. In 1398, the chronicle of Eisenach reports, three great fires were seen to burst from the mountain at noon. The knight Tannhäuser of the ballad goes into the mountain of Venus and cannot come out. A cave near the summit is shown as the entrance.",
+   "place": {
+    "name": "Grosser Hörselberg near Eisenach",
+    "lat": 50.95,
+    "lon": 10.43,
+    "exact": true
+   },
+   "links": [
+    "ga-holle",
+    "ga-wild-hunt",
+    "hn-meissner"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "15th-19th century",
+   "sources": [
+    "grimm Sagen",
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Timm 2003",
+    "Lecouteux 1999"
+   ],
+   "id": "th-kyffhaeuser",
+   "name": "The Kyffhäuser",
+   "forms": [
+    "Kyffhäuser; Kiffhäuser"
+   ],
+   "line": "The mountain in which the emperor sleeps with his knights until the ravens cease to fly round it.",
+   "text": "A wooded ridge stands alone south of the Harz, crowned by the ruin of an imperial castle. The legend of the hidden emperor is first written down early in the fifteenth century and set in this mountain in the sixteenth. It says that the emperor Frederick is not dead. He sits in a hall under the mountain at a table of stone, and his beard has grown through it or round it. A shepherd or a dwarf leads someone in once in a hundred years, and the emperor asks, 'Do the ravens still fly round the mountain?' When he hears that they do, he sighs that he must sleep another hundred years. When he rises he will hang his shield on a dry tree, which will turn green, and a better time will come. The story was first told of Frederick II and later of Barbarossa. Jacob Grimm held that the lord with his host in the hollow hill, and the ravens, are older than any emperor and come from Wodan.",
+   "place": {
+    "name": "The Kyffhäuser, Reichsburg Kyffhausen",
+    "lat": 51.413,
+    "lon": 11.11,
+    "exact": true
+   },
+   "links": [
+    "hn-gudensberg",
+    "gm-wodan",
+    "bd-untersberg"
+   ],
+   "contested": "Grimm's view that the sleeper was once Wodan is not shared by most historians, who trace the legend to the hopes set on Frederick II after his death in 1250. The king in the mountain is an old and widespread tale, told also of Charlemagne and of Arthur."
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "1838",
+   "sources": [
+    "germanfolk Börner 1838",
+    "grimm"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Timm 2003"
+   ],
+   "id": "th-perchta",
+   "name": "Perchta and the Heimchen of the Orla valley",
+   "forms": [
+    "Perchta, Berchta; the Heimchen (the little souls)"
+   ],
+   "line": "The queen of the small folk, who made the valley of the Orla fruitful, and who crosses the river with a train of children on the eve of Epiphany.",
+   "text": "Between Bucha and Wilhelmsdorf, the legend runs, Perchta lived in old times with the Heimchen, the souls of children who died unbaptised. They watered the fields while she ploughed under the earth, and the land was rich. The people fell out with her, and she left. On the eve of the Three Kings the ferryman of Altar was called at midnight and found a tall stately woman on the bank with a crowd of weeping children. He ferried them over, and she paid him with chips of wood that were gold in the morning. Another story tells of a mother who saw her own dead child at the end of the line, dragging a heavy jug filled with her tears, and so learnt to stop weeping. On Perchta's night a meal of dumplings and herring must be eaten, and whoever eats other food has his belly cut open and filled with chopped straw.",
+   "links": [
+    "ga-holle",
+    "bd-perchta",
+    "ga-twelve-nights"
+   ],
+   "short": "Perchta and the Heimchen"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    400,
+    600
+   ],
+   "recorded": "excavated 19th-20th century",
+   "sources": [
+    "archaeology: Weimar, Stössen, Erfurt-Gispersleben, Grossörner"
+   ],
+   "scholarship": [
+    "Schmidt 1961",
+    "Müller-Wille 1970"
+   ],
+   "place": {
+    "name": "The Thuringian basin",
+    "lat": 51.0,
+    "lon": 11.2,
+    "exact": false
+   },
+   "id": "th-horse-graves",
+   "name": "The horse burials of the Thuringian nobles",
+   "forms": [
+    "Pferdegräber"
+   ],
+   "line": "Nobles of the fifth and sixth centuries were laid in chambers with their weapons, and their horses and hounds were killed and buried beside them.",
+   "text": "The Thuringians were famous for their horses. A Roman writer about 400 praises them, and Theoderic the Great thanked their king for a gift of silver-grey horses. In the cemeteries of the royal age the great graves have horses close by, whole animals in pits of their own, often two or three together and sometimes with a dog. At Grossörner a man of princely rank had a circle of horse graves about him. The heads of some were cut off and laid beside the body. The custom ends with the Frankish conquest and the coming of the church, which forbade the eating of horse flesh in the same lands.",
+   "links": [
+    "gm-burial",
+    "gm-horse-omens",
+    "aa-tournai"
+   ],
+   "short": "Horse burials of the nobles"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1200,
+    1950
+   ],
+   "recorded": "late 13th century; c. 1704; folk record 19th century",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Sartori 1922",
+    "Mannhardt 1875"
+   ],
+   "place": {
+    "name": "Eisenach",
+    "lat": 50.975,
+    "lon": 10.32,
+    "exact": true
+   },
+   "id": "th-sommergewinn",
+   "name": "The winning of summer at Eisenach",
+   "forms": [
+    "Sommergewinn ('the winning of summer'); Todaustreiben"
+   ],
+   "when": "The Saturday before Laetare, the fourth Sunday of Lent",
+   "line": "At Eisenach the young people carried a straw figure of Death out of the town in Lent and came home singing that they had brought the summer.",
+   "text": "A custom of this kind is mentioned at the end of the thirteenth century, and the name Sommergewinn is first written about 1704. Formerly the young people carried a straw figure of Death out of the town on Laetare Sunday, threw it into the Hörsel and came back with a decorated fir, singing that they had driven out death and brought the summer. The procession through the town was first held in 1897, and its sun lady is a figure of that time. The houses hang out wreaths of paper flowers and the three signs: the egg for life, the cock for watchfulness and the pretzel for the turning year. The same carrying out of Death was kept in Silesia, Bohemia and Franconia.",
+   "links": [
+    "ga-fastnacht",
+    "th-hoerselberg"
+   ]
+  }
+ ]
+}

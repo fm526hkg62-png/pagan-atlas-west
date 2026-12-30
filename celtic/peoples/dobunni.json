@@ -1,0 +1,612 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "dobunni",
+  "order": 145,
+  "name": "Dobunni",
+  "native": "Dobunni",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 51.8,
+   "lon": -2.1
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "forms": [
+   "Dobunni (Ptolemy)",
+   "Bodunni (Cassius Dio)",
+   "Corinium Dobunnorum (Cirencester)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "The Cotswolds, the lower Severn and north Somerset.",
+  "summary": "The Dobunni submitted to Rome without a fight, and their capital at Cirencester became the second city of Britain. Their hills are the heartland of native religion in the Roman province. At Bath the goddess Sulis ruled the only hot springs of the island, at Lydney above the Severn the god Nodens healed and gave dreams, on a hilltop at Uley a native god became Mercury, and at Cirencester the Mothers and the hooded spirits were carved by the score.",
+  "witnesses": [
+   "Cassius Dio LX.20.",
+   "Ptolemy II.3.12.",
+   "Solinus XXII.10.",
+   "Inscriptions and curse tablets of Bath, Lydney and Uley."
+  ],
+  "timeline": [
+   {
+    "when": "43 CE",
+    "year": 43,
+    "text": "Part of the Dobunni submit to Rome."
+   },
+   {
+    "when": "c. 65",
+    "year": 65,
+    "text": "The temple of Sulis Minerva is built."
+   },
+   {
+    "when": "c. 270-350",
+    "year": 300,
+    "text": "The sanctuary of Lydney is at its height."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -2.72,
+      51.3
+     ],
+     [
+      -2.72,
+      51.34
+     ],
+     [
+      -2.65,
+      51.53
+     ],
+     [
+      -2.65,
+      51.55
+     ],
+     [
+      -2.38,
+      51.76
+     ],
+     [
+      -2.66,
+      51.62
+     ],
+     [
+      -2.71,
+      51.76
+     ],
+     [
+      -2.77,
+      51.88
+     ],
+     [
+      -2.8,
+      51.97
+     ],
+     [
+      -2.8,
+      52.04
+     ],
+     [
+      -2.78,
+      52.09
+     ],
+     [
+      -2.72,
+      52.11
+     ],
+     [
+      -2.64,
+      52.17
+     ],
+     [
+      -2.61,
+      52.2
+     ],
+     [
+      -2.59,
+      52.23
+     ],
+     [
+      -2.51,
+      52.31
+     ],
+     [
+      -2.36,
+      52.43
+     ],
+     [
+      -2.15,
+      52.58
+     ],
+     [
+      -2.05,
+      52.64
+     ],
+     [
+      -2.01,
+      52.65
+     ],
+     [
+      -1.98,
+      52.66
+     ],
+     [
+      -1.96,
+      52.66
+     ],
+     [
+      -1.82,
+      52.6
+     ],
+     [
+      -1.79,
+      52.56
+     ],
+     [
+      -1.75,
+      52.51
+     ],
+     [
+      -1.67,
+      52.38
+     ],
+     [
+      -1.62,
+      52.32
+     ],
+     [
+      -1.57,
+      52.28
+     ],
+     [
+      -1.51,
+      52.25
+     ],
+     [
+      -1.43,
+      52.24
+     ],
+     [
+      -1.35,
+      52.2
+     ],
+     [
+      -1.25,
+      52.14
+     ],
+     [
+      -1.15,
+      52.04
+     ],
+     [
+      -1.03,
+      51.91
+     ],
+     [
+      -0.95,
+      51.81
+     ],
+     [
+      -0.92,
+      51.73
+     ],
+     [
+      -0.94,
+      51.68
+     ],
+     [
+      -1.0,
+      51.66
+     ],
+     [
+      -1.06,
+      51.65
+     ],
+     [
+      -1.14,
+      51.65
+     ],
+     [
+      -1.21,
+      51.66
+     ],
+     [
+      -1.29,
+      51.69
+     ],
+     [
+      -1.37,
+      51.73
+     ],
+     [
+      -1.44,
+      51.78
+     ],
+     [
+      -1.5,
+      51.85
+     ],
+     [
+      -1.55,
+      51.93
+     ],
+     [
+      -1.6,
+      51.95
+     ],
+     [
+      -1.66,
+      51.91
+     ],
+     [
+      -1.71,
+      51.82
+     ],
+     [
+      -1.81,
+      51.54
+     ],
+     [
+      -1.85,
+      51.46
+     ],
+     [
+      -1.89,
+      51.42
+     ],
+     [
+      -1.91,
+      51.41
+     ],
+     [
+      -1.94,
+      51.42
+     ],
+     [
+      -1.97,
+      51.45
+     ],
+     [
+      -2.14,
+      51.63
+     ],
+     [
+      -2.23,
+      51.6
+     ],
+     [
+      -2.33,
+      51.57
+     ],
+     [
+      -2.37,
+      51.54
+     ],
+     [
+      -2.37,
+      51.53
+     ],
+     [
+      -2.36,
+      51.5
+     ],
+     [
+      -2.22,
+      51.34
+     ],
+     [
+      -2.18,
+      51.29
+     ],
+     [
+      -2.16,
+      51.23
+     ],
+     [
+      -2.16,
+      51.19
+     ],
+     [
+      -2.18,
+      51.15
+     ],
+     [
+      -2.22,
+      51.13
+     ],
+     [
+      -2.28,
+      51.14
+     ],
+     [
+      -2.35,
+      51.16
+     ],
+     [
+      -2.57,
+      51.26
+     ],
+     [
+      -2.61,
+      51.27
+     ],
+     [
+      -2.71,
+      51.28
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Dobunni has an entry of its own. See the other headings of this page.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    450
+   ],
+   "recorded": "1st century BCE-5th century",
+   "scholarship": [
+    "Cunliffe 1985",
+    "Wheeler 1932",
+    "Woodward and Leach 1993",
+    "Tomlin 1988"
+   ],
+   "id": "dc-sulis",
+   "name": "Sulis and the hot spring of Bath",
+   "forms": [
+    "Sulis",
+    "Sulis Minerva",
+    "Aquae Sulis"
+   ],
+   "place": {
+    "name": "The sacred spring at Bath",
+    "lat": 51.381,
+    "lon": -2.36,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: RIB 141-150, and the Bath curse tablets (Tab. Sulis 1-130)",
+    "solinus: XXII.10"
+   ],
+   "line": "The goddess of the only hot springs in Britain, who healed the sick and hunted thieves.",
+   "text": "At Bath a quarter of a million gallons of water rise each day at forty-six degrees. The Britons threw coins into the steaming pool before the conquest. About 65 CE engineers enclosed it in a lead-lined reservoir and built beside it a temple and the baths. The goddess kept her British name before the Roman one: Sulis Minerva. From the gable of her temple a bearded male face with snakes in his hair and wings glared out, a Gorgon made British. Solinus says that in her temple 'the perpetual fires never whiten into ash, but when the flame fails it turns to balls of stone', which is coal. Her name is read as 'eye', 'sight' or 'sun'. A priest and a diviner served her.",
+   "links": [
+    "dc-curses",
+    "gl-belisama",
+    "uc-senuna"
+   ],
+   "short": "Bath"
+  },
+  {
+   "cat": "site",
+   "years": [
+    250,
+    450
+   ],
+   "recorded": "3rd-5th century",
+   "scholarship": [
+    "Cunliffe 1985",
+    "Wheeler 1932",
+    "Woodward and Leach 1993",
+    "Tomlin 1988"
+   ],
+   "id": "dc-nodens",
+   "name": "Nodens at Lydney",
+   "forms": [
+    "Nodens",
+    "Nodons",
+    "Nudens",
+    "Mars Nodens"
+   ],
+   "place": {
+    "name": "The temple of Nodens in Lydney Park",
+    "lat": 51.719,
+    "lon": -2.558,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: RIB 305-308, 2448.3"
+   ],
+   "line": "A god of healing, hounds and the tidal river, in a temple with rooms for dreaming.",
+   "text": "On a hill above the Severn, inside an old fort, stood a temple with a long building of small rooms beside it, a guest house and baths. The sick slept there to dream their cure. A mosaic was laid by 'the officer of the fleet' and 'Victorinus the interpreter', perhaps of dreams. Nine bronze dogs were found, one of them a fine wolfhound, with a bronze arm, a plaque of a sea god with fishermen and tritons, and a curse in which a man gives half the value of a lost ring to Nodens. The god is the Irish Núadu of the Silver Hand, king of the gods, and the Welsh Nudd and Lludd of the Silver Hand. The place name Lydney may keep his name.",
+   "links": [
+    "ir-nuadu",
+    "wh-lludd"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    600
+   ],
+   "recorded": "Excavated 1977-1979",
+   "scholarship": [
+    "Cunliffe 1985",
+    "Wheeler 1932",
+    "Woodward and Leach 1993",
+    "Tomlin 1988"
+   ],
+   "id": "dc-uley",
+   "name": "The temple on West Hill at Uley",
+   "place": {
+    "name": "West Hill at Uley",
+    "lat": 51.693,
+    "lon": -2.308,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Uley",
+    "inscriptions: the Uley curse tablets"
+   ],
+   "line": "A hilltop shrine where a native god of the Dobunni became Mercury.",
+   "text": "Beside the hill fort of Uley Bury a ditched enclosure of the last years before Rome held a timber shrine and pits with weapons and the bones of infants. In the second century a stone temple replaced it. A splendid limestone head of Mercury survives from its statue, and over a quarter of a million bones, nearly all of goats, sheep and cockerels, his animals. About 140 lead tablets were left there, asking the god to punish thieves. Some call him Mars or Silvanus and are then corrected to Mercury, as if the writers were not sure which Roman name fitted their own god. In the fifth century a Christian church was built on the spot and the head of Mercury was buried with care.",
+   "links": [
+    "dc-curses",
+    "gl-lugus"
+   ],
+   "short": "Uley"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    150,
+    400
+   ],
+   "recorded": "2nd-4th century",
+   "sources": [
+    "inscriptions: Tab. Sulis 1-130, and the Uley tablets"
+   ],
+   "scholarship": [
+    "Tomlin 1988",
+    "Tomlin 2002"
+   ],
+   "place": {
+    "name": "The sacred spring at Bath",
+    "lat": 51.381,
+    "lon": -2.36,
+    "exact": true
+   },
+   "id": "dc-curses",
+   "name": "The petitions for justice",
+   "line": "Lead tablets that hand a thief over to the goddess until the stolen thing is returned.",
+   "text": "Some 130 small sheets of lead and pewter were thrown into the spring at Bath, and as many left at Uley. Nearly all concern theft, of a cloak, a bathing tunic, six silver coins, a bridle, a pair of gloves. The victim gives the stolen thing or the thief to the god, 'whether man or woman, whether boy or girl, whether slave or free', and asks that he be allowed neither sleep nor health until he brings it back to the temple. 'Docilianus son of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak.' Two tablets from Bath are thought to be in the British Celtic tongue, which would make them the only sentences of it that survive. Working people trusted the goddess to do what no magistrate would.",
+   "links": [
+    "dc-sulis",
+    "eh-ataecina"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    100,
+    400
+   ],
+   "recorded": "2nd-4th century",
+   "scholarship": [
+    "Ross 1967",
+    "Green 1986",
+    "Yeates 2008"
+   ],
+   "id": "dc-cuda",
+   "name": "Cuda",
+   "forms": [
+    "Cuda"
+   ],
+   "sources": [
+    "inscriptions: RIB 129 Daglingworth",
+    "archaeology: Cirencester"
+   ],
+   "line": "Perhaps the mother goddess of the Cotswolds, seated with three hooded attendants.",
+   "text": "A small relief from Daglingworth near Cirencester shows a seated woman holding something round in her lap, and before her three figures in hooded cloaks, one of whom offers her a gift. The stone is inscribed CVDAE, 'to Cuda'. The Cotswolds are first named in the eighth century as Codeswellan and the like, and it has been proposed that the hills carry the goddess's name. She may be the Mother of that country, and the Hooded Ones are her company.",
+   "contested": "The link between the goddess Cuda and the name of the Cotswolds is a modern proposal and not all place-name scholars accept it. The rest of the inscription is broken. Cuda is known elsewhere as a woman's name or a river name, and no other stone names a goddess Cuda.",
+   "links": [
+    "bi-cucullati",
+    "bi-mothers"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    100,
+    400
+   ],
+   "recorded": "2nd-4th century",
+   "scholarship": [
+    "Ross 1967",
+    "Green 1986",
+    "Yeates 2008"
+   ],
+   "id": "dc-olloudius",
+   "name": "Mars Olloudius",
+   "forms": [
+    "Olloudius",
+    "Olludius"
+   ],
+   "sources": [
+    "inscriptions: RIB 131 and 132 Custom Scrubs, Bisley"
+   ],
+   "line": "'The great tree', a Mars of the Cotswolds who carries a horn of plenty.",
+   "text": "A gabled stone from Custom Scrubs near Bisley shows a figure in tunic, cloak and high boots with a horn full of fruit in one hand and an offering dish held over an altar in the other. The inscription names him Mars Olludius. A second stone from the same place shows a god in the crested helmet and armour of Mars, named 'the god Romulus', given by Gulioepius and made by Iuventinus. The name Olloudius is read 'great tree'. He is a god of growth and protection, a Mars who guards the fields and their fruit, and has one other altar far away at Antibes.",
+   "links": [
+    "lo-cicolluis"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    43,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: RIB 140 and 151 Bath, 105 Cirencester"
+   ],
+   "scholarship": [
+    "Green 1986",
+    "Cunliffe 1985"
+   ],
+   "place": {
+    "name": "Bath",
+    "lat": 51.381,
+    "lon": -2.36,
+    "exact": true
+   },
+   "id": "dc-nemetona",
+   "name": "Nemetona and Loucetius Mars",
+   "forms": [
+    "Nemetona",
+    "Loucetius"
+   ],
+   "short": "Nemetona",
+   "line": "The goddess of the sacred grove and the bright Mars, honoured by a man of Trier.",
+   "text": "Peregrinus, son of Secundus, 'a citizen of the Treveri', set up an altar at Bath to Loucetius Mars and Nemetona. She is the goddess of the nemeton, the sacred grove, and he is 'the bright one', a Mars of lightning. The pair were at home on the Rhine and the Moselle, and a traveller brought them to the hot spring of Sulis. The sculptor Sulinus, son of Brucetus, honoured the Suleviae at Bath and at Cirencester.",
+   "links": [
+    "ct-nemeton",
+    "dc-sulis",
+    "gl-suleviae"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "sources": [
+    "archaeology: Woodeaton"
+   ],
+   "scholarship": [
+    "Green 1986",
+    "Ross 1967"
+   ],
+   "place": {
+    "name": "Woodeaton near Oxford",
+    "lat": 51.8,
+    "lon": -1.22,
+    "exact": false
+   },
+   "id": "dc-woodeaton",
+   "name": "The temple of Woodeaton",
+   "line": "A country shrine with small bronzes, model spears and axes.",
+   "text": "At Woodeaton north of Oxford a square temple in a walled court stood where offerings had been made since the Iron Age. The ground gave many small bronzes, brooches, letters cut from bronze sheet for nailing up vows, and model spears and axes made as gifts. A fair seems to have been held beside it. The place lay where the lands of the Dobunni and the Catuvellauni met.",
+   "links": [
+    "dc-nodens",
+    "ct-nemeton"
+   ]
+  }
+ ]
+}

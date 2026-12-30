@@ -1,0 +1,156 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "catuslugi",
+  "order": 232,
+  "name": "Catuslugi",
+  "native": "Catuslugi",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 50.03,
+   "lon": 1.45
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Catuslugi (Pliny); pagus Catuslouius (inscription)"
+  ],
+  "span": "First century BCE to the Roman age",
+  "lands": "The coast and plateau between the Bresle and the Somme, round the town of Eu.",
+  "summary": "The Catuslugi, 'the war host', were a small people between the Caleti, the Ambiani and the Bellovaci. Pliny lists them. Their holy town of Briga above Eu has been dug since the nineteenth century, and the dedication of its theatre names their district.",
+  "witnesses": [
+   "Pliny, Natural History IV.106."
+  ],
+  "timeline": [
+   {
+    "when": "c. 77 CE",
+    "year": 77,
+    "text": "Pliny lists the Catuslugi."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      1.19,
+      49.79
+     ],
+     [
+      1.07,
+      49.84
+     ],
+     [
+      1.02,
+      49.94
+     ],
+     [
+      1.22,
+      49.98
+     ],
+     [
+      1.52,
+      50.21
+     ],
+     [
+      1.58,
+      50.21
+     ],
+     [
+      1.61,
+      50.19
+     ],
+     [
+      1.65,
+      50.18
+     ],
+     [
+      1.68,
+      50.02
+     ],
+     [
+      1.72,
+      49.88
+     ],
+     [
+      1.71,
+      49.87
+     ],
+     [
+      1.62,
+      49.86
+     ],
+     [
+      1.55,
+      49.87
+     ],
+     [
+      1.48,
+      49.87
+     ],
+     [
+      1.42,
+      49.86
+     ],
+     [
+      1.37,
+      49.84
+     ],
+     [
+      1.32,
+      49.81
+     ],
+     [
+      1.28,
+      49.8
+     ],
+     [
+      1.23,
+      49.79
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Catuslugi has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast of the Catuslugi has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Catuslugi has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    300
+   ],
+   "recorded": "1st century BCE-3rd century",
+   "sources": [
+    "archaeology: Bois-l'Abbé at Eu",
+    "inscriptions: Bois-l'Abbé"
+   ],
+   "scholarship": [
+    "Fauduet 1993"
+   ],
+   "place": {
+    "name": "Bois-l'Abbé at Eu",
+    "lat": 50.03,
+    "lon": 1.45,
+    "exact": false
+   },
+   "id": "uh-briga",
+   "name": "Briga",
+   "line": "A holy town that grew from an offering place of the last years of freedom.",
+   "text": "At Bois-l'Abbé above Eu a town called Briga, 'the height', had a great temple, a theatre and baths. It grew from an offering place of the last years of freedom, where thousands of small pieces of gold and coins were laid in the ground. The dedication of the theatre names the district of the Catuslugi and the god Mars. The name of the town was found on a stone only in 2006.",
+   "links": [
+    "ah-ribemont"
+   ]
+  }
+ ]
+}

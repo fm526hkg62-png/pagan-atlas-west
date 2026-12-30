@@ -1,0 +1,145 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "fothairt",
+  "order": 269,
+  "name": "Fothairt",
+  "native": "Fothairt",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 52.72,
+   "lon": -6.8
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "god": "Brigit, the saint of their blood who bears the name of the goddess, is told at the head of this page.",
+   "festival": "No feast peculiar to the Fothairt is told here. The year of their kin is told on the page of the Irish.",
+   "site": "No holy place in the land of the Fothairt is told here. Holy places of their kin are told on the page of the Irish.",
+   "rite": "No rite peculiar to the Fothairt is told here. The rites of their kin are told on the page of the Irish.",
+   "lore": "No tale or picture of the world peculiar to the Fothairt is told here. What their kin told is on the page of the Irish."
+  },
+  "forms": [
+   "Fothairt; Fotharta"
+  ],
+  "span": "From the fifth century to the twelfth",
+  "lands": "Scattered lands in Leinster. The baronies of Forth in Carlow and in Wexford keep the name.",
+  "summary": "The Fothairt were an old subject people of Leinster. The genealogies make Saint Brigit one of them, and Cogitosus says that she was born of a noble kindred which he calls Echtech, after Echu, held to be the forefather of the Fothairt. A small subject people gave Ireland its greatest woman saint, who bears the name of the goddess. Her fire at Kildare is told on the page of the Laigin.",
+  "witnesses": [
+   "Cogitosus, Life of Brigit.",
+   "The genealogies of the Laigin."
+  ],
+  "timeline": [
+   {
+    "when": "c. 450",
+    "year": 450,
+    "text": "Brigit is born to the Fothairt."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -7.11,
+      52.74
+     ],
+     [
+      -7.03,
+      52.89
+     ],
+     [
+      -6.98,
+      52.89
+     ],
+     [
+      -6.82,
+      52.86
+     ],
+     [
+      -6.77,
+      52.86
+     ],
+     [
+      -6.71,
+      52.86
+     ],
+     [
+      -6.56,
+      52.9
+     ],
+     [
+      -6.53,
+      52.89
+     ],
+     [
+      -6.5,
+      52.85
+     ],
+     [
+      -6.51,
+      52.82
+     ],
+     [
+      -6.53,
+      52.78
+     ],
+     [
+      -6.57,
+      52.73
+     ],
+     [
+      -6.63,
+      52.67
+     ],
+     [
+      -6.72,
+      52.55
+     ],
+     [
+      -6.75,
+      52.5
+     ],
+     [
+      -6.79,
+      52.41
+     ],
+     [
+      -6.83,
+      52.33
+     ],
+     [
+      -6.85,
+      52.33
+     ],
+     [
+      -6.87,
+      52.34
+     ],
+     [
+      -6.89,
+      52.37
+     ],
+     [
+      -6.95,
+      52.46
+     ],
+     [
+      -7.08,
+      52.65
+     ],
+     [
+      -7.11,
+      52.7
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

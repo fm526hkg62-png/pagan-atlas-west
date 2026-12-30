@@ -1,0 +1,231 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "wilsaete",
+  "order": 156,
+  "name": "Wilsæte",
+  "native": "Wilsæte",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 51.2,
+   "lon": -1.95
+  },
+  "years": [
+   550,
+   900
+  ],
+  "forms": [
+   "Wilsæte ('the dwellers on the Wylye')"
+  ],
+  "span": "From the sixth century",
+  "lands": "Wiltshire, the chalk downs round the Wylye, the Avon and the Kennet.",
+  "summary": "The Wilsæte were the West Saxons of the river Wylye, with their centre at Wilton. On the downs north of them runs the great bank called Woden's Dyke, and above the Vale of Pewsey stands the long barrow that the English called Woden's Barrow, where two battles were fought. Both are told on the page of the West Saxons. A charter of 854 names a field of Thunor at Hardenhuish.",
+  "witnesses": [
+   "Anglo-Saxon Chronicle, years 592, 715, 800.",
+   "Charters of the ninth and tenth centuries."
+  ],
+  "timeline": [
+   {
+    "when": "592",
+    "year": 592,
+    "text": "A great slaughter at Woden's Barrow."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.72,
+      50.77
+     ],
+     [
+      -1.84,
+      50.8
+     ],
+     [
+      -2.22,
+      51.04
+     ],
+     [
+      -2.18,
+      51.42
+     ],
+     [
+      -2.09,
+      51.52
+     ],
+     [
+      -1.73,
+      51.5
+     ],
+     [
+      -1.77,
+      51.28
+     ],
+     [
+      -1.63,
+      50.95
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Wilsæte is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Wilsæte is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "lore": "No old account of how the Wilsæte pictured the world has come down. What their kin told is on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    500,
+    854
+   ],
+   "recorded": "charter dated 854",
+   "sources": [
+    "charters S 308"
+   ],
+   "scholarship": [
+    "Gelling 1978"
+   ],
+   "place": {
+    "name": "Hardenhuish near Chippenham",
+    "lat": 51.47,
+    "lon": -2.13,
+    "exact": false
+   },
+   "id": "wl-thunresfeld",
+   "name": "Thunor's field at Hardenhuish",
+   "forms": [
+    "Þunresfeld (charter bounds), 'Thunor's open land'"
+   ],
+   "line": "Open land named for Thunor in the bounds of an estate near Chippenham.",
+   "text": "A charter in the name of King Æthelwulf, dated 854, gives the bounds of Hardenhuish and names Thunresfeld among its marks. A feld was open country, used in common, in contrast to the woods round it. The same name stands in Surrey, where Thunderfield was later a meeting place of the king's council. In Wiltshire the god's field lies ten miles from Woden's Dyke.",
+   "links": [
+    "ws-wansdyke",
+    "ao-thunor"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    450,
+    700
+   ],
+   "recorded": "9th-10th century",
+   "sources": [
+    "asc 592; 715",
+    "charters S 272; S 647"
+   ],
+   "scholarship": [
+    "Gelling 1978",
+    "Wilson 1992",
+    "Stenton 1971",
+    "Reynolds & Langlands 2006"
+   ],
+   "id": "ws-wansdyke",
+   "name": "Wansdyke",
+   "forms": [
+    "Wodnes dic ('Woden's dyke'; charters of 903 and later)"
+   ],
+   "line": "A bank and ditch that runs for miles along the crest of the Wiltshire downs, which the West Saxons held to be the work of Woden.",
+   "text": "The eastern Wansdyke crosses the downs from Morgan's Hill to Savernake Forest, with its ditch to the north, a rampart still four metres high in places. It was built in the fifth or sixth century. The English who settled beneath it gave it to the god, as they called other dykes Grim's ditch after his byname. Where the old ridge road passes through it the charters name Woden's gate, 'Wodnes geat', and close by lie Woden's barrow and Woden's dene. A stretch of country a few miles across was named for him at every turn.",
+   "place": {
+    "name": "Wansdyke on Tan Hill and Milk Hill",
+    "lat": 51.37,
+    "lon": -1.85,
+    "exact": true
+   },
+   "links": [
+    "ao-woden",
+    "ws-adams-grave",
+    "mb-wednesbury"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    450,
+    700
+   ],
+   "recorded": "9th-10th century",
+   "sources": [
+    "asc 592; 715",
+    "charters S 272; S 647"
+   ],
+   "scholarship": [
+    "Gelling 1978",
+    "Wilson 1992",
+    "Stenton 1971",
+    "Reynolds & Langlands 2006"
+   ],
+   "id": "ws-adams-grave",
+   "name": "Woden's barrow",
+   "forms": [
+    "Wodnesbeorg (the Chronicle, 592 and 715)",
+    "Adam's Grave (the modern name)"
+   ],
+   "line": "A long barrow of the Stone Age on a knife edge of the downs above Alton Priors, where two battles for the kingdom were fought.",
+   "text": "The mound is sixty metres long and stands on Walker's Hill beside the Ridgeway, seen against the sky from all the vale below. The Chronicle says for 592, 'Here there was great slaughter at Woden's barrow, and Ceawlin was driven out.' For 715, 'Ine and Ceolred fought at Woden's barrow.' A king of the house of Woden was unmade at the god's mound, and a later king defended the frontier there. Armies sought it out, as assemblies met at mounds. The grave of an older people had become the seat of the ancestor of kings.",
+   "quotes": [
+    {
+     "src": "asc",
+     "at": "A, 592",
+     "lang": "Old English",
+     "orig": "Her micel wælfill wæs æt Woddes beorge, and Ceawlin wæs ut adrifen",
+     "en": "Here there was great slaughter at Woden's barrow, and Ceawlin was driven out",
+     "checked": false
+    }
+   ],
+   "place": {
+    "name": "Adam's Grave, Walker's Hill, Alton Priors",
+    "lat": 51.3655,
+    "lon": -1.841,
+    "exact": true
+   },
+   "links": [
+    "ao-woden",
+    "ws-wansdyke",
+    "cw-woodnesborough",
+    "ao-weland"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    690
+   ],
+   "recorded": "c. 685",
+   "sources": [
+    "aldhelm Letter to Heahfrith"
+   ],
+   "scholarship": [
+    "Blair 2005",
+    "North 1997"
+   ],
+   "place": {
+    "name": "Malmesbury",
+    "lat": 51.585,
+    "lon": -2.098,
+    "exact": false
+   },
+   "id": "ws-aldhelm-pillars",
+   "name": "The pillars of the snake and the stag",
+   "forms": [
+    "ermula cervulusque ('the pillars and the stag'; Aldhelm)"
+   ],
+   "line": "Aldhelm rejoices that churches now stand where rough pillars of a snake and a stag were once honoured in heathen shrines.",
+   "text": "Aldhelm, abbot of Malmesbury, wrote about 685 to a friend come home from Ireland. In his rich Latin he gives thanks that 'where once the crude pillars of the foul snake and the stag were worshipped with coarse stupidity in profane shrines, in their place dwellings for students, and houses of prayer, are skilfully built'. He was a kinsman of the West Saxon kings and was born when his people were still half heathen, so he may have seen what he describes. It is the one account by an Englishman of the images in his own people's shrines: posts or pillars carved with beasts.",
+   "contested": "Aldhelm's words are learned and hard, and some take the snake and stag for a figure of speech drawn from books. Most read them as a memory of carved posts.",
+   "links": [
+    "ao-hearg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "durotriges",
+  "order": 143,
+  "name": "Durotriges",
+  "native": "Durotriges",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 50.8,
+   "lon": -2.4
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "forms": [
+   "Durotriges (Ptolemy)",
+   "Durotrages (inscriptions on Hadrian's Wall)",
+   "Durnovaria (Dorchester)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "Dorset, south Somerset and south Wiltshire.",
+  "summary": "The Durotriges were the people of the great hill forts of Wessex: Maiden Castle, Hod Hill, South Cadbury. Vespasian took more than twenty such strongholds in 43 and 44. They buried their dead crouched in the earth with a joint of meat and a pot. On the summit of Maiden Castle, long after the fort was empty, a temple was built in the last years of Roman rule.",
+  "witnesses": [
+   "Suetonius, Vespasian 4.",
+   "Ptolemy II.3.13.",
+   "Excavations at Maiden Castle, South Cadbury and Jordan Hill."
+  ],
+  "timeline": [
+   {
+    "when": "43-44 CE",
+    "year": 43,
+    "text": "Vespasian storms the hill forts of the south-west."
+   },
+   {
+    "when": "c. 367",
+    "year": 367,
+    "text": "The temple of Maiden Castle is built."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.12,
+      50.94
+     ],
+     [
+      -3.12,
+      51.04
+     ],
+     [
+      -3.09,
+      51.11
+     ],
+     [
+      -3.04,
+      51.16
+     ],
+     [
+      -2.97,
+      51.23
+     ],
+     [
+      -2.94,
+      51.24
+     ],
+     [
+      -2.77,
+      51.28
+     ],
+     [
+      -2.71,
+      51.28
+     ],
+     [
+      -2.61,
+      51.27
+     ],
+     [
+      -2.44,
+      51.2
+     ],
+     [
+      -2.24,
+      51.1
+     ],
+     [
+      -2.22,
+      51.08
+     ],
+     [
+      -2.21,
+      51.06
+     ],
+     [
+      -2.19,
+      51.02
+     ],
+     [
+      -2.15,
+      50.99
+     ],
+     [
+      -1.76,
+      50.86
+     ],
+     [
+      -1.72,
+      50.84
+     ],
+     [
+      -1.7,
+      50.81
+     ],
+     [
+      -1.66,
+      50.71
+     ],
+     [
+      -1.94,
+      50.69
+     ],
+     [
+      -2.04,
+      50.74
+     ],
+     [
+      -2.08,
+      50.7
+     ],
+     [
+      -1.95,
+      50.68
+     ],
+     [
+      -1.97,
+      50.6
+     ],
+     [
+      -2.4,
+      50.65
+     ],
+     [
+      -2.46,
+      50.61
+     ],
+     [
+      -2.45,
+      50.53
+     ],
+     [
+      -2.48,
+      50.59
+     ],
+     [
+      -2.86,
+      50.73
+     ],
+     [
+      -3.08,
+      50.68
+     ],
+     [
+      -3.11,
+      50.81
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Durotriges has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Durotriges has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    420
+   ],
+   "recorded": "4th century BCE-5th century",
+   "sources": [
+    "archaeology: Maiden Castle"
+   ],
+   "scholarship": [
+    "Wheeler 1943",
+    "Sharples 1991"
+   ],
+   "place": {
+    "name": "Maiden Castle",
+    "lat": 50.695,
+    "lon": -2.47,
+    "exact": true
+   },
+   "id": "du-maiden",
+   "name": "Maiden Castle",
+   "line": "The greatest hill fort of Britain, with a shrine at its heart in the Iron Age and a temple at the end of Roman rule.",
+   "text": "Maiden Castle covers nineteen hectares within three lines of rampart. Near the highest point a round hut of the last century before Rome stood apart, at the end of a street, with an infant buried at its door. Outside the east gate lies a cemetery where many of the dead had been killed by violence, over several generations. Wheeler took them for defenders against Vespasian. One had a Roman bolt in his spine. Each was given food and drink for the journey. About 367, when the fort had been empty for three hundred years, a square temple with a priest's house was built beside the old round shrine. In it were a bronze plaque of Minerva and a small three-horned bull with three female figures on its back.",
+   "links": [
+    "gl-tarvos",
+    "ct-three"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    70
+   ],
+   "recorded": "Excavated 1966-1970",
+   "sources": [
+    "archaeology: South Cadbury"
+   ],
+   "scholarship": [
+    "Wheeler 1943",
+    "Sharples 1991"
+   ],
+   "place": {
+    "name": "South Cadbury Castle",
+    "lat": 51.024,
+    "lon": -2.531,
+    "exact": true
+   },
+   "id": "du-cadbury",
+   "name": "The shrine of South Cadbury",
+   "line": "A small porched shrine on the summit, approached past the burials of young cattle.",
+   "text": "On the top of the hill fort of South Cadbury a timber shrine with a porch faced east. The path to it was lined with some twenty pits in which newborn calves had been buried whole, with a few lambs and pigs. Weapons were buried near by, a shield and spears. The fort was stormed about 70 CE and the bodies of men, women and children were left in the gate passage. In the fifth century a British lord refortified the hill, and since the sixteenth century it has been called Camelot.",
+   "links": [
+    "bp-gournay"
+   ],
+   "short": "South Cadbury"
+  },
+  {
+   "cat": "god",
+   "years": [
+    43,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: RIB 187 West Coker"
+   ],
+   "scholarship": [
+    "Green 1986"
+   ],
+   "place": {
+    "name": "West Coker",
+    "lat": 50.92,
+    "lon": -2.688,
+    "exact": false
+   },
+   "id": "du-rigisamus",
+   "name": "Mars Rigisamus",
+   "forms": [
+    "Rigisamus"
+   ],
+   "line": "'Most kingly', on a bronze plate from Somerset.",
+   "text": "A bronze plate and a small figure of Mars were found at West Coker in Somerset, on the site of a shrine. The plate is a vow paid by Iventius Sabinus to Mars Rigisamus. The name means 'most kingly'. The same by-name stands on a stone at Bourges in Gaul.",
+   "links": [
+    "bg-mars"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    300,
+    400
+   ],
+   "recorded": "4th century",
+   "sources": [
+    "archaeology: Jordan Hill"
+   ],
+   "scholarship": [
+    "Ross 1967"
+   ],
+   "place": {
+    "name": "Jordan Hill above Weymouth Bay",
+    "lat": 50.637,
+    "lon": -2.421,
+    "exact": true
+   },
+   "id": "du-jordan-hill",
+   "name": "The shaft of Jordan Hill",
+   "line": "Sixteen layers of stone slabs, each with a bird and a coin.",
+   "text": "On Jordan Hill above Weymouth Bay stood a small late temple. In one corner a shaft went down four metres. At the bottom were two urns, a sword and a spearhead. Above them lay sixteen layers of ash and charcoal, each between two stone slabs, and in each layer were the bones of one bird, a raven, a crow, a buzzard or a starling, with a small coin. The birds that speak and foretell were sent down one by one to the powers below.",
+   "links": [
+    "ei-danebury",
+    "gl-birds"
+   ]
+  }
+ ]
+}

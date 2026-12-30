@@ -1,0 +1,136 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "hasdingi",
+  "order": 63,
+  "name": "Hasdingi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 48.2,
+   "lon": 21.6
+  },
+  "years": [
+   170,
+   430
+  ],
+  "forms": [
+   "Astingoi (Cassius Dio)",
+   "Hasdingi, Asdingi (Jordanes and later)"
+  ],
+  "span": "From their arrival on the Dacian border about 171 to the crossing to Africa in 429",
+  "lands": "The upper Tisza and the northern rim of the Carpathian basin.",
+  "summary": "The Hasdingi were both a branch of the Vandals and their royal house, from which Gaiseric and all the kings in Africa came. The name means 'the long-haired', those who wear their hair like women, and it is the same as that of the Haddingjar, two brothers of northern legend. When they first appear in history, about 171, they are led by two chiefs, Raos and Raptos.",
+  "witnesses": [
+   "Cassius Dio LXXI.12; Jordanes, Getica 113; Procopius, Wars III.3."
+  ],
+  "timeline": [
+   {
+    "when": "c. 171",
+    "year": 171,
+    "text": "Raos and Raptos lead the Hasdingi to the border of Dacia."
+   },
+   {
+    "when": "406",
+    "year": 406,
+    "text": "King Godigisel falls on the Rhine, and Gunderic leads the people into Gaul."
+   }
+  ],
+  "territory": {
+   "around": 250,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      21.98,
+      48.8
+     ],
+     [
+      22.64,
+      48.64
+     ],
+     [
+      22.99,
+      48.28
+     ],
+     [
+      22.98,
+      47.9
+     ],
+     [
+      22.61,
+      47.54
+     ],
+     [
+      22.0,
+      47.33
+     ],
+     [
+      21.25,
+      47.27
+     ],
+     [
+      20.7,
+      47.42
+     ],
+     [
+      20.36,
+      47.74
+     ],
+     [
+      20.24,
+      48.1
+     ],
+     [
+      20.41,
+      48.47
+     ],
+     [
+      21.05,
+      48.71
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Hasdingi is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Hasdingi is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Hasdingi is named in the sources.",
+   "rite": "No rite of the Hasdingi is described in the sources. The rites of their kin are told on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    150,
+    430
+   ],
+   "recorded": "c. 220",
+   "sources": [
+    "dio LXXI.12"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Wolfram 1994",
+    "Ward 1968"
+   ],
+   "id": "hs-raos-raptos",
+   "name": "Raos and Raptos",
+   "kind": "tale",
+   "forms": [
+    "Rhaos kai Rhaptos (Cassius Dio)"
+   ],
+   "line": "The two leaders of the Hasdingi, whose names mean 'Reed' and 'Rafter'.",
+   "text": "Cassius Dio writes that the Astingi came under the lead of Raos and Raptos to settle in Dacia, hoping for money and land in return for alliance. The two names are Germanic words for a reed or pole and for a beam. Many peoples honoured the divine twins in the form of two posts or a pair of beams joined by a cross piece, as the Spartans did their Dioscuri. Two kings named Pole and Beam at the head of a people whose royal house is 'the long-haired' look like the earthly stand-ins of the twin gods whom the neighbouring Nahanarvali called the Alcis.",
+   "links": [
+    "nh-alcis",
+    "nh-priest",
+    "vd-ambri-assi"
+   ]
+  }
+ ]
+}

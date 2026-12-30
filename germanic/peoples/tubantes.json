@@ -1,0 +1,195 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "tubantes",
+  "order": 19,
+  "name": "Tubantes",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Weser-Rhine Germanic",
+  "centre": {
+   "lat": 52.35,
+   "lon": 6.75
+  },
+  "years": [
+   1,
+   400
+  ],
+  "forms": [
+   "Tubantes (Tacitus)",
+   "Tuihanti (altars at Housesteads)",
+   "Twente (the district that keeps the name)"
+  ],
+  "span": "From the first century to the fourth",
+  "lands": "The sandy country east of the IJssel, round the later Twente and the Vecht.",
+  "summary": "The Tubantes moved several times before they settled in the land that is still called Twente after them. In the third century men of this people served in a Frisian unit on Hadrian's Wall, and there, at Housesteads, they set up the stones that tell more of a Germanic god of the assembly than any text. 'To the god Mars Thincsus and the two Alaisiagae, Beda and Fimmilena', the altar reads, from 'the Germans, citizens of Tuihantis'. The god of their folk meeting and two ladies whose names many have joined to the two kinds of Frisian court went with them over the sea.",
+  "witnesses": [
+   "Tacitus, Annals I.51, XIII.55-56.",
+   "Three inscribed stones from Housesteads on Hadrian's Wall (found 1883 and 1920)."
+  ],
+  "timeline": [
+   {
+    "when": "14 CE",
+    "year": 14,
+    "text": "The Tubantes help the Marsi against Germanicus."
+   },
+   {
+    "when": "c. 222-235",
+    "year": 230,
+    "text": "Tuihantian soldiers of the Frisian wedge set up altars at Housesteads."
+   },
+   {
+    "when": "c. 308",
+    "year": 308,
+    "text": "Constantine fights Tubantes among the Franks."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.32,
+      52.76
+     ],
+     [
+      6.79,
+      52.82
+     ],
+     [
+      6.97,
+      52.71
+     ],
+     [
+      7.09,
+      52.42
+     ],
+     [
+      6.98,
+      52.02
+     ],
+     [
+      6.76,
+      51.98
+     ],
+     [
+      6.6,
+      52.11
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Tubantes is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "rite": "No rite of the Tubantes is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Tubantes pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "c. 222-235 CE",
+   "sources": [
+    "inscriptions RIB 1593-1594 and 1576"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956",
+    "Bosanquet 1922"
+   ],
+   "id": "tb-thincsus",
+   "name": "Mars Thincsus",
+   "forms": [
+    "Deus Mars Thincsus"
+   ],
+   "line": "The god of the Thing, the assembly of the people under arms, honoured as Mars by soldiers from Twente.",
+   "text": "Thincsus is a Latin spelling of a Germanic word, 'he of the thing'. The thing was the meeting of free men at which law was spoken, and Tacitus says that order there was kept as if at the command of the god who is with warriors. The Tuihanti called this god Mars, which is the Roman name of Tiu, and the Dutch and German names of Tuesday, dinsdag and Dienstag, still mean 'thing day'. A carved arch from the same shrine shows him armed with spear and shield, a goose or swan at his feet, between two hovering figures who hold wreaths and palms. It is the clearest sign that the old sky god had become the lord of law and of the war band's muster.",
+   "quotes": [
+    {
+     "src": "inscriptions",
+     "at": "RIB 1593, Housesteads",
+     "lang": "Latin",
+     "orig": "Deo Marti Thincso et duabus Alaisiagis Bede et Fimmilene et n(umini) Aug(usti) Germ(ani) cives Tuihanti v(otum) s(olverunt) l(ibentes) m(erito)",
+     "en": "To the god Mars Thincsus and the two Alaisiagae, Beda and Fimmilena, and to the divine power of the emperor, the Germans, citizens of Tuihantis, paid their vow willingly and deservedly",
+     "checked": false
+    }
+   ],
+   "links": [
+    "gm-tiu",
+    "gm-thing",
+    "tb-alaisiagae",
+    "tb-housesteads"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "c. 222-235 CE",
+   "sources": [
+    "inscriptions RIB 1593-1594 and 1576"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956",
+    "Bosanquet 1922"
+   ],
+   "id": "tb-alaisiagae",
+   "name": "The Alaisiagae",
+   "forms": [
+    "Alaisiagae; Beda and Fimmilena; Baudihillia and Friagabis"
+   ],
+   "line": "Two pairs of goddesses who stand with the god of the assembly, bringers of victory and of help.",
+   "text": "The stones give the Alaisiagae four names. On one they are Beda and Fimmilena. Many have joined these to two kinds of court named in the old Frisian law, the bodthing, a meeting called by summons, and the fimelthing, a sitting for judgment, so that the two ladies would be the powers of the people's two assemblies. The link is still disputed. On another they are Baudihillia and Friagabis, 'ruler of battle' and 'giver of freedom'. The name Alaisiagae itself is read as 'the all-honoured ones' or 'the helpers'. On the arch they float beside the god with wreaths of victory. They are sisters of the Idisi of the Merseburg charm, who bind and loose on the battlefield.",
+   "links": [
+    "tb-thincsus",
+    "gm-idisi",
+    "tb-housesteads",
+    "fb-law"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    200,
+    300
+   ],
+   "recorded": "found 1883 and 1920",
+   "sources": [
+    "inscriptions RIB 1593-1594 and 1576",
+    "archaeology: Housesteads, Chapel Hill"
+   ],
+   "scholarship": [
+    "Bosanquet 1922",
+    "Simek 1993"
+   ],
+   "id": "tb-housesteads",
+   "name": "The shrine of Mars Thincsus at Housesteads",
+   "forms": [
+    "Vercovicium; Chapel Hill"
+   ],
+   "line": "A round shrine below the fort of Housesteads on Hadrian's Wall, built by Frisian and Tuihantian soldiers.",
+   "text": "South of the fort, on the slope called Chapel Hill, two altars and a carved arch were found in 1883, and a third altar in 1920. Excavation in the 1960s showed a small round building of the early third century set over the ruin of a workshop. The men who built it belonged to the cuneus Frisiorum, a troop of Frisian irregulars, and to the numerus Hnaudifridi, 'the unit of Notfried', named after its Germanic leader. The place lies far from Twente, but it is the one shrine of this people that can be visited. The stones are at Chesters Museum.",
+   "place": {
+    "name": "Housesteads Roman fort, Chapel Hill",
+    "lat": 55.013,
+    "lon": -2.331,
+    "exact": true
+   },
+   "links": [
+    "tb-thincsus",
+    "tb-alaisiagae"
+   ],
+   "short": "Mars Thincsus at Housesteads"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "silvanectes",
+  "order": 77,
+  "name": "Silvanectes",
+  "native": "Silvanectes",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 49.2,
+   "lon": 2.65
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "rite": "The carved offerings of the sick are told under Sacred Sites, with the temple of the forest of Halatte.",
+   "god": "No god or spirit of the Silvanectes has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast of the Silvanectes has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Silvanectes; Sulbanectes (Pliny, Ptolemy)",
+   "Augustomagus (Senlis)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "The forest country between the Oise and the Marne round Senlis.",
+  "summary": "The Silvanectes were a small people first named under Augustus. Their town was Senlis. In the forest of Halatte near by a little temple received hundreds of carved offerings from the sick, a country counterpart of the great shrine at the source of the Seine.",
+  "witnesses": [
+   "Pliny, Natural History IV.106.",
+   "Excavations in the forest of Halatte."
+  ],
+  "timeline": [
+   {
+    "when": "c. 50 CE",
+    "year": 50,
+    "text": "The temple of Halatte is built."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      2.33,
+      49.23
+     ],
+     [
+      2.33,
+      49.27
+     ],
+     [
+      2.33,
+      49.3
+     ],
+     [
+      2.35,
+      49.35
+     ],
+     [
+      2.37,
+      49.37
+     ],
+     [
+      2.5,
+      49.4
+     ],
+     [
+      2.56,
+      49.39
+     ],
+     [
+      2.68,
+      49.36
+     ],
+     [
+      2.72,
+      49.36
+     ],
+     [
+      2.77,
+      49.29
+     ],
+     [
+      2.84,
+      49.17
+     ],
+     [
+      2.84,
+      49.15
+     ],
+     [
+      2.82,
+      49.11
+     ],
+     [
+      2.75,
+      49.04
+     ],
+     [
+      2.69,
+      48.99
+     ],
+     [
+      2.67,
+      48.99
+     ],
+     [
+      2.45,
+      49.08
+     ],
+     [
+      2.39,
+      49.15
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    50,
+    400
+   ],
+   "recorded": "1st-4th century",
+   "sources": [
+    "archaeology: forest of Halatte"
+   ],
+   "scholarship": [
+    "Durand 2000"
+   ],
+   "place": {
+    "name": "The temple in the forest of Halatte",
+    "lat": 49.246,
+    "lon": 2.612,
+    "exact": true
+   },
+   "id": "ib-halatte",
+   "name": "The temple of the forest of Halatte",
+   "line": "A woodland shrine with more than three hundred stone offerings from the sick.",
+   "text": "A square temple in a walled court stood in the forest north of Senlis. In and round it lay some 360 offerings roughly carved in the local limestone: heads, busts, babies in swaddling bands, torsos, legs, and the sexual parts of men and women, with figures of animals. Parents asked here for children and for their health. The gifts were made over three hundred years and the latest coins are of the end of the fourth century.",
+   "links": [
+    "lo-sequana"
+   ],
+   "short": "Halatte"
+  }
+ ]
+}

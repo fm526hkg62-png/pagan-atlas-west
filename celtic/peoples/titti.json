@@ -1,0 +1,194 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "titti",
+  "order": 123,
+  "name": "Titti",
+  "native": "Titti",
+  "family": "Celtic",
+  "branch": "Celtiberian",
+  "centre": {
+   "lat": 41.05,
+   "lon": -2.0
+  },
+  "years": [
+   -400,
+   300
+  ],
+  "forms": [
+   "Titti; Titthi (Polybius, Appian)",
+   "Titiakos (coins, perhaps of this people)"
+  ],
+  "span": "From the third century BCE to the first century",
+  "lands": "The upper Jalón and the country toward the Tagus, south-west of the Belli.",
+  "summary": "The Titti were a small Celtiberian people who appear always beside the Belli, as their neighbours and dependants. Segeda drew them inside its new wall in 154 BCE, and their envoys spoke with those of the Belli before the Roman senate in 152. After the wars they are not heard of again. No god or holy place of theirs is recorded.",
+  "witnesses": [
+   "Appian, Spanish Wars 44, 48, 50, 63.",
+   "Polybius XXXV.2."
+  ],
+  "timeline": [
+   {
+    "when": "152 BCE",
+    "year": -152,
+    "text": "Envoys of the Belli and Titti are heard at Rome."
+   }
+  ],
+  "territory": {
+   "around": -150,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -2.75,
+      40.93
+     ],
+     [
+      -2.47,
+      41.24
+     ],
+     [
+      -2.32,
+      41.43
+     ],
+     [
+      -2.15,
+      41.55
+     ],
+     [
+      -2.04,
+      41.61
+     ],
+     [
+      -2.01,
+      41.59
+     ],
+     [
+      -1.99,
+      41.56
+     ],
+     [
+      -1.93,
+      41.39
+     ],
+     [
+      -1.9,
+      41.33
+     ],
+     [
+      -1.86,
+      41.28
+     ],
+     [
+      -1.82,
+      41.23
+     ],
+     [
+      -1.77,
+      41.19
+     ],
+     [
+      -1.69,
+      41.15
+     ],
+     [
+      -1.67,
+      41.14
+     ],
+     [
+      -1.61,
+      41.15
+     ],
+     [
+      -1.57,
+      41.15
+     ],
+     [
+      -1.39,
+      41.11
+     ],
+     [
+      -1.33,
+      41.08
+     ],
+     [
+      -1.18,
+      41.0
+     ],
+     [
+      -1.1,
+      40.94
+     ],
+     [
+      -1.05,
+      40.89
+     ],
+     [
+      -0.99,
+      40.83
+     ],
+     [
+      -1.02,
+      40.78
+     ],
+     [
+      -1.05,
+      40.73
+     ],
+     [
+      -1.19,
+      40.55
+     ],
+     [
+      -1.29,
+      40.45
+     ],
+     [
+      -1.41,
+      40.35
+     ],
+     [
+      -1.56,
+      40.25
+     ],
+     [
+      -2.03,
+      39.98
+     ],
+     [
+      -2.1,
+      40.02
+     ],
+     [
+      -2.21,
+      40.1
+     ],
+     [
+      -2.57,
+      40.42
+     ],
+     [
+      -2.72,
+      40.57
+     ],
+     [
+      -2.81,
+      40.69
+     ],
+     [
+      -2.83,
+      40.78
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Titti is told here. The gods of their kin are told on the page of the Celtiberians.",
+   "festival": "No feast peculiar to the Titti is told here. The year of their kin is told on the page of the Celtiberians.",
+   "site": "No holy place in the land of the Titti is told here.",
+   "rite": "No rite peculiar to the Titti is told here. The rites of their kin are told on the page of the Celtiberians.",
+   "lore": "No tale or picture of the world peculiar to the Titti is told here. What their kin told is on the page of the Celtiberians."
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,416 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "corieltauvi",
+  "order": 147,
+  "name": "Corieltauvi",
+  "native": "Corieltauvi",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 52.8,
+   "lon": -0.9
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "absences": {
+   "god": "Toutatis, 'god of the people', is named on some seventy rings from their land and is told on the page of the Britons. Viridius and Mars Rigonemetis are told under Sacred Sites.",
+   "festival": "No feast of the Corieltauvi has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Corieltauvi has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "forms": [
+   "Corieltauvi (a tile from Tripontium)",
+   "Coritani (Ptolemy)",
+   "Ratae Corieltauvorum (Leicester)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "The east Midlands: Leicestershire, Lincolnshire, Nottinghamshire and Rutland.",
+  "summary": "The Corieltauvi were a league of the east Midlands who struck coins with the names of two and three rulers at once. They met Rome peacefully. In their country the finger rings marked with the name of Toutatis are found, and on a hilltop in Leicestershire an open-air shrine has yielded the largest hoard of British coins ever dug by archaeologists.",
+  "witnesses": [
+   "Ptolemy II.3.11.",
+   "The Hallaton treasure; the TOT rings."
+  ],
+  "timeline": [
+   {
+    "when": "c. 45 CE",
+    "year": 45,
+    "text": "A Roman fort is built at Leicester."
+   },
+   {
+    "when": "c. 43-50",
+    "year": 43,
+    "text": "The offerings at Hallaton are buried."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.17,
+      53.62
+     ],
+     [
+      -1.14,
+      53.68
+     ],
+     [
+      -1.08,
+      53.71
+     ],
+     [
+      -0.88,
+      53.71
+     ],
+     [
+      -0.84,
+      53.7
+     ],
+     [
+      -0.76,
+      53.7
+     ],
+     [
+      -0.76,
+      53.68
+     ],
+     [
+      -0.73,
+      53.66
+     ],
+     [
+      -0.64,
+      53.69
+     ],
+     [
+      -0.6,
+      53.69
+     ],
+     [
+      -0.56,
+      53.67
+     ],
+     [
+      -0.54,
+      53.67
+     ],
+     [
+      -0.46,
+      53.68
+     ],
+     [
+      -0.44,
+      53.69
+     ],
+     [
+      -0.43,
+      53.7
+     ],
+     [
+      -0.28,
+      53.71
+     ],
+     [
+      -0.16,
+      53.64
+     ],
+     [
+      -0.14,
+      53.61
+     ],
+     [
+      -0.12,
+      53.6
+     ],
+     [
+      -0.07,
+      53.59
+     ],
+     [
+      0.22,
+      53.42
+     ],
+     [
+      0.36,
+      53.15
+     ],
+     [
+      0.01,
+      52.89
+     ],
+     [
+      0.09,
+      52.86
+     ],
+     [
+      0.09,
+      52.78
+     ],
+     [
+      0.05,
+      52.73
+     ],
+     [
+      -0.02,
+      52.69
+     ],
+     [
+      -0.12,
+      52.66
+     ],
+     [
+      -0.35,
+      52.61
+     ],
+     [
+      -0.42,
+      52.58
+     ],
+     [
+      -0.46,
+      52.56
+     ],
+     [
+      -0.48,
+      52.52
+     ],
+     [
+      -0.57,
+      52.38
+     ],
+     [
+      -0.62,
+      52.34
+     ],
+     [
+      -0.69,
+      52.32
+     ],
+     [
+      -0.78,
+      52.32
+     ],
+     [
+      -0.89,
+      52.33
+     ],
+     [
+      -0.98,
+      52.34
+     ],
+     [
+      -1.07,
+      52.33
+     ],
+     [
+      -1.15,
+      52.31
+     ],
+     [
+      -1.22,
+      52.28
+     ],
+     [
+      -1.29,
+      52.26
+     ],
+     [
+      -1.36,
+      52.24
+     ],
+     [
+      -1.43,
+      52.24
+     ],
+     [
+      -1.51,
+      52.25
+     ],
+     [
+      -1.57,
+      52.28
+     ],
+     [
+      -1.62,
+      52.32
+     ],
+     [
+      -1.67,
+      52.38
+     ],
+     [
+      -1.71,
+      52.45
+     ],
+     [
+      -1.7,
+      52.54
+     ],
+     [
+      -1.66,
+      52.64
+     ],
+     [
+      -1.57,
+      52.74
+     ],
+     [
+      -1.28,
+      53.02
+     ],
+     [
+      -1.22,
+      53.09
+     ],
+     [
+      -1.13,
+      53.16
+     ],
+     [
+      -1.11,
+      53.21
+     ],
+     [
+      -1.11,
+      53.29
+     ],
+     [
+      -1.13,
+      53.39
+     ],
+     [
+      -1.16,
+      53.52
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    60
+   ],
+   "recorded": "1st century BCE-1st century CE",
+   "sources": [
+    "archaeology: Hallaton"
+   ],
+   "scholarship": [
+    "Score 2011"
+   ],
+   "place": {
+    "name": "The shrine near Hallaton",
+    "lat": 52.558,
+    "lon": -0.838,
+    "exact": true
+   },
+   "id": "oe-hallaton",
+   "name": "The open-air shrine of Hallaton",
+   "line": "A hilltop where coins were buried by the thousand and pigs feasted on, behind a guarded gate.",
+   "text": "On a ridge near Hallaton there was no building, only a ditch with a gateway on the east. Round the gate more than five thousand gold and silver coins had been buried in fourteen or more small hoards, with a silver bowl, ingots, and a Roman cavalry helmet of iron sheathed in gilded silver. Outside lay the bones of some three hundred pigs, nearly all young and many lacking the right foreleg, which had been taken elsewhere. Dogs were buried at the entrance as guardians. The gifts were made in the years round the conquest. The people of the district gathered here under the sky, feasted and gave their wealth to the gods.",
+   "links": [
+    "bi-toutatis",
+    "ie-snettisham"
+   ],
+   "short": "Hallaton"
+  },
+  {
+   "cat": "site",
+   "years": [
+    100,
+    400
+   ],
+   "recorded": "2nd-4th century",
+   "sources": [
+    "inscriptions: RIB 3170-3171 Ancaster"
+   ],
+   "scholarship": [
+    "Green 1986",
+    "Tomlin 2002"
+   ],
+   "place": {
+    "name": "Ancaster",
+    "lat": 52.982,
+    "lon": -0.537,
+    "exact": true
+   },
+   "id": "oe-viridius",
+   "name": "The arch of Viridius at Ancaster",
+   "forms": [
+    "Viridius"
+   ],
+   "short": "Viridius of Ancaster",
+   "line": "The god of a small Lincolnshire town.",
+   "text": "Viridius was the god of Ancaster in Lincolnshire. One stone says that Trenico 'made the arch for the god Viridius at his own cost'. A second stone with his name had been used again as the side of a grave in the late Roman cemetery. The name may mean 'the green one', 'the vigorous' or 'the manly'.",
+   "links": [
+    "oe-rigonemetis"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "inscriptions: RIB 3180 Nettleham"
+   ],
+   "scholarship": [
+    "Green 1986"
+   ],
+   "place": {
+    "name": "Nettleham near Lincoln",
+    "lat": 53.265,
+    "lon": -0.49,
+    "exact": false
+   },
+   "id": "oe-rigonemetis",
+   "name": "Mars Rigonemetis",
+   "forms": [
+    "Rigonemetis"
+   ],
+   "line": "'King of the sacred grove.'",
+   "text": "A stone from Nettleham near Lincoln records an arch given by Quintus Neratius Proxsimus 'to the god Mars Rigonemetis and the divine powers of the emperors'. The name means 'king of the sacred grove'. It suggests that the Corieltauvi had a nemeton, a holy enclosure, with a god who was its lord.",
+   "links": [
+    "ct-nemeton",
+    "oe-viridius"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -500,
+    -300
+   ],
+   "recorded": "5th-4th century BCE",
+   "sources": [
+    "archaeology: Fiskerton"
+   ],
+   "scholarship": [
+    "Bradley 1990"
+   ],
+   "place": {
+    "name": "Fiskerton on the Witham",
+    "lat": 53.23,
+    "lon": -0.43,
+    "exact": false
+   },
+   "id": "oe-fiskerton",
+   "name": "The causeway of Fiskerton",
+   "line": "A timber road into the river, from which weapons were let down.",
+   "text": "At Fiskerton a causeway of oak posts ran out into the river Witham. Swords, spears, tools, pots and bone points were let down into the water beside it for more than a century, and again in Roman times. The tree rings show that the posts were renewed at intervals that have been matched with eclipses of the moon. The Witham shield, with its long-legged boar, was found in the same river in 1826.",
+   "links": [
+    "ct-waters"
+   ]
+  }
+ ]
+}

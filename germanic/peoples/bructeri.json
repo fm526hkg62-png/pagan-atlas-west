@@ -1,0 +1,202 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "bructeri",
+  "order": 22,
+  "name": "Bructeri",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Weser-Rhine Germanic",
+  "centre": {
+   "lat": 51.95,
+   "lon": 7.6
+  },
+  "years": [
+   -20,
+   700
+  ],
+  "forms": [
+   "Bructeri (Tacitus, Strabo)",
+   "Boructuarii (Bede)",
+   "Borahtra (the later district)"
+  ],
+  "span": "From the first reports about 12 BCE to their conversion about 700",
+  "lands": "Between the Ems and the Lippe, and later south of the Lippe as far as the Ruhr.",
+  "summary": "The Bructeri held one of the three eagles of Varus, and Germanicus won it back from them. In 69 CE the whole lower Rhine looked to a maiden of their people, Veleda, who lived in a tower by the Lippe and foretold the destruction of the legions. No one might see her, and a kinsman carried questions and answers to and fro. A generation later their neighbours fell on them, and Tacitus says sixty thousand died as a spectacle for Roman eyes. They lived on among the Franks, and about 695 the English bishop Suidbert preached to them until the Saxons overran their land.",
+  "witnesses": [
+   "Tacitus, Germania 33; Annals I.51, 60; Histories IV.61, 65; V.22, 24.",
+   "Statius, Silvae I.4.90; Bede, Ecclesiastical History V.11."
+  ],
+  "timeline": [
+   {
+    "when": "15 CE",
+    "year": 15,
+    "text": "The eagle of the Nineteenth Legion is recovered among the Bructeri."
+   },
+   {
+    "when": "69-70",
+    "year": 69,
+    "text": "Veleda foretells the victory of Civilis."
+   },
+   {
+    "when": "c. 77",
+    "year": 77,
+    "text": "Veleda is taken by the Romans."
+   },
+   {
+    "when": "c. 98",
+    "year": 98,
+    "text": "The Chamavi and Angrivarii break the Bructeri."
+   },
+   {
+    "when": "c. 695",
+    "year": 695,
+    "text": "Suidbert preaches among the Boructuarii."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.58,
+      51.27
+     ],
+     [
+      7.06,
+      51.62
+     ],
+     [
+      6.93,
+      51.95
+     ],
+     [
+      7.13,
+      52.39
+     ],
+     [
+      7.3,
+      52.48
+     ],
+     [
+      7.61,
+      52.44
+     ],
+     [
+      7.92,
+      52.23
+     ],
+     [
+      8.51,
+      52.29
+     ],
+     [
+      8.9,
+      51.63
+     ],
+     [
+      8.72,
+      51.45
+     ],
+     [
+      8.42,
+      51.38
+     ],
+     [
+      7.87,
+      51.77
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Bructeri is named in the sources. The gods of their kin are told on the page of the Franks.",
+   "festival": "No feast of the Bructeri is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Bructeri pictured the world has come down. What their kin told is on the page of the Franks."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    -20,
+    100
+   ],
+   "recorded": "c. 98-105 CE",
+   "sources": [
+    "tacitushist IV.61",
+    "tacitushist IV.65",
+    "tacitus 8"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Simek 1993",
+    "de Vries 1956"
+   ],
+   "place": {
+    "name": "The land of the Bructeri on the Lippe",
+    "lat": 51.67,
+    "lon": 7.2,
+    "exact": false
+   },
+   "id": "bc-seeress",
+   "name": "Veleda the seeress",
+   "forms": [
+    "Veleda, Velaeda (Tacitus)",
+    "Velede (Statius)"
+   ],
+   "line": "A maiden of the Bructeri who ruled far and wide by foretelling, and whom many held to be divine.",
+   "text": "Tacitus writes that Veleda was a maiden of the Bructeri with wide power, 'by the old custom of the Germani, who hold many women to be prophetic and, as the belief grows, divine'. Her standing rose when she foretold success to the Germans and the ruin of the legions, and it came true. Civilis sent her the captured legate Munius Lupercus as a gift, and later the flagship of the Roman fleet was towed up the Lippe to her. When the people of Cologne asked for terms, they named Civilis and Veleda as judges. Envoys could not see or speak to her. 'She dwelt in a high tower, and one chosen from her kin carried the questions and the answers like a messenger of a god.' About 77 the general Rutilius Gallicus took her, and an oracle in Greek verse found near Rome mocks 'the tall maiden whom the Rhine-drinkers revere'. Her name is likely a title. It matches the Irish word fili and the Welsh gweled, a seer, one who sees.",
+   "quotes": [
+    {
+     "src": "tacitushist",
+     "at": "IV.65",
+     "lang": "Latin",
+     "orig": "ipsa edita in turre; delectus e propinquis consulta responsaque ut internuntius numinis portabat",
+     "en": "she herself was in a lofty tower; one chosen from her kin carried the questions and answers like the go-between of a divinity",
+     "checked": true
+    }
+   ],
+   "links": [
+    "gm-seeresses",
+    "bc-veleda",
+    "bv-civilis-oath",
+    "ee-ganna"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -20,
+    100
+   ],
+   "recorded": "c. 105 CE",
+   "sources": [
+    "tacitushist IV.65",
+    "tacitushist V.22"
+   ],
+   "scholarship": [
+    "Rives 1999"
+   ],
+   "id": "bc-veleda",
+   "name": "The tower of Veleda",
+   "forms": [
+    "turris (Tacitus)"
+   ],
+   "line": "The high tower by the Lippe from which the seeress gave her answers unseen.",
+   "text": "The tower stood in the land of the Bructeri within reach of the Lippe, since the captured Roman flagship was hauled up that river as a gift to her. A seeress set high and apart, whom no stranger may look upon, is found again in the north, where the prophetess sits on a raised seat. Nothing marks the place today.",
+   "place": {
+    "name": "On the Lippe; the spot is not known",
+    "lat": 51.67,
+    "lon": 7.2,
+    "exact": false
+   },
+   "links": [
+    "bc-seeress"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "namnetes",
+  "order": 82,
+  "name": "Namnetes",
+  "native": "Namnetes",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 47.35,
+   "lon": -1.6
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "site": "The temple on the island of the women is told under Mysteries and Rites.",
+   "god": "Mars Mullo has two stones at Nantes, and the god of the women's island is told under Mysteries and Rites.",
+   "festival": "No feast of the Namnetes has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Namnetes (Caesar)",
+   "Samnitai (Posidonius, in Strabo)",
+   "Condevincum (Nantes)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "The north bank of the lower Loire to the sea.",
+  "summary": "The Namnetes held the mouth of the Loire and gave Nantes its name. Posidonius heard of an island off the river mouth where their women served a god in rites that no man might see, and Roman-age stones from Nantes honour Mars Mullo and a guild of Loire boatmen.",
+  "witnesses": [
+   "Caesar, Gallic War III.9.",
+   "Posidonius, in Strabo IV.4.6.",
+   "Inscriptions of Nantes."
+  ],
+  "timeline": [
+   {
+    "when": "56 BCE",
+    "year": -56,
+    "text": "The Namnetes join the Veneti."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -2.52,
+      47.52
+     ],
+     [
+      -2.49,
+      47.54
+     ],
+     [
+      -2.46,
+      47.54
+     ],
+     [
+      -2.43,
+      47.53
+     ],
+     [
+      -2.33,
+      47.62
+     ],
+     [
+      -2.32,
+      47.62
+     ],
+     [
+      -2.29,
+      47.62
+     ],
+     [
+      -2.25,
+      47.62
+     ],
+     [
+      -1.68,
+      47.77
+     ],
+     [
+      -1.61,
+      47.73
+     ],
+     [
+      -1.58,
+      47.73
+     ],
+     [
+      -1.55,
+      47.73
+     ],
+     [
+      -1.38,
+      47.87
+     ],
+     [
+      -1.32,
+      47.91
+     ],
+     [
+      -1.26,
+      47.94
+     ],
+     [
+      -1.21,
+      47.95
+     ],
+     [
+      -1.17,
+      47.95
+     ],
+     [
+      -1.13,
+      47.92
+     ],
+     [
+      -1.11,
+      47.86
+     ],
+     [
+      -1.1,
+      47.77
+     ],
+     [
+      -1.1,
+      47.49
+     ],
+     [
+      -1.11,
+      47.45
+     ],
+     [
+      -1.12,
+      47.41
+     ],
+     [
+      -1.14,
+      47.34
+     ],
+     [
+      -1.16,
+      47.31
+     ],
+     [
+      -1.19,
+      47.29
+     ],
+     [
+      -1.23,
+      47.28
+     ],
+     [
+      -1.33,
+      47.28
+     ],
+     [
+      -1.37,
+      47.27
+     ],
+     [
+      -1.39,
+      47.26
+     ],
+     [
+      -1.4,
+      47.23
+     ],
+     [
+      -1.43,
+      47.22
+     ],
+     [
+      -1.46,
+      47.21
+     ],
+     [
+      -1.58,
+      47.2
+     ],
+     [
+      -1.69,
+      47.22
+     ],
+     [
+      -1.76,
+      47.31
+     ],
+     [
+      -1.79,
+      47.34
+     ],
+     [
+      -1.8,
+      47.34
+     ],
+     [
+      -1.83,
+      47.34
+     ],
+     [
+      -1.84,
+      47.33
+     ],
+     [
+      -1.83,
+      47.31
+     ],
+     [
+      -1.83,
+      47.29
+     ],
+     [
+      -1.84,
+      47.28
+     ],
+     [
+      -1.85,
+      47.27
+     ],
+     [
+      -1.89,
+      47.32
+     ],
+     [
+      -1.92,
+      47.33
+     ],
+     [
+      -1.98,
+      47.33
+     ],
+     [
+      -2.01,
+      47.34
+     ],
+     [
+      -2.13,
+      47.33
+     ],
+     [
+      -2.17,
+      47.32
+     ],
+     [
+      -2.19,
+      47.3
+     ],
+     [
+      -2.21,
+      47.27
+     ],
+     [
+      -2.28,
+      47.25
+     ],
+     [
+      -2.54,
+      47.3
+     ],
+     [
+      -2.44,
+      47.31
+     ],
+     [
+      -2.56,
+      47.38
+     ],
+     [
+      -2.39,
+      47.42
+     ],
+     [
+      -2.49,
+      47.49
+     ],
+     [
+      -2.36,
+      47.51
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    -150,
+    -50
+   ],
+   "recorded": "c. 80 BCE",
+   "sources": [
+    "posidonius: in Strabo IV.4.6"
+   ],
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2000"
+   ],
+   "place": {
+    "name": "An island off the mouth of the Loire",
+    "lat": 47.2,
+    "lon": -2.3,
+    "exact": false
+   },
+   "id": "na-island",
+   "name": "The island of the women at the mouth of the Loire",
+   "short": "The island of the women",
+   "line": "Women possessed by a god who unroofed and re-roofed his temple in one day each year.",
+   "text": "'In the Ocean, he says, there is a small island, not far out to sea, lying off the mouth of the Loire. It is inhabited by the women of the Samnitae, who are possessed by Dionysus and appease this god with initiations and other sacred rites. No man sets foot on the island, but the women themselves sail from it to lie with their husbands and return. It is their custom once a year to unroof the temple and roof it again the same day before sunset, each woman bringing her load. If any lets her load fall, she is torn to pieces by the others, and they carry the pieces round the temple crying out the god's name, and do not cease until their frenzy passes. And it always happens that someone jostles the one who is to suffer this.' The people are the Namnetes.",
+   "links": [
+    "os-sena"
+   ]
+  }
+ ]
+}

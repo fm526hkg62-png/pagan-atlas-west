@@ -1,0 +1,192 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "segovellauni",
+  "order": 48,
+  "name": "Segovellauni",
+  "native": "Segovellauni",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.93,
+   "lon": 5.0
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "site": "The rock of Soyons is told under Gods with its goddess.",
+   "festival": "No feast of the Segovellauni has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Segovellauni has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Segovellauni (Pliny)",
+   "Segallaunoi (Ptolemy)",
+   "Valentia (Valence)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "The plain of Valence on the Rhône, between the Isère and the Drôme.",
+  "summary": "The Segovellauni, 'the victorious chiefs', were a small people of the middle Rhône and dependants of the Cavares. The colony of Valence was founded in their land. Their old stronghold stood across the river on the rock of Soyons, whose goddess is known by name.",
+  "witnesses": [
+   "Pliny, Natural History III.34.",
+   "Ptolemy II.10.",
+   "The inscription of Soyons."
+  ],
+  "timeline": [
+   {
+    "when": "121 BCE",
+    "year": -121,
+    "text": "The Roman victory over the Allobroges is won on their border."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.17,
+      44.71
+     ],
+     [
+      5.16,
+      44.65
+     ],
+     [
+      5.14,
+      44.62
+     ],
+     [
+      5.12,
+      44.6
+     ],
+     [
+      5.09,
+      44.6
+     ],
+     [
+      5.05,
+      44.6
+     ],
+     [
+      4.89,
+      44.66
+     ],
+     [
+      4.83,
+      44.66
+     ],
+     [
+      4.77,
+      44.71
+     ],
+     [
+      4.73,
+      44.73
+     ],
+     [
+      4.67,
+      44.82
+     ],
+     [
+      4.55,
+      45.04
+     ],
+     [
+      4.54,
+      45.07
+     ],
+     [
+      4.52,
+      45.17
+     ],
+     [
+      4.51,
+      45.23
+     ],
+     [
+      4.52,
+      45.23
+     ],
+     [
+      4.61,
+      45.31
+     ],
+     [
+      4.7,
+      45.34
+     ],
+     [
+      5.0,
+      45.4
+     ],
+     [
+      5.04,
+      45.4
+     ],
+     [
+      5.07,
+      45.38
+     ],
+     [
+      5.17,
+      45.3
+     ],
+     [
+      5.32,
+      45.12
+     ],
+     [
+      5.37,
+      45.08
+     ],
+     [
+      5.38,
+      45.04
+     ],
+     [
+      5.36,
+      45.0
+     ],
+     [
+      5.33,
+      44.94
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-2nd century",
+   "sources": [
+    "inscriptions: CIL XII 2656 Soyons"
+   ],
+   "scholarship": [
+    "Rémy 1995"
+   ],
+   "place": {
+    "name": "Soyons on the Rhône",
+    "lat": 44.889,
+    "lon": 4.85,
+    "exact": true
+   },
+   "id": "sp-soio",
+   "name": "Soio",
+   "forms": [
+    "Dea Soio Augusta"
+   ],
+   "line": "The goddess of the rock of Soyons.",
+   "text": "A stone from Soyons is dedicated 'to the august goddess Soio' by a woman named Lucia, who paid for it herself. Soyons was a fortified height above the Rhône, held since the Bronze Age, and the goddess is the place itself. The village has kept her name for two thousand years.",
+   "links": []
+  }
+ ]
+}

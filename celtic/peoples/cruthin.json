@@ -1,0 +1,286 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "cruthin",
+  "order": 193,
+  "name": "Cruthin of Ireland",
+  "native": "Cruithni",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 54.8,
+   "lon": -6.2
+  },
+  "years": [
+   400,
+   1000
+  ],
+  "forms": [
+   "Cruithni (Old Irish, the same name as that of the Picts)",
+   "Dál nAraide (their chief kingdom)",
+   "Uí Echach Cobo"
+  ],
+  "span": "From the fifth century to the Norman conquest of Ulster",
+  "lands": "South Antrim and west Down, between the Bann, Lough Neagh and the Lagan, with their royal seat at Ráith Mór near Antrim.",
+  "summary": "The Cruthin of Ulster bear the name the Irish gave to the Picts, Cruithni, 'the Britons' or 'the people of the forms', and were held to be an older people than the Gaels. They spoke Irish and lived as the Irish did. Their greatest king, Congal Cáech, was king of Tara for a time and fell at Mag Roth in 637, the battle after which, in the tale, their king Suibne went mad and lived in the trees.",
+  "witnesses": [
+   "The annals.",
+   "Adomnán, Life of Columba I.49.",
+   "The tale of the Frenzy of Suibne."
+  ],
+  "timeline": [
+   {
+    "when": "563",
+    "year": 563,
+    "text": "Battle of Móin Daire Lothair between the Cruthin and the Uí Néill."
+   },
+   {
+    "when": "637",
+    "year": 637,
+    "text": "Congal Cáech falls at Mag Roth."
+   },
+   {
+    "when": "c. 780",
+    "year": 780,
+    "text": "The name Cruthin gives way to Dál nAraide."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -6.4,
+      54.3
+     ],
+     [
+      -6.45,
+      54.36
+     ],
+     [
+      -6.46,
+      54.4
+     ],
+     [
+      -6.52,
+      54.47
+     ],
+     [
+      -6.54,
+      54.51
+     ],
+     [
+      -6.56,
+      54.57
+     ],
+     [
+      -6.56,
+      54.63
+     ],
+     [
+      -6.56,
+      54.77
+     ],
+     [
+      -6.57,
+      54.83
+     ],
+     [
+      -6.59,
+      54.85
+     ],
+     [
+      -6.61,
+      54.89
+     ],
+     [
+      -6.73,
+      55.19
+     ],
+     [
+      -6.5,
+      55.25
+     ],
+     [
+      -6.05,
+      55.18
+     ],
+     [
+      -6.06,
+      55.07
+     ],
+     [
+      -5.98,
+      55.05
+     ],
+     [
+      -5.99,
+      54.98
+     ],
+     [
+      -5.82,
+      54.84
+     ],
+     [
+      -5.95,
+      54.69
+     ],
+     [
+      -5.99,
+      54.67
+     ],
+     [
+      -6.04,
+      54.66
+     ],
+     [
+      -6.18,
+      54.65
+     ],
+     [
+      -6.24,
+      54.65
+     ],
+     [
+      -6.28,
+      54.63
+     ],
+     [
+      -6.3,
+      54.6
+     ],
+     [
+      -6.3,
+      54.57
+     ],
+     [
+      -6.29,
+      54.54
+     ],
+     [
+      -6.26,
+      54.51
+     ],
+     [
+      -6.22,
+      54.49
+     ],
+     [
+      -6.12,
+      54.46
+     ],
+     [
+      -6.09,
+      54.44
+     ],
+     [
+      -6.07,
+      54.42
+     ],
+     [
+      -6.07,
+      54.4
+     ],
+     [
+      -6.08,
+      54.38
+     ],
+     [
+      -6.1,
+      54.34
+     ],
+     [
+      -6.16,
+      54.25
+     ],
+     [
+      -6.21,
+      54.23
+     ],
+     [
+      -6.25,
+      54.22
+     ],
+     [
+      -6.3,
+      54.24
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Cruthin has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Irish.",
+   "festival": "No feast of the Cruthin has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish.",
+   "site": "No holy place of the Cruthin has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page. Holy places of their kin are told on the page of the Irish.",
+   "rite": "No rite of the Cruthin has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish."
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    637,
+    1200
+   ],
+   "recorded": "9th-12th century",
+   "sources": [
+    "kingtales: Frenzy of Suibne and The Battle of Mag Roth"
+   ],
+   "scholarship": [
+    "O'Keeffe 1913",
+    "Nagy 1996"
+   ],
+   "id": "rx-suibne",
+   "name": "Suibne the wild man",
+   "forms": [
+    "Suibne Geilt",
+    "Mad Sweeney"
+   ],
+   "kind": "tale",
+   "line": "The king who flew from the battlefield in frenzy and lived as a bird among the trees.",
+   "text": "Suibne son of Colmán, king of Dál nAraide, threw a saint's psalter into a lake and killed one of his clerics, and the saint cursed him. At the battle of Mag Roth the three shouts of the armies and their echo in the clouds drove him out of his wits. 'His fingers were palsied, his feet trembled, his heart beat quick, his senses were overcome, his sight was distorted, and he went like a bird of the air in madness.' He lived for years naked in the treetops of Ireland, from Glen Bolcáin, where the madmen gather, to the cliffs of Ailsa Craig, eating watercress and drinking from springs, and making poems in praise of each tree and of the stag's belling. He is the Irish brother of the Welsh Myrddin, and the tale itself says he met a British wild man in the wood.",
+   "links": [
+    "nb-myrddin",
+    "lr-forest"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    100,
+    1200
+   ],
+   "recorded": "c. 1100",
+   "sources": [
+    "mythtales: Death of Eochu mac Maireda (the Book of the Dun Cow)",
+    "annals: 558"
+   ],
+   "scholarship": [
+    "Carey 2002",
+    "Ó hÓgáin 2006"
+   ],
+   "place": {
+    "name": "Lough Neagh",
+    "lat": 54.6,
+    "lon": -6.4,
+    "exact": false
+   },
+   "id": "rx-liban",
+   "name": "Líban and the flood of Lough Neagh",
+   "forms": [
+    "Lí Ban",
+    "Muirgen"
+   ],
+   "short": "Líban of Lough Neagh",
+   "kind": "tale",
+   "line": "A woman who lived three hundred years under the lake as half a salmon.",
+   "text": "A well was left uncovered by the woman who kept it. It burst and drowned King Eochu and his house, and Lough Neagh was made. His daughter Líban lived on in her bower under the water with her lap dog. She was turned to a salmon from the waist down and the dog to an otter, and so she swam for three hundred years. She was taken in a net about 558 and baptised as Muirgen, 'sea-born', and died at once and went to heaven.",
+   "links": [
+    "ir-boand",
+    "ir-sinann"
+   ]
+  }
+ ]
+}

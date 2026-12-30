@@ -1,0 +1,246 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "parisii",
+  "order": 40,
+  "name": "Parisii",
+  "native": "Parisii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 48.85,
+   "lon": 2.35
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "god": "The gods of the Parisii stand on the Pillar of the Boatmen, told under Sacred Sites: Esus, Tarvos Trigaranus, Cernunnos and Smertrios.",
+   "festival": "No feast of the Parisii has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Parisii has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Parisii (Caesar)",
+   "Lutetia Parisiorum"
+  ],
+  "span": "From the third century BCE to the fourth century",
+  "lands": "The Seine round its islands at Paris, between the Senones and the Bellovaci.",
+  "summary": "The Parisii were a small people whose town, Lutetia, stood on an island in the Seine. They burned it and its bridges before Caesar's general Labienus in 52 BCE. Their gold coins are among the finest of Gaul. Under Tiberius their guild of river boatmen raised a pillar that shows Gaulish and Roman gods side by side with their names, the most precious single monument of the religion of Gaul.",
+  "witnesses": [
+   "Caesar, Gallic War VI.3, VII.57-62.",
+   "The Pillar of the Boatmen."
+  ],
+  "timeline": [
+   {
+    "when": "53 BCE",
+    "year": -53,
+    "text": "Caesar holds the council of Gaul at Lutetia."
+   },
+   {
+    "when": "14-37 CE",
+    "year": 14,
+    "text": "The boatmen of the Parisii dedicate their pillar to Jupiter."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      2.44,
+      48.42
+     ],
+     [
+      2.28,
+      48.33
+     ],
+     [
+      2.22,
+      48.31
+     ],
+     [
+      2.17,
+      48.3
+     ],
+     [
+      2.12,
+      48.3
+     ],
+     [
+      2.05,
+      48.34
+     ],
+     [
+      2.02,
+      48.36
+     ],
+     [
+      1.97,
+      48.42
+     ],
+     [
+      1.93,
+      48.48
+     ],
+     [
+      1.88,
+      48.59
+     ],
+     [
+      1.84,
+      48.66
+     ],
+     [
+      1.84,
+      48.71
+     ],
+     [
+      1.85,
+      48.78
+     ],
+     [
+      1.89,
+      48.86
+     ],
+     [
+      2.02,
+      49.07
+     ],
+     [
+      2.04,
+      49.12
+     ],
+     [
+      2.09,
+      49.16
+     ],
+     [
+      2.3,
+      49.26
+     ],
+     [
+      2.33,
+      49.23
+     ],
+     [
+      2.45,
+      49.08
+     ],
+     [
+      2.6,
+      49.02
+     ],
+     [
+      2.64,
+      48.98
+     ],
+     [
+      2.67,
+      48.95
+     ],
+     [
+      2.68,
+      48.9
+     ],
+     [
+      2.68,
+      48.81
+     ],
+     [
+      2.7,
+      48.71
+     ],
+     [
+      2.7,
+      48.68
+     ],
+     [
+      2.67,
+      48.64
+     ],
+     [
+      2.63,
+      48.6
+     ],
+     [
+      2.52,
+      48.5
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    14,
+    37
+   ],
+   "recorded": "14-37 CE",
+   "sources": [
+    "inscriptions: CIL XIII 3026"
+   ],
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "place": {
+    "name": "Notre-Dame on the Île de la Cité where the pillar was found",
+    "lat": 48.853,
+    "lon": 2.35,
+    "exact": true
+   },
+   "id": "pa-pillar",
+   "name": "The Pillar of the Boatmen",
+   "forms": [
+    "Nautae Parisiaci"
+   ],
+   "line": "Four carved blocks that name Esus, Tarvos Trigaranus, Cernunnos and Smertrios.",
+   "text": "In 1711 workmen digging under the choir of Notre-Dame found four stone blocks that had been built into a late Roman wall. They had formed a pillar some five metres high. The dedication reads, 'When Tiberius Caesar Augustus was emperor, the boatmen of the Parisii set this up at public cost to Jupiter Best and Greatest.' The sides show the boatmen themselves, bearded and armed, and sixteen gods. Jupiter, Vulcan, Castor and Pollux stand beside Esus felling his tree, the bull with three cranes, antlered Cernunnos and Smertrios with his club, each with his name cut above. Within a lifetime of the conquest the men who worked the Seine set their own gods and Rome's on one monument.",
+   "links": [
+    "gl-esus",
+    "gl-tarvos",
+    "gl-cernunnos",
+    "gl-smertrios"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    700
+   ],
+   "recorded": "7th-9th century, of the Roman age",
+   "sources": [
+    "archaeology: Montmartre",
+    "saintslives: Fredegar, Chronicle IV.55 (Mons Mercore), and Hilduin, Passion of Saint Denis (9th century)"
+   ],
+   "scholarship": [
+    "Duval 1976"
+   ],
+   "place": {
+    "name": "Montmartre",
+    "lat": 48.887,
+    "lon": 2.343,
+    "exact": true
+   },
+   "id": "pa-montmartre",
+   "name": "The Hill of Mars or Mercury",
+   "forms": [
+    "Mons Mercurii",
+    "Mons Martis"
+   ],
+   "line": "The height above Paris where temples stood.",
+   "text": "On Montmartre stood temples of the Roman age, and early medieval books call the hill Mons Mercurii and Mons Martis. Legend sets the death of Saint Denis there. Caesar says that Mercury was the god the Gauls honoured most, and heights all over Gaul were given to him.",
+   "links": [
+    "gl-lugus",
+    "av-dumias"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "deifr",
+  "order": 253,
+  "name": "Deifr",
+  "native": "Deifr",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 54.0,
+   "lon": -0.8
+  },
+  "years": [
+   400,
+   600
+  ],
+  "forms": [
+   "Deifr; Deur",
+   "Deira (the English kingdom that kept the name)"
+  ],
+  "span": "Fifth and sixth centuries",
+  "lands": "The wolds and vale of east Yorkshire, between the Humber and the Tees.",
+  "summary": "Deifr was the British land north of the Humber that became the English kingdom of Deira. Its name is British, from the word for waters or for oaks. In the Gododdin the men of Deifr and Bryneich are the enemy, and the poet counts the warriors of the north who fell against them at Catraeth.",
+  "witnesses": [
+   "History of the Britons 61.",
+   "Y Gododdin."
+  ],
+  "timeline": [
+   {
+    "when": "c. 560",
+    "year": 560,
+    "text": "Ælle rules Deira."
+   },
+   {
+    "when": "c. 600",
+    "year": 600,
+    "text": "The men of Deifr fight at Catraeth."
+   }
+  ],
+  "territory": {
+   "around": 550,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.35,
+      54.2
+     ],
+     [
+      -1.3,
+      54.31
+     ],
+     [
+      -1.21,
+      54.39
+     ],
+     [
+      -1.09,
+      54.46
+     ],
+     [
+      -0.94,
+      54.49
+     ],
+     [
+      -0.76,
+      54.49
+     ],
+     [
+      -0.53,
+      54.45
+     ],
+     [
+      -0.45,
+      54.37
+     ],
+     [
+      -0.37,
+      54.25
+     ],
+     [
+      -0.28,
+      54.22
+     ],
+     [
+      -0.23,
+      54.16
+     ],
+     [
+      -0.08,
+      54.11
+     ],
+     [
+      -0.16,
+      54.08
+     ],
+     [
+      -0.22,
+      54.02
+     ],
+     [
+      -0.15,
+      53.9
+     ],
+     [
+      0.12,
+      53.66
+     ],
+     [
+      0.05,
+      53.64
+     ],
+     [
+      0.03,
+      53.65
+     ],
+     [
+      -0.09,
+      53.63
+     ],
+     [
+      -0.26,
+      53.74
+     ],
+     [
+      -0.54,
+      53.71
+     ],
+     [
+      -0.64,
+      53.73
+     ],
+     [
+      -0.73,
+      53.7
+     ],
+     [
+      -0.69,
+      53.69
+     ],
+     [
+      -0.62,
+      53.71
+     ],
+     [
+      -0.53,
+      53.68
+     ],
+     [
+      -0.28,
+      53.71
+     ],
+     [
+      -0.2,
+      53.63
+     ],
+     [
+      -1.04,
+      53.68
+     ],
+     [
+      -1.18,
+      53.73
+     ],
+     [
+      -1.27,
+      53.81
+     ],
+     [
+      -1.34,
+      53.92
+     ],
+     [
+      -1.36,
+      54.08
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to Deifr is told here.",
+   "festival": "No feast peculiar to Deifr is told here.",
+   "site": "No holy place in the land of Deifr is told here.",
+   "rite": "No rite peculiar to Deifr is told here. The rites of their kin are told on the page of the Celtic peoples.",
+   "lore": "No tale or picture of the world peculiar to Deifr is told here. What their kin told is on the page of the Britons of the Old North."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

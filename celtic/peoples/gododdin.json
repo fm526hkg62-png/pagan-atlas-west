@@ -1,0 +1,329 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "gododdin",
+  "order": 186,
+  "name": "Gododdin",
+  "native": "Gododdin",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 55.9,
+   "lon": -2.9
+  },
+  "years": [
+   400,
+   640
+  ],
+  "forms": [
+   "Gododdin (Welsh, from Votadini)",
+   "Guotodin",
+   "Manaw Gododdin (the district on the Forth)",
+   "Din Eidyn (Edinburgh)"
+  ],
+  "span": "From the fifth century to the English capture of Edinburgh in 638",
+  "lands": "Lothian and the Borders, from the Forth to the Tweed and beyond.",
+  "summary": "The Gododdin are the Votadini of Roman times under the later form of their name. Their chief seat moved from Traprain Law to the rock of Edinburgh, Din Eidyn. About 600 their lord Mynyddog feasted a picked war band of three hundred for a year and sent it against the English at Catraeth, where nearly all fell. The elegies made for them by the poet Aneirin are the oldest long poem in Welsh. From their district of Manaw came Cunedda, founder of Gwynedd.",
+  "witnesses": [
+   "Aneirin, Y Gododdin.",
+   "Nennius 62.",
+   "Annals of Ulster 638."
+  ],
+  "timeline": [
+   {
+    "when": "c. 440",
+    "year": 440,
+    "text": "Cunedda leaves Manaw Gododdin for Wales in the tradition."
+   },
+   {
+    "when": "c. 600",
+    "year": 600,
+    "text": "The war band falls at Catraeth."
+   },
+   {
+    "when": "638",
+    "year": 638,
+    "text": "The siege of Edinburgh."
+   }
+  ],
+  "territory": {
+   "around": 580,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -2.07,
+      54.81
+     ],
+     [
+      -2.14,
+      54.83
+     ],
+     [
+      -2.23,
+      54.89
+     ],
+     [
+      -2.47,
+      55.09
+     ],
+     [
+      -2.72,
+      55.28
+     ],
+     [
+      -2.81,
+      55.34
+     ],
+     [
+      -2.89,
+      55.38
+     ],
+     [
+      -2.96,
+      55.4
+     ],
+     [
+      -3.08,
+      55.41
+     ],
+     [
+      -3.16,
+      55.4
+     ],
+     [
+      -3.2,
+      55.41
+     ],
+     [
+      -3.27,
+      55.44
+     ],
+     [
+      -3.3,
+      55.47
+     ],
+     [
+      -3.34,
+      55.51
+     ],
+     [
+      -3.42,
+      55.63
+     ],
+     [
+      -3.47,
+      55.69
+     ],
+     [
+      -3.53,
+      55.73
+     ],
+     [
+      -3.6,
+      55.76
+     ],
+     [
+      -3.69,
+      55.78
+     ],
+     [
+      -3.76,
+      55.81
+     ],
+     [
+      -3.83,
+      55.84
+     ],
+     [
+      -3.88,
+      55.88
+     ],
+     [
+      -3.95,
+      55.96
+     ],
+     [
+      -3.98,
+      56.0
+     ],
+     [
+      -4.01,
+      56.08
+     ],
+     [
+      -4.01,
+      56.11
+     ],
+     [
+      -4.0,
+      56.13
+     ],
+     [
+      -3.98,
+      56.14
+     ],
+     [
+      -3.89,
+      56.14
+     ],
+     [
+      -3.73,
+      56.12
+     ],
+     [
+      -3.34,
+      56.06
+     ],
+     [
+      -3.23,
+      56.05
+     ],
+     [
+      -3.34,
+      56.03
+     ],
+     [
+      -3.84,
+      56.11
+     ],
+     [
+      -3.66,
+      56.01
+     ],
+     [
+      -3.08,
+      55.95
+     ],
+     [
+      -2.94,
+      55.97
+     ],
+     [
+      -2.84,
+      56.05
+     ],
+     [
+      -2.63,
+      56.05
+     ],
+     [
+      -2.58,
+      56.0
+     ],
+     [
+      -2.33,
+      55.95
+     ],
+     [
+      -1.93,
+      55.72
+     ],
+     [
+      -1.65,
+      55.45
+     ],
+     [
+      -1.6,
+      55.35
+     ],
+     [
+      -1.6,
+      55.25
+     ],
+     [
+      -1.65,
+      55.15
+     ],
+     [
+      -1.84,
+      54.97
+     ],
+     [
+      -2.01,
+      54.81
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Gododdin has an entry of its own. What is known of their gods stands under the other headings of this page.",
+   "festival": "No feast of the Gododdin has an entry of its own. See the other headings of this page.",
+   "site": "No holy place of the Gododdin has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page.",
+   "rite": "No rite of the Gododdin has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Celtic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    580,
+    640
+   ],
+   "recorded": "7th-13th century",
+   "sources": [
+    "welshpoetry: Y Gododdin"
+   ],
+   "scholarship": [
+    "Koch 1997",
+    "Jarman 1988",
+    "Jackson 1969"
+   ],
+   "place": {
+    "name": "Edinburgh Castle Rock, Din Eidyn",
+    "lat": 55.9486,
+    "lon": -3.2008,
+    "exact": true
+   },
+   "id": "gg-mead",
+   "name": "The mead feast of Din Eidyn",
+   "forms": [
+    "Y Gododdin"
+   ],
+   "contested": "Some read 'Mynyddog Mwynfawr' as the hill court of Edinburgh itself and not as the name of a lord.",
+   "kind": "tale",
+   "line": "Three hundred warriors feasted for a year and paid for their mead with their lives.",
+   "text": "'Men went to Catraeth, their host was swift. Fresh mead was their feast and it was their poison. Three hundred fighting by command, and after the joyful cry there was silence. Though they went to churches to do penance, the certain meeting with death came to them.' Mynyddog the Wealthy gathered chosen men from all the British lands at his hall on the rock of Eidyn and feasted them for a year on mead and wine from gold cups and horns. They rode to Catraeth wearing gold torcs, and one, or three, returned. To 'pay for one's mead' is to die for the lord who gave it. Each stanza names a man: 'He fed black ravens on the rampart of a fortress, though he was no Arthur.' 'Before his wedding feast he was food for crows.'",
+   "links": [
+    "ct-torc",
+    "gl-feast",
+    "vp-traprain"
+   ],
+   "short": "Din Eidyn"
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1200
+   ],
+   "recorded": "12th century",
+   "sources": [
+    "samson: fragmentary Life of Kentigern, and Jocelin of Furness, Life of Kentigern 1-4"
+   ],
+   "scholarship": [
+    "Clarkson 2016"
+   ],
+   "place": {
+    "name": "Traprain Law",
+    "lat": 55.963,
+    "lon": -2.672,
+    "exact": true
+   },
+   "id": "gg-teneu",
+   "name": "The daughter of Leudonus",
+   "forms": [
+    "Teneu",
+    "Thaney"
+   ],
+   "kind": "tale",
+   "line": "A king's daughter thrown from Traprain Law, who lived.",
+   "text": "Teneu, daughter of King Leudonus, from whom Lothian has its name, was with child and would not name a husband. Her father had her thrown in a cart from the top of Traprain Law, and she was unhurt. Then she was set adrift in a skin boat without oars at the mouth of the Forth, and the fish followed her out to sea. She came ashore at Culross and bore Kentigern, the saint of Glasgow. Traprain Law was the chief place of the Votadini, where the great silver treasure was found.",
+   "links": [
+    "vp-traprain"
+   ]
+  }
+ ]
+}

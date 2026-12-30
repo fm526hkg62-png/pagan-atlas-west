@@ -1,0 +1,98 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "manimi",
+  "order": 58,
+  "name": "Manimi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 51.3,
+   "lon": 18.9
+  },
+  "years": [
+   1,
+   200
+  ],
+  "forms": [
+   "Manimi (Tacitus)",
+   "Lougoi Omanoi (Ptolemy)"
+  ],
+  "span": "The first and second centuries",
+  "lands": "Within the Lugian country, perhaps on the middle Oder.",
+  "summary": "The Manimi are the third of the Lugian peoples in Tacitus's list, and Ptolemy's Lugii Omani are held to be the same. Only the name is known.",
+  "witnesses": [
+   "Tacitus, Germania 43; Ptolemy, Geography II.11."
+  ],
+  "timeline": [
+   {
+    "when": "98 CE",
+    "year": 98,
+    "text": "Tacitus lists the Manimi."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      18.33,
+      51.07
+     ],
+     [
+      18.93,
+      52.23
+     ],
+     [
+      19.27,
+      52.52
+     ],
+     [
+      19.67,
+      52.56
+     ],
+     [
+      21.09,
+      52.07
+     ],
+     [
+      21.72,
+      51.51
+     ],
+     [
+      21.82,
+      51.14
+     ],
+     [
+      21.59,
+      50.64
+     ],
+     [
+      20.86,
+      50.56
+     ],
+     [
+      18.57,
+      50.65
+     ],
+     [
+      18.36,
+      50.75
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Manimi is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Manimi is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Manimi is named in the sources.",
+   "rite": "No rite of the Manimi is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Manimi pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

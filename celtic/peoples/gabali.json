@@ -1,0 +1,256 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "gabali",
+  "order": 58,
+  "name": "Gabali",
+  "native": "Gabali",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.6,
+   "lon": 3.4
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "site": "The holy lake of Helanus is told under Festivals with its feast.",
+   "god": "No god or spirit of the Gabali has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "rite": "No rite of the Gabali has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Gabali (Caesar)",
+   "Anderitum (Javols)"
+  ],
+  "span": "From the first century BCE to the sixth century",
+  "lands": "The Gévaudan, the granite highlands of the Lozère and the Aubrac.",
+  "summary": "The Gabali were hill people, dependants of the Arverni, known for their cheese and their silver. Their name lives in the Gévaudan. In the sixth century Gregory of Tours described how the country folk had gathered at a lake on one of their mountains, the fullest account of a Gaulish water festival that we have.",
+  "witnesses": [
+   "Caesar, Gallic War VII.7, 64, 75.",
+   "Pliny, Natural History XI.240.",
+   "Gregory of Tours, Glory of the Confessors 2."
+  ],
+  "timeline": [
+   {
+    "when": "52 BCE",
+    "year": -52,
+    "text": "The Gabali attack the Helvii for Vercingetorix."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      3.23,
+      44.25
+     ],
+     [
+      3.07,
+      44.34
+     ],
+     [
+      2.98,
+      44.37
+     ],
+     [
+      2.93,
+      44.37
+     ],
+     [
+      2.89,
+      44.39
+     ],
+     [
+      2.85,
+      44.42
+     ],
+     [
+      2.81,
+      44.48
+     ],
+     [
+      2.74,
+      44.6
+     ],
+     [
+      2.73,
+      44.65
+     ],
+     [
+      2.73,
+      44.68
+     ],
+     [
+      2.74,
+      44.71
+     ],
+     [
+      2.83,
+      44.83
+     ],
+     [
+      2.95,
+      44.96
+     ],
+     [
+      3.18,
+      45.02
+     ],
+     [
+      3.24,
+      45.01
+     ],
+     [
+      3.38,
+      45.03
+     ],
+     [
+      3.47,
+      45.03
+     ],
+     [
+      3.5,
+      45.02
+     ],
+     [
+      3.52,
+      45.0
+     ],
+     [
+      3.57,
+      44.95
+     ],
+     [
+      3.63,
+      44.88
+     ],
+     [
+      3.66,
+      44.86
+     ],
+     [
+      3.7,
+      44.83
+     ],
+     [
+      3.74,
+      44.82
+     ],
+     [
+      3.84,
+      44.8
+     ],
+     [
+      3.92,
+      44.77
+     ],
+     [
+      3.98,
+      44.72
+     ],
+     [
+      4.01,
+      44.68
+     ],
+     [
+      4.02,
+      44.63
+     ],
+     [
+      4.03,
+      44.56
+     ],
+     [
+      4.01,
+      44.37
+     ],
+     [
+      3.99,
+      44.27
+     ],
+     [
+      3.97,
+      44.24
+     ],
+     [
+      3.91,
+      44.19
+     ],
+     [
+      3.85,
+      44.11
+     ],
+     [
+      3.77,
+      44.05
+     ],
+     [
+      3.73,
+      44.04
+     ],
+     [
+      3.69,
+      44.03
+     ],
+     [
+      3.63,
+      44.03
+     ],
+     [
+      3.57,
+      44.06
+     ],
+     [
+      3.5,
+      44.1
+     ],
+     [
+      3.31,
+      44.23
+     ],
+     [
+      3.28,
+      44.24
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "festival",
+   "years": [
+    100,
+    500
+   ],
+   "recorded": "c. 590, of an earlier time",
+   "sources": [
+    "gregory: 2"
+   ],
+   "scholarship": [
+    "Duval 1976",
+    "Brunaux 2000"
+   ],
+   "place": {
+    "name": "The lake of Saint-Andéol on the Aubrac",
+    "lat": 44.628,
+    "lon": 3.035,
+    "exact": false
+   },
+   "id": "gb-helanus",
+   "name": "The feast at Lake Helanus",
+   "when": "Once a year for three days; the day is not given, and the pilgrimage that replaced it was held on the second Sunday of July",
+   "line": "Three days of offerings cast into a mountain lake, with feasting and a storm on the last day.",
+   "text": "'In the territory of the Gabali there was a mountain named Helanus with a large lake. At a fixed time a crowd of country people would make offerings to that lake, as it were. They threw into it linen cloths and garments, fleeces of wool, models of cheese and wax and bread, each according to his means. They came with their wagons, brought food and drink, sacrificed animals and feasted for three days. On the fourth day, when they were to leave, a great storm with thunder and lightning came over them.' So Gregory. A bishop built a church of Saint Hilary on the shore and the people brought their gifts there instead. The lake is held to be that of Saint-Andéol on the Aubrac, where a pilgrimage was kept until the nineteenth century and coins were still thrown into the water.",
+   "links": [
+    "ct-waters"
+   ]
+  }
+ ]
+}

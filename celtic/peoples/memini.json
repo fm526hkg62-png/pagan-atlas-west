@@ -1,0 +1,184 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "memini",
+  "order": 221,
+  "name": "Memini",
+  "native": "Memini",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.055,
+   "lon": 5.05
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "site": "The hills where Mars Nabelcus had his altars are told under Gods.",
+   "festival": "No feast of the Memini has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Memini has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Memini",
+   "Carpentoracte Meminorum (Carpentras)"
+  ],
+  "span": "First century BCE to the Roman age",
+  "lands": "The plain of Carpentras under Mont Ventoux.",
+  "summary": "The Memini were a small people between the Cavares and the Vocontii. Pliny names their town, Carpentoracte of the Memini. On the hills above their plain the mountain Mars called Nabelcus had his altars.",
+  "witnesses": [
+   "Pliny, Natural History III.36."
+  ],
+  "timeline": [
+   {
+    "when": "c. 77 CE",
+    "year": 77,
+    "text": "Pliny names Carpentoracte of the Memini."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.0,
+      43.93
+     ],
+     [
+      4.97,
+      43.94
+     ],
+     [
+      4.95,
+      43.97
+     ],
+     [
+      4.96,
+      44.04
+     ],
+     [
+      4.95,
+      44.1
+     ],
+     [
+      4.97,
+      44.12
+     ],
+     [
+      5.01,
+      44.13
+     ],
+     [
+      5.08,
+      44.16
+     ],
+     [
+      5.13,
+      44.16
+     ],
+     [
+      5.17,
+      44.14
+     ],
+     [
+      5.2,
+      44.09
+     ],
+     [
+      5.23,
+      44.08
+     ],
+     [
+      5.27,
+      44.09
+     ],
+     [
+      5.33,
+      44.13
+     ],
+     [
+      5.5,
+      44.26
+     ],
+     [
+      5.5,
+      44.12
+     ],
+     [
+      5.49,
+      44.08
+     ],
+     [
+      5.47,
+      44.04
+     ],
+     [
+      5.44,
+      44.02
+     ],
+     [
+      5.38,
+      44.0
+     ],
+     [
+      5.34,
+      43.99
+     ],
+     [
+      5.25,
+      44.0
+     ],
+     [
+      5.22,
+      43.99
+     ],
+     [
+      5.18,
+      43.93
+     ],
+     [
+      5.16,
+      43.92
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: Saint-Didier and Monieux"
+   ],
+   "scholarship": [
+    "Duval 1976"
+   ],
+   "place": {
+    "name": "Monieux",
+    "lat": 44.069,
+    "lon": 5.358,
+    "exact": false
+   },
+   "id": "mw-nabelcus",
+   "name": "Mars Nabelcus",
+   "forms": [
+    "Nabelcus"
+   ],
+   "line": "A Mars of the hills round Mont Ventoux.",
+   "text": "Mars Nabelcus has altars on the hills round Mont Ventoux, at Monieux above the gorge of the Nesque and at Saint-Didier near Carpentras. He is a mountain Mars like Albiorix and Rudianus among the Vocontii. The meaning of the name is not known.",
+   "links": [
+    "vc-albiorix",
+    "vc-vintur"
+   ]
+  }
+ ]
+}

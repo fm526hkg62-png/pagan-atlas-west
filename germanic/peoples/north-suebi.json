@@ -1,0 +1,110 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "north-suebi",
+  "order": 141,
+  "name": "North Swabians",
+  "native": "Nordsuavi",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 51.8,
+   "lon": 11.45
+  },
+  "years": [
+   568,
+   900
+  ],
+  "forms": [
+   "Nordsuavi; Suavi (Frankish annals); Suevon, Schwabengau (their district)"
+  ],
+  "span": "From their settlement in 568 to the ninth century",
+  "lands": "The country between the Bode and the Saale east of the Harz, afterwards called the Schwabengau.",
+  "summary": "Saxons of this country went to Italy with the Lombards in 568. Gregory of Tours says that the Frankish kings Chlothar and Sigibert settled Suebi and other peoples on the land they left, though Chlothar had died in 561. The Saxons came back twenty-six thousand strong and fought to recover it. Twenty thousand of them fell in the first battle, Gregory of Tours says, and they lost the second as well. The survivors swore not to cut hair or beard until they were avenged. The Swabians kept the land, and Widukind notes that they lived by other laws than the Saxons. Their own religion is told on the page of the Suebi.",
+  "witnesses": [
+   "Gregory of Tours, Histories V.15.",
+   "Paul the Deacon, History of the Lombards II.6; III.7.",
+   "Widukind of Corvey I.14."
+  ],
+  "timeline": [
+   {
+    "when": "568",
+    "year": 568,
+    "text": "Suebi are settled between the Bode and the Saale about this time."
+   },
+   {
+    "when": "c. 573",
+    "year": 573,
+    "text": "The returning Saxons are twice defeated by them."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      11.98,
+      51.81
+     ],
+     [
+      11.91,
+      51.49
+     ],
+     [
+      11.34,
+      51.34
+     ],
+     [
+      11.2,
+      51.49
+     ],
+     [
+      11.36,
+      52.03
+     ],
+     [
+      11.89,
+      51.94
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the North Swabians is named in the sources. The gods of their kin are told on the page of the Suebi.",
+   "festival": "No feast of the North Swabians is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the North Swabians is named in the sources.",
+   "lore": "No old account of how the North Swabians pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  }
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    568,
+    580
+   ],
+   "recorded": "c. 590",
+   "sources": [
+    "gregory V.15"
+   ],
+   "scholarship": [
+    "Springer 2004"
+   ],
+   "place": {
+    "name": "The Schwabengau, between Bode and Saale",
+    "lat": 51.8,
+    "lon": 11.45,
+    "exact": false
+   },
+   "id": "nr-hair-vow",
+   "name": "The Saxons' vow of hair and beard",
+   "line": "After a lost battle the survivors swore to cut neither hair nor beard until they had taken vengeance.",
+   "text": "Gregory of Tours tells that when the Saxons came back from Italy, the Swabians offered them a third of the land, then half, then two thirds, and at last all the cattle as well, to keep the peace. The Saxons refused. They had already divided the Swabians' wives among themselves in thought. In the first battle twenty thousand Saxons fell. 'Those who were left swore that none of them would cut beard or hair until they had avenged themselves on their enemies.' They fought again and were beaten again. The vow is the same that Tacitus tells of the Chatti and that Civilis took when he let his hair grow, dyed red, until the legions were destroyed.",
+   "links": [
+    "cb-iron-ring"
+   ]
+  }
+ ]
+}

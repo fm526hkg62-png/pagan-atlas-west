@@ -1,0 +1,211 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "berones",
+  "order": 125,
+  "name": "Berones",
+  "native": "Berones",
+  "family": "Celtic",
+  "branch": "Hispano-Celtic",
+  "centre": {
+   "lat": 42.4,
+   "lon": -2.55
+  },
+  "years": [
+   -400,
+   400
+  ],
+  "absences": {
+   "god": "Dercetius, the god of the mountain above San Millán, is told under Sacred Sites.",
+   "festival": "No feast of the Berones has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Berones has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Celts of Spain and Portugal.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Celtic peoples."
+  },
+  "forms": [
+   "Berones (Livy, Strabo)",
+   "Varia; Tritium; Libia (their towns)"
+  ],
+  "span": "From the third century BCE to the Roman age",
+  "lands": "The upper Ebro in La Rioja, round Logroño.",
+  "summary": "Strabo says that the Berones, neighbours of the Celtiberians on the north, 'took their origin from the Celtic migration'. They held the Rioja, with their chief town at Varia on the Ebro, and fought beside Rome against Sertorius. The coins of their mints carry the horseman with a lance who rides on Celtiberian silver. Their god Dercetius was the mountain above San Millán.",
+  "witnesses": [
+   "Strabo III.4.5, 12.",
+   "Livy, fragment of book XCI."
+  ],
+  "timeline": [
+   {
+    "when": "76 BCE",
+    "year": -76,
+    "text": "Sertorius marches through the land of the Berones."
+   }
+  ],
+  "territory": {
+   "around": -150,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.19,
+      42.32
+     ],
+     [
+      -3.21,
+      42.36
+     ],
+     [
+      -3.21,
+      42.38
+     ],
+     [
+      -3.14,
+      42.44
+     ],
+     [
+      -3.04,
+      42.55
+     ],
+     [
+      -2.92,
+      42.64
+     ],
+     [
+      -2.74,
+      42.75
+     ],
+     [
+      -2.71,
+      42.77
+     ],
+     [
+      -2.69,
+      42.81
+     ],
+     [
+      -2.57,
+      42.74
+     ],
+     [
+      -2.42,
+      42.67
+     ],
+     [
+      -2.19,
+      42.58
+     ],
+     [
+      -2.02,
+      42.5
+     ],
+     [
+      -1.97,
+      42.47
+     ],
+     [
+      -1.94,
+      42.44
+     ],
+     [
+      -1.94,
+      42.41
+     ],
+     [
+      -1.95,
+      42.37
+     ],
+     [
+      -2.02,
+      42.27
+     ],
+     [
+      -2.07,
+      42.23
+     ],
+     [
+      -2.13,
+      42.2
+     ],
+     [
+      -2.2,
+      42.19
+     ],
+     [
+      -2.28,
+      42.2
+     ],
+     [
+      -2.42,
+      42.21
+     ],
+     [
+      -2.61,
+      42.19
+     ],
+     [
+      -2.65,
+      42.19
+     ],
+     [
+      -2.67,
+      42.2
+     ],
+     [
+      -2.72,
+      42.23
+     ],
+     [
+      -2.74,
+      42.24
+     ],
+     [
+      -2.79,
+      42.22
+     ],
+     [
+      -2.99,
+      42.13
+     ],
+     [
+      -3.15,
+      42.28
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1,
+    650
+   ],
+   "recorded": "1st-3rd century and c. 640",
+   "sources": [
+    "inscriptions: CIL II 5809 San Millán de la Cogolla",
+    "saintslives: Braulio, Life of Saint Aemilian"
+   ],
+   "scholarship": [
+    "Olivares 2002",
+    "Marco Simón 2005"
+   ],
+   "place": {
+    "name": "The San Lorenzo massif",
+    "lat": 42.24,
+    "lon": -2.97,
+    "exact": false
+   },
+   "id": "bz-dercetius",
+   "name": "Dercetius",
+   "forms": [
+    "Dercetius",
+    "Mons Dircetius"
+   ],
+   "line": "A god who was a mountain.",
+   "text": "An altar at San Millán de la Cogolla in La Rioja honours the god Dercetius. Centuries later, about 640, Bishop Braulio writes that the hermit Aemilian withdrew 'to the farthest places of Mount Dircetius'. The god was the mountain itself, the massif of San Lorenzo above the valley. His name is read 'the one who is seen from afar' or 'the watcher'.",
+   "links": [
+    "tw-candamius"
+   ]
+  }
+ ]
+}

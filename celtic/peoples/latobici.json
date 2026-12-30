@@ -1,0 +1,159 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "latobici",
+  "order": 112,
+  "name": "Latobici",
+  "native": "Latobici",
+  "family": "Celtic",
+  "branch": "Eastern Celtic",
+  "centre": {
+   "lat": 45.9,
+   "lon": 15.5
+  },
+  "years": [
+   -100,
+   300
+  ],
+  "absences": {
+   "site": "The temples of Latobius stood in Noricum and are told with the Norici.",
+   "god": "Latobius, the god whose name the people bears, is told under Cosmos and Lore and with the gods of the Norici.",
+   "festival": "No feast of the Latobici has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Latobici has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Celtic peoples."
+  },
+  "forms": [
+   "Latobici; Latovici (Pliny, Ptolemy)",
+   "Praetorium Latobicorum (Trebnje); Municipium Latobicorum (Neviodunum)"
+  ],
+  "span": "From the first century BCE to the third century",
+  "lands": "Lower Carniola, on the Krka and the Sava below Ljubljana.",
+  "summary": "The Latobici lived between the Taurisci and the Pannonians. Their towns were Neviodunum, 'the new fort', and the post station at Trebnje, both of which bear their name in Roman records. They buried their dead in urns shaped like little houses with a door. Their name is formed from that of the god Latobius, 'the people of Latobius', whose temples stood in Noricum.",
+  "witnesses": [
+   "Pliny, Natural History III.148.",
+   "Ptolemy II.14.",
+   "Inscriptions of Trebnje and Drnovo."
+  ],
+  "timeline": [
+   {
+    "when": "c. 70 CE",
+    "year": 70,
+    "text": "Neviodunum becomes a Roman town under the Flavian emperors."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      15.28,
+      46.03
+     ],
+     [
+      15.37,
+      46.07
+     ],
+     [
+      15.47,
+      46.08
+     ],
+     [
+      15.58,
+      46.07
+     ],
+     [
+      15.66,
+      46.04
+     ],
+     [
+      15.71,
+      45.99
+     ],
+     [
+      15.73,
+      45.92
+     ],
+     [
+      15.72,
+      45.83
+     ],
+     [
+      15.68,
+      45.75
+     ],
+     [
+      15.63,
+      45.68
+     ],
+     [
+      15.55,
+      45.62
+     ],
+     [
+      15.45,
+      45.58
+     ],
+     [
+      15.36,
+      45.55
+     ],
+     [
+      15.28,
+      45.56
+     ],
+     [
+      15.21,
+      45.59
+     ],
+     [
+      15.14,
+      45.66
+     ],
+     [
+      15.11,
+      45.73
+     ],
+     [
+      15.11,
+      45.8
+     ],
+     [
+      15.14,
+      45.88
+     ],
+     [
+      15.21,
+      45.97
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    -50,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: CIL III 3925 Trebnje",
+    "pliny: III.148"
+   ],
+   "scholarship": [
+    "Šašel Kos 1999"
+   ],
+   "id": "lj-name",
+   "name": "The people of Latobius",
+   "kind": "tale",
+   "line": "A people who carried a god's name as their own.",
+   "text": "The name Latobici is built on Latobius, the Mars of the Norican hills, as the Esuvii of Gaul were named for Esus. It may mean that the people held him as their forefather and protector. No altar to him has yet been found in their own country, where the stones are for Jupiter, the Nymphs and the spirit of the place, but their house-shaped urns with a door for the soul show how they pictured the dead at home.",
+   "links": [
+    "nd-latobius"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "lexovii",
+  "order": 87,
+  "name": "Lexovii",
+  "native": "Lexovii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 49.1,
+   "lon": 0.25
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "god": "Mercury of Canetonum is told under Sacred Sites with his treasure.",
+   "festival": "No feast of the Lexovii has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Lexovii has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Lexovii (Caesar)",
+   "Noviomagus (Lisieux)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "The Pays d'Auge and the Lieuvin, between the Seine estuary and the Dives.",
+  "summary": "The Lexovii killed their own senate in 56 BCE because it would not make war on Rome. Lisieux keeps their name. In their country a rural temple of Mercury owned a silver treasure that is one of the finest to survive from antiquity.",
+  "witnesses": [
+   "Caesar, Gallic War III.9, 17, VII.75.",
+   "The treasure of Berthouville."
+  ],
+  "timeline": [
+   {
+    "when": "56 BCE",
+    "year": -56,
+    "text": "The Lexovii join Viridovix."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      0.21,
+      48.87
+     ],
+     [
+      0.16,
+      48.88
+     ],
+     [
+      0.11,
+      48.88
+     ],
+     [
+      0.05,
+      48.86
+     ],
+     [
+      -0.05,
+      48.86
+     ],
+     [
+      -0.08,
+      48.86
+     ],
+     [
+      -0.1,
+      48.88
+     ],
+     [
+      -0.12,
+      48.92
+     ],
+     [
+      -0.12,
+      48.98
+     ],
+     [
+      -0.14,
+      49.07
+     ],
+     [
+      -0.22,
+      49.28
+     ],
+     [
+      0.26,
+      49.41
+     ],
+     [
+      0.4,
+      49.38
+     ],
+     [
+      0.42,
+      49.37
+     ],
+     [
+      0.46,
+      49.33
+     ],
+     [
+      0.72,
+      49.36
+     ],
+     [
+      0.77,
+      49.36
+     ],
+     [
+      0.82,
+      49.34
+     ],
+     [
+      0.83,
+      49.33
+     ],
+     [
+      0.84,
+      49.26
+     ],
+     [
+      0.83,
+      49.22
+     ],
+     [
+      0.82,
+      49.16
+     ],
+     [
+      0.76,
+      49.04
+     ],
+     [
+      0.64,
+      48.85
+     ],
+     [
+      0.43,
+      48.82
+     ],
+     [
+      0.36,
+      48.81
+     ],
+     [
+      0.3,
+      48.82
+     ],
+     [
+      0.27,
+      48.83
+     ],
+     [
+      0.24,
+      48.86
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1,
+    275
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: CIL XIII 3183",
+    "archaeology: Berthouville"
+   ],
+   "scholarship": [
+    "Babelon 1916",
+    "Lapatin 2014"
+   ],
+   "place": {
+    "name": "Berthouville",
+    "lat": 49.181,
+    "lon": 0.632,
+    "exact": true
+   },
+   "id": "lf-berthouville",
+   "name": "The treasure of Mercury of Canetonum",
+   "forms": [
+    "Mercurius Canetonnensis"
+   ],
+   "short": "The treasure of Berthouville",
+   "line": "Ninety pieces of silver given to the Mercury of a country sanctuary.",
+   "text": "In 1830 a ploughman at Berthouville struck a tile that covered a brick chest. In it were some ninety pieces of silver weighing twenty-five kilos: jugs and cups with scenes of the Trojan war, bowls, ladles, and two statuettes of Mercury. Many are inscribed 'to Mercury of Canetonum', the old name of the place, by men and women with Gaulish and Roman names. One Quintus Domitius Tutus gave nine of the finest vessels. The sanctuary had two temples and a theatre. The treasure was hidden in the troubles of the third century and never recovered by its priests.",
+   "links": [
+    "gl-lugus"
+   ]
+  }
+ ]
+}

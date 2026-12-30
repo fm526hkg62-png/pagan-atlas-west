@@ -1,0 +1,285 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "cherusci",
+  "order": 31,
+  "name": "Cherusci",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Weser-Rhine Germanic",
+  "centre": {
+   "lat": 51.95,
+   "lon": 9.6
+  },
+  "years": [
+   -20,
+   200
+  ],
+  "forms": [
+   "Cherusci (Caesar, Tacitus)",
+   "Cherouskoi (Strabo)"
+  ],
+  "span": "From Caesar's time to the second century",
+  "lands": "Both banks of the middle Weser and east to the Harz and the Elbe.",
+  "summary": "The Cherusci were the people of Arminius. In the autumn of 9 CE he led three Roman legions under Varus into the wooded hills and destroyed them in three days. Six years later Germanicus found the field. The bones lay whitening, skulls were nailed to the trunks of trees, and in the groves nearby stood the altars at which the tribunes and senior centurions had been slain. At Kalkriese north of Osnabrück the ground of the battle has been dug. Before the fight on the Weser in 16 CE the tribes gathered in a wood sacred to Hercules. Tacitus ends his account of Arminius with the words that he was still sung among the peoples.",
+  "witnesses": [
+   "Tacitus, Annals I.55-71; II.9-26, 44-46, 88; Germania 36.",
+   "Velleius Paterculus II.117-120; Cassius Dio LVI.18-22; Strabo VII.1.4.",
+   "Excavations at Kalkriese (since 1989)."
+  ],
+  "timeline": [
+   {
+    "when": "9 CE",
+    "year": 9,
+    "text": "Arminius destroys the army of Varus."
+   },
+   {
+    "when": "15",
+    "year": 15,
+    "text": "Germanicus buries the dead of the battle."
+   },
+   {
+    "when": "16",
+    "year": 16,
+    "text": "The battles of Idistaviso and the Angrivarian wall."
+   },
+   {
+    "when": "21",
+    "year": 21,
+    "text": "Arminius is killed by his kinsmen."
+   },
+   {
+    "when": "47",
+    "year": 47,
+    "text": "The Cherusci ask Rome for Italicus, the last of the royal house, as king."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      9.78,
+      51.39
+     ],
+     [
+      8.9,
+      51.63
+     ],
+     [
+      8.75,
+      51.95
+     ],
+     [
+      8.8,
+      52.17
+     ],
+     [
+      9.47,
+      52.7
+     ],
+     [
+      9.76,
+      52.58
+     ],
+     [
+      10.05,
+      52.1
+     ],
+     [
+      11.14,
+      51.83
+     ],
+     [
+      10.22,
+      51.42
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Cherusci is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Cherusci is described in the sources. The year of their kin is told on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -20,
+    100
+   ],
+   "recorded": "c. 115 CE; excavated since 1989",
+   "sources": [
+    "tacitusann I.60-62",
+    "archaeology: Kalkriese"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Simek 1993",
+    "Wells 2003"
+   ],
+   "id": "ce-kalkriese",
+   "name": "Kalkriese",
+   "forms": [
+    "Kalkrieser Berg; saltus Teutoburgiensis ('the Teutoburg forest'; Tacitus)"
+   ],
+   "line": "The narrow pass between hill and bog where part of the army of Varus was destroyed, and where its bones were later gathered into pits.",
+   "text": "Since 1989 excavation at the foot of the Kalkriese hill has found thousands of Roman coins, none later than 9 CE, with weapons, mule bells, a cavalry mask of iron and silver and the remains of a turf wall. The wall was long taken for a German ambush, and newer digging suggests that it belonged to a Roman camp. The field was stripped. In pits lay the mixed bones of men and mules that had lain on the surface for some years before they were buried, as Tacitus says the army of Germanicus buried them in 15 CE. He describes what the soldiers saw: broken weapons, limbs of horses, heads fixed to tree trunks, and the altars in the nearby groves. Kalkriese lies west of the Cheruscan country, in the land through which the legions were marching home.",
+   "place": {
+    "name": "Kalkriese near Bramsche",
+    "lat": 52.408,
+    "lon": 8.129,
+    "exact": true
+   },
+   "links": [
+    "ce-varus-altars",
+    "ce-arminius",
+    "gm-human-offering"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -20,
+    100
+   ],
+   "recorded": "c. 115 CE",
+   "sources": [
+    "tacitusann II.12"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Simek 1993",
+    "Wells 2003"
+   ],
+   "id": "ce-hercules-grove",
+   "name": "The wood sacred to Hercules",
+   "forms": [
+    "silva Herculi sacra (Tacitus)"
+   ],
+   "line": "The holy wood beyond the Weser where the tribes gathered by night before the battle of Idistaviso.",
+   "text": "In 16 CE a deserter told Germanicus that Arminius had chosen his ground, that other peoples too had come together in a wood sacred to Hercules, and that they would try a night attack on the camp. Hercules is the Roman name for the thunder god, so the wood was Donar's. An army that musters in the god's grove places itself under his eye before it fights, and the standards kept in such groves were carried out from them.",
+   "place": {
+    "name": "East of the middle Weser; the spot is not known",
+    "lat": 52.2,
+    "lon": 9.15,
+    "exact": false
+   },
+   "links": [
+    "gm-donar",
+    "gm-groves",
+    "ce-idistaviso"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -20,
+    100
+   ],
+   "recorded": "c. 115 CE",
+   "sources": [
+    "tacitusann II.16"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Simek 1993",
+    "Wells 2003"
+   ],
+   "id": "ce-idistaviso",
+   "name": "Idistaviso",
+   "forms": [
+    "campus cui Idistaviso nomen (Tacitus)"
+   ],
+   "line": "The plain between the Weser and the hills where Arminius met Germanicus, whose name may mean 'the meadow of the Idisi'.",
+   "text": "The field lay between the Weser and a line of hills, winding as the river bends, with a tall wood behind it. Jacob Grimm proposed to read the name as Idisiaviso, the meadow of the Idisi, the mighty women of the Merseburg charm who bind hosts and loose captives. If so the battle was fought on ground named for the ladies of battle. The place has been sought near the Porta Westfalica and near Rinteln.",
+   "place": {
+    "name": "On the right bank of the middle Weser; the spot is not known",
+    "lat": 52.2,
+    "lon": 9.0,
+    "exact": false
+   },
+   "contested": "The reading of the name as 'meadow of the Idisi' requires a small change to the text of Tacitus. Many scholars accept it and some keep the transmitted form and leave it unexplained.",
+   "links": [
+    "gm-idisi",
+    "ce-hercules-grove"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -20,
+    100
+   ],
+   "recorded": "c. 115 CE",
+   "sources": [
+    "tacitusann I.61"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Simek 1993"
+   ],
+   "place": {
+    "name": "The field of the Varus battle",
+    "lat": 52.408,
+    "lon": 8.129,
+    "exact": false
+   },
+   "id": "ce-varus-altars",
+   "name": "The altars in the groves",
+   "forms": [
+    "lucis propinquis barbarae arae ('in the nearby groves the altars of the barbarians')"
+   ],
+   "line": "After the victory the Roman officers were slain at altars in the woods, and heads were fixed to the trees.",
+   "text": "Survivors showed Germanicus where the legates had fallen and where the eagles were taken, where Varus had his first wound and where he died by his own hand, 'the platform from which Arminius spoke, how many gibbets there were for the prisoners and what pits, and how in his pride he mocked the standards and the eagles.' In the groves close by stood 'the altars of the barbarians, at which they had slaughtered the tribunes and the centurions of the first rank.' The victory was given back to the gods in the persons of the enemy's leaders, the heads were hung on the trees of the holy wood, and the eagles were shared among the tribes and kept in their sanctuaries. The groves stood beside the battlefield, a little west of the Cheruscans' own land.",
+   "quotes": [
+    {
+     "src": "tacitusann",
+     "at": "I.61",
+     "lang": "Latin",
+     "orig": "lucis propinquis barbarae arae, apud quas tribunos ac primorum ordinum centuriones mactaverant",
+     "en": "in the nearby groves were the altars of the barbarians, at which they had slaughtered the tribunes and the centurions of the first rank",
+     "checked": true
+    }
+   ],
+   "links": [
+    "ce-kalkriese",
+    "gm-human-offering",
+    "gm-groves"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    9,
+    120
+   ],
+   "recorded": "c. 115 CE",
+   "sources": [
+    "tacitusann II.88"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Wells 2003"
+   ],
+   "id": "ce-arminius",
+   "name": "The songs of Arminius",
+   "kind": "tale",
+   "forms": [
+    "Arminius (Tacitus), Armenios (Strabo)",
+    "canitur adhuc barbaras apud gentes ('he is still sung among the barbarian peoples')"
+   ],
+   "line": "The liberator of Germany was remembered in song a century after his death.",
+   "text": "Arminius was killed in 21 CE, in his thirty-seventh year, by the treachery of his own kin, who feared that he aimed at kingship. Tacitus closes the book with his praise. 'Without doubt the liberator of Germany, a man who challenged the Roman people at the height of its power, with mixed fortune in battles, unbeaten in the war. He is still sung among the barbarian peoples.' The songs were of the kind that Tacitus elsewhere calls the only memory and record of the Germani. Some have thought that the hero who kills the dragon in later German and northern story, Siegfried of the Netherlands, grew from them, since the names of Arminius's house begin with the same word for victory, Segestes, Segimer, Segimund.",
+   "contested": "The link between Arminius and Siegfried is a nineteenth-century idea that some still defend and most leave open.",
+   "links": [
+    "ce-kalkriese",
+    "gm-mannus"
+   ]
+  }
+ ]
+}

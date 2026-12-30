@@ -1,0 +1,181 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "aulerci-diablintes",
+  "order": 91,
+  "name": "Aulerci Diablintes",
+  "native": "Diablintes",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 48.25,
+   "lon": -0.5
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Aulerci Diablintes; Diablinti (Caesar, Pliny)",
+   "Noviodunum (Jublains)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "The north of Maine round Jublains.",
+  "summary": "The Diablintes were the smallest branch of the Aulerci. Their town at Jublains keeps its Roman street plan, and at its northern end stood a sanctuary that had been in use since before the conquest.",
+  "witnesses": [
+   "Caesar, Gallic War III.9.",
+   "Excavations at Jublains."
+  ],
+  "timeline": [
+   {
+    "when": "56 BCE",
+    "year": -56,
+    "text": "The Diablintes join the Veneti."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.51,
+      48.37
+     ],
+     [
+      -0.42,
+      48.48
+     ],
+     [
+      -0.38,
+      48.53
+     ],
+     [
+      -0.35,
+      48.55
+     ],
+     [
+      -0.33,
+      48.52
+     ],
+     [
+      -0.26,
+      48.38
+     ],
+     [
+      -0.23,
+      48.3
+     ],
+     [
+      -0.23,
+      48.28
+     ],
+     [
+      -0.42,
+      48.15
+     ],
+     [
+      -0.53,
+      48.13
+     ],
+     [
+      -0.57,
+      48.11
+     ],
+     [
+      -0.62,
+      48.08
+     ],
+     [
+      -0.72,
+      47.99
+     ],
+     [
+      -0.78,
+      47.96
+     ],
+     [
+      -0.82,
+      47.95
+     ],
+     [
+      -0.86,
+      47.95
+     ],
+     [
+      -0.91,
+      47.99
+     ],
+     [
+      -0.92,
+      48.01
+     ],
+     [
+      -0.93,
+      48.04
+     ],
+     [
+      -0.92,
+      48.06
+     ],
+     [
+      -0.85,
+      48.13
+     ],
+     [
+      -0.76,
+      48.21
+     ],
+     [
+      -0.69,
+      48.26
+     ],
+     [
+      -0.6,
+      48.29
+     ],
+     [
+      -0.57,
+      48.34
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Aulerci Diablintes has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast of the Aulerci Diablintes has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Aulerci Diablintes has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    300
+   ],
+   "recorded": "1st century BCE-3rd century",
+   "sources": [
+    "archaeology: Jublains"
+   ],
+   "scholarship": [
+    "Naveau 1997"
+   ],
+   "place": {
+    "name": "The temple of Jublains",
+    "lat": 48.26,
+    "lon": -0.497,
+    "exact": true
+   },
+   "id": "ay-jublains",
+   "name": "The temple of Jublains",
+   "line": "A sanctuary at the head of the town, with a spring and many figures of a mother goddess.",
+   "text": "At the north end of Jublains a temple stood in a court seventy metres square, on ground where Gaulish swords and coins had been offered. Water was led through the precinct. Among the finds are many small clay figures of a mother goddess nursing infants and a larger stone statue of a goddess. The people of the Diablintes honoured here a lady of springs and of birth whose name is lost.",
+   "links": [
+    "gl-matres"
+   ]
+  }
+ ]
+}

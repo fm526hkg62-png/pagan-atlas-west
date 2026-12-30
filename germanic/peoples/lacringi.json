@@ -1,0 +1,86 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "lacringi",
+  "order": 137,
+  "name": "Lacringi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 48.3,
+   "lon": 23.6
+  },
+  "years": [
+   160,
+   280
+  ],
+  "forms": [
+   "Lacringi, Lakringoi (Cassius Dio)"
+  ],
+  "span": "Named in the wars of Marcus Aurelius, about 170",
+  "lands": "The upper Tisza on the northern border of Roman Dacia.",
+  "summary": "The Lacringi, who are usually counted with the Vandals, had come to the border of Dacia before the Hasdingi. When the Hasdingi under Raus and Raptus asked Rome for land about 171, the Lacringi feared that they would lose their own, fell on them and beat them. They served Rome afterwards. Nothing is recorded of their gods. What is known of the Vandals is told on their page.",
+  "witnesses": [
+   "Cassius Dio LXXII.12.",
+   "Historia Augusta, Marcus 22."
+  ],
+  "timeline": [
+   {
+    "when": "c. 171",
+    "year": 171,
+    "text": "The Lacringi defeat the Hasdingi on the border of Dacia."
+   }
+  ],
+  "territory": {
+   "around": 171,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      23.19,
+      48.49
+     ],
+     [
+      23.61,
+      48.6
+     ],
+     [
+      24.1,
+      48.56
+     ],
+     [
+      24.34,
+      48.38
+     ],
+     [
+      24.33,
+      48.1
+     ],
+     [
+      23.9,
+      47.88
+     ],
+     [
+      23.1,
+      47.92
+     ],
+     [
+      22.93,
+      48.1
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Lacringi is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Lacringi is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Lacringi is named in the sources.",
+   "rite": "No rite of the Lacringi is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Lacringi pictured the world has come down. What their kin told is on the page of the Vandals."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

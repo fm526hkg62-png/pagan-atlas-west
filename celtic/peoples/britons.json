@@ -1,0 +1,562 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "britons",
+  "order": 15,
+  "name": "Britons",
+  "native": "Brittones; Pritani",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 52.3,
+   "lon": -1.6
+  },
+  "years": [
+   -600,
+   700
+  ],
+  "absences": {
+   "festival": "No yearly feast of the Britons is described. Dio tells of the victory feasts that Boudica's host held in the grove of Andate, told with the goddess Andraste."
+  },
+  "forms": [
+   "Pretanoi (Pytheas, about 320 BCE)",
+   "Britanni (Caesar)",
+   "Brittones (later Latin)",
+   "Brython (Welsh)"
+  ],
+  "span": "From the Iron Age of the sixth century BCE, and by name from the voyage of Pytheas about 320 BCE, to the seventh century, when their kingdoms in the east had passed to the English",
+  "lands": "The whole island of Britain. This page tells what the Britons south of the Forth and Clyde held in common. The peoples beyond the Forth are told with Caledonia, which stands under this page, and the later Welsh, Cornish and northern kingdoms have pages of their own.",
+  "summary": "Pytheas of Marseille sailed round the Pretanic islands about 320 BCE. Caesar crossed twice and wrote that the teaching of the druids was thought to have begun in Britain. A century later Rome conquered the south, cut down the groves of Anglesey and put down Boudica, and for three and a half centuries Britons set up altars to their gods beside those of the army. More than a hundred native deities are named, most of them in the north and west. This page tells what the Britons held in common. Each of the peoples that Ptolemy names has its own page, with its gods and holy places.",
+  "witnesses": [
+   "Caesar, Gallic War IV.20-36, V.8-23, VI.13.",
+   "Tacitus, Agricola and Annals XIV.29-39.",
+   "Cassius Dio LXII.1-12.",
+   "Ptolemy II.3.",
+   "Roman Inscriptions of Britain; the curse tablets of Bath and Uley.",
+   "Gildas, The Ruin of Britain 4."
+  ],
+  "timeline": [
+   {
+    "when": "c. 320 BCE",
+    "year": -320,
+    "text": "Pytheas circles Britain."
+   },
+   {
+    "when": "55-54 BCE",
+    "year": -55,
+    "text": "Caesar's two expeditions."
+   },
+   {
+    "when": "43 CE",
+    "year": 43,
+    "text": "The Roman conquest begins."
+   },
+   {
+    "when": "60-61",
+    "year": 60,
+    "text": "The druids of Mona are destroyed and Boudica rises."
+   },
+   {
+    "when": "122",
+    "year": 122,
+    "text": "Hadrian's Wall is begun."
+   },
+   {
+    "when": "c. 270",
+    "year": 270,
+    "text": "The temple of Nodens at Lydney is built."
+   },
+   {
+    "when": "410",
+    "year": 410,
+    "text": "Rome leaves the Britons to their own defence."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "covers": [
+   "northern-britons-early",
+   "cantiaci",
+   "trinovantes",
+   "catuvellauni",
+   "iceni",
+   "atrebates-britain",
+   "regni",
+   "belgae-britain",
+   "durotriges",
+   "dumnonii",
+   "dobunni",
+   "cornovii",
+   "corieltauvi",
+   "silures",
+   "demetae",
+   "ordovices",
+   "deceangli",
+   "parisi",
+   "brigantes",
+   "brigantian-peoples",
+   "carvetii",
+   "votadini",
+   "selgovae",
+   "novantae",
+   "damnonii",
+   "segontiaci",
+   "ancalites",
+   "bibroci",
+   "cassi",
+   "cenimagni",
+   "anavionenses",
+   "silura"
+  ],
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    -100,
+    100
+   ],
+   "recorded": "c. 51 BCE-98 CE",
+   "scholarship": [
+    "Ross 1967",
+    "Green 1986",
+    "Aldhouse-Green 2010",
+    "Hutton 2009"
+   ],
+   "place": {
+    "name": "Britain",
+    "lat": 52.3,
+    "lon": -1.6,
+    "exact": false
+   },
+   "id": "bi-druids",
+   "name": "The home of the druids' teaching",
+   "sources": [
+    "caesar: VI.13",
+    "tacitus: XIV.30, Agricola 11",
+    "pliny: XXX.13"
+   ],
+   "line": "Britain was held to be the place where the learning of the druids began.",
+   "text": "'The teaching is thought to have been discovered in Britain and brought from there into Gaul,' Caesar writes, 'and now those who wish to know it more thoroughly generally go there to learn.' Pliny says that in his day Britain 'still practises magic in awe, with such grand ceremony that it might seem to have given it to the Persians'. Tacitus found the Britons' rites and beliefs the same as those of Gaul. When the Romans crossed to Anglesey in the year 60 they met druids with hands raised to heaven, and cut down the groves. Irish tradition agrees with Caesar: its heroes and druids go to Britain to finish their training.",
+   "links": [
+    "gl-druids",
+    "or-mona",
+    "ir-druids"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -100,
+    100
+   ],
+   "recorded": "c. 51 BCE-98 CE",
+   "scholarship": [
+    "Ross 1967",
+    "Green 1986",
+    "Aldhouse-Green 2010",
+    "Hutton 2009"
+   ],
+   "place": {
+    "name": "Britain",
+    "lat": 52.3,
+    "lon": -1.6,
+    "exact": false
+   },
+   "id": "bi-taboo",
+   "name": "The hare, the cock and the goose",
+   "sources": [
+    "caesar: V.12",
+    "dio: LXII.6"
+   ],
+   "line": "Creatures that the Britons kept but would not eat.",
+   "text": "'They think it wrong to taste hare, fowl and goose,' Caesar writes of the Britons, 'yet they keep them for pastime or pleasure.' The three animals were sacred. Boudica drew omens from a hare that she let run from the fold of her dress before her army. Geese and cocks are carved beside the gods of war and of trade in Roman Britain, and a goose stands on the head of a bronze goddess from Brittany. Hares were buried whole in pits at shrines. The belief that witches go in the shape of hares, and the country rule against eating them, lasted in Wales, Cornwall and Ireland into modern times.",
+   "links": [
+    "ie-andraste"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -100,
+    100
+   ],
+   "recorded": "c. 51 BCE-77 CE",
+   "scholarship": [
+    "Ross 1967",
+    "Green 1986",
+    "Aldhouse-Green 2010",
+    "Hutton 2009"
+   ],
+   "place": {
+    "name": "Britain",
+    "lat": 52.3,
+    "lon": -1.6,
+    "exact": false
+   },
+   "id": "bi-woad",
+   "name": "The blue of the Britons",
+   "sources": [
+    "caesar: V.14",
+    "pliny: XXII.2",
+    "mela: III.6.51"
+   ],
+   "line": "Bodies stained blue for war and for the rites of the women.",
+   "text": "'All the Britons dye themselves with woad, which gives a blue colour, and makes them more dreadful to look on in battle,' says Caesar. Pliny tells of another use: 'In Gaul there is a plant like plantain called glastum. The wives and daughters-in-law of the Britons stain their whole bodies with it and walk naked in certain sacred rites, the colour of Ethiopians.' The old name of the island, Pretani, is read 'the painted' or 'the figured people', and the Romans later called the unconquered northerners Picti for the same reason. In the women's rites, at least, the colour belonged to the service of the gods.",
+   "links": [
+    "pi-name"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -1500,
+    100
+   ],
+   "recorded": "Bronze Age to Roman; finds of the 4th century BCE-1st century CE",
+   "sources": [
+    "archaeology: the Battersea shield, the Waterloo helmet, the Wandsworth shield bosses"
+   ],
+   "scholarship": [
+    "Bradley 1990",
+    "Fitzpatrick 1984"
+   ],
+   "place": {
+    "name": "The Thames at Battersea",
+    "lat": 51.483,
+    "lon": -0.17,
+    "exact": true
+   },
+   "id": "bi-thames",
+   "name": "The gifts in the Thames",
+   "line": "The finest shields, helmets and swords of Britain, given to the river.",
+   "text": "The Thames between Richmond and the City has given up more prehistoric weapons than any other river of Britain. From the Iron Age come the Battersea shield, of bronze with red glass studs, too thin to stop a blow, the horned Waterloo helmet, the Wandsworth shield bosses and dozens of swords and daggers in fine scabbards, with human skulls from the same reaches. They were not lost. They were made for display and given whole to the water, as their forebears had given swords and spears since the Bronze Age. The river's name, Tamesis, is one of the oldest in Britain, and it was a power that received the best a warrior owned.",
+   "links": [
+    "ct-waters",
+    "le-la-tene"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    43,
+    410
+   ],
+   "recorded": "1st-4th century",
+   "scholarship": [
+    "Ross 1967",
+    "Green 1986",
+    "Birley 1986"
+   ],
+   "id": "bi-toutatis",
+   "name": "Toutatis in Britain",
+   "forms": [
+    "Toutatis",
+    "Totatis",
+    "Mars Toutatis"
+   ],
+   "sources": [
+    "inscriptions: RIB 219 Barkway, 1017 Cumbria",
+    "archaeology: some 70 TOT rings"
+   ],
+   "line": "The god of the tribe, worn on the finger by the people of the eastern Midlands.",
+   "text": "A silver plaque from Barkway is given 'to Mars Toutatis'. An altar from Cumbria, its exact finding place unknown, joins him with Jupiter, Riocalatis and Mars Cocidius. Since 2005 some seventy finger rings of silver and bronze have been recorded with the letters TOT or DEO TOTA on the bezel, nearly all from Lincolnshire and its neighbours, the old land of the Corieltauvi. Farmers and craftsmen wore the name of the people's god as a pledge and a protection. It is the one clear case of a god of Lucan's three in the daily life of ordinary Britons.",
+   "links": [
+    "gl-teutates",
+    "oe-hallaton",
+    "uc-barkway"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    43,
+    410
+   ],
+   "recorded": "1st-4th century",
+   "scholarship": [
+    "Ross 1967",
+    "Green 1986",
+    "Birley 1986"
+   ],
+   "id": "bi-mothers",
+   "name": "The Mothers in Britain",
+   "forms": [
+    "Matres",
+    "Matres Ollototae",
+    "Matres Tramarinae",
+    "Matres Campestres"
+   ],
+   "sources": [
+    "inscriptions: RIB 88, 574, 1030-1032, 919 and some 60 in all",
+    "archaeology: reliefs of Cirencester and London"
+   ],
+   "line": "The three ladies of plenty, at home in the Cotswolds and brought again by soldiers from overseas.",
+   "text": "About sixty stones in Britain honour the Mothers. In the Cotswolds they are native: at Cirencester three matrons sit with trays of loaves and fruit, and children play in their laps. Along the Wall soldiers dedicated to 'the Mothers from across the sea', 'the Mothers of all peoples' and the Mothers of the parade ground. A temple of the Mothers in London was restored at the cost of a district. Three hooded little figures, the Genii Cucullati, often stand beside them. Welsh tradition calls the fairies Bendith y Mamau, 'the Mothers' blessing'.",
+   "links": [
+    "gl-matres",
+    "bi-cucullati",
+    "wh-modron",
+    "wh-tylwyth"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    43,
+    410
+   ],
+   "recorded": "1st-4th century",
+   "scholarship": [
+    "Ross 1967",
+    "Green 1986",
+    "Birley 1986"
+   ],
+   "id": "bi-cucullati",
+   "name": "The Hooded Ones",
+   "forms": [
+    "Genii Cucullati"
+   ],
+   "sources": [
+    "archaeology: reliefs of Cirencester, Daglingworth, Housesteads and Netherby"
+   ],
+   "line": "Three small figures in hooded cloaks, bringers of luck and plenty.",
+   "text": "Some twenty carvings from Britain show three small figures side by side, wrapped to the feet in the hooded cloak that was the common outdoor dress of the north. They carry eggs, a moneybag or a sword, and in the Cotswolds they stand beside a seated mother goddess. At Housesteads on the Wall they were kept in a small shrine in the village. Their name is known from Austria, where a single hooded spirit is called Genius Cucullatus. They are kindly household powers, and many have seen in them the forefathers of the hooded dwarfs and brownies of later folk belief.",
+   "links": [
+    "bi-mothers",
+    "dc-cuda"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    560
+   ],
+   "recorded": "c. 540",
+   "sources": [
+    "gildas: 4"
+   ],
+   "scholarship": [
+    "Hutton 2013"
+   ],
+   "id": "bi-gildas",
+   "name": "The old idols remembered",
+   "kind": "tale",
+   "line": "A British churchman of the sixth century looks back at the gods of his forefathers.",
+   "text": "'I shall not name,' Gildas writes about 540, 'the ancient errors common to all nations, by which before the coming of Christ in the flesh the whole human race was bound. Nor shall I list those devilish monstrosities of my country, almost surpassing in number those of Egypt, of which we still see some mouldering inside and outside deserted walls, with stiff and deformed features as was the custom. Nor shall I cry out upon the mountains, hills and rivers, once deadly, now useful to human needs, on which a blind people then heaped divine honour.' The statues still stood in the ruined towns, and the worship of hills and rivers was not forgotten.",
+   "links": [
+    "ct-waters"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    50,
+    120
+   ],
+   "recorded": "c. 100 CE, of c. 83",
+   "sources": [
+    "plutarch: On the Failure of Oracles 18"
+   ],
+   "scholarship": [
+    "Rivet and Smith 1979",
+    "Ross 1967"
+   ],
+   "id": "bi-sleeping-god",
+   "name": "The islands of the sleeping god",
+   "kind": "cosmos",
+   "line": "Islands off Britain named for spirits, where Cronus lies asleep.",
+   "text": "Demetrius of Tarsus, a teacher who came back from Britain about 83 CE, told Plutarch of the islands scattered off its coast, many of them empty and named for spirits and heroes. On one, whose few people were held holy and safe from harm, a great storm broke soon after he landed. The islanders said that one of the mighty had passed away, for a great soul gives light while it burns and brings storm and sickness when it goes out. On another island, they said, Cronus lies asleep, guarded by Briareus, with many spirits about him as servants.",
+   "links": [
+    "ir-tir-na-nog",
+    "wh-annwfn"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -150,
+    20
+   ],
+   "recorded": "c. 100 BCE, handed down by Strabo c. 20 CE",
+   "sources": [
+    "strabo: IV.4.6 (from Artemidorus)"
+   ],
+   "scholarship": [
+    "Rivet and Smith 1979",
+    "Ross 1967"
+   ],
+   "id": "bi-demeter",
+   "name": "The island of Demeter and Kore",
+   "kind": "cosmos",
+   "line": "An island near Britain with rites like those of Samothrace.",
+   "text": "Strabo writes, from Artemidorus, that there is an island beside Britain on which rites are held like those of Demeter and Kore on Samothrace. The Greek heard of a mother and a daughter honoured with mysteries on a holy island. It is one of the oldest notices of the religion of the islands.",
+   "links": [
+    "os-sena"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    560
+   ],
+   "recorded": "c. 553",
+   "sources": [
+    "procopius: VIII.20"
+   ],
+   "scholarship": [
+    "Rivet and Smith 1979",
+    "Ross 1967"
+   ],
+   "id": "bi-ferry",
+   "name": "The ferry of souls",
+   "kind": "otherworld",
+   "line": "Fishermen called at night to row the unseen dead across to Britain.",
+   "text": "Procopius tells that the fishermen of the coast facing the island of Brittia pay no tribute, because they have the duty of ferrying the souls of the dead. At midnight they hear a knock and a low voice. They go down to the shore and find strange boats, empty to the eye but sunk to the gunwale with weight. They row, and reach in one hour the shore that takes a night and a day in their own boats. There a voice calls each passenger by name, rank and father. The same is told on the Breton coast of the Bay of the Dead.",
+   "links": [
+    "og-bay",
+    "bb-anaon"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    154,
+    154
+   ],
+   "recorded": "154",
+   "sources": [
+    "inscriptions: RIB 452 Chester"
+   ],
+   "scholarship": [
+    "Green 1986",
+    "Ross 1967"
+   ],
+   "place": {
+    "name": "Chester",
+    "lat": 53.191,
+    "lon": -2.892,
+    "exact": true
+   },
+   "id": "bi-tanarus",
+   "name": "Tanarus, the thunderer",
+   "forms": [
+    "Tanarus",
+    "Iuppiter Tanarus"
+   ],
+   "line": "The one stone of Britain to the thunder god of Lucan's three.",
+   "text": "An altar set up at Chester in 154 is given 'to Jupiter Best and Greatest Tanarus' by an officer of the Twentieth Legion who came from Clunia in Spain. Tanarus is Taranis, the thunderer, one of the three gods whom Lucan names among the Gauls. This is his only stone in Britain. Chester lay in the land of the Cornovii.",
+   "links": [
+    "gl-taranis",
+    "bi-toutatis"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "inscriptions: RIB 1777 Carvoran, 2177 Auchendavy"
+   ],
+   "scholarship": [
+    "Ross 1967",
+    "Green 1986"
+   ],
+   "id": "bi-epona",
+   "name": "Epona in Britain",
+   "forms": [
+    "Epona"
+   ],
+   "line": "The horse goddess of Gaul on the two walls.",
+   "text": "Epona came to Britain with the army. An altar to her was found at Carvoran on Hadrian's Wall, and at Auchendavy on the Antonine Wall the centurion Marcus Cocceius Firmus named her on one of his four altars beside Mars, Minerva, Hercules and Victory. A small bronze from Wiltshire shows her seated between two ponies with a dish of corn.",
+   "links": [
+    "gl-epona"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -3000,
+    -1500
+   ],
+   "recorded": "built c. 3000-1500 BCE; told in legend c. 1136",
+   "sources": [
+    "archaeology: Stonehenge, Durrington Walls",
+    "geoffrey: book VIII.10-12 of the History"
+   ],
+   "scholarship": [
+    "Parker Pearson 2012",
+    "Burl 2000",
+    "Hutton 2013"
+   ],
+   "place": {
+    "name": "Stonehenge",
+    "lat": 51.179,
+    "lon": -1.826,
+    "exact": true
+   },
+   "id": "bi-stonehenge",
+   "name": "Stonehenge",
+   "forms": [
+    "Stonehenge",
+    "the Giants' Dance",
+    "Chorea Gigantum (Geoffrey of Monmouth)",
+    "Stanenges (Henry of Huntingdon)"
+   ],
+   "line": "The great stone circle of Salisbury Plain, raised by the people of the island two thousand years and more before the Britons are first named.",
+   "text": "Stonehenge belongs to its own builders, the farmers and herders of Britain in the late Stone Age and the early Bronze Age. About 3000 BCE they dug a round ditch and bank and buried the burnt bones of their dead within it. About 2500 BCE they raised the great sarsen stones with their lintels and the five tall trilithons, and set among them the bluestones, brought some 240 kilometres from the Preseli hills of west Wales. The Altar Stone at the centre came from farther still: a study of 2024 traced it to the north-east of Scotland, some 750 kilometres away. The whole work is turned to the sun: it faces the midsummer sunrise one way and the midwinter sunset the other. At the great enclosure of Durrington Walls near by, people from far across the island gathered for midwinter feasts. The stones were rearranged several times, and the last work was done about 1500 BCE. No name of a god and no word of its rites has come down from those who built it. The Britons of the Iron Age and the Roman centuries knew it as an ancient place: coins and potsherds of their time lie among the stones. The Britons' own later tradition gave it a story. Geoffrey of Monmouth tells that King Aurelius Ambrosius wished to honour the British nobles killed by treachery at a peace meeting with the Saxons. Merlin told him to send for the Giants' Dance from Mount Killaraus in Ireland. Giants had carried those stones from Africa, and water poured over them healed the sick. Uther Pendragon won them in battle, Merlin moved them by his art where the strength of the army had failed, and they were set up on the plain as they had stood in Ireland. Aurelius and Uther were buried within the ring.",
+   "contested": "No ancient writer joins the druids with Stonehenge. That link was first made by John Aubrey and William Stukeley in the seventeenth and eighteenth centuries, and the stones are far older than any record of the druids. Whether the stones were still a place of worship for the Iron Age Britons is not known. Some scholars hear in Geoffrey's tale a memory that stones were brought from the far west, as the bluestones were from Wales. Others think the likeness chance, since Geoffrey speaks of Ireland and of the great stones.",
+   "links": [
+    "bi-druids",
+    "bi-avebury"
+   ],
+   "short": "Stonehenge"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -2600,
+    -2000
+   ],
+   "recorded": "built c. 2600-2000 BCE",
+   "sources": [
+    "archaeology: Avebury, Silbury Hill, the West Kennet Avenue"
+   ],
+   "scholarship": [
+    "Gillings and Pollard 2004",
+    "Leary and Field 2010",
+    "Burl 2000"
+   ],
+   "place": {
+    "name": "Avebury",
+    "lat": 51.4286,
+    "lon": -1.8542,
+    "exact": true
+   },
+   "id": "bi-avebury",
+   "name": "Avebury and Silbury Hill",
+   "forms": [
+    "Avebury",
+    "Silbury Hill",
+    "the West Kennet Avenue",
+    "the Sanctuary"
+   ],
+   "line": "The largest stone circle in Britain and the largest prehistoric mound in Europe, the work of the island's people long before the Britons are named.",
+   "text": "At Avebury on the chalk downs of Wiltshire the people of the late Stone Age dug, about 2600 BCE, a ditch and bank more than 400 metres across. Inside it they set a ring of about a hundred great sarsen stones, the largest stone circle in Britain, with two smaller circles within. An avenue of paired stones runs south for two and a half kilometres to the Sanctuary on Overton Hill, where rings of posts and stones once stood. A short walk to the south is Silbury Hill, built about 2400 BCE. It is between thirty and forty metres high and is the largest prehistoric mound in Europe. It was raised in stages over several generations, and no burial has been found in it. Like Stonehenge, these works belong to their own builders, and no name of a god comes down from them. The Britons of later ages lived among them. In the Roman centuries a road passed the foot of Silbury Hill, a settlement grew up beside it, and offerings were laid in deep shafts and wells there, so that the old mound was again a place of reverence.",
+   "links": [
+    "bi-stonehenge"
+   ],
+   "short": "Avebury"
+  }
+ ]
+}

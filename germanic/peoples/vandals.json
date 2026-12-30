@@ -1,0 +1,227 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "vandals",
+  "order": 61,
+  "name": "Vandals",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 50.95,
+   "lon": 16.6
+  },
+  "years": [
+   -50,
+   430
+  ],
+  "forms": [
+   "Vandili, Vandilii (Pliny, Tacitus)",
+   "Vandali, Wandali (later writers)"
+  ],
+  "span": "From the first reports in the first century to their crossing into Africa in 429",
+  "lands": "The upper Oder and Vistula, in Silesia and Lesser Poland, and from the second century the upper Tisza. The light on the map shows the Silingi on the Oder and the Hasdingi on the Tisza. The kingdom in Africa has a page of its own.",
+  "summary": "Pliny makes the Vandili one of the five great kindreds of the Germani, and Tacitus knows the name as an old and true one from the songs. Two branches are named later, the Silingi and the Hasdingi. In the tale the Lombards told, the Vandals under Ambri and Assi prayed to Godan for victory and lost it to a trick of Frea. They crossed the Rhine in 406, Spain in 409 and the strait to Africa in 429, by which time they were Arian Christians. What is told here belongs to their centuries north of the Carpathians.",
+  "witnesses": [
+   "Pliny, Natural History IV.99; Tacitus, Germania 2.",
+   "Cassius Dio LXXI.12; Jordanes, Getica 113-115; Procopius, Wars III.2-3.",
+   "Origo gentis Langobardorum 1."
+  ],
+  "timeline": [
+   {
+    "when": "c. 171",
+    "year": 171,
+    "text": "The Hasdingi under Raos and Raptos ask for land in Dacia."
+   },
+   {
+    "when": "c. 335",
+    "year": 335,
+    "text": "Defeated by the Goths, Vandals are settled in Pannonia."
+   },
+   {
+    "when": "406",
+    "year": 406,
+    "text": "Vandals, Alans and Suebi cross the Rhine."
+   },
+   {
+    "when": "429",
+    "year": 429,
+    "text": "Gaiseric leads the people to Africa."
+   }
+  ],
+  "territory": {
+   "around": 200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      20.24,
+      48.1
+     ],
+     [
+      20.41,
+      48.47
+     ],
+     [
+      21.05,
+      48.71
+     ],
+     [
+      21.98,
+      48.8
+     ],
+     [
+      22.64,
+      48.64
+     ],
+     [
+      22.99,
+      48.28
+     ],
+     [
+      22.98,
+      47.9
+     ],
+     [
+      22.61,
+      47.54
+     ],
+     [
+      22.0,
+      47.33
+     ],
+     [
+      21.25,
+      47.27
+     ],
+     [
+      20.7,
+      47.42
+     ],
+     [
+      20.36,
+      47.74
+     ]
+    ],
+    [
+     [
+      16.05,
+      50.81
+     ],
+     [
+      16.42,
+      51.12
+     ],
+     [
+      16.36,
+      51.74
+     ],
+     [
+      16.48,
+      51.91
+     ],
+     [
+      16.82,
+      51.93
+     ],
+     [
+      17.96,
+      51.26
+     ],
+     [
+      18.32,
+      50.89
+     ],
+     [
+      18.29,
+      50.44
+     ],
+     [
+      17.75,
+      49.8
+     ],
+     [
+      17.39,
+      50.01
+     ],
+     [
+      17.16,
+      50.83
+     ],
+     [
+      16.8,
+      50.97
+     ],
+     [
+      16.73,
+      50.81
+     ],
+     [
+      16.82,
+      50.16
+     ],
+     [
+      16.69,
+      49.98
+     ],
+     [
+      16.43,
+      49.95
+     ],
+     [
+      16.17,
+      50.12
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Vandals is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Vandals is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Vandals is named in the sources.",
+   "rite": "No rite of the Vandals is described in the sources. The rites of their kin are told on the page of the Germanic peoples."
+  },
+  "covers": [
+   "silingi",
+   "hasdingi",
+   "lacringi",
+   "victohali",
+   "vandals-africa"
+  ],
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    -50,
+    430
+   ],
+   "recorded": "c. 670",
+   "sources": [
+    "origo 1",
+    "paul I.7"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Wolfram 1994",
+    "Pohl 2000"
+   ],
+   "id": "vd-ambri-assi",
+   "name": "Ambri and Assi",
+   "kind": "tale",
+   "forms": [
+    "Ambri et Assi, duces Wandalorum (Origo)"
+   ],
+   "line": "Two leaders of the Vandals who asked Godan for victory over the Winnili and were promised it if he saw them first at sunrise.",
+   "text": "The Lombard tale gives the Vandals two leaders, Ambri and Assi, as it gives the Winnili two brothers. They sent to say, 'Pay us tribute, or make ready for battle.' Then they asked Godan for the victory, and he said, 'Whom I first see at sunrise, to them I will give the victory.' Frea's device made him see the Winnili first. The story shows the Vandals as people of Godan, who turn to him as their own. Two leaders with rhyming names, set against two brothers, are the mark of a people led by twin kings under the twin gods.",
+   "links": [
+    "la-godan",
+    "gm-wodan",
+    "nh-alcis",
+    "hs-raos-raptos"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "sciri",
+  "order": 4,
+  "name": "Sciri",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 49.9,
+   "lon": 22.8
+  },
+  "years": [
+   -200,
+   470
+  ],
+  "forms": [
+   "Sciri, Skiroi (Pliny, the Olbia inscription)",
+   "Scirii"
+  ],
+  "span": "From their raid on Olbia about 200 BCE to their destruction in 469 CE",
+  "lands": "North of the Carpathians toward the Vistula, and in the fifth century the middle Danube.",
+  "summary": "The Sciri are named with the Galatians in a Greek inscription of Olbia on the Black Sea, honouring a citizen who helped the town when they threatened it about 200 BCE. It is the oldest mention of any Germanic people. Their name means 'the pure' or 'the bright ones'. Six centuries later they followed the Huns, were broken by the Goths on the river Bolia, and the remnant went with Odoacer, whose father was of their people, to Italy. Nothing is recorded of their worship.",
+  "witnesses": [
+   "The decree for Protogenes of Olbia (c. 200 BCE).",
+   "Pliny, Natural History IV.97; Jordanes, Getica 275-277."
+  ],
+  "timeline": [
+   {
+    "when": "c. 200 BCE",
+    "year": -200,
+    "text": "Sciri and Galatians threaten Olbia."
+   },
+   {
+    "when": "469 CE",
+    "year": 469,
+    "text": "The Goths destroy the Sciri on the Bolia."
+   },
+   {
+    "when": "476",
+    "year": 476,
+    "text": "Odoacer becomes king in Italy."
+   }
+  ],
+  "territory": {
+   "around": -100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      23.32,
+      50.63
+     ],
+     [
+      23.61,
+      50.54
+     ],
+     [
+      23.98,
+      50.2
+     ],
+     [
+      23.99,
+      49.82
+     ],
+     [
+      23.86,
+      49.64
+     ],
+     [
+      23.39,
+      49.34
+     ],
+     [
+      22.81,
+      49.27
+     ],
+     [
+      22.49,
+      49.33
+     ],
+     [
+      22.06,
+      49.61
+     ],
+     [
+      21.94,
+      50.15
+     ],
+     [
+      22.23,
+      50.54
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Sciri is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Sciri is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Sciri is named in the sources.",
+   "rite": "No rite of the Sciri is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Sciri pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

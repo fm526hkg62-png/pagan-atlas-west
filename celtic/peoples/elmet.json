@@ -1,0 +1,212 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "elmet",
+  "order": 187,
+  "name": "Elmet",
+  "native": "Elfed",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 53.8,
+   "lon": -1.45
+  },
+  "years": [
+   400,
+   620
+  ],
+  "forms": [
+   "Elfed (Welsh)",
+   "Elmet",
+   "Loidis (the district of Leeds)",
+   "Elmetiacos (on a stone in Gwynedd, 'the man of Elmet')"
+  ],
+  "span": "From the fifth century to its conquest by Edwin of Northumbria about 617",
+  "lands": "The western part of Yorkshire, between the Wharfe and the Don, round Leeds.",
+  "summary": "Elmet was the last British kingdom east of the Pennines. Its king Gwallog is praised in the Book of Taliesin as 'judge over Elmet', and joined Urien at the siege of Lindisfarne. About 617 Edwin of Northumbria 'occupied Elmet and drove out Ceretic, king of that country'. Its name survives in Sherburn-in-Elmet and Barwick-in-Elmet, and the English who took its land were known as the Elmetsæte, who have a page among the Germanic peoples. A man of Elmet was buried far away in Gwynedd under a stone that names his country.",
+  "witnesses": [
+   "Nennius 63.",
+   "Bede II.14, IV.23.",
+   "The Book of Taliesin, poems to Gwallog.",
+   "The Llanaelhaearn stone."
+  ],
+  "timeline": [
+   {
+    "when": "c. 590",
+    "year": 590,
+    "text": "Gwallog fights at Lindisfarne."
+   },
+   {
+    "when": "c. 617",
+    "year": 617,
+    "text": "Edwin drives out King Ceretic."
+   }
+  ],
+  "territory": {
+   "around": 580,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -2.03,
+      53.88
+     ],
+     [
+      -1.97,
+      53.94
+     ],
+     [
+      -1.88,
+      53.99
+     ],
+     [
+      -1.77,
+      54.01
+     ],
+     [
+      -1.65,
+      54.02
+     ],
+     [
+      -1.53,
+      54.02
+     ],
+     [
+      -1.41,
+      54.01
+     ],
+     [
+      -1.29,
+      53.99
+     ],
+     [
+      -1.18,
+      53.95
+     ],
+     [
+      -1.1,
+      53.91
+     ],
+     [
+      -1.04,
+      53.86
+     ],
+     [
+      -1.01,
+      53.79
+     ],
+     [
+      -0.99,
+      53.73
+     ],
+     [
+      -0.99,
+      53.67
+     ],
+     [
+      -1.01,
+      53.61
+     ],
+     [
+      -1.04,
+      53.54
+     ],
+     [
+      -1.1,
+      53.49
+     ],
+     [
+      -1.18,
+      53.46
+     ],
+     [
+      -1.29,
+      53.43
+     ],
+     [
+      -1.41,
+      53.42
+     ],
+     [
+      -1.54,
+      53.42
+     ],
+     [
+      -1.66,
+      53.43
+     ],
+     [
+      -1.79,
+      53.46
+     ],
+     [
+      -1.91,
+      53.49
+     ],
+     [
+      -2.0,
+      53.55
+     ],
+     [
+      -2.06,
+      53.62
+     ],
+     [
+      -2.08,
+      53.7
+     ],
+     [
+      -2.07,
+      53.8
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of Elmet has an entry of its own. What is known of their gods stands under the other headings of this page.",
+   "festival": "No feast of Elmet has an entry of its own. See the other headings of this page.",
+   "site": "No holy place of Elmet has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page.",
+   "rite": "No rite of Elmet has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Celtic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    550,
+    620
+   ],
+   "recorded": "6th-14th century",
+   "sources": [
+    "welshpoetry: the Book of Taliesin, poems to Gwallog",
+    "nennius: 63",
+    "triads"
+   ],
+   "scholarship": [
+    "Williams 1968",
+    "Bromwich 2006",
+    "Breeze 2002"
+   ],
+   "place": {
+    "name": "Barwick-in-Elmet",
+    "lat": 53.83,
+    "lon": -1.395,
+    "exact": false
+   },
+   "id": "eo-gwallog",
+   "name": "Gwallog, judge of Elmet",
+   "forms": [
+    "Gwallawg ap Lleenog"
+   ],
+   "kind": "tale",
+   "line": "The warrior king of the Pennine Britons, one of the three pillars of battle of the Island of Britain.",
+   "text": "Two poems of the Book of Taliesin praise Gwallog son of Lleenog. 'He is called judge over Elmet.' They list his battles from the Clyde to York and say that 'those who have not seen Gwallog have not seen a man'. Nennius names him with Urien, Rhydderch and Morgan as one of the four kings who fought the English. The triads call him one of the 'three pillars of battle'. A stanza in the Black Book tells that a goose plucked out his eye, and a late verse says Gwyn ap Nudd came to where he was slain. Great earthworks at Barwick, the Becca Banks and the banks at Aberford, were the border of his country.",
+   "links": [
+    "wh-gwyn",
+    "rq-urien"
+   ]
+  }
+ ]
+}

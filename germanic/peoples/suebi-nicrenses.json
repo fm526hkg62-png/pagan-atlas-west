@@ -1,0 +1,148 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "suebi-nicrenses",
+  "order": 134,
+  "name": "Suebi of the Neckar",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 49.47,
+   "lon": 8.61
+  },
+  "years": [
+   20,
+   260
+  ],
+  "forms": [
+   "Suebi Nicrenses; civitas Ulpia Sueborum Nicrensium (inscriptions)"
+  ],
+  "span": "From their settlement in the first half of the first century to the fall of the Roman frontier about 260",
+  "lands": "The lower Neckar, with their town at Ladenburg and the holy mountain above Heidelberg.",
+  "summary": "A body of Suebi was settled by Rome on the lower Neckar in the first half of the first century CE, and their graves there keep the weapons and pottery of the Elbe country for two generations. Under Trajan their district became a Roman community named for them, with its town at Ladenburg. On the Heiligenberg above Heidelberg they and their neighbours honoured Mercury, and one of his names there is Mercury of the Cimbri.",
+  "witnesses": [
+   "Inscriptions of the civitas Ulpia Sueborum Nicrensium.",
+   "Altars from the Heiligenberg near Heidelberg (CIL XIII 6399, 6402).",
+   "Suebian graves at Ladenburg and in the country round it. A sister group on the upper Rhine is known from the graves of Diersheim."
+  ],
+  "timeline": [
+   {
+    "when": "c. 98",
+    "year": 98,
+    "text": "Trajan founds the community of the Neckar Suebi."
+   },
+   {
+    "when": "c. 260",
+    "year": 260,
+    "text": "The Roman frontier is given up and the Alemanni take the land."
+   }
+  ],
+  "territory": {
+   "around": 150,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      8.47,
+      49.54
+     ],
+     [
+      8.6,
+      49.6
+     ],
+     [
+      8.78,
+      49.59
+     ],
+     [
+      8.89,
+      49.51
+     ],
+     [
+      8.92,
+      49.39
+     ],
+     [
+      8.79,
+      49.29
+     ],
+     [
+      8.54,
+      49.28
+     ],
+     [
+      8.46,
+      49.35
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Suebi of the Neckar is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "rite": "No rite of the Suebi of the Neckar is described in the sources. The rites of their kin are told on the page of the Suebi.",
+   "lore": "No old account of how the Suebi of the Neckar pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    100,
+    260
+   ],
+   "recorded": "altars of the 2nd-3rd century",
+   "sources": [
+    "inscriptions CIL XIII 6402; 6604; 6605; 6742"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956"
+   ],
+   "id": "un-cimbrianus",
+   "name": "Mercurius Cimbrianus",
+   "forms": [
+    "Mercurius Cimbrianus; Mercurius Cimbrius"
+   ],
+   "line": "Mercury 'of the Cimbri', honoured on the Heiligenberg above Heidelberg and on the Greinberg at Miltenberg.",
+   "text": "Altars from two hilltops on the old frontier, and others from Mainz, name Mercury with a byname taken from the Cimbri. On the Greinberg above Miltenberg stood a temple of the god inside an old ring wall, and near it was found the tall stone called the Toutonenstein, which bears the name of the Teutones. On the Heiligenberg his temple stood on the northern summit. Tacitus says that Mercury is the god the Germani honour most, and behind the Roman name stands Wodan. That people of the Main and Neckar called their Mercury 'the Cimbrian' shows that a memory of the Cimbri, or a group that bore their name, lived on in the country three centuries after their march.",
+   "contested": "Whether a remnant of the Cimbri really settled on the Main, or the name was a learned or proud claim of the local people, is not known. That the god is the Germanic Mercury, Wodan, is the common view.",
+   "links": [
+    "gm-wodan"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    870
+   ],
+   "recorded": "altars of the 2nd-3rd century; excavated from 1886",
+   "sources": [
+    "inscriptions CIL XIII 6399; 6402",
+    "archaeology: Heiligenberg near Heidelberg"
+   ],
+   "scholarship": [
+    "Simek 1993"
+   ],
+   "place": {
+    "name": "Heiligenberg, Heidelberg",
+    "lat": 49.4257,
+    "lon": 8.706,
+    "exact": true
+   },
+   "id": "un-heiligenberg",
+   "name": "The Heiligenberg",
+   "forms": [
+    "Heiligenberg ('holy mountain', from Allerheiligenberg); Aberinesberg (the name in 882); mons Piri (Ammianus, as some hold)"
+   ],
+   "line": "The mountain above the Neckar at Heidelberg, ringed by Celtic walls, where a temple of Mercury stood on the summit and a monastery of Saint Michael was built over it.",
+   "text": "Two ring walls of the fifth century BCE run round the double summit. In Roman times a temple of Mercury stood on the northern height, and the altars found there name him Mercury of the Cimbri. A shaft more than fifty metres deep, the Heidenloch, is cut into the rock of the southern height. After the Romans left, the Alemanni and Franks buried their dead on the slopes. About 870 the abbey of Lorsch built a church of Saint Michael on the walls of the temple, as was often done where Mercury or Wodan had been served on a height. Its name does not go back to the temple. In 1265 monks of the abbey of All Saints took over the hill. It was called the mountain of All Saints, Allerheiligenberg, and later Heiligenberg.",
+   "links": [
+    "un-cimbrianus"
+   ]
+  }
+ ]
+}

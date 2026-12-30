@@ -1,0 +1,192 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "nahanarvali",
+  "order": 60,
+  "name": "Nahanarvali",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 50.85,
+   "lon": 16.9
+  },
+  "years": [
+   1,
+   200
+  ],
+  "forms": [
+   "Nahanarvali, Naharvali (Tacitus)"
+  ],
+  "span": "The first and second centuries",
+  "lands": "Within the Lugian country, commonly sought in Silesia.",
+  "summary": "The Nahanarvali kept the chief holy place of the Lugian league, a grove of ancient sanctity. A priest in the dress of a woman presided there, and the gods were two brothers, young men, whom the people called the Alcis. No images stood in the grove, and Tacitus found no sign that the cult was foreign. He compares the brothers to Castor and Pollux. They are the divine twins who ride or sail to the rescue, known from India to the Baltic.",
+  "witnesses": [
+   "Tacitus, Germania 43."
+  ],
+  "timeline": [
+   {
+    "when": "98 CE",
+    "year": 98,
+    "text": "Tacitus describes the grove of the Alcis."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      16.81,
+      50.98
+     ],
+     [
+      17.08,
+      50.92
+     ],
+     [
+      17.23,
+      50.7
+     ],
+     [
+      17.27,
+      50.16
+     ],
+     [
+      17.16,
+      50.01
+     ],
+     [
+      16.96,
+      50.07
+     ],
+     [
+      16.82,
+      50.32
+     ],
+     [
+      16.73,
+      50.81
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Nahanarvali is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Nahanarvali pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    200
+   ],
+   "recorded": "98 CE",
+   "sources": [
+    "tacitus 43"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Simek 1993",
+    "de Vries 1956",
+    "Ward 1968"
+   ],
+   "id": "nh-alcis",
+   "name": "The Alcis",
+   "forms": [
+    "Alcis (Tacitus); Castor and Pollux in the Roman rendering"
+   ],
+   "line": "Twin brothers, young gods without images, honoured in the grove of the Nahanarvali.",
+   "text": "Tacitus says of the grove, 'They tell of gods who in the Roman rendering are Castor and Pollux. That is the power of the divinity, and the name is Alcis. There are no images, no trace of a foreign cult. Yet they are honoured as brothers, as young men.' The name is taken from a root meaning to protect, or from the word for the elk, so that the brothers may once have had the shape of stags or elks, as the Indian twins are horsemen. Pairs of brothers lead several Germanic peoples in their origin tales, and some see the divine twins behind them: Raos and Raptos of the Vandals, Ybor and Agio of the Lombards, Hengest and Horsa of the men of Kent. On Saxon gables two crossed horse heads keep watch.",
+   "quotes": [
+    {
+     "src": "tacitus",
+     "at": "43",
+     "lang": "Latin",
+     "orig": "Ea vis numini, nomen Alcis. Nulla simulacra, nullum peregrinae superstitionis vestigium; ut fratres tamen, ut iuvenes venerantur",
+     "en": "That is the power of the divinity, the name is Alcis. No images, no trace of a foreign cult; yet as brothers, as young men, they are honoured",
+     "checked": true
+    }
+   ],
+   "links": [
+    "nh-grove",
+    "nh-priest",
+    "hs-raos-raptos",
+    "la-godan",
+    "cw-hengest",
+    "ax-horse-heads"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    200
+   ],
+   "recorded": "98 CE",
+   "sources": [
+    "tacitus 43"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Simek 1993"
+   ],
+   "id": "nh-grove",
+   "name": "The grove of the Alcis",
+   "forms": [
+    "antiquae religionis lucus ('a grove of ancient sanctity')"
+   ],
+   "line": "The old holy wood of the Lugian peoples, shown among the Nahanarvali.",
+   "text": "Tacitus does not place the grove more closely than the land of the Nahanarvali. Scholars have often set it on Mount Ślęża in Silesia, the lone mountain south of Wrocław that was holy before and after, and that the later Slavs honoured too. Nothing found on the mountain proves it. The point marked here stands for that proposal.",
+   "place": {
+    "name": "Unknown; Mount Ślęża in Silesia has been proposed",
+    "lat": 50.865,
+    "lon": 16.708,
+    "exact": false
+   },
+   "contested": "The placing of the grove on Mount Ślęża is a guess that rests on the mountain's later fame. The grove may have lain anywhere between the Oder and the Vistula.",
+   "links": [
+    "nh-alcis",
+    "sz-sleza",
+    "gm-groves"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1,
+    200
+   ],
+   "recorded": "98 CE",
+   "sources": [
+    "tacitus 43"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Simek 1993"
+   ],
+   "place": {
+    "name": "The grove of the Alcis",
+    "lat": 50.865,
+    "lon": 16.708,
+    "exact": false
+   },
+   "id": "nh-priest",
+   "name": "The priest in woman's dress",
+   "forms": [
+    "sacerdos muliebri ornatu (Tacitus)"
+   ],
+   "line": "The priest of the twin gods wore the dress or the hair of a woman.",
+   "text": "The one detail Tacitus gives of the service is that 'a priest in the attire of a woman presides'. The word he uses may mean dress or the dressing of the hair. Saxo Grammaticus, twelve centuries later, was shocked by the 'womanish movements' and the tinkling of bells at the sacrifices of Frey at Uppsala. The royal house of the Vandals was called the Hasdingi, 'the long-haired', and some join the two.",
+   "links": [
+    "nh-alcis",
+    "nh-grove",
+    "hs-raos-raptos"
+   ]
+  }
+ ]
+}

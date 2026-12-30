@@ -1,0 +1,221 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "goths",
+  "order": 68,
+  "name": "Goths",
+  "native": "Gutþiuda",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 48.0,
+   "lon": 28.0
+  },
+  "years": [
+   1,
+   1600
+  ],
+  "forms": [
+   "Gutones (Pliny, Tacitus)",
+   "Gothi (from the third century)",
+   "Gutþiuda ('the Gothic people', in their own calendar)"
+  ],
+  "span": "From the first reports on the Vistula in the first century to the last Gothic speech in the Crimea about 1600",
+  "lands": "The lower Vistula in the first two centuries, then the country north of the Black Sea from the Danube to the Don, and the mountains of the Crimea.",
+  "summary": "The Goths said that they came from an island in the northern Ocean and that their kings descended from half-gods called the Ansis. From the Vistula they moved south-east in the second century and by the third held the shore of the Black Sea, divided into the Tervingi in the west and the Greuthungi in the east. They are the first Germanic people whose language is known, through the Bible of Bishop Ulfila, and its old words for sacrifice, shrine and priest show the religion that the Bible replaced. A gold neck ring from Pietroasele carries a runic text that names something as holy to the Goths. The pages beneath this one follow the people from the Baltic to the Danube and the Crimea. The Visigoths in Gaul and Spain and the Ostrogoths in Italy were Christian kingdoms, and their pages are short.",
+  "witnesses": [
+   "Tacitus, Germania 44; Pliny, Natural History IV.99.",
+   "Ammianus Marcellinus XXVII.5, XXXI; the Passion of Saint Sabas (c. 373).",
+   "Jordanes, Getica (c. 551), from Cassiodorus.",
+   "Ulfila's Gothic Bible (c. 350-380) and the fragment of a Gothic calendar."
+  ],
+  "timeline": [
+   {
+    "when": "98 CE",
+    "year": 98,
+    "text": "Tacitus places the Gotones beyond the Lugii, ruled by kings."
+   },
+   {
+    "when": "c. 150-230",
+    "year": 200,
+    "text": "The Goths move from the Vistula to the Black Sea."
+   },
+   {
+    "when": "251",
+    "year": 251,
+    "text": "King Cniva kills the emperor Decius at Abritus."
+   },
+   {
+    "when": "c. 341",
+    "year": 341,
+    "text": "Ulfila is made bishop of the Christians in Gothia."
+   },
+   {
+    "when": "369-372",
+    "year": 370,
+    "text": "Athanaric persecutes the Christians among the Tervingi."
+   },
+   {
+    "when": "376",
+    "year": 376,
+    "text": "The Tervingi cross the Danube."
+   },
+   {
+    "when": "1562",
+    "year": 1562,
+    "text": "Busbecq writes down words of the Crimean Goths."
+   }
+  ],
+  "absences": {
+   "rite": "The rites that are recorded stand on the pages of the peoples beneath this one, such as the Tervingi and the Taifali.",
+   "festival": "No feast of the Goths is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Gutones, the Tervingi and the Crimean Goths."
+  },
+  "territory": {
+   "around": 350,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "covers": [
+   "gutones",
+   "tervingi",
+   "greuthungi",
+   "taifali",
+   "crimean-goths",
+   "vidivarii",
+   "ostrogoths",
+   "visigoths"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "c. 551",
+   "sources": [
+    "jordanes 78-79"
+   ],
+   "scholarship": [
+    "Wolfram 1988",
+    "Simek 1993",
+    "Heather 1991",
+    "Thompson 1966"
+   ],
+   "id": "gt-ansis",
+   "name": "The Ansis",
+   "forms": [
+    "Ansis, id est semideos ('Ansis, that is, half-gods'; Jordanes)",
+    "ansuz (the rune name); áss, æsir (Old Norse); ōs (Old English)"
+   ],
+   "line": "The half-divine forefathers of the Gothic nobles, at whose head stood Gapt.",
+   "text": "After a great victory over the Romans, Jordanes says, the Goths 'called their chiefs, by whose good fortune they seemed to conquer, not mere men but half-gods, that is, Ansis.' He then gives their line. 'The first of these heroes, as they themselves tell in their tales, was Gapt, who begot Hulmul. Hulmul begot Augis, Augis begot him who was called Amal, from whom the origin of the Amals comes.' Ansis is the Gothic form of the common word for the gods, the Æsir of the north and the ōs of Old English names such as Oswald. Gapt is held to be Gaut, a name of Odin and the forefather of the Geats and of the kings of Wessex. The Gothic royal house thus traced itself to the same god from whom the English kings claimed descent.",
+   "quotes": [
+    {
+     "src": "jordanes",
+     "at": "78",
+     "lang": "Latin",
+     "orig": "iam proceres suos, quorum quasi fortuna vincebant, non puros homines, sed semideos id est Ansis vocaverunt",
+     "en": "then they called their chiefs, by whose fortune as it were they conquered, not mere men but demigods, that is, Ansis",
+     "checked": true
+    }
+   ],
+   "links": [
+    "gm-wodan",
+    "ao-woden",
+    "gt-mars"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "c. 551",
+   "sources": [
+    "jordanes 41"
+   ],
+   "scholarship": [
+    "Wolfram 1988",
+    "Simek 1993",
+    "Heather 1991",
+    "Thompson 1966"
+   ],
+   "id": "gt-mars",
+   "name": "The war god of the Goths",
+   "forms": [
+    "Mars (Jordanes)"
+   ],
+   "line": "A god of battle to whom the first captives were offered and on whose trees the spoils were hung.",
+   "text": "Jordanes writes of the early Goths that they always appeased Mars with a very harsh worship, 'for the death of captives was his offering', thinking that the ruler of wars ought to be soothed by the shedding of human blood. 'To him the first spoils were vowed, to him the stripped arms of the enemy were hung on tree trunks.' Part of this is borrowed from older books about the Getae and Thracians, whom Jordanes confused with the Goths. The hanging of spoils on trees and the offering of prisoners are what Tacitus and the bog finds tell of the Germanic peoples, and the rune of Tiu, tyz in the Gothic letter names, was known to them.",
+   "contested": "Jordanes mixes the history of the Goths with that of the ancient Getae, so this passage may describe Thracian custom. The practices named are well attested for other Germanic peoples.",
+   "links": [
+    "gm-tiu",
+    "gm-human-offering",
+    "gt-ansis"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1,
+    600
+   ],
+   "recorded": "c. 350-551",
+   "sources": [
+    "jordanes 121-122"
+   ],
+   "scholarship": [
+    "Wolfram 1988",
+    "Simek 1993",
+    "Heather 1991"
+   ],
+   "id": "gt-haliurunnae",
+   "name": "The witches in the wilderness",
+   "kind": "tale",
+   "forms": [
+    "haliurunnae, aliorumnae ('women who know the secrets of the dead'; Jordanes)"
+   ],
+   "line": "King Filimer found sorceresses among his people and drove them into the waste, where unclean spirits lay with them and begot the Huns.",
+   "text": "Filimer, the fifth king after Berig, led the Goths into Scythia. 'He found among his people certain witches, whom he himself called in his native tongue Haliurunnae. Holding them suspect, he drove them from the midst of his people and forced them to wander in the wilderness far from his army. There unclean spirits, who roamed the waste, saw them, mingled with them in their embraces and begot this most savage race' of the Huns. The Gothic word joins halja, the hidden place of the dead, with runa, a secret. The same word is known in Old English as helrune and in Old High German as helliruna, for a necromancer. The tale explains a terrible enemy, and in doing so it shows that the Goths knew women who spoke with the dead and that kings feared them.",
+   "links": [
+    "gm-seeresses",
+    "gm-runes"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1,
+    600
+   ],
+   "recorded": "c. 350-380",
+   "sources": [
+    "eunapius",
+    "runic"
+   ],
+   "scholarship": [
+    "Wolfram 1988",
+    "Simek 1993",
+    "Heather 1991"
+   ],
+   "id": "gt-words",
+   "name": "The old holy words in Ulfila's Bible",
+   "kind": "cosmos",
+   "forms": [
+    "alhs (temple), gudja (priest), blotan (to worship), hunsl (sacrifice), weihs (holy), sauþs (offering)"
+   ],
+   "line": "When Ulfila turned the Bible into Gothic he had to use, or avoid, the words his people had for their own worship.",
+   "text": "Ulfila called the temple of Jerusalem alhs, the common Germanic word for a hallowed enclosure, and its priest gudja, 'the god's man', the same title as the goði of Iceland. To serve God is blotan, the word the north used for sacrifice with blood, and an offering is hunsl, which Old English kept as husel for the bread of the Mass. For 'holy' he chose weihs, the old word for what is set apart, where the Germans later preferred heilag. The world of men is midjungards, the middle enclosure. Demons are unhulþons, 'the ungracious ones', which implies the gracious ones whom the people had honoured. Tradition says he left the Books of Kings untranslated because his people were warlike enough already.",
+   "links": [
+    "gm-middle-earth",
+    "gm-groves",
+    "tg-ring"
+   ]
+  }
+ ]
+}

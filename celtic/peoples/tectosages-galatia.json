@@ -1,0 +1,245 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "tectosages-galatia",
+  "order": 118,
+  "name": "Tectosages of Galatia",
+  "native": "Tektosages",
+  "family": "Celtic",
+  "branch": "Galatian",
+  "centre": {
+   "lat": 39.95,
+   "lon": 32.85
+  },
+  "years": [
+   -278,
+   500
+  ],
+  "absences": {
+   "festival": "The priests of the temple of Augustus at Ankara listed on its wall the public feasts, sacrifices of a hundred oxen, shows and games they gave to the people. They are told under Sacred Sites.",
+   "rite": "No rite of the Tectosages of Galatia has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Galatians.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Galatians."
+  },
+  "forms": [
+   "Tectosages (Livy, Strabo)",
+   "Tektosages",
+   "Ancyra (Ankara)"
+  ],
+  "span": "From the crossing of 278 BCE to the Roman age",
+  "lands": "Central Galatia round Ancyra, now Ankara.",
+  "summary": "The Tectosages of Galatia bore the same name as the people of Toulouse, and the ancients held them to be one stock. Their fortress of Ancyra became the capital of the Roman province. On the walls of its temple of Augustus the priests of the Galatian commonwealth, nobles with Celtic names, listed the feasts, oil and shows they gave their people. Under a Greek Zeus the Tectosages honoured gods with Celtic titles.",
+  "witnesses": [
+   "Strabo XII.5.1-2.",
+   "Livy XXXVIII.24-27.",
+   "The priest list of the temple of Augustus at Ankara.",
+   "Inscriptions of the Ankara district."
+  ],
+  "timeline": [
+   {
+    "when": "189 BCE",
+    "year": -189,
+    "text": "The Tectosages are defeated on Mount Magaba."
+   },
+   {
+    "when": "c. 20 CE",
+    "year": 20,
+    "text": "The temple of Rome and Augustus at Ancyra is finished."
+   }
+  ],
+  "territory": {
+   "around": -200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      32.07,
+      40.4
+     ],
+     [
+      32.17,
+      40.51
+     ],
+     [
+      32.38,
+      40.58
+     ],
+     [
+      33.15,
+      40.69
+     ],
+     [
+      33.27,
+      40.7
+     ],
+     [
+      33.32,
+      40.69
+     ],
+     [
+      33.35,
+      40.67
+     ],
+     [
+      33.38,
+      40.64
+     ],
+     [
+      33.38,
+      40.59
+     ],
+     [
+      33.38,
+      40.53
+     ],
+     [
+      33.38,
+      40.38
+     ],
+     [
+      33.45,
+      39.86
+     ],
+     [
+      33.48,
+      39.79
+     ],
+     [
+      33.51,
+      39.7
+     ],
+     [
+      33.68,
+      39.37
+     ],
+     [
+      33.72,
+      39.26
+     ],
+     [
+      33.75,
+      39.15
+     ],
+     [
+      33.77,
+      39.04
+     ],
+     [
+      33.76,
+      38.95
+     ],
+     [
+      33.7,
+      38.89
+     ],
+     [
+      33.62,
+      38.85
+     ],
+     [
+      33.33,
+      38.81
+     ],
+     [
+      33.15,
+      38.8
+     ],
+     [
+      32.69,
+      38.78
+     ],
+     [
+      32.38,
+      38.78
+     ],
+     [
+      32.32,
+      38.78
+     ],
+     [
+      32.35,
+      38.97
+     ],
+     [
+      32.43,
+      39.52
+     ],
+     [
+      32.45,
+      39.7
+     ],
+     [
+      32.42,
+      39.81
+     ],
+     [
+      32.38,
+      39.87
+     ],
+     [
+      32.08,
+      40.26
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "greekinscr: RECAM II 191, 203-204"
+   ],
+   "scholarship": [
+    "Mitchell 1993",
+    "Freeman 2001"
+   ],
+   "id": "tk-bussurigios",
+   "name": "Zeus Bussurigios and Zeus Souolibrogenos",
+   "forms": [
+    "Boussourigios",
+    "Bussurigios",
+    "Souolibrogenos"
+   ],
+   "short": "Zeus Bussurigios",
+   "line": "Two forms of the highest god with Celtic names, honoured in the villages of Galatia.",
+   "text": "Greek inscriptions from the country north and east of Ankara are dedicated to Zeus Bussurigios and to Zeus Souolibrogenos. Bussurigios holds the Celtic rig-, king, and is read 'he of the kingly mouth'. Souolibrogenos is built on brog-, country, the word in the name of the Allobroges and in the Galatian name Brogitarus. Villagers of the Roman age, writing in Greek, still called on the sky god by the titles their ancestors had brought from Europe four hundred years before.",
+   "links": [
+    "gl-taranis"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -25,
+    250
+   ],
+   "recorded": "c. 20-40 CE",
+   "sources": [
+    "greekinscr: OGIS 533, the priest list of Ankara"
+   ],
+   "scholarship": [
+    "Mitchell 1993"
+   ],
+   "place": {
+    "name": "The temple of Rome and Augustus at Ankara",
+    "lat": 39.944,
+    "lon": 32.858,
+    "exact": true
+   },
+   "id": "tk-ancyra",
+   "name": "The temple of the commonwealth at Ancyra",
+   "short": "The temple of Ancyra",
+   "line": "The common sanctuary of the three peoples, with Celtic names in its priest list.",
+   "text": "The temple of Rome and Augustus stands on the old citadel mound of Ancyra. It was the common sanctuary of the Galatians under Rome. On its wall the yearly priests listed what they gave to the three peoples: public feasts, sacrifices of a hundred oxen, oil for the whole year, shows of gladiators, hunts of wild beasts and horse races. Among the priests are Albiorix son of Ateporix and Pylaemenes son of King Amyntas. The great men of the Galatians served the new god as their fathers had led the gatherings at Drunemeton.",
+   "links": [
+    "gn-drunemeton"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "tencteri",
+  "order": 26,
+  "name": "Tencteri",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Weser-Rhine Germanic",
+  "centre": {
+   "lat": 51.0,
+   "lon": 7.3
+  },
+  "years": [
+   -60,
+   300
+  ],
+  "forms": [
+   "Tencteri (Caesar, Tacitus)"
+  ],
+  "span": "From their crossing of the Rhine in 55 BCE to the third century",
+  "lands": "The right bank of the Rhine opposite Cologne, between the Sieg and the Ruhr.",
+  "summary": "The Tencteri were the horsemen of the Rhine. Tacitus says that riding was the play of their children and the pride of their old men, and that a father's horses went to the son who was boldest in war. In 70 CE their envoys spoke to the people of Cologne in the name of 'the gods we share, and Mars, the chief of gods'. It is the one speech in which a Roman writer lets a Germanic people name its highest god, and the god is held to be Tiu.",
+  "witnesses": [
+   "Julius Caesar, Gallic War IV.1-16; Tacitus, Germania 32; Histories IV.64."
+  ],
+  "timeline": [
+   {
+    "when": "55 BCE",
+    "year": -55,
+    "text": "They cross the Rhine with the Usipetes."
+   },
+   {
+    "when": "70 CE",
+    "year": 70,
+    "text": "Their envoys address the citizens of Cologne."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      8.02,
+      50.35
+     ],
+     [
+      7.8,
+      50.32
+     ],
+     [
+      7.33,
+      50.52
+     ],
+     [
+      6.93,
+      51.06
+     ],
+     [
+      7.57,
+      51.23
+     ],
+     [
+      7.96,
+      50.85
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Tencteri is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Tencteri is named in the sources.",
+   "rite": "No rite of the Tencteri is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Tencteri pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    -60,
+    300
+   ],
+   "recorded": "c. 105 CE",
+   "sources": [
+    "tacitushist IV.64"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Simek 1993"
+   ],
+   "id": "tn-mars",
+   "name": "Mars, the chief of gods",
+   "forms": [
+    "praecipuus deorum Mars (Tacitus)"
+   ],
+   "line": "In the speech Tacitus gives them, the Tencteri thank the gods they share with their kin and Mars before all.",
+   "text": "When Cologne had gone over to Civilis, the Tencteri sent envoys across the river. Their fiercest speaker began, 'That you have come back into the body and the name of Germany we thank the gods we have in common, and Mars, the chief of gods.' He went on to demand that the walls of the colony be pulled down. The words are Tacitus's own, as in all the speeches of ancient historians. Elsewhere Tacitus says that Mercury is honoured most. Here a tribe of the Rhine puts the war god first, which agrees with the age of the name Tiu and with the vow of the Hermunduri to Mars and Mercury together.",
+   "quotes": [
+    {
+     "src": "tacitushist",
+     "at": "IV.64",
+     "lang": "Latin",
+     "orig": "Redisse vos in corpus nomenque Germaniae communibus deis et praecipuo deorum Marti grates agimus",
+     "en": "That you have returned into the body and name of Germany we give thanks to our common gods and to Mars, the chief of the gods",
+     "checked": true
+    }
+   ],
+   "links": [
+    "gm-tiu",
+    "hm-vow",
+    "tb-thincsus"
+   ]
+  }
+ ]
+}

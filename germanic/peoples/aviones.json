@@ -1,0 +1,106 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "aviones",
+  "order": 51,
+  "name": "Aviones",
+  "native": "",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 54.55,
+   "lon": 8.95
+  },
+  "years": [
+   1,
+   300
+  ],
+  "forms": [
+   "Aviones (Tacitus)",
+   "Eowan (Widsith), as is commonly held"
+  ],
+  "span": "The first to third centuries",
+  "lands": "The islands of the North Frisian coast or of the Danish belts.",
+  "summary": "The name of the Aviones means 'the island people', from the Germanic word for land by water. The Old English poem Widsith names the Eowan among the peoples its singer had visited. They shared the worship of Nerthus, whose grove stood on an island.",
+  "witnesses": [
+   "Tacitus, Germania 40; Widsith 26."
+  ],
+  "timeline": [
+   {
+    "when": "98 CE",
+    "year": 98,
+    "text": "Tacitus lists the Aviones."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      8.96,
+      53.93
+     ],
+     [
+      8.83,
+      54.04
+     ],
+     [
+      9.02,
+      54.1
+     ],
+     [
+      8.81,
+      54.18
+     ],
+     [
+      8.96,
+      54.32
+     ],
+     [
+      8.6,
+      54.31
+     ],
+     [
+      9.01,
+      54.48
+     ],
+     [
+      8.69,
+      54.74
+     ],
+     [
+      8.67,
+      54.91
+     ],
+     [
+      9.25,
+      54.77
+     ],
+     [
+      9.45,
+      54.42
+     ],
+     [
+      9.63,
+      54.36
+     ],
+     [
+      9.48,
+      54.07
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Aviones is named in the sources. The gods of their kin are told on the page of the Peoples of Nerthus.",
+   "festival": "No feast of the Aviones is described in the sources. The year of their kin is told on the page of the Peoples of Nerthus.",
+   "site": "No holy place of the Aviones is named in the sources. Holy places of their kin are told on the page of the Peoples of Nerthus.",
+   "rite": "No rite of the Aviones is described in the sources. The rites of their kin are told on the page of the Peoples of Nerthus.",
+   "lore": "No old account of how the Aviones pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

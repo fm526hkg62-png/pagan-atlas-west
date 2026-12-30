@@ -1,0 +1,289 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "fotla",
+  "order": 171,
+  "name": "Fotla",
+  "native": "Athfotla",
+  "family": "Celtic",
+  "branch": "Pictish",
+  "centre": {
+   "lat": 56.75,
+   "lon": -3.9
+  },
+  "years": [
+   300,
+   900
+  ],
+  "absences": {
+   "lore": "The name of the province, taken from a goddess of Ireland, is told at the head of this page.",
+   "god": "Fótla, the goddess whose name the province bears, is told with the Irish.",
+   "festival": "No feast of Fotla has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of Fotla has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Picts."
+  },
+  "forms": [
+   "Fotla; Fotlaig (the king list)",
+   "Athfotla, 'new Ireland' (Atholl)"
+  ],
+  "span": "From the fifth century to about 900",
+  "lands": "Atholl and Gowrie, the Highland valleys of the Tay, Tummel and Garry.",
+  "summary": "Fotla is one of the seven provinces. Fótla is a poetic name of Ireland, one of the three goddesses of the land, and Atholl is Athfotla, 'second Ireland' or 'new Ireland', a name that shows Gaelic speech and story at home in the heart of Pictland by 739, when a king of Atholl is named. In this province lay Dunkeld, 'the fort of the Caledonians', and Schiehallion, their holy mountain.",
+  "witnesses": [
+   "The Pictish king list.",
+   "Annals of Ulster, 739.",
+   "The place names Dunkeld, Schiehallion and Atholl."
+  ],
+  "timeline": [
+   {
+    "when": "739",
+    "year": 739,
+    "text": "Talorcan son of Drostan, king of Atholl, is drowned by King Óengus."
+   },
+   {
+    "when": "c. 849",
+    "year": 849,
+    "text": "Relics of Columba are brought to Dunkeld."
+   }
+  ],
+  "territory": {
+   "around": 700,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.76,
+      56.12
+     ],
+     [
+      -3.72,
+      56.09
+     ],
+     [
+      -3.84,
+      56.11
+     ],
+     [
+      -3.66,
+      56.01
+     ],
+     [
+      -3.56,
+      56.0
+     ],
+     [
+      -3.87,
+      56.0
+     ],
+     [
+      -4.15,
+      56.03
+     ],
+     [
+      -4.25,
+      56.05
+     ],
+     [
+      -4.45,
+      56.11
+     ],
+     [
+      -4.55,
+      56.14
+     ],
+     [
+      -4.63,
+      56.19
+     ],
+     [
+      -4.68,
+      56.24
+     ],
+     [
+      -4.71,
+      56.29
+     ],
+     [
+      -4.73,
+      56.35
+     ],
+     [
+      -4.73,
+      56.48
+     ],
+     [
+      -4.71,
+      56.6
+     ],
+     [
+      -4.65,
+      56.74
+     ],
+     [
+      -4.54,
+      56.89
+     ],
+     [
+      -4.48,
+      56.94
+     ],
+     [
+      -4.41,
+      56.96
+     ],
+     [
+      -4.33,
+      56.96
+     ],
+     [
+      -4.17,
+      56.9
+     ],
+     [
+      -4.09,
+      56.87
+     ],
+     [
+      -4.05,
+      56.9
+     ],
+     [
+      -4.0,
+      56.95
+     ],
+     [
+      -3.95,
+      56.97
+     ],
+     [
+      -3.9,
+      56.98
+     ],
+     [
+      -3.66,
+      56.94
+     ],
+     [
+      -3.59,
+      56.95
+     ],
+     [
+      -3.53,
+      56.96
+     ],
+     [
+      -3.48,
+      56.99
+     ],
+     [
+      -3.43,
+      57.0
+     ],
+     [
+      -3.39,
+      57.0
+     ],
+     [
+      -3.35,
+      56.99
+     ],
+     [
+      -3.33,
+      56.96
+     ],
+     [
+      -3.3,
+      56.92
+     ],
+     [
+      -3.28,
+      56.86
+     ],
+     [
+      -3.27,
+      56.77
+     ],
+     [
+      -3.23,
+      56.51
+     ],
+     [
+      -3.25,
+      56.45
+     ],
+     [
+      -3.27,
+      56.42
+     ],
+     [
+      -3.31,
+      56.4
+     ],
+     [
+      -3.37,
+      56.38
+     ],
+     [
+      -3.46,
+      56.38
+     ],
+     [
+      -3.57,
+      56.38
+     ],
+     [
+      -3.66,
+      56.36
+     ],
+     [
+      -3.73,
+      56.33
+     ],
+     [
+      -3.76,
+      56.28
+     ],
+     [
+      -3.79,
+      56.13
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    100,
+    900
+   ],
+   "recorded": "1st-9th century",
+   "sources": [
+    "annals: 865, 873 (Dunkeld)"
+   ],
+   "scholarship": [
+    "Watson 1926"
+   ],
+   "place": {
+    "name": "Schiehallion",
+    "lat": 56.667,
+    "lon": -4.1,
+    "exact": true
+   },
+   "id": "fd-schiehallion",
+   "name": "Schiehallion, the fairy hill of the Caledonians",
+   "forms": [
+    "Sìdh Chailleann"
+   ],
+   "short": "Schiehallion",
+   "line": "A lone cone of a mountain at the centre of Scotland, named as the otherworld hill of an ancient people.",
+   "text": "Schiehallion rises to 1,083 metres, a long ridge that looks from the west like a perfect cone. Its Gaelic name is Sìdh Chailleann, 'the sìdh of the Caledonians'. A sìdh is a hollow hill where the people of the other world live. Some thirty-three kilometres to the east-south-east is Dunkeld, Dùn Chailleann, 'the fort of the Caledonians', and near it Rohallion, 'the rath of the Caledonians'. The three names keep the memory of the Caledonii in the middle of their old country: their stronghold, their enclosure and their holy mountain. Local story placed a fairy well on the mountain, which girls visited on May morning.",
+   "links": [
+    "ir-sid",
+    "lr-forest"
+   ]
+  }
+ ]
+}

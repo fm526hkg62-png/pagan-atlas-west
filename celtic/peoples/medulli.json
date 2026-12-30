@@ -1,0 +1,166 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "medulli",
+  "order": 97,
+  "name": "Medulli",
+  "native": "Medulli",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 45.22,
+   "lon": 6.45
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "site": "The lake and the springs of their mountains are told at the head of this page.",
+   "god": "No god or spirit peculiar to the Medulli is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Medulli is told here. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite peculiar to the Medulli is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Medulli is told here. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Medulli (Strabo, Pliny)"
+  ],
+  "span": "From the first century BCE to the Roman age",
+  "lands": "The Maurienne, the upper valley of the Arc.",
+  "summary": "The Medulli lived in the highest valleys, 'on the loftiest peaks', says Strabo, who tells of a great lake in their country and of the springs of the Durance and the Dora not far apart. They are named on the trophy of Augustus and on the arch of Susa among the peoples of King Cottius. Vitruvius knew a spring among them that gave those who drank it a swelling of the throat. No god of theirs is recorded.",
+  "witnesses": [
+   "Strabo IV.6.5.",
+   "Pliny, Natural History III.137.",
+   "Vitruvius VIII.3.20."
+  ],
+  "timeline": [
+   {
+    "when": "9-8 BCE",
+    "year": -9,
+    "text": "The Medulli are named on the arch of Susa."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.73,
+      45.15
+     ],
+     [
+      6.7,
+      45.1
+     ],
+     [
+      6.66,
+      45.08
+     ],
+     [
+      6.6,
+      45.06
+     ],
+     [
+      6.42,
+      44.95
+     ],
+     [
+      6.38,
+      44.93
+     ],
+     [
+      6.34,
+      44.92
+     ],
+     [
+      6.32,
+      44.93
+     ],
+     [
+      6.31,
+      44.97
+     ],
+     [
+      6.24,
+      45.1
+     ],
+     [
+      6.19,
+      45.21
+     ],
+     [
+      6.17,
+      45.25
+     ],
+     [
+      6.07,
+      45.38
+     ],
+     [
+      6.07,
+      45.4
+     ],
+     [
+      6.07,
+      45.41
+     ],
+     [
+      6.08,
+      45.44
+     ],
+     [
+      6.15,
+      45.51
+     ],
+     [
+      6.19,
+      45.52
+     ],
+     [
+      6.23,
+      45.52
+     ],
+     [
+      6.29,
+      45.5
+     ],
+     [
+      6.4,
+      45.42
+     ],
+     [
+      6.45,
+      45.4
+     ],
+     [
+      6.5,
+      45.39
+     ],
+     [
+      6.59,
+      45.4
+     ],
+     [
+      6.66,
+      45.38
+     ],
+     [
+      6.73,
+      45.35
+     ],
+     [
+      6.74,
+      45.33
+     ],
+     [
+      6.74,
+      45.19
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

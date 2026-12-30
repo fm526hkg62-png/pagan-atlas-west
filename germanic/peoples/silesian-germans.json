@@ -1,0 +1,148 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "silesian-germans",
+  "order": 158,
+  "name": "Silesian Germans",
+  "native": "Schlesier",
+  "family": "Germanic",
+  "branch": "High German",
+  "centre": {
+   "lat": 50.9,
+   "lon": 16.2
+  },
+  "years": [
+   1200,
+   1945
+  ],
+  "forms": [
+   "Schlesier; Schläsinger"
+  ],
+  "span": "From the German settlement of the thirteenth century to 1945",
+  "lands": "Silesia on the upper and middle Oder, with the Giant Mountains on its southern edge.",
+  "summary": "German farmers, miners and townspeople from Franconia, Thuringia and Meissen settled Silesia in the thirteenth century beside the Slavs of the country, whose own page tells of the holy mountain Ślęża. Their folk belief was that of the middle German lands, with two figures of its own: Rübezahl, lord of the Giant Mountains, and the Spillaholle, the Frau Holle of the spinning rooms. Summer was brought in on Laetare Sunday with decorated branches, as among the Slavs their neighbours.",
+  "witnesses": [
+   "Martin Helwig, map of Silesia (1561).",
+   "Johannes Praetorius, Daemonologia Rubinzalii (1662).",
+   "Folk record of the 19th century (Peuckert, Kühnau)."
+  ],
+  "timeline": [
+   {
+    "when": "1561",
+    "year": 1561,
+    "text": "Rübezahl is drawn on the first map of Silesia."
+   }
+  ],
+  "absences": {
+   "lore": "The tales of Rübezahl are told under the gods and spirits of this page. Other tales are on the page of the Germans.",
+   "festival": "The bringing in of summer on Laetare Sunday is told in the summary above. The rest of their year is on the page of the Germans.",
+   "site": "No holy place of the Silesian Germans is named in the sources.",
+   "rite": "No rite of the Silesian Germans is described in the sources. The rites of their kin are told on the page of the Germans."
+  },
+  "territory": {
+   "around": 1400,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      15.54,
+      51.68
+     ],
+     [
+      16.23,
+      51.74
+     ],
+     [
+      17.35,
+      51.39
+     ],
+     [
+      17.99,
+      50.94
+     ],
+     [
+      18.14,
+      50.49
+     ],
+     [
+      17.69,
+      50.26
+     ],
+     [
+      16.99,
+      50.21
+     ],
+     [
+      15.3,
+      50.81
+     ],
+     [
+      15.04,
+      51.16
+     ],
+     [
+      15.19,
+      51.42
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "recorded": "1561; 1662; folk record 19th century",
+   "years": [
+    1561,
+    1945
+   ],
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Sartori 1922"
+   ],
+   "id": "is-ruebezahl",
+   "name": "Rübezahl",
+   "forms": [
+    "Rübezahl, Riebezahl; Rubinzal (1561); Herr Johannes, der Herr der Berge ('the lord of the mountains', the names used in the hills, where the other was an insult)",
+    "Krakonoš (Czech)"
+   ],
+   "line": "The lord of the Giant Mountains, master of weather and of the treasures in the rock, who tests those who cross his ground.",
+   "text": "He first appears on Helwig's map of 1561 as a horned figure with a staff, standing on the mountain. Miners and herb gatherers of the sixteenth century told that a spirit guarded the ores and the healing roots of the high ridge and sent storm, hail and fog on anyone who mocked him. He walks as a monk, a charcoal burner, a hunter or a huge grey man. He leads travellers astray and then sets them right, fills a poor woman's basket with leaves that turn to gold, and pays the proud in dung. On the summit he has a garden of rare herbs. The Leipzig writer Praetorius gathered more than two hundred stories of him in 1662, and Musäus made him famous in 1783. The mountain people would not speak his mocking name aloud on the heights.",
+   "contested": "The name is explained as 'turnip counter' by a tale that Musäus told, and by scholars as 'rough tail', a word for a devil or wild spirit. That he was once a god of the mountain, Germanic or Slavic, has often been said and cannot be shown. The records begin in the sixteenth century.",
+   "links": [
+    "ga-wild-people",
+    "ga-zwerge"
+   ]
+  },
+  {
+   "cat": "god",
+   "recorded": "folk record 19th century",
+   "years": [
+    1800,
+    1945
+   ],
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Sartori 1922"
+   ],
+   "id": "is-spillaholle",
+   "name": "The Spillaholle",
+   "forms": [
+    "Spillaholle, Spillahulle ('spindle Holle'); Satzemsuse; Mickadrulle; Spillalutsche"
+   ],
+   "line": "The Silesian Frau Holle, an old woman with a spindle who visits the spinning rooms in the dark of the year.",
+   "text": "She comes in Advent and in the twelve nights to see that the girls have spun their flax. The idle find their distaff fouled or burnt, and children who will not spin are threatened with her. 'Spin, child, spin, the Spillaholle is coming.' On certain evenings nothing may be spun at all. She is small and hooded, with a long nose, and she may be heard rattling at the shutters. She is Frau Holle in her work as mistress of spinning, with a name that the German Silesians carried into Bohemia and Moravia.",
+   "links": [
+    "ga-holle",
+    "ga-twelve-nights"
+   ]
+  }
+ ]
+}

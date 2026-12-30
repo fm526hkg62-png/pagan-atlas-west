@@ -1,0 +1,129 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "sumorsaete",
+  "order": 155,
+  "name": "Sumorsæte",
+  "native": "Sumorsæte",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 51.1,
+   "lon": -2.9
+  },
+  "years": [
+   650,
+   900
+  ],
+  "forms": [
+   "Sumorsæte ('the dwellers round Somerton')"
+  ],
+  "span": "From the West Saxon settlement in the seventh century",
+  "lands": "Somerset, from the Avon to Exmoor.",
+  "summary": "The Sumorsæte took their name from the royal estate of Somerton. The West Saxons won the country from the Britons between 658 and about 710, when its kings were already Christian, and Glastonbury passed into their hands as a monastery. The bounds of a royal charter for Taunton run by a holy ash tree.",
+  "witnesses": [
+   "Anglo-Saxon Chronicle, years 658, 845.",
+   "Charter bounds of Taunton (S 311)."
+  ],
+  "timeline": [
+   {
+    "when": "658",
+    "year": 658,
+    "text": "Cenwalh drives the Britons to the river Parrett."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.01,
+      51.3
+     ],
+     [
+      -2.78,
+      51.49
+     ],
+     [
+      -2.69,
+      51.47
+     ],
+     [
+      -2.57,
+      51.32
+     ],
+     [
+      -2.54,
+      51.15
+     ],
+     [
+      -2.83,
+      50.72
+     ],
+     [
+      -3.0,
+      50.71
+     ],
+     [
+      -3.18,
+      50.91
+     ],
+     [
+      -3.38,
+      51.0
+     ],
+     [
+      -3.51,
+      51.22
+     ],
+     [
+      -3.02,
+      51.19
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Sumorsæte is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Sumorsæte is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "rite": "No rite of the Sumorsæte is described in the sources. The rites of their kin are told on the page of the Anglo-Saxons and English.",
+   "lore": "No old account of how the Sumorsæte pictured the world has come down. What their kin told is on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    650,
+    900
+   ],
+   "recorded": "charter dated 854",
+   "sources": [
+    "charters S 311"
+   ],
+   "scholarship": [
+    "Blair 2005",
+    "Hooke 1985"
+   ],
+   "place": {
+    "name": "Near Taunton",
+    "lat": 51.02,
+    "lon": -3.15,
+    "exact": false
+   },
+   "id": "um-holy-ash",
+   "name": "The holy ash of Taunton",
+   "forms": [
+    "to ðam halgan æsce ('to the holy ash'; charter bounds)"
+   ],
+   "line": "A tree called the holy ash, used as a boundary mark of the great estate of Taunton.",
+   "text": "The bounds of the lands of Taunton, written into a charter in the name of King Æthelwulf, run at one point 'to the holy ash'. It is one of very few trees in the English charters that is called holy outright. The Latin version of the bounds speaks of 'a certain ash tree which the ignorant call sacred'. So the country people honoured it, in a land whose kings had long been Christian, and the clerk who wrote the charter did not approve. Ælfric and Wulfstan, a century later, still preached against those who brought offerings to trees.",
+   "contested": "Neither version says what was done at the ash or how old its honour was. The charter is known only from later copies.",
+   "links": [
+    "ao-theodore"
+   ]
+  }
+ ]
+}

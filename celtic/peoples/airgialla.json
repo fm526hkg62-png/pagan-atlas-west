@@ -1,0 +1,272 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "airgialla",
+  "order": 194,
+  "name": "Airgíalla",
+  "native": "Airgíalla",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 54.25,
+   "lon": -7.0
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "lore": "The tale of the Three Collas is told at the head of this page.",
+   "god": "No god or spirit of the Airgíalla has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Irish.",
+   "festival": "No feast of the Airgíalla has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish.",
+   "rite": "No rite of the Airgíalla has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish."
+  },
+  "forms": [
+   "Airgíalla (Old Irish, 'those who give hostages')",
+   "Oriel; Uriel"
+  ],
+  "span": "From the fifth century to the thirteenth",
+  "lands": "The middle of Ulster: Armagh, Monaghan, Tyrone and Fermanagh, between the Ulaid and the Northern Uí Néill.",
+  "summary": "The Airgíalla were a federation of nine kingdoms in the centre of the north, subject allies of the Uí Néill. Their origin tale says that three brothers, the Three Collas, conquered the land from the Ulaid and burned Emain Macha. In their country lay Emain itself and Armagh, 'the height of Macha', where Patrick's chief church was built beside the old royal site, and Clogher with its oracle stone.",
+  "witnesses": [
+   "The annals.",
+   "The poem on the Airgíalla, about 700.",
+   "The Tripartite Life of Patrick."
+  ],
+  "timeline": [
+   {
+    "when": "c. 331 or 450",
+    "year": 450,
+    "text": "The Three Collas take the centre of Ulster in the legend."
+   },
+   {
+    "when": "c. 444",
+    "year": 444,
+    "text": "Armagh is founded according to the annals."
+   },
+   {
+    "when": "827",
+    "year": 827,
+    "text": "The Airgíalla are subdued by the Uí Néill at Leth Cam."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -7.22,
+      54.6
+     ],
+     [
+      -7.14,
+      54.59
+     ],
+     [
+      -7.09,
+      54.57
+     ],
+     [
+      -7.07,
+      54.56
+     ],
+     [
+      -6.93,
+      54.66
+     ],
+     [
+      -6.85,
+      54.7
+     ],
+     [
+      -6.83,
+      54.69
+     ],
+     [
+      -6.82,
+      54.66
+     ],
+     [
+      -6.81,
+      54.54
+     ],
+     [
+      -6.79,
+      54.5
+     ],
+     [
+      -6.76,
+      54.48
+     ],
+     [
+      -6.71,
+      54.47
+     ],
+     [
+      -6.66,
+      54.49
+     ],
+     [
+      -6.6,
+      54.49
+     ],
+     [
+      -6.56,
+      54.49
+     ],
+     [
+      -6.52,
+      54.47
+     ],
+     [
+      -6.47,
+      54.42
+     ],
+     [
+      -6.45,
+      54.38
+     ],
+     [
+      -6.45,
+      54.36
+     ],
+     [
+      -6.46,
+      54.33
+     ],
+     [
+      -6.51,
+      54.27
+     ],
+     [
+      -6.55,
+      54.23
+     ],
+     [
+      -6.6,
+      54.2
+     ],
+     [
+      -6.64,
+      54.2
+     ],
+     [
+      -6.69,
+      54.21
+     ],
+     [
+      -6.82,
+      54.31
+     ],
+     [
+      -6.85,
+      54.29
+     ],
+     [
+      -6.97,
+      54.17
+     ],
+     [
+      -7.01,
+      54.13
+     ],
+     [
+      -7.07,
+      54.11
+     ],
+     [
+      -7.11,
+      54.11
+     ],
+     [
+      -7.18,
+      54.11
+     ],
+     [
+      -7.2,
+      54.12
+     ],
+     [
+      -7.22,
+      54.13
+     ],
+     [
+      -7.24,
+      54.16
+     ],
+     [
+      -7.24,
+      54.18
+     ],
+     [
+      -7.25,
+      54.21
+     ],
+     [
+      -7.35,
+      54.25
+     ],
+     [
+      -7.35,
+      54.23
+     ],
+     [
+      -7.4,
+      54.57
+     ],
+     [
+      -7.39,
+      54.58
+     ],
+     [
+      -7.36,
+      54.59
+     ],
+     [
+      -7.32,
+      54.6
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    400,
+    1200
+   ],
+   "recorded": "9th-15th century",
+   "sources": [
+    "patrick",
+    "annals: Register of Clogher"
+   ],
+   "scholarship": [
+    "Warner 1988",
+    "Waddell 2014"
+   ],
+   "place": {
+    "name": "Clogher",
+    "lat": 54.412,
+    "lon": -7.173,
+    "exact": true
+   },
+   "id": "ih-clogher",
+   "name": "The oracle stone of Clogher",
+   "forms": [
+    "Cermand Cestach",
+    "Clochar"
+   ],
+   "line": "A stone covered with gold through which a spirit gave answers, kept afterwards at the church door.",
+   "text": "Clogher, Clochar, is 'the stony place' or 'the place of the stone'. A note in the Martyrology of Óengus says, 'Cermand Cestach was the chief idol of the north, a stone covered with gold and silver, in which the devil used to speak.' Cathal Mac Maghnusa, compiler of the Annals of Ulster, who died in 1498, wrote that the stone, from which the pagans used to receive answers, was still kept at the right of the church door in his day, and that traces of its gold fastenings could be seen. The bishops' register of the sixteenth century also speaks of it. Beside the cathedral stands the royal hill fort of the kings of the Airgíalla, where fine metalwork was cast in the sixth century. The seat of the king, the speaking stone and the bishop's church stood within a few steps of each other.",
+   "links": [
+    "ul-emain",
+    "ry-tara"
+   ],
+   "short": "Clogher"
+  }
+ ]
+}

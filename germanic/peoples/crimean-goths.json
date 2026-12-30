@@ -1,0 +1,186 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "crimean-goths",
+  "order": 73,
+  "name": "Crimean Goths",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 44.6,
+   "lon": 33.9
+  },
+  "years": [
+   250,
+   1600
+  ],
+  "forms": [
+   "Gothi Tetraxitae (Procopius)",
+   "Gotthia (the land); Dory, Doros (its stronghold, later Mangup)"
+  ],
+  "span": "From the third century to the last record of their speech in the sixteenth and seventeenth",
+  "lands": "The mountains and south coast of the Crimea, between Balaklava and Sudak.",
+  "summary": "A part of the Goths stayed behind in the mountains of the Crimea when the rest went west. Procopius knew them as good farmers and soldiers, three thousand strong, who wanted no walled towns. They were Christians from the fourth century with a bishop of their own, and their stronghold on the rock of Mangup held out until the Turks took it in 1475. In 1562 the imperial envoy Busbecq met two men from the Crimea at Constantinople and wrote down some ninety words of their language and the start of a song. It is the last trace of the Gothic tongue. A tale of the ninth century tells of a people on that coast who honoured a great oak.",
+  "witnesses": [
+   "Procopius, Buildings III.7; Wars VIII.4-5.",
+   "Life of Constantine-Cyril 12 (c. 870); William of Rubruck (1253).",
+   "Busbecq, Fourth Turkish Letter (1562)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 250-270",
+    "year": 260,
+    "text": "Goths settle in the Crimea."
+   },
+   {
+    "when": "c. 400",
+    "year": 400,
+    "text": "John Chrysostom sends them a bishop."
+   },
+   {
+    "when": "1475",
+    "year": 1475,
+    "text": "The Ottomans take Mangup."
+   },
+   {
+    "when": "1562",
+    "year": 1562,
+    "text": "Busbecq records their words."
+   }
+  ],
+  "territory": {
+   "around": 1300,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      33.47,
+      44.61
+     ],
+     [
+      33.57,
+      44.62
+     ],
+     [
+      33.51,
+      44.65
+     ],
+     [
+      33.62,
+      44.76
+     ],
+     [
+      34.1,
+      44.91
+     ],
+     [
+      34.39,
+      44.91
+     ],
+     [
+      34.63,
+      44.81
+     ],
+     [
+      34.63,
+      44.77
+     ],
+     [
+      34.47,
+      44.73
+     ],
+     [
+      34.33,
+      44.55
+     ],
+     [
+      33.88,
+      44.39
+     ],
+     [
+      33.65,
+      44.43
+     ],
+     [
+      33.58,
+      44.5
+     ],
+     [
+      33.45,
+      44.53
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Crimean Goths is named in the sources. The gods of their kin are told on the page of the Goths.",
+   "festival": "No feast of the Crimean Goths is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "rite": "No rite of the Crimean Goths is described in the sources. The rites of their kin are told on the page of the Germanic peoples."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    600,
+    900
+   ],
+   "recorded": "c. 870",
+   "sources": [
+    "cyril 12"
+   ],
+   "scholarship": [
+    "Vasiliev 1936",
+    "Wolfram 1988"
+   ],
+   "id": "cr-oak",
+   "name": "The oak of Phoullai",
+   "forms": [
+    "Phoullai; the oak called Alexander"
+   ],
+   "line": "A great oak grown together with a cherry tree, to which the men of a Crimean district sacrificed for rain until Constantine the Philosopher had it felled.",
+   "text": "The Life of Constantine, the later Saint Cyril, tells that on his journey through the Crimea in 861 he came to the people of Phoullai. They had a great oak, grown into one with a cherry, which they called by the name Alexander. The men made offerings to it and no woman might come near. They said, 'We have this from our fathers, and by it we obtain all we ask, above all rain.' Constantine preached to them, the elder kissed the Gospel, and the tree was cut down and its roots burnt. That night rain fell. Phoullai lay in the highlands where the Goths lived, and the people of the tale are often taken for Goths or for their Alan neighbours. A holy oak of the men, giver of rain, is what the thunder god's tree was everywhere.",
+   "place": {
+    "name": "Phoullai in the Crimean highlands; the place is not known",
+    "lat": 44.8,
+    "lon": 34.3,
+    "exact": false
+   },
+   "contested": "The Life does not name the people of Phoullai. Goths, Alans and others lived in that country, so the oak cannot be given to the Goths with certainty.",
+   "links": [
+    "gm-donar",
+    "hn-geismar",
+    "gm-groves"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1500,
+    1600
+   ],
+   "recorded": "1562",
+   "sources": [
+    "busbecq"
+   ],
+   "scholarship": [
+    "Stearns 1978",
+    "Wolfram 1988"
+   ],
+   "id": "cr-busbecq",
+   "name": "The last Gothic words",
+   "kind": "object",
+   "forms": [
+    "broe (bread), plut (blood), stul (seat), hus (house), reghen (rain), bruder, schwester"
+   ],
+   "line": "A list of words and three lines of a song, written down from a Crimean Goth and a Greek who spoke the language.",
+   "text": "Busbecq had long heard of a people in the Crimea who spoke like Germans. Two envoys of that people were brought to his table. One was tall and looked like a Fleming, and had forgotten his own speech. The other, a Greek, had learnt it by living among them. From him Busbecq took down the numbers, some eighty words and the beginning of a song, 'Wara wara ingdolou'. Many of the words are plainly Gothic, such as mine for moon and ada for egg. He heard that they were a warlike people who still supplied the Khan with eight hundred foot soldiers armed with guns, and that their chief places were Mancup and Scivarin. Nothing was said of belief, for they had been Christians for a thousand years. The list is the last sign of a Germanic people on the Black Sea, eleven centuries after Ermanaric.",
+   "links": [
+    "gt-words",
+    "gh-ermanaric"
+   ]
+  }
+ ]
+}

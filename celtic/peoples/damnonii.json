@@ -1,0 +1,253 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "damnonii",
+  "order": 159,
+  "name": "Damnonii",
+  "native": "Damnonii",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 55.8,
+   "lon": -4.3
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "absences": {
+   "god": "Mars Camulus, honoured on an altar at Bar Hill in their land, is told under Sacred Sites.",
+   "festival": "No feast of the Damnonii has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Damnonii has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "forms": [
+   "Damnonii; Damnii (Ptolemy)"
+  ],
+  "span": "From the first century BCE to the fourth century, and as the kingdom of Strathclyde after",
+  "lands": "The valley of the Clyde and the lowlands across to the Forth.",
+  "summary": "The Damnonii lived across the waist of Scotland, where the Antonine Wall was built through their land. Ptolemy gives them six towns. Their name is nearly the same as that of the Dumnonii of Devon. The rock of Dumbarton on the Clyde, which became the seat of the kings of Strathclyde, was theirs, and that kingdom is told with the Britons of the Old North. No god of their own is named on any stone. The one god known in their land is Mars Camulus, to whom soldiers set up an altar at Bar Hill.",
+  "witnesses": [
+   "Ptolemy II.3.7."
+  ],
+  "timeline": [
+   {
+    "when": "c. 142 CE",
+    "year": 142,
+    "text": "The Antonine Wall is built across their country."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -4.3,
+      55.32
+     ],
+     [
+      -4.57,
+      55.27
+     ],
+     [
+      -4.68,
+      55.27
+     ],
+     [
+      -4.78,
+      55.28
+     ],
+     [
+      -4.84,
+      55.29
+     ],
+     [
+      -4.62,
+      55.5
+     ],
+     [
+      -4.69,
+      55.61
+     ],
+     [
+      -4.92,
+      55.71
+     ],
+     [
+      -4.86,
+      55.76
+     ],
+     [
+      -4.89,
+      55.92
+     ],
+     [
+      -4.83,
+      55.94
+     ],
+     [
+      -4.78,
+      55.94
+     ],
+     [
+      -4.76,
+      55.95
+     ],
+     [
+      -4.48,
+      55.93
+     ],
+     [
+      -4.67,
+      55.96
+     ],
+     [
+      -4.75,
+      56.02
+     ],
+     [
+      -4.67,
+      56.03
+     ],
+     [
+      -4.45,
+      56.12
+     ],
+     [
+      -4.38,
+      56.13
+     ],
+     [
+      -4.37,
+      56.12
+     ],
+     [
+      -4.3,
+      56.1
+     ],
+     [
+      -4.04,
+      56.06
+     ],
+     [
+      -4.02,
+      56.04
+     ],
+     [
+      -3.88,
+      55.99
+     ],
+     [
+      -3.85,
+      55.97
+     ],
+     [
+      -3.82,
+      55.93
+     ],
+     [
+      -3.79,
+      55.92
+     ],
+     [
+      -3.74,
+      55.9
+     ],
+     [
+      -3.53,
+      55.87
+     ],
+     [
+      -3.48,
+      55.85
+     ],
+     [
+      -3.46,
+      55.84
+     ],
+     [
+      -3.45,
+      55.82
+     ],
+     [
+      -3.45,
+      55.77
+     ],
+     [
+      -3.5,
+      55.6
+     ],
+     [
+      -3.58,
+      55.37
+     ],
+     [
+      -3.61,
+      55.31
+     ],
+     [
+      -3.63,
+      55.28
+     ],
+     [
+      -3.95,
+      55.36
+     ],
+     [
+      -4.11,
+      55.4
+     ],
+     [
+      -4.16,
+      55.4
+     ],
+     [
+      -4.21,
+      55.37
+     ],
+     [
+      -4.26,
+      55.34
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    142,
+    165
+   ],
+   "recorded": "c. 142-165",
+   "sources": [
+    "inscriptions: RIB 2166 Bar Hill"
+   ],
+   "scholarship": [
+    "Ross 1967",
+    "Rivet and Smith 1979"
+   ],
+   "place": {
+    "name": "Bar Hill on the Antonine Wall",
+    "lat": 55.96,
+    "lon": -4.073,
+    "exact": true
+   },
+   "id": "df-camulus",
+   "name": "Mars Camulus at Bar Hill",
+   "forms": [
+    "Mars Camulus"
+   ],
+   "line": "The war god of the Remi on the northern wall.",
+   "text": "At the fort of Bar Hill, the highest on the Antonine Wall, soldiers set up an altar to Mars Camulus. He was the god of the Remi and of the Belgic kings of Britain, and the army carried him to the edge of the province, into the land of the Damnonii.",
+   "links": [
+    "gl-camulus",
+    "tz-camulodunum"
+   ]
+  }
+ ]
+}

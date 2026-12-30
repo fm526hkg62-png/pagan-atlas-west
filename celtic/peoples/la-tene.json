@@ -1,0 +1,422 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "la-tene",
+  "order": 3,
+  "name": "Celts of the La Tène age",
+  "native": "",
+  "family": "Celtic",
+  "branch": "Early Celtic",
+  "centre": {
+   "lat": 47.0,
+   "lon": 7.02
+  },
+  "years": [
+   -450,
+   -50
+  ],
+  "forms": [
+   "La Tène culture (named after the site on Lake Neuchâtel, found in 1857)",
+   "Keltoi; Galatai; Galli"
+  ],
+  "span": "From about 450 BCE to the Roman conquests of the first century BCE",
+  "lands": "At first the Marne, the Moselle, the middle Rhine and Bohemia, then by migration from the Atlantic to the Carpathians. The light on the map marks the lands where the new style began.",
+  "summary": "About 450 BCE a new style appears in the graves of chiefs on the Marne, the Moselle and in Bohemia. Two-wheeled chariots take the place of wagons, and bronze and gold are covered with a flowing ornament of tendrils and half-hidden faces that is like nothing else in ancient art. Within a century the peoples who carried it had crossed the Alps and reached the Balkans. This is the age of the Celts whom Greeks and Romans met in war. Its holy places are lakes, springs, groves and squared enclosures, and its gods begin to take shape in stone.",
+  "witnesses": [
+   "Polybius II.17-35.",
+   "The site of La Tène; the Glauberg; the graves of the Marne, Waldalgesheim and Reinheim.",
+   "The Gundestrup cauldron."
+  ],
+  "timeline": [
+   {
+    "when": "c. 450 BCE",
+    "year": -450,
+    "text": "The first chariot graves of the Marne and the Hunsrück."
+   },
+   {
+    "when": "c. 400 BCE",
+    "year": -400,
+    "text": "The prince of the Glauberg is buried."
+   },
+   {
+    "when": "c. 390 BCE",
+    "year": -390,
+    "text": "Gauls settle in northern Italy."
+   },
+   {
+    "when": "279 BCE",
+    "year": -279,
+    "text": "Celts at Delphi."
+   },
+   {
+    "when": "c. 250-50 BCE",
+    "year": -250,
+    "text": "The offerings of La Tène are made."
+   },
+   {
+    "when": "c. 150 BCE",
+    "year": -150,
+    "text": "The first great fortified towns are built."
+   }
+  ],
+  "territory": {
+   "around": -300,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      3.29,
+      49.38
+     ],
+     [
+      3.66,
+      49.59
+     ],
+     [
+      4.12,
+      49.75
+     ],
+     [
+      5.21,
+      49.94
+     ],
+     [
+      6.25,
+      50.11
+     ],
+     [
+      6.75,
+      50.19
+     ],
+     [
+      7.25,
+      50.25
+     ],
+     [
+      7.75,
+      50.3
+     ],
+     [
+      8.25,
+      50.34
+     ],
+     [
+      9.28,
+      50.39
+     ],
+     [
+      11.06,
+      50.46
+     ],
+     [
+      11.69,
+      50.51
+     ],
+     [
+      12.31,
+      50.57
+     ],
+     [
+      12.94,
+      50.65
+     ],
+     [
+      13.56,
+      50.75
+     ],
+     [
+      14.16,
+      50.78
+     ],
+     [
+      14.72,
+      50.74
+     ],
+     [
+      15.25,
+      50.64
+     ],
+     [
+      15.75,
+      50.46
+     ],
+     [
+      16.14,
+      50.26
+     ],
+     [
+      16.43,
+      50.02
+     ],
+     [
+      16.61,
+      49.75
+     ],
+     [
+      16.69,
+      49.45
+     ],
+     [
+      16.63,
+      49.19
+     ],
+     [
+      16.44,
+      48.96
+     ],
+     [
+      16.12,
+      48.77
+     ],
+     [
+      15.68,
+      48.62
+     ],
+     [
+      15.21,
+      48.49
+     ],
+     [
+      14.74,
+      48.36
+     ],
+     [
+      14.25,
+      48.25
+     ],
+     [
+      13.22,
+      48.04
+     ],
+     [
+      12.06,
+      47.77
+     ],
+     [
+      10.28,
+      47.34
+     ],
+     [
+      9.25,
+      47.09
+     ],
+     [
+      8.77,
+      46.98
+     ],
+     [
+      8.31,
+      46.88
+     ],
+     [
+      7.44,
+      46.71
+     ],
+     [
+      7.04,
+      46.68
+     ],
+     [
+      6.66,
+      46.69
+     ],
+     [
+      6.31,
+      46.75
+     ],
+     [
+      5.65,
+      46.96
+     ],
+     [
+      4.56,
+      47.31
+     ],
+     [
+      4.19,
+      47.46
+     ],
+     [
+      3.81,
+      47.62
+     ],
+     [
+      3.44,
+      47.8
+     ],
+     [
+      3.06,
+      48.0
+     ],
+     [
+      2.83,
+      48.23
+     ],
+     [
+      2.74,
+      48.49
+     ],
+     [
+      2.8,
+      48.79
+     ],
+     [
+      3.0,
+      49.11
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Celts of the La Tène age has an entry of its own. What is known of their gods stands under the other headings of this page.",
+   "festival": "No feast of the Celts of the La Tène age has an entry of its own. See the other headings of this page."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -250,
+    -50
+   ],
+   "recorded": "Found 1857",
+   "scholarship": [
+    "Megaw 2001",
+    "Müller 2009",
+    "Baitinger and Pinsker 2002",
+    "Cunliffe 1997"
+   ],
+   "id": "le-la-tene",
+   "name": "La Tène",
+   "place": {
+    "name": "La Tène on Lake Neuchâtel",
+    "lat": 47.004,
+    "lon": 7.016,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: La Tène"
+   ],
+   "line": "The place that named an age: thousands of weapons given to the water from two wooden bridges.",
+   "text": "At the east end of Lake Neuchâtel, where the river Thielle once left it, low water in 1857 uncovered rows of piles and among them iron swords in their scabbards. Two bridges had crossed the channel. Round them lay more than 2,500 objects: 166 swords, 270 spearheads, shields, brooches, razors, cauldrons, yokes and wheels, coins of gold, and the skeletons of men and animals, some with the marks of blows. Many swords had never been used. The finds date from about 250 to 50 BCE. The place is read as a sanctuary where the arms of warriors, and at times the warriors themselves, were given to the god of the water.",
+   "contested": "Some scholars explain the finds by a flood that swept away a bridge and those on it. Most hold that the long span of dates and the unused weapons point to offerings.",
+   "links": [
+    "ct-waters",
+    "gl-booty"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -450,
+    -380
+   ],
+   "recorded": "Excavated 1994-2000",
+   "scholarship": [
+    "Megaw 2001",
+    "Müller 2009",
+    "Baitinger and Pinsker 2002",
+    "Cunliffe 1997"
+   ],
+   "id": "le-glauberg",
+   "name": "The Glauberg",
+   "place": {
+    "name": "The Glauberg in Hesse",
+    "lat": 50.305,
+    "lon": 9.008,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Glauberg"
+   ],
+   "line": "A prince's mound with a sacred way, and his image in stone crowned with two great leaves.",
+   "text": "Below the hill fort of the Glauberg a mound forty-eight metres across was ringed by a ditch, from which a processional road 350 metres long ran out between two deep ditches. In the mound lay a warrior of about thirty with a gold torc, arm ring and finger ring, a sword, a shield, and a bronze flagon that had held mead. Beside the mound lay a sandstone statue 1.86 metres high. It shows a man in armour with the same torc, ring and shield as the dead man, and on his head a cap with two great lobes like the leaves of mistletoe. Pieces of three more statues were found. Post settings near by may have marked the turning points of the moon.",
+   "contested": "Whether the ditches and posts were laid out to follow the moon is contested.",
+   "links": [
+    "hl-hirschlanden",
+    "gl-mistletoe"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -450,
+    -200
+   ],
+   "recorded": "5th-3rd century BCE",
+   "sources": [
+    "archaeology: Somme-Bionne, La Gorge-Meillet, Waldalgesheim, Reinheim"
+   ],
+   "scholarship": [
+    "Megaw 2001",
+    "Demoule 1999"
+   ],
+   "place": {
+    "name": "The chariot graves of the Champagne",
+    "lat": 49.05,
+    "lon": 4.55,
+    "exact": false
+   },
+   "id": "le-chariot",
+   "name": "The chariot burial",
+   "line": "Warriors and great ladies laid in the grave on a two-wheeled chariot.",
+   "text": "From about 450 BCE the dead of high rank in the Champagne, the Ardennes and the middle Rhine were buried on a light chariot with two wheels, set in pits cut for them, the harness for two horses laid at the front. At La Gorge-Meillet a young warrior lay with his sword, four spears, a bronze helmet and joints of pork and fowl, and above him, in the same pit, a second man with a sword, his charioteer or his guard. At Waldalgesheim it was a woman who lay with her chariot, gold torc and wine flagon. The lady of Reinheim on the Blies had the gold and the flagon but no chariot. The rite reached Yorkshire in Britain in the third century. The dead drove to the next world as they had driven to battle and to the feast.",
+   "links": [
+    "ps-arras",
+    "cj-graves"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -450,
+    -50
+   ],
+   "recorded": "5th-1st century BCE",
+   "sources": [
+    "archaeology: flagons of Basse-Yutz, the Waldalgesheim torc, the Battersea shield"
+   ],
+   "scholarship": [
+    "Jacobsthal 1944",
+    "Megaw 2001"
+   ],
+   "id": "le-art",
+   "name": "The art of the shifting face",
+   "kind": "object",
+   "line": "An ornament of tendrils in which faces of gods and beasts appear and vanish.",
+   "text": "The smiths of the fifth century BCE took the palmettes and lotus flowers of Greek and Etruscan wine vessels and set them moving. Tendrils swell into the cheeks and bulging eyes of a face, which turns into a bird or a leaf as the eye follows it. Heads wear the double leaf crown. Paul Jacobsthal called it 'the Cheshire style', after the cat that fades and leaves its grin. It was made for torcs, flagons, scabbards and helmets, the gear of feasting and war. It is an art that will not hold one shape, and it agrees with the tales of gods who pass from form to form.",
+   "links": [
+    "le-glauberg",
+    "gl-artio-gods"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -150,
+    -1
+   ],
+   "recorded": "Found 1891 in Jutland",
+   "sources": [
+    "archaeology: Gundestrup cauldron"
+   ],
+   "scholarship": [
+    "Jacobsthal 1944",
+    "Megaw 2001"
+   ],
+   "id": "le-gundestrup",
+   "name": "The cauldron of Gundestrup and the Celts",
+   "kind": "object",
+   "line": "A silver cauldron found in Denmark whose pictures show the gods of the Celts.",
+   "text": "The great silver cauldron found in a bog at Gundestrup in Jutland was made far to the south-east, by silversmiths of Thrace working for Celtic patrons, perhaps the Scordisci of the Danube. Its plates show an antlered god seated with torc and ram-headed serpent, a god with a wheel, a huge figure plunging a man into a vat while horsemen and trumpeters with boar-headed carnyxes file past, the killing of bulls, and busts of gods and goddesses with small attendants. It is the fullest picture book of Celtic religion that survives. How it came north is told on the pages of the peoples of Jutland.",
+   "links": [
+    "ia-gundestrup",
+    "gl-cernunnos",
+    "gl-taranis",
+    "gl-teutates"
+   ]
+  }
+ ]
+}

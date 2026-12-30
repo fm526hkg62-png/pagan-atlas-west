@@ -1,0 +1,449 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "laigin",
+  "order": 198,
+  "name": "Laigin",
+  "native": "Laigin",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 52.95,
+   "lon": -6.8
+  },
+  "years": [
+   -100,
+   1200
+  ],
+  "forms": [
+   "Laigin (Old Irish, 'the spearmen')",
+   "Leinster",
+   "Gailióin; Fir Domnann (older names of their peoples)",
+   "Uí Dúnlainge; Uí Chennselaig (their ruling lines)"
+  ],
+  "span": "From the Iron Age to the coming of the Normans in 1169",
+  "lands": "The south-east of Ireland: the valleys of the Liffey, Barrow and Slaney, with Kildare, Carlow, Wicklow and Wexford.",
+  "summary": "The Laigin are 'the people of the broad spear', láigen, which their ancestor Labraid's foreign soldiers brought from Gaul. They held Tara before the Uí Néill took it, and their oldest poems, some of the earliest verse in Irish, praise their kings as lords of it. Their royal hill was Dún Ailinne. On the plain below, the Curragh, stood the oak church of Kildare, where the nuns of Saint Brigit kept a fire that was never allowed to go out.",
+  "witnesses": [
+   "The Leinster genealogical poems.",
+   "The Dindshenchas of Carman and Alend.",
+   "Cogitosus, Life of Brigit; Gerald of Wales, Topography II.34-36.",
+   "Excavations at Dún Ailinne."
+  ],
+  "timeline": [
+   {
+    "when": "c. 300 BCE",
+    "year": -300,
+    "text": "Labraid Loingsech returns from exile with foreign spearmen in the legend."
+   },
+   {
+    "when": "c. 490 CE",
+    "year": 490,
+    "text": "Brigit founds Kildare."
+   },
+   {
+    "when": "738",
+    "year": 738,
+    "text": "The Laigin are crushed at Áth Senaig."
+   },
+   {
+    "when": "1169",
+    "year": 1169,
+    "text": "The Normans land in Leinster."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -7.06,
+      53.1
+     ],
+     [
+      -7.05,
+      53.17
+     ],
+     [
+      -7.0,
+      53.3
+     ],
+     [
+      -6.92,
+      53.4
+     ],
+     [
+      -6.87,
+      53.43
+     ],
+     [
+      -6.83,
+      53.43
+     ],
+     [
+      -6.77,
+      53.41
+     ],
+     [
+      -6.7,
+      53.38
+     ],
+     [
+      -6.67,
+      53.35
+     ],
+     [
+      -6.64,
+      53.35
+     ],
+     [
+      -6.58,
+      53.38
+     ],
+     [
+      -6.54,
+      53.41
+     ],
+     [
+      -6.49,
+      53.43
+     ],
+     [
+      -6.43,
+      53.43
+     ],
+     [
+      -6.37,
+      53.41
+     ],
+     [
+      -6.18,
+      53.32
+     ],
+     [
+      -6.18,
+      53.33
+     ],
+     [
+      -6.1,
+      53.29
+     ],
+     [
+      -6.03,
+      53.11
+     ],
+     [
+      -6.05,
+      53.01
+     ],
+     [
+      -5.99,
+      52.96
+     ],
+     [
+      -6.13,
+      52.82
+     ],
+     [
+      -6.22,
+      52.67
+     ],
+     [
+      -6.21,
+      52.55
+     ],
+     [
+      -6.37,
+      52.34
+     ],
+     [
+      -6.5,
+      52.36
+     ],
+     [
+      -6.41,
+      52.29
+     ],
+     [
+      -6.37,
+      52.32
+     ],
+     [
+      -6.32,
+      52.24
+     ],
+     [
+      -6.37,
+      52.18
+     ],
+     [
+      -6.81,
+      52.21
+     ],
+     [
+      -6.76,
+      52.26
+     ],
+     [
+      -6.87,
+      52.18
+     ],
+     [
+      -6.86,
+      52.24
+     ],
+     [
+      -6.85,
+      52.31
+     ],
+     [
+      -6.79,
+      52.41
+     ],
+     [
+      -6.75,
+      52.5
+     ],
+     [
+      -6.72,
+      52.55
+     ],
+     [
+      -6.68,
+      52.61
+     ],
+     [
+      -6.53,
+      52.78
+     ],
+     [
+      -6.51,
+      52.82
+     ],
+     [
+      -6.5,
+      52.85
+     ],
+     [
+      -6.53,
+      52.89
+     ],
+     [
+      -6.56,
+      52.9
+     ],
+     [
+      -6.71,
+      52.86
+     ],
+     [
+      -6.77,
+      52.86
+     ],
+     [
+      -6.88,
+      52.87
+     ],
+     [
+      -6.97,
+      52.9
+     ],
+     [
+      -7.0,
+      52.91
+     ],
+     [
+      -7.01,
+      52.93
+     ],
+     [
+      -7.01,
+      52.97
+     ],
+     [
+      -7.03,
+      53.03
+     ],
+     [
+      -7.05,
+      53.06
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Laigin has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Irish.",
+   "rite": "No rite of the Laigin has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    480,
+    1540
+   ],
+   "recorded": "c. 1188; the church c. 650",
+   "sources": [
+    "cogitosus: Cogitosus, Life of Brigit (c. 650)",
+    "giraldus: II.34-36"
+   ],
+   "scholarship": [
+    "Johnston and Wailes 2007",
+    "Harrington 2002",
+    "Waddell 2014"
+   ],
+   "id": "ly-kildare",
+   "name": "Kildare and the fire of Brigit",
+   "forms": [
+    "Cill Dara, 'the church of the oak'"
+   ],
+   "place": {
+    "name": "The fire house of Kildare cathedral",
+    "lat": 53.158,
+    "lon": -6.911,
+    "exact": true
+   },
+   "line": "A fire tended by nineteen nuns inside a hedge no man might cross, never let die.",
+   "text": "'At Kildare in Leinster, which the glorious Brigit made famous, there are many wonders,' writes Gerald of Wales. 'The first is the fire of Brigit, which they call inextinguishable. It is not that it cannot be put out, but that the nuns and holy women tend and feed it so carefully that it has burned through all the years since the time of the virgin. Although so much wood has been consumed, the ash has never increased.' Nineteen nuns kept it, one each night. 'On the twentieth night the last nun says: Brigit, guard your fire. This is your night. And the fire is found still alight in the morning.' A hedge surrounded it which no man might enter, and it was blown only with bellows or fans, never with the breath. Gerald is the first to write of the fire. Cogitosus, who described the church and its shrines about 650, does not name it. The fire was put out at the Reformation. Kildare is 'the church of the oak', and the saint whose feast is Imbolc carries the name and the gifts of the goddess.",
+   "links": [
+    "ir-brigit",
+    "ir-imbolc"
+   ],
+   "short": "Kildare"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    400
+   ],
+   "recorded": "9th-century poem; excavated 1968-1975",
+   "sources": [
+    "dindshenchas: Alend",
+    "archaeology: Dún Ailinne"
+   ],
+   "scholarship": [
+    "Johnston and Wailes 2007",
+    "Harrington 2002",
+    "Waddell 2014"
+   ],
+   "id": "ly-ailinne",
+   "name": "Dún Ailinne",
+   "forms": [
+    "Ailenn",
+    "Knockaulin"
+   ],
+   "place": {
+    "name": "Knockaulin, Dún Ailinne",
+    "lat": 53.115,
+    "lon": -6.775,
+    "exact": true
+   },
+   "line": "The royal hill of Leinster, a sanctuary of timber circles like Emain and Tara.",
+   "text": "Knockaulin is a hill above the Curragh, ringed like Emain by a bank with the ditch inside it. On the summit, between the third century BCE and the first CE, three great timber structures followed one another: a ring of posts, then a figure of eight with a funnelled entrance, then a circle forty-two metres across with a tower-like building at its centre. Each was taken down in order. Then the place was used for feasting at the start of summer, to judge by the bones of young pigs and calves. A poem of about 800 on the triumph of Brigit says, 'Ailenn's proud citadel has perished with its warlike host. Great is victorious Brigit, lovely her thronged cemetery.'",
+   "links": [
+    "ul-emain",
+    "ok-cruachan",
+    "ry-tara"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1100
+   ],
+   "recorded": "11th century",
+   "sources": [
+    "dindshenchas: Carman"
+   ],
+   "scholarship": [
+    "MacNeill 1962",
+    "Byrne 1973"
+   ],
+   "place": {
+    "name": "The Curragh of Kildare; the place of the fair is not certain",
+    "lat": 53.15,
+    "lon": -6.83,
+    "exact": false
+   },
+   "id": "ly-carman",
+   "name": "The fair of Carman",
+   "forms": [
+    "Óenach Carmain"
+   ],
+   "when": "The first week of August, every third year",
+   "line": "The great assembly of the Leinstermen at Lugnasad, held for corn, milk and peace.",
+   "text": "Carman was a woman who came from Athens with her three sons, Violent, Black and Evil, and blighted the corn of Ireland with spells. The Túatha Dé drove the sons out and kept her as a hostage, and she died of grief and asked that a fair be held at her grave. The Leinstermen held it every third year from the first of August for a week, under their king. A long poem describes it: seven horse races, a day each for the kings, the women, the peoples of Leinster. There were three markets, of food, of livestock and of foreign traders with gold and fine cloth. Pipes, fiddles, bone players and horn blowers played, and tales of Finn, destructions, cattle raids and courtships were told. No man might enter the women's assembly nor woman the men's, and no lawsuit, debt or abduction was permitted.",
+   "links": [
+    "ir-lugnasad",
+    "ir-oenach",
+    "ry-tailtiu"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -400,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "kingtales: Dind Ríg"
+   ],
+   "scholarship": [
+    "O'Rahilly 1946",
+    "Ó hÓgáin 2006"
+   ],
+   "id": "ly-labraid",
+   "name": "Labraid Loingsech",
+   "forms": [
+    "Labraid Loingsech",
+    "Labraid Moen"
+   ],
+   "kind": "tale",
+   "line": "The exiled ancestor of the Leinstermen, called a god in their oldest verse, who had the ears of a horse.",
+   "text": "Cobthach, his great-uncle, had killed his father and his grandfather and made the child eat of their hearts. Labraid was dumb from that day, and was called Moen, 'the mute', until a blow at hurling made him cry out, and the people said, 'Labraid: he speaks.' He was driven overseas and came back with an army of foreigners carrying broad blue spears, and burned Cobthach in an iron house at Dind Ríg on the Barrow. A very old poem says, 'A griffin attacking unknown lands was the grandson of Lóegaire Lorc. Higher than men, save for the holy king of heaven. A god among the gods, he was the one god.' A later story says he had horse's ears and killed every barber who cut his hair, until one told the secret to a willow, and a harp made from the willow sang it in the hall.",
+   "links": [
+    "ir-invasions",
+    "gl-epona"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    200,
+    1200
+   ],
+   "recorded": "9th-12th century",
+   "sources": [
+    "fenian: Cause of the Battle of Cnucha",
+    "dindshenchas: Almu"
+   ],
+   "scholarship": [
+    "Nagy 1985",
+    "Ó hÓgáin 1988"
+   ],
+   "place": {
+    "name": "The Hill of Allen",
+    "lat": 53.23,
+    "lon": -6.865,
+    "exact": true
+   },
+   "id": "ly-allen",
+   "name": "The Hill of Allen",
+   "forms": [
+    "Almu"
+   ],
+   "line": "The seat of Finn mac Cumaill.",
+   "text": "Almu, the Hill of Allen in Kildare, is the seat of Finn and the Fían. The older tales make Finn a man of Leinster. His mother was the daughter of the druid Tadg, who had his white house on the hill, and through him Finn was of the line of Núadu. The hill stands alone above the Bog of Allen and looks across to Dún Ailinne.",
+   "links": [
+    "ir-finn",
+    "ir-nuadu"
+   ]
+  }
+ ]
+}

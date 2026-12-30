@@ -1,0 +1,183 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "turmogi",
+  "order": 126,
+  "name": "Turmogi",
+  "native": "Turmogi",
+  "family": "Celtic",
+  "branch": "Hispano-Celtic",
+  "centre": {
+   "lat": 42.45,
+   "lon": -3.9
+  },
+  "years": [
+   -400,
+   400
+  ],
+  "forms": [
+   "Turmogi; Turmodigi (Pliny, Florus)",
+   "Mourbogoi (Ptolemy)"
+  ],
+  "span": "From the second century BCE to the Roman age",
+  "lands": "The plateau of Burgos, between the Vaccaei and the Cantabrian mountains.",
+  "summary": "The Turmogi lived on the high plain west of Burgos, with Segisamo as their chief town. They were clients of Rome, and it was the raids of the Cantabri on them and on the Vaccaei that Augustus gave as his reason for war in 26 BCE. No god or holy place of theirs is recorded.",
+  "witnesses": [
+   "Pliny, Natural History III.26.",
+   "Florus II.33.47.",
+   "Ptolemy II.6.51."
+  ],
+  "timeline": [
+   {
+    "when": "26 BCE",
+    "year": -26,
+    "text": "Augustus makes his camp at Segisamo against the Cantabri."
+   }
+  ],
+  "territory": {
+   "around": -150,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.45,
+      42.14
+     ],
+     [
+      -3.5,
+      42.1
+     ],
+     [
+      -3.56,
+      42.05
+     ],
+     [
+      -3.7,
+      41.97
+     ],
+     [
+      -3.79,
+      41.9
+     ],
+     [
+      -3.82,
+      41.9
+     ],
+     [
+      -3.86,
+      41.91
+     ],
+     [
+      -4.01,
+      41.95
+     ],
+     [
+      -4.12,
+      42.01
+     ],
+     [
+      -4.16,
+      42.05
+     ],
+     [
+      -4.2,
+      42.12
+     ],
+     [
+      -4.24,
+      42.16
+     ],
+     [
+      -4.45,
+      42.38
+     ],
+     [
+      -4.45,
+      42.39
+     ],
+     [
+      -4.45,
+      42.41
+     ],
+     [
+      -4.43,
+      42.43
+     ],
+     [
+      -4.39,
+      42.45
+     ],
+     [
+      -4.29,
+      42.55
+     ],
+     [
+      -4.01,
+      42.88
+     ],
+     [
+      -3.9,
+      42.92
+     ],
+     [
+      -3.86,
+      42.93
+     ],
+     [
+      -3.81,
+      42.86
+     ],
+     [
+      -3.71,
+      42.76
+     ],
+     [
+      -3.65,
+      42.67
+     ],
+     [
+      -3.61,
+      42.59
+     ],
+     [
+      -3.57,
+      42.51
+     ],
+     [
+      -3.52,
+      42.46
+     ],
+     [
+      -3.4,
+      42.36
+     ],
+     [
+      -3.39,
+      42.33
+     ],
+     [
+      -3.38,
+      42.29
+     ],
+     [
+      -3.39,
+      42.24
+     ],
+     [
+      -3.41,
+      42.19
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Turmogi is told here.",
+   "festival": "No feast peculiar to the Turmogi is told here.",
+   "site": "No holy place in the land of the Turmogi is told here.",
+   "rite": "No rite peculiar to the Turmogi is told here. The rites of their kin are told on the page of the Celts of Spain and Portugal.",
+   "lore": "No tale or picture of the world peculiar to the Turmogi is told here. What their kin told is on the page of the Celtic peoples."
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,153 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "westphalians",
+  "order": 84,
+  "name": "Westphalians",
+  "native": "Westfalahi",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 52.0,
+   "lon": 7.8
+  },
+  "years": [
+   700,
+   1950
+  ],
+  "forms": [
+   "Westfalahi, Westfali (from 775)",
+   "Westfalen"
+  ],
+  "span": "From their first mention in 775 to the folk record of the nineteenth and twentieth centuries",
+  "lands": "The western third of Saxony, from the Weser hills to the lower Rhine country, on the Ems, Lippe and Ruhr.",
+  "summary": "The Westphalians were the western wing of the Saxon people, and Widukind, who led the long resistance to Charlemagne, was one of their nobles. In their southern hills stood the Eresburg and the Irminsul. The country of lonely farms kept old ways in use. The Easter fires burn there on every height, a burning oak wheel is rolled down the hill at Lügde, and the free courts of the Middle Ages met in the open under linden trees at the old places of judgement.",
+  "witnesses": [
+   "Royal Frankish Annals for 772-785.",
+   "The German collectors of the nineteenth century."
+  ],
+  "timeline": [
+   {
+    "when": "772",
+    "year": 772,
+    "text": "The Irminsul is destroyed."
+   },
+   {
+    "when": "775",
+    "year": 775,
+    "text": "The Westphalians submit at Lübbecke."
+   },
+   {
+    "when": "785",
+    "year": 785,
+    "text": "Widukind is baptised."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      8.46,
+      51.17
+     ],
+     [
+      7.46,
+      51.02
+     ],
+     [
+      6.88,
+      51.34
+     ],
+     [
+      6.59,
+      51.67
+     ],
+     [
+      7.24,
+      51.9
+     ],
+     [
+      7.34,
+      52.06
+     ],
+     [
+      7.27,
+      52.29
+     ],
+     [
+      6.91,
+      52.69
+     ],
+     [
+      6.99,
+      53.01
+     ],
+     [
+      7.66,
+      53.11
+     ],
+     [
+      8.24,
+      53.35
+     ],
+     [
+      8.48,
+      53.23
+     ],
+     [
+      8.65,
+      52.7
+     ],
+     [
+      8.39,
+      51.95
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Westphalians is named in the sources. The gods of their kin are told on the page of the Saxons.",
+   "festival": "No feast of the Westphalians is described in the sources. The year of their kin is told on the page of the Saxons.",
+   "site": "No holy place of the Westphalians is named in the sources. Holy places of their kin are told on the page of the Saxons.",
+   "rite": "No rite of the Westphalians is described in the sources. The rites of their kin are told on the page of the Saxons."
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "kind": "tale",
+   "years": [
+    800,
+    1900
+   ],
+   "recorded": "folk record 16th-19th century",
+   "sources": [
+    "grimm Sagen",
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Grimm 1835"
+   ],
+   "place": {
+    "name": "The Babilonie near Lübbecke",
+    "lat": 52.286,
+    "lon": 8.56,
+    "exact": true
+   },
+   "id": "we-babilonie",
+   "name": "Widukind in the Babilonie",
+   "forms": [
+    "Wittekind, Weking (the Saxon duke in legend); Babilonie (a ring wall in the Wiehen hills)"
+   ],
+   "line": "The Saxon duke Widukind, who led his people against Charlemagne, sits with his men inside a hill near Lübbecke and waits.",
+   "text": "Westphalia remembered Widukind as its king. His grave is shown at Enger, where children received a roll called the Timpken on his day. The Wittekindsquelle sprang up under his horse's hoof when he asked for a sign whether the Christian God was true. In the ring wall of the Babilonie, on a spur of the Wiehen hills, he sits with his host inside the mountain, and at certain times the hill opens. A man who was led in found him at a table among sleeping warriors and came out with a gift that turned to gold. Before a war he rides out with a noise of arms. It is the king in the mountain, told in the Saxon heartland of the leader who was baptised in 785.",
+   "links": [
+    "th-kyffhaeuser",
+    "ax-verden"
+   ]
+  }
+ ]
+}

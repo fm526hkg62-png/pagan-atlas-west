@@ -1,0 +1,162 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "morini",
+  "order": 71,
+  "name": "Morini",
+  "native": "Morini",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 50.7,
+   "lon": 2.1
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Morini (Caesar, Virgil)",
+   "Tarvenna (Thérouanne)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "The coast of the Channel from the Canche to the Aa, with the port of Boulogne.",
+  "summary": "The Morini, 'the people of the sea', held the shortest crossing to Britain. They fought Caesar from their forests and marshes for as long as they could, until Labienus overcame them in 55 BCE. To Virgil they were 'the farthest of mankind'. Their town was Tarvenna, a name that may hold the word for bull. No god or sanctuary of theirs is recorded.",
+  "witnesses": [
+   "Caesar, Gallic War III.28-29, IV.21-38.",
+   "Virgil, Aeneid VIII.727."
+  ],
+  "timeline": [
+   {
+    "when": "55 BCE",
+    "year": -55,
+    "text": "Caesar sails for Britain from the coast of the Morini."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      1.57,
+      50.31
+     ],
+     [
+      1.61,
+      50.37
+     ],
+     [
+      1.56,
+      50.4
+     ],
+     [
+      1.61,
+      50.55
+     ],
+     [
+      1.56,
+      50.7
+     ],
+     [
+      1.58,
+      50.87
+     ],
+     [
+      1.73,
+      50.94
+     ],
+     [
+      2.47,
+      51.07
+     ],
+     [
+      2.54,
+      51.1
+     ],
+     [
+      2.59,
+      51.01
+     ],
+     [
+      2.6,
+      50.9
+     ],
+     [
+      2.57,
+      50.8
+     ],
+     [
+      2.51,
+      50.71
+     ],
+     [
+      2.32,
+      50.55
+     ],
+     [
+      2.25,
+      50.48
+     ],
+     [
+      2.15,
+      50.35
+     ],
+     [
+      2.12,
+      50.33
+     ],
+     [
+      2.09,
+      50.33
+     ],
+     [
+      2.06,
+      50.34
+     ],
+     [
+      2.02,
+      50.35
+     ],
+     [
+      1.9,
+      50.34
+     ],
+     [
+      1.71,
+      50.29
+     ],
+     [
+      1.71,
+      50.27
+     ],
+     [
+      1.7,
+      50.25
+     ],
+     [
+      1.64,
+      50.23
+     ],
+     [
+      1.61,
+      50.23
+     ],
+     [
+      1.54,
+      50.28
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Morini is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Morini is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Morini is told here.",
+   "rite": "No rite peculiar to the Morini is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Morini is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

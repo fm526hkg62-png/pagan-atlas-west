@@ -1,0 +1,749 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "manx",
+  "order": 24,
+  "name": "Manx",
+  "native": "Manninee",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 54.23,
+   "lon": -4.55
+  },
+  "years": [
+   400,
+   1950
+  ],
+  "absences": {
+   "rite": "The burnt offering, the gifts at the wells and the calling of Bridget are told under Festivals and Sacred Sites."
+  },
+  "forms": [
+   "Manninee (Manx)",
+   "Manaw (Welsh); Mano (Irish)",
+   "Monapia (Pliny); Mevania",
+   "Ellan Vannin; Mannin (the island)"
+  ],
+  "span": "From the Gaelic settlement of the island about 400, through the Norse kingdom, to the beliefs recorded up to 1950",
+  "lands": "The Isle of Man, in the middle of the Irish Sea.",
+  "summary": "Man lies within sight of Ireland, Scotland, England and Wales. Its people spoke a British tongue in Roman times and Gaelic from the fifth century, were ruled by Norse kings from the ninth to the thirteenth, and kept from all three a body of belief of their own. The island is named with the sea god Manannan, who was its first king and hid it in mist, and its parliament still meets in the open air at midsummer on a hill strewn with rushes. George Waldron described its fairies and apparitions in 1726, and collectors after him recorded the customs of the Manx year.",
+  "witnesses": [
+   "Cormac's Glossary, about 900.",
+   "The Manx Traditionary Ballad, about 1500.",
+   "George Waldron, 1731; Joseph Train, 1845; A. W. Moore, 1891.",
+   "Ogam stones and Norse cross slabs of the island."
+  ],
+  "timeline": [
+   {
+    "when": "c. 450",
+    "year": 450,
+    "text": "Irish settlers bring Gaelic and ogam."
+   },
+   {
+    "when": "c. 900",
+    "year": 900,
+    "text": "Norse settlement."
+   },
+   {
+    "when": "979",
+    "year": 979,
+    "text": "Traditional date of the first Tynwald."
+   },
+   {
+    "when": "1266",
+    "year": 1266,
+    "text": "Man passes to Scotland."
+   },
+   {
+    "when": "1726",
+    "year": 1726,
+    "text": "Waldron writes his Description."
+   },
+   {
+    "when": "1974",
+    "year": 1974,
+    "text": "The last native speaker of Manx dies."
+   }
+  ],
+  "territory": {
+   "around": 1700,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -4.53,
+      54.37
+     ],
+     [
+      -4.35,
+      54.41
+     ],
+     [
+      -4.38,
+      54.35
+     ],
+     [
+      -4.31,
+      54.29
+     ],
+     [
+      -4.4,
+      54.22
+     ],
+     [
+      -4.39,
+      54.19
+     ],
+     [
+      -4.59,
+      54.09
+     ],
+     [
+      -4.61,
+      54.06
+     ],
+     [
+      -4.7,
+      54.08
+     ],
+     [
+      -4.79,
+      54.06
+     ],
+     [
+      -4.74,
+      54.12
+     ],
+     [
+      -4.71,
+      54.21
+     ],
+     [
+      -4.6,
+      54.28
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "c. 900 and c. 1500-1891",
+   "sources": [
+    "cormac: Manannán",
+    "waldron: Traditionary Ballad"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Gill 1929",
+    "Killip 1975"
+   ],
+   "id": "mx-manannan",
+   "name": "Manannan, first king of Man",
+   "forms": [
+    "Manannan Beg mac y Leir"
+   ],
+   "place": {
+    "name": "South Barrule",
+    "lat": 54.15,
+    "lon": -4.67,
+    "exact": true
+   },
+   "line": "The sea god who ruled the island, hid it in mist and took a rent of green rushes each midsummer.",
+   "text": "'Little Manannan was son of Leir. He was the first that ever had it,' says the Manx ballad of about 1500. The old chronicle in the island's statute book adds that he 'kept the land under mist by his necromancy', and could make one man seem a hundred. The ballad goes on: 'He kept it with neither sword nor arrow, but when he saw ships sailing he would cover it round with fog.' The rent he asked was a bundle of coarse meadow grass, or rushes as others tell it, carried to the top of Barrule on Midsummer Eve. Cormac says the Irish and Britons took their name for the god from the island. He rolls on three legs like a wheel, and the three legs are the island's arms. Fishermen putting out from Peel prayed, 'Manannan Beg mac y Leir, little Manannan son of the Sea, who blessed our island, bless us and our boat, well going out and better coming in, with living and dead in the boat.' Sea mist on the hills is still his cloak.",
+   "links": [
+    "ir-manannan",
+    "wh-manawydan",
+    "mx-tynwald"
+   ],
+   "short": "Manannan"
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1726-1891",
+   "sources": [
+    "waldron"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Gill 1929",
+    "Killip 1975"
+   ],
+   "id": "mx-little-people",
+   "name": "The little people",
+   "forms": [
+    "Mooinjer Veggey",
+    "ny Guillyn Beggey",
+    "the Good People",
+    "Themselves"
+   ],
+   "line": "The small folk of the island, in green and red, for whom water and a clean hearth were left each night.",
+   "text": "The Manx would not say 'fairy'. They were the Little People, the Good People or simply Themselves. They are about the height of a child, wear green jackets and red caps, ride with horns and hounds, and live in the green hillocks and under the elder trees. Waldron heard in 1726 that 'the Manx confidently assert that the first inhabitants of their island were fairies', and that every family left a tub of clean water out at night for them to bathe in and the fire banked for their warmth. A man who lost his way was 'taken by the little people'. A modern custom greets them at a bridge on the Castletown road. They cannot abide salt, iron or a piece of the rowan.",
+   "links": [
+    "ir-sid",
+    "wh-tylwyth"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1726-1891",
+   "sources": [
+    "waldron"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Gill 1929",
+    "Killip 1975"
+   ],
+   "id": "mx-fynoderee",
+   "name": "The fynoderee",
+   "forms": [
+    "fynoderee",
+    "phynnodderee"
+   ],
+   "line": "The hairy, mighty helper who mows and herds by night and leaves when given clothes.",
+   "text": "The fynoderee was once one of the fairy people, and handsome. He loved a mortal girl of Glen Aldyn and stayed with her instead of going to the autumn feast in Glen Rushen, and for that he was turned into a shaggy satyr and banished from his kind. He is as strong as many men. He mows a meadow in a night, threshes the corn in the barn before dawn and gathers the sheep before a storm, once bringing in a hare with them, 'the little loaghtan that gave more trouble than all the rest'. A farmer who complained that the grass was not cut close enough was chased by the scythe at his heels. A gift of clothes drives him away weeping: 'Cap for the head, alas, poor head. Coat for the back, alas, poor back.'",
+   "links": [
+    "so-glaistig",
+    "bi-cucullati"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1726-1891",
+   "sources": [
+    "waldron"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Gill 1929",
+    "Killip 1975"
+   ],
+   "id": "mx-buggane",
+   "name": "The buggane",
+   "forms": [
+    "buggane"
+   ],
+   "place": {
+    "name": "St Trinian's church",
+    "lat": 54.185,
+    "lon": -4.585,
+    "exact": true
+   },
+   "line": "The shape-changing ogre who tore the roof from St Trinian's church each time it was built.",
+   "text": "A buggane is a huge creature with a mane of black hair, tusks and eyes like torches, which can take the shape of a bull, a calf or a great man and haunts waterfalls and old ruins. The most famous lived under Greeba mountain and would not allow the church of St Trinian to be roofed. Three times the roof was finished and three times he rose through the floor on the first night and threw it down. A tailor named Timothy wagered that he would sew a pair of breeches in the chancel overnight. The buggane rose out of the ground, head, shoulders, trunk and legs. The tailor stitched on and leaped through the window with the last stitch, and the buggane in fury tore off his own head and threw it after him. The church has stood roofless ever since.",
+   "links": [
+    "wh-afanc"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1726-1891",
+   "sources": [
+    "waldron"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Gill 1929",
+    "Killip 1975"
+   ],
+   "id": "mx-glashtin",
+   "name": "The glashtin and the water horse",
+   "forms": [
+    "glashtin",
+    "cabbyl-ushtey",
+    "tarroo-ushtey"
+   ],
+   "line": "The dark young man with horse's ears, and the horse and bull that live in the river pools.",
+   "text": "The glashtin comes out of the water as a fine dark young man and courts girls who are alone in the house. A girl of the south of the island, combing his curls as he slept by her fire, found that his ears were pointed and hairy like a colt's, and knew him. She kept him from carrying her off until the red cock crowed. The cabbyl-ushtey is the water horse, which seizes cattle and children at the river. The tarroo-ushtey, the water bull, joins the herd in the field, and the calves it fathers are bone and skin without flesh.",
+   "links": [
+    "so-each-uisge",
+    "ly-labraid"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1600,
+    1950
+   ],
+   "recorded": "1731",
+   "sources": [
+    "waldron: 1731"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Gill 1929",
+    "Killip 1975"
+   ],
+   "id": "mx-moddey",
+   "name": "The Moddey Dhoo of Peel Castle",
+   "forms": [
+    "Moddey Dhoo",
+    "Mauthe Doog"
+   ],
+   "place": {
+    "name": "Peel Castle",
+    "lat": 54.2265,
+    "lon": -4.6985,
+    "exact": true
+   },
+   "line": "A black spaniel with curled shaggy hair that lay each night by the guardroom fire.",
+   "text": "Waldron writes that 'an apparition called in the Mankish language the Mauthe Doog, in the shape of a large black spaniel with curled shaggy hair, was used to haunt Peel Castle, and has been frequently seen in every room, but particularly in the guard chamber, where as soon as candles were lighted it came and lay down before the fire, in presence of all the soldiers'. They grew used to it but never swore before it, and none would be left alone with it. It came and went by a passage through the old church, along which the keys had to be carried each night, and they went in pairs. A soldier in drink swore he would go alone and see whether it were dog or devil. There was a great noise. He came back struck dumb and distorted and died in three days. The passage was walled up.",
+   "links": [
+    "wh-cwn-annwn"
+   ],
+   "short": "Peel Castle"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "16th-20th century",
+   "sources": [
+    "waldron",
+    "britchron: Chronicle of the Kings of Man and the Isles (13th century)"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Killip 1975",
+    "Hutton 1996"
+   ],
+   "id": "mx-tynwald",
+   "name": "Tynwald and the rushes of midsummer",
+   "forms": [
+    "Tinvaal",
+    "Laa Tinvaal"
+   ],
+   "when": "Old Midsummer Day, 5 July (24 June before 1753)",
+   "place": {
+    "name": "Tynwald Hill at St John's",
+    "lat": 54.2036,
+    "lon": -4.6421,
+    "exact": true
+   },
+   "line": "The open-air assembly on a four-tiered mound, its path strewn with the rushes that were Manannan's rent.",
+   "text": "Tynwald Hill is a round mound of four steps, said to be built of earth from each of the island's parishes. On Midsummer Day the lord of Man sat on its top facing east with a sword held point upward before him, the barons, deemsters and clergy on the tiers below, and the people round about. The laws are read out there in Manx and English, and in former times none was in force until it had been so proclaimed. The name is Norse, 'assembly field', but many hold the midsummer gathering to be older. The processional way from the church is strewn with green rushes, the rent once carried to Manannan on Barrule, and people wore a sprig of mugwort, the bollan bane, against the fairies. A fair followed. The mound lies beside a Bronze Age burial.",
+   "links": [
+    "mx-manannan",
+    "ir-oenach",
+    "ir-midsummer"
+   ],
+   "short": "Tynwald"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "16th-20th century",
+   "sources": [
+    "waldron"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Killip 1975",
+    "Hutton 1996"
+   ],
+   "id": "mx-boaldyn",
+   "name": "May Eve and May Day",
+   "forms": [
+    "Oie Voaldyn",
+    "Laa Boaldyn"
+   ],
+   "when": "The eve and day of 1 May, by the old reckoning 12 May",
+   "place": {
+    "name": "The Isle of Man",
+    "lat": 54.25,
+    "lon": -4.5,
+    "exact": false
+   },
+   "line": "Rowan crosses over every door, the gorse set on fire and the battle of the Queen of May and the Queen of Winter.",
+   "text": "May Eve was the night when witches and fairies had most power. Crosses of rowan twigs, bound without a knife and without iron, the crosh cuirn, were fixed over the doors of houses and byres and tied to the tails of the cattle. Primroses and marsh marigolds were strewn on the thresholds. The gorse on the hills was set alight 'to burn out the witches', horns were blown and dollans beaten through the night. On May Day, Waldron says, each parish chose a Queen of May with her maids of honour and a captain, and a Queen of Winter, a man dressed in women's clothes with furs and woollen hoods, and the two companies met and fought. If the Queen of May was captured she was ransomed for the cost of the feast.",
+   "links": [
+    "ir-beltaine",
+    "wh-calan-mai",
+    "so-beltane"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "16th-20th century",
+   "sources": [
+    "waldron"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Killip 1975",
+    "Hutton 1996"
+   ],
+   "id": "mx-hop-tu-naa",
+   "name": "Hop-tu-naa",
+   "forms": [
+    "Hop-tu-Naa",
+    "Oie Houney"
+   ],
+   "when": "31 October, the eve of the old New Year",
+   "place": {
+    "name": "The Isle of Man",
+    "lat": 54.2,
+    "lon": -4.55,
+    "exact": false
+   },
+   "line": "The old Manx New Year's Eve: turnip lanterns, a song from door to door and the footprint in the ashes.",
+   "text": "The Manx kept the eve of November as the start of the year, and called it New Year's Night as late as the nineteenth century. Children went from house to house with lanterns cut from turnips, beating the doors with cabbage stalks and singing, 'Hop-tu-naa, this is old Hollantide night, the moon shines fair and bright.' The song's refrain in an older form is 'Hog-annaa', which is set beside the Scots Hogmanay. Inside, the ashes of the hearth were smoothed before bed, and in the morning the family looked for a footprint: pointing to the door it meant a death, pointing in, a birth. Girls baked the dumb cake in silence and walked backwards to bed to dream of a husband. Food and water were left for the fairies.",
+   "links": [
+    "ir-samain",
+    "so-hogmanay"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "16th-20th century",
+   "sources": [
+    "waldron"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Killip 1975",
+    "Hutton 1996"
+   ],
+   "id": "mx-wren",
+   "name": "Hunting the wren",
+   "forms": [
+    "Shelg yn Dreean"
+   ],
+   "when": "St Stephen's Day, 26 December",
+   "place": {
+    "name": "The Isle of Man",
+    "lat": 54.3,
+    "lon": -4.45,
+    "exact": false
+   },
+   "line": "The wren killed and carried on a pole in a bush of ribbons, in memory of a fairy woman who drowned the men of Man.",
+   "text": "Waldron describes it in 1726: on Christmas morning, later on St Stephen's Day, the people 'hunt the wren, and after having found one of these poor birds they kill her and lay her on a bier with the utmost solemnity, bringing her to the parish church and burying her with a whimsical kind of solemnity, singing dirges over her in the Manx language'. The boys carried the bird hung by the leg between two crossed hoops decked with evergreens and ribbons, singing, 'We'll hunt the wren, says Robin the Bobbin', and gave a feather for a coin. Fishermen took the feathers to sea against shipwreck. The story is that a fairy woman of great beauty, whom some name Tehi Tegi, lured the men of the island one by one into the sea, until a knight found a way to catch her, and she escaped in the form of a wren. Every year on that day she must return in that shape.",
+   "links": [
+    "ir-wren",
+    "wh-wren"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "16th-20th century",
+   "sources": [
+    "waldron"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Killip 1975",
+    "Hutton 1996"
+   ],
+   "id": "mx-mheillea",
+   "name": "The harvest home",
+   "forms": [
+    "yn Mheillea",
+    "babban ny mheillea"
+   ],
+   "when": "The end of the corn harvest",
+   "place": {
+    "name": "The Isle of Man",
+    "lat": 54.15,
+    "lon": -4.6,
+    "exact": false
+   },
+   "line": "The last sheaf cut by a girl, dressed as 'the harvest baby' and carried home.",
+   "text": "The last handful of standing corn on each farm was cut by one of the young women. It was plaited and bound with ribbons as the babban ny mheillea, 'the doll of the harvest', or simply 'the maiden', and she carried it home at the head of the reapers. It was kept on the chimney piece until the next harvest. The supper that followed, the mheillea, was given by the farmer, with dancing in the barn.",
+   "links": [
+    "ir-harvest"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1726-1891",
+   "sources": [
+    "waldron: A. W. Moore, 1891, and John Rhŷs, 1891"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Killip 1975",
+    "Hutton 1996"
+   ],
+   "place": {
+    "name": "South Barrule",
+    "lat": 54.15,
+    "lon": -4.67,
+    "exact": true
+   },
+   "id": "mx-luanys",
+   "name": "Laa Luanys",
+   "forms": [
+    "Laa Luanys",
+    "Laa Lhuanys"
+   ],
+   "when": "The first of August, later the first Sunday of harvest",
+   "line": "The climb of the mountains at the feast that bears the name of Lug.",
+   "text": "On the first of August, and later on the first Sunday of harvest, the people climbed Snaefell and South Barrule and visited the wells. The church tried to end the custom and failed. About 1820 a preacher went up South Barrule and denounced the crowds there as pagans. The name of the day is that of Lug, the same as the Irish Lugnasad. Barrule is the mountain to which Manannan's rent of rushes was carried.",
+   "links": [
+    "ir-lugnasad",
+    "mx-manannan",
+    "mx-maughold"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1726-1891",
+   "sources": [
+    "waldron: A. W. Moore, 1891, and John Rhŷs, 1891"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Killip 1975",
+    "Hutton 1996"
+   ],
+   "place": {
+    "name": "The parish of Bride in the north of the island",
+    "lat": 54.385,
+    "lon": -4.385,
+    "exact": false
+   },
+   "id": "mx-breeshey",
+   "name": "Laa'l Breeshey, St Bridget's Eve",
+   "forms": [
+    "Laa'l Breeshey"
+   ],
+   "when": "The last night of January",
+   "line": "The household called Bridget in and strewed rushes for her bed.",
+   "text": "On the last night of January the people of the house gathered green rushes. One stood on the threshold with them and called: 'Bridget, Bridget, come to my house, come to my house tonight. Open the door for Bridget and let Bridget come in.' Then the rushes were strewn on the floor of the barn as a carpet or a bed for her. On the day itself the Caillagh ny Groamagh, the old woman of gloom, goes out to gather sticks, and if it is fine she gathers enough for a long cold spring.",
+   "links": [
+    "so-bride",
+    "ir-imbolc"
+   ],
+   "short": "Laa'l Breeshey"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1726-1891",
+   "sources": [
+    "waldron: A. W. Moore, 1891, and John Rhŷs, 1891"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Killip 1975",
+    "Hutton 1996"
+   ],
+   "place": {
+    "name": "Douglas",
+    "lat": 54.15,
+    "lon": -4.48,
+    "exact": false
+   },
+   "id": "mx-quaaltagh",
+   "name": "The Quaaltagh",
+   "forms": [
+    "Quaaltagh"
+   ],
+   "when": "New Year's morning",
+   "line": "The first person met on New Year's morning should be a dark man.",
+   "text": "The Quaaltagh is the first person to enter the house on New Year's morning, or the first one meets on a journey. He should be a dark-haired man, never a fair or red one, and never flat-footed. He was given the best food in the house. No fire and no light was given out of the house that day, and the ashes were not carried out, for fear of sending the luck away.",
+   "links": [
+    "so-hogmanay"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1726-1891",
+   "sources": [
+    "waldron: A. W. Moore, 1891, and John Rhŷs, 1891"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Killip 1975",
+    "Hutton 1996"
+   ],
+   "place": {
+    "name": "The hills above Peel",
+    "lat": 54.2,
+    "lon": -4.65,
+    "exact": false
+   },
+   "id": "mx-midsummer",
+   "name": "Midsummer Eve",
+   "when": "The eve of the twenty-fourth of June",
+   "line": "Fires to windward of the fields, blazing wheels and mugwort.",
+   "text": "On Midsummer Eve fires were lit on the windward side of every field, so that the smoke passed over the corn. Cattle were driven through the fires, and men carried burning gorse round them. Blazing wheels of gorse were rolled down the hills. Mugwort, bollan bane, was gathered and worn as a chaplet against witchcraft. It is still worn at Tynwald, which is held on the old midsummer day.",
+   "links": [
+    "mx-tynwald",
+    "ir-midsummer"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "19th century; written down in 1891",
+   "sources": [
+    "waldron: John Rhŷs, 1891, and A. W. Moore, 1891"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Rhys 1901"
+   ],
+   "place": {
+    "name": "St Maughold's Well",
+    "lat": 54.297,
+    "lon": -4.308,
+    "exact": false
+   },
+   "id": "mx-maughold",
+   "name": "St Maughold's Well and the wells of Man",
+   "forms": [
+    "Chibbyr Vaghal",
+    "Chibbyr Undin"
+   ],
+   "short": "St Maughold's Well",
+   "line": "A well on a headland that had its full power on one Sunday of the year.",
+   "text": "The well of Saint Maughold rises on the headland that bears his name, beside a stone seat called his chair. It had its full virtue only on the first Sunday of harvest, and in the hour when the books were open at church. Women drank the water and sat in the chair to bear children. At Chibbyr Undin in Malew the sick took the water in the mouth, walked twice sunwise round the well, wet a piece of their clothing and hung it on the thorn. Rags and pins were left at other wells of the island.",
+   "links": [
+    "mx-luanys",
+    "so-wells"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    400,
+    1891
+   ],
+   "recorded": "19th century; written down in 1891",
+   "sources": [
+    "waldron: A. W. Moore, 1891, and John Rhŷs, 1891"
+   ],
+   "scholarship": [
+    "Moore 1891"
+   ],
+   "place": {
+    "name": "The chapel of the burnt offering near Kirk Marown",
+    "lat": 54.18,
+    "lon": -4.58,
+    "exact": false
+   },
+   "id": "mx-oural-losht",
+   "name": "The burnt offering",
+   "forms": [
+    "oural losht"
+   ],
+   "line": "A calf or lamb burnt to save the rest of the herd.",
+   "text": "When the cattle sickened, a calf or a lamb was burnt whole to save the rest. Moore and Rhys both heard of it from people who had seen it done, within living memory in 1891. A ruined chapel is called Cabbal yn Oural Losht, 'the chapel of the burnt offering', for that reason. The beast was burnt at a crossroads or in the field where the sickness began, and the first person to pass was held to be the witch.",
+   "links": [
+    "so-need-fire"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1731-1929",
+   "sources": [
+    "waldron"
+   ],
+   "scholarship": [
+    "Moore 1891",
+    "Gill 1929"
+   ],
+   "id": "mx-other-spirits",
+   "name": "The fairy lover, the mermaid and the night man",
+   "forms": [
+    "lhiannan-shee",
+    "ben-varrey",
+    "dooinney-oie"
+   ],
+   "short": "The lhiannan-shee",
+   "line": "Three more of the spirits of Man.",
+   "text": "The lhiannan-shee is the fairy lover, a woman seen only by the man she follows. If he speaks to her she is with him always, and he wastes away. The ben-varrey is the mermaid, who warns fishermen she favours of a coming storm. The dooinney-oie, the night man, blows a horn or cries 'Hoa, hoa!' from the hills before bad weather, and the wise bring their boats in.",
+   "links": [
+    "mx-glashtin",
+    "ch-mermaid"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1731-1891",
+   "sources": [
+    "waldron"
+   ],
+   "scholarship": [
+    "Moore 1891"
+   ],
+   "id": "mx-making",
+   "name": "How the island was made",
+   "kind": "tale",
+   "line": "A clod thrown by Finn from Ireland, and a city under the sea.",
+   "text": "The giant Finn fought with a giant of Scotland. He tore a great clod from the earth of Ireland and threw it after him. It fell in the middle of the sea and is the Isle of Man, and the hole it left is Lough Neagh. Waldron in 1731 heard another tale, of a city and a people under the sea off the coast, whose towers a diver saw from a glass bell.",
+   "links": [
+    "mx-manannan",
+    "ir-finn"
+   ]
+  }
+ ]
+}

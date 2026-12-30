@@ -1,0 +1,145 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "alsatians",
+  "order": 159,
+  "name": "Alsatians",
+  "native": "Elsässer",
+  "family": "Germanic",
+  "branch": "High German",
+  "centre": {
+   "lat": 48.5,
+   "lon": 7.5
+  },
+  "years": [
+   500,
+   1950
+  ],
+  "forms": [
+   "Elsässer; Alesaciones (7th century)"
+  ],
+  "span": "From the Alemannic settlement of the fifth century",
+  "lands": "The plain between the Vosges and the Rhine, from the Sundgau to the Lauter.",
+  "summary": "Alsace was settled by the Alemanni in the fifth century and came under the Franks after 496. The dialects of the country are Alemannic, with Franconian in the north, and are still spoken beside French. On the mountain where Saint Odile founded her abbey about 700 a wall of great stone blocks, ten kilometres long, is called the Heathen Wall. The people took it for the work of heathens, but its oak clamps were cut in the late seventh century. On the first Sunday of Lent burning discs are struck from the hills, as in the Black Forest across the river. The older gods of the country are told on the pages of the Alemanni and of the Germans.",
+  "witnesses": [
+   "Life of Saint Odile (10th century).",
+   "Folk record of the 19th century (Stöber)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 700",
+    "year": 700,
+    "text": "The abbey of Hohenburg is founded inside the Heathen Wall."
+   }
+  ],
+  "absences": {
+   "lore": "August Stöber gathered the legends of Alsace in 1852. Those of the Heathen Wall are told with that place, and tales shared with their kin are on the page of the Germans.",
+   "god": "No god or spirit of the Alsatians is named in the sources. The gods of their kin are told on the page of the Germans.",
+   "rite": "No rite of the Alsatians is described in the sources. The rites of their kin are told on the page of the Germans."
+  },
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.04,
+      47.31
+     ],
+     [
+      6.91,
+      47.91
+     ],
+     [
+      7.15,
+      48.67
+     ],
+     [
+      7.74,
+      49.27
+     ],
+     [
+      8.02,
+      48.39
+     ],
+     [
+      7.66,
+      48.24
+     ],
+     [
+      7.53,
+      47.75
+     ],
+     [
+      7.2,
+      47.35
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -200,
+    900
+   ],
+   "recorded": "named in the 11th century; explored from the 19th century",
+   "sources": [
+    "archaeology: Mont Sainte-Odile"
+   ],
+   "scholarship": [
+    "Christlein 1978"
+   ],
+   "place": {
+    "name": "Mont Sainte-Odile",
+    "lat": 48.437,
+    "lon": 7.404,
+    "exact": true
+   },
+   "id": "ai-heidenmauer",
+   "name": "The Heathen Wall of Mont Sainte-Odile",
+   "forms": [
+    "Heidenmauer; Mur païen ('the heathen wall')"
+   ],
+   "line": "A wall of some three hundred thousand stone blocks that runs for ten kilometres round the mountain of Saint Odile.",
+   "text": "The wall follows the edge of the plateau, up to three metres high and nearly two thick, built of sandstone blocks that were held together by oak clamps shaped like swallowtails. It encloses more than a hundred hectares. Pope Leo IX, a man of Alsace, already calls it the wall of the heathen in the eleventh century. The people said that giants or the old heathen had built it and that their altars stood on the rocks within. A spring below the abbey, struck from the rock by Saint Odile, heals the eyes, and pilgrims still wash at it.",
+   "contested": "The wall was long held to be Celtic or late Roman. Tree-ring study of oak clamps found in it gave dates in the late seventh century, the time of the first dukes of Alsace and of Odile herself, and some parts may be older. No shrine has been found inside it.",
+   "links": []
+  },
+  {
+   "cat": "festival",
+   "recorded": "folk record from the 16th century",
+   "place": {
+    "name": "Offwiller",
+    "lat": 48.917,
+    "lon": 7.538,
+    "exact": true
+   },
+   "years": [
+    1500,
+    1950
+   ],
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Sartori 1922"
+   ],
+   "id": "ai-schieweschlawe",
+   "name": "The striking of the discs",
+   "forms": [
+    "Schieweschlawe (Offwiller); Schiewackefier"
+   ],
+   "when": "The first Sunday of Lent",
+   "line": "On the first Sunday of Lent glowing discs of beech wood are struck from the hillside into the night, each with a wish.",
+   "text": "The young men cut discs of beech with a hole in the middle and dry them for weeks. At dark a fire is lit on the hill above the village. Each disc is set on a hazel rod, made red hot in the fire and struck off a sloping board, so that it flies out over the valley in an arc of sparks. With each one a name is called, of a girl, of the parents, of the village. At Offwiller the custom is still kept. It is the same that set the abbey of Lorsch on fire in 1090.",
+   "links": [
+    "ga-spark-sunday"
+   ]
+  }
+ ]
+}

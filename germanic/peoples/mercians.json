@@ -1,0 +1,258 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "mercians",
+  "order": 119,
+  "name": "Mercians",
+  "native": "Mierce",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 52.68,
+   "lon": -1.78
+  },
+  "years": [
+   520,
+   900
+  ],
+  "forms": [
+   "Mierce, Myrce ('the border people')",
+   "Mercii (Bede)",
+   "Iclingas (their kings, 'the kin of Icel')"
+  ],
+  "span": "From the settlement of the Trent valley in the fifth and sixth centuries to the baptism of the kingdom after 655",
+  "lands": "The valley of the middle Trent and its tributaries, round Tamworth, Lichfield and Repton.",
+  "summary": "The Mercians were the people of the march, and under King Penda they became the strongest English power while still heathen. Penda killed five Christian kings in battle. Bede says of him that he did not forbid the word to be preached among his own people, and that he despised those who took the faith and did not live by it. He fell at the river Winwæd in 655, and Mercia was baptised under his sons. In the hills at the head of the Tame the god's name is at Wednesbury and Wednesfield. The Tribal Hidage, probably a Mercian tribute list, names the small peoples of the midlands. Those that can be placed have pages of their own, and the rest share the page of the unplaced peoples of the Tribal Hidage.",
+  "witnesses": [
+   "Bede, Ecclesiastical History II.20, III.21, III.24.",
+   "The Tribal Hidage (7th or 8th century); the Mercian royal pedigree.",
+   "Place names; the Staffordshire Hoard (found 2009)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 626-655",
+    "year": 640,
+    "text": "Penda reigns."
+   },
+   {
+    "when": "655",
+    "year": 655,
+    "text": "Penda falls at the Winwæd."
+   },
+   {
+    "when": "669",
+    "year": 669,
+    "text": "Chad becomes bishop at Lichfield."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.86,
+      52.88
+     ],
+     [
+      -1.8,
+      52.74
+     ],
+     [
+      -1.77,
+      52.85
+     ],
+     [
+      -1.68,
+      52.89
+     ],
+     [
+      -1.29,
+      53.33
+     ],
+     [
+      -0.96,
+      53.3
+     ],
+     [
+      -0.75,
+      53.17
+     ],
+     [
+      -0.9,
+      52.81
+     ],
+     [
+      -1.31,
+      52.76
+     ],
+     [
+      -1.39,
+      52.63
+     ],
+     [
+      -1.51,
+      52.65
+     ],
+     [
+      -1.42,
+      52.53
+     ],
+     [
+      -1.44,
+      52.42
+     ],
+     [
+      -1.77,
+      52.36
+     ],
+     [
+      -2.19,
+      52.47
+     ],
+     [
+      -2.14,
+      52.55
+     ],
+     [
+      -2.24,
+      52.51
+     ],
+     [
+      -2.35,
+      52.76
+     ],
+     [
+      -2.37,
+      52.95
+     ],
+     [
+      -2.9,
+      53.18
+     ],
+     [
+      -3.01,
+      53.27
+     ],
+     [
+      -2.22,
+      53.28
+     ],
+     [
+      -1.95,
+      52.98
+     ],
+     [
+      -1.94,
+      52.79
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Mercians is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Mercians is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "rite": "No rite of the Mercians is described in the sources. The rites of their kin are told on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    450,
+    670
+   ],
+   "recorded": "place names from the 10th and 11th centuries",
+   "sources": [
+    "charters",
+    "asc"
+   ],
+   "scholarship": [
+    "Gelling 1978",
+    "Wilson 1992",
+    "Stenton 1971"
+   ],
+   "id": "mb-wednesbury",
+   "name": "Wednesbury and Wednesfield",
+   "forms": [
+    "Wodnesbyrig ('Woden's stronghold'; Wadnesberie in Domesday Book)",
+    "Wodnesfeld ('Woden's open land')"
+   ],
+   "line": "A hill fort and an open plain at the head of the river Tame, both named for Woden.",
+   "text": "The church of Wednesbury stands inside an old earthwork on a steep hill that commands the watershed of England. Four miles north-west lies Wednesfield, his feld, open country in the wooded land. With Wensley in the Peak, forty miles to the north, they are the northernmost sure names of the god in England. Wednesbury and Wednesfield lie in the first home of the Mercian kings, who traced their line to him through Offa of Angeln. In 910 an English army destroyed the Danes on Woden's field, and the chronicler Æthelweard, himself of the royal house, wrote the name.",
+   "place": {
+    "name": "Wednesbury, St Bartholomew's hill",
+    "lat": 52.552,
+    "lon": -2.02,
+    "exact": true
+   },
+   "links": [
+    "ao-woden",
+    "ws-wansdyke",
+    "ao-pedigrees"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    450,
+    670
+   ],
+   "recorded": "found 2009",
+   "sources": [
+    "archaeology: Staffordshire Hoard"
+   ],
+   "scholarship": [
+    "Fern et al. 2019"
+   ],
+   "id": "mb-hoard",
+   "name": "The Staffordshire Hoard",
+   "forms": [
+    "the Hammerwich hoard"
+   ],
+   "line": "Thousands of pieces of gold and garnet stripped from the swords and helmets of defeated men, buried beside Watling Street in Penda's kingdom.",
+   "text": "In 2009 a field at Hammerwich near Lichfield gave up almost 4,600 pieces and fragments, five kilograms of gold and more than one of silver, nearly all of it fittings torn from weapons, with the parts of at least one princely helmet. There are no women's things. It was gathered in the first half of the seventh century and buried about 650 to 675 on a ridge by the Roman road. Among the pieces are a folded gold cross and a strip with a Latin verse, 'Rise up, Lord, and may your enemies be scattered.' The spoil of battle, broken and put in the earth, recalls the war booty that the Germans of the Roman age vowed to their gods and sank in lakes.",
+   "contested": "Whether the hoard was an offering or a hidden treasure cannot be known. Its makeup of war gear alone, deliberately broken, is like the old weapon offerings.",
+   "place": {
+    "name": "Hammerwich, near Lichfield",
+    "lat": 52.655,
+    "lon": -1.907,
+    "exact": true
+   },
+   "links": [
+    "hm-vow",
+    "ao-burial",
+    "en-sutton-hoo"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    450,
+    800
+   ],
+   "recorded": "731",
+   "sources": [
+    "bede HE III.21; III.24"
+   ],
+   "scholarship": [
+    "Stenton 1971",
+    "Brooks 1989"
+   ],
+   "id": "mb-penda",
+   "name": "Penda, the last great heathen king",
+   "kind": "tale",
+   "forms": [
+    "Penda, son of Pybba"
+   ],
+   "line": "The king who held to the old gods for thirty years, overthrew five Christian kings and let the new faith be preached.",
+   "text": "Penda and the Welsh king Cadwallon killed Edwin of Northumbria in 633. In 642 he killed King Oswald at Maserfelth and had his head and arms set on stakes. Bede gives no reason, and some have seen in it an offering of the fallen leader to the god of war. He killed three kings of the East Angles and drove out the king of Wessex. Bede writes, 'King Penda did not forbid the preaching of the word even among his own people, the Mercians, if any wished to hear it. But he hated and despised those whom he found, after they had received the faith of Christ, not to have the works of faith, saying that they were contemptible and wretched who did not obey their God in whom they believed.' In November 655 he came against Oswiu with thirty war bands and fell by the flooded Winwæd. His sons and daughters became founders of minsters.",
+   "links": [
+    "ao-woden",
+    "bf-oswald-stake",
+    "ao-pedigrees"
+   ]
+  }
+ ]
+}

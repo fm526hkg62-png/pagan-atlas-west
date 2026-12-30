@@ -1,0 +1,366 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "insubres",
+  "order": 102,
+  "name": "Insubres",
+  "native": "Insubres",
+  "family": "Celtic",
+  "branch": "Cisalpine Gaulish",
+  "centre": {
+   "lat": 45.5,
+   "lon": 9.2
+  },
+  "years": [
+   -400,
+   -50
+  ],
+  "absences": {
+   "god": "The Insubres' own names for their gods are not recorded. Polybius speaks of the temple of a goddess he calls Athena, and Florus of vows to Mars and Vulcan. They are told under Sacred Sites and Mysteries and Rites.",
+   "festival": "No feast of the Insubres has an entry of its own. See the other headings of this page.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls of Italy."
+  },
+  "forms": [
+   "Insubres (Polybius, Livy)",
+   "Isombres (Polybius)",
+   "Mediolanum (Milan)"
+  ],
+  "span": "From the settlement of the fifth and fourth centuries BCE to their grant of Latin rights in 89 BCE",
+  "lands": "The plain between the Ticino and the Adda, with their town at Milan.",
+  "summary": "The Insubres were the greatest of the Gaulish peoples of Italy, Polybius says. Livy tells that Bellovesus found a district already called by their name, took it as an omen and founded Mediolanum. They fought Rome at Telamon in 225 and lost their king Viridomarus at Clastidium in 222. Their temple of a goddess whom Polybius calls Athena held golden standards that might not be moved.",
+  "witnesses": [
+   "Polybius II.17, 28-34.",
+   "Livy V.34, XXXIV.46.",
+   "Plutarch, Marcellus 6-8."
+  ],
+  "timeline": [
+   {
+    "when": "c. 390 BCE",
+    "year": -390,
+    "text": "Mediolanum is founded."
+   },
+   {
+    "when": "223 BCE",
+    "year": -223,
+    "text": "The Insubres bring out the golden standards."
+   },
+   {
+    "when": "222 BCE",
+    "year": -222,
+    "text": "Viridomarus is killed by Marcellus at Clastidium; Milan falls."
+   },
+   {
+    "when": "194 BCE",
+    "year": -194,
+    "text": "The Insubres make their peace."
+   }
+  ],
+  "territory": {
+   "around": -300,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      9.71,
+      45.44
+     ],
+     [
+      9.74,
+      45.41
+     ],
+     [
+      9.75,
+      45.38
+     ],
+     [
+      9.75,
+      45.34
+     ],
+     [
+      9.74,
+      45.31
+     ],
+     [
+      9.71,
+      45.27
+     ],
+     [
+      9.67,
+      45.23
+     ],
+     [
+      9.57,
+      45.15
+     ],
+     [
+      9.49,
+      45.11
+     ],
+     [
+      9.46,
+      45.1
+     ],
+     [
+      9.39,
+      45.11
+     ],
+     [
+      9.27,
+      45.16
+     ],
+     [
+      9.22,
+      45.17
+     ],
+     [
+      9.15,
+      45.16
+     ],
+     [
+      9.11,
+      45.14
+     ],
+     [
+      9.06,
+      45.1
+     ],
+     [
+      8.92,
+      44.95
+     ],
+     [
+      8.89,
+      44.93
+     ],
+     [
+      8.86,
+      44.92
+     ],
+     [
+      8.71,
+      44.99
+     ],
+     [
+      8.69,
+      45.02
+     ],
+     [
+      8.67,
+      45.06
+     ],
+     [
+      8.65,
+      45.11
+     ],
+     [
+      8.65,
+      45.17
+     ],
+     [
+      8.66,
+      45.27
+     ],
+     [
+      8.68,
+      45.3
+     ],
+     [
+      8.79,
+      45.39
+     ],
+     [
+      8.84,
+      45.45
+     ],
+     [
+      8.85,
+      45.47
+     ],
+     [
+      8.8,
+      45.53
+     ],
+     [
+      8.77,
+      45.58
+     ],
+     [
+      8.77,
+      45.62
+     ],
+     [
+      8.77,
+      45.65
+     ],
+     [
+      8.8,
+      45.74
+     ],
+     [
+      8.83,
+      45.77
+     ],
+     [
+      8.86,
+      45.8
+     ],
+     [
+      8.89,
+      45.8
+     ],
+     [
+      8.97,
+      45.8
+     ],
+     [
+      9.0,
+      45.81
+     ],
+     [
+      9.09,
+      45.88
+     ],
+     [
+      9.12,
+      45.89
+     ],
+     [
+      9.19,
+      45.88
+     ],
+     [
+      9.24,
+      45.85
+     ],
+     [
+      9.25,
+      45.83
+     ],
+     [
+      9.26,
+      45.77
+     ],
+     [
+      9.25,
+      45.65
+     ],
+     [
+      9.27,
+      45.61
+     ],
+     [
+      9.41,
+      45.53
+     ],
+     [
+      9.45,
+      45.52
+     ],
+     [
+      9.51,
+      45.54
+     ],
+     [
+      9.61,
+      45.5
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -390,
+    -190
+   ],
+   "recorded": "c. 20 BCE",
+   "sources": [
+    "livy: V.34"
+   ],
+   "scholarship": [
+    "Kruta 2000",
+    "Arslan 1982"
+   ],
+   "place": {
+    "name": "Milan",
+    "lat": 45.464,
+    "lon": 9.19,
+    "exact": false
+   },
+   "id": "in-mediolanum",
+   "name": "Mediolanum",
+   "line": "'The middle of the plain', the founding of Milan by Bellovesus.",
+   "text": "'When they heard that the land where they had halted was called the country of the Insubres, the same name as a district of the Aedui, they followed the omen of the place and founded a city there, which they called Mediolanum.' The name means 'the middle plain' or 'the central sanctuary' and was given to some sixty places in the Celtic lands, among them Saintes and Évreux. It marks a hallowed centre where a people met. A later story told that the founders were guided to the spot by a sow whose back was half covered in wool.",
+   "links": [
+    "cs-crossing",
+    "bg-ambigatus"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -223,
+    -222
+   ],
+   "recorded": "c. 150 BCE",
+   "sources": [
+    "polybius: II.32",
+    "plutarch: Marcellus 6-8",
+    "lateauthors: Propertius IV.10",
+    "florus: I.20.5"
+   ],
+   "scholarship": [
+    "Kruta 2000"
+   ],
+   "place": {
+    "name": "Milan",
+    "lat": 45.464,
+    "lon": 9.19,
+    "exact": false
+   },
+   "id": "in-immovable",
+   "name": "The golden standards called the Immovable",
+   "line": "Sacred ensigns kept in the temple of the war goddess and brought out for the last battle.",
+   "text": "In 223 BCE, with the Romans in their country, the Insubres resolved to stake everything. 'They gathered all their forces in one place and took down from the temple of Athena the golden standards called the Immovable, made all other preparations, and then boldly took up a threatening position opposite the enemy, fifty thousand strong.' So Polybius. The standards stayed in the goddess's house in peace and left it only when the whole people fought for its life. A year later Marcellus killed their leader Viridomarus, who claimed descent from the Rhine, in single combat before the two armies.",
+   "links": [
+    "gl-belisama",
+    "cf-oath"
+   ],
+   "short": "Milan"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -225,
+    -222
+   ],
+   "recorded": "c. 120 CE",
+   "sources": [
+    "florus: I.20.4-5"
+   ],
+   "scholarship": [
+    "Kruta 2000",
+    "Arslan 1982"
+   ],
+   "place": {
+    "name": "Mediolanum",
+    "lat": 45.464,
+    "lon": 9.19,
+    "exact": false
+   },
+   "id": "in-vow",
+   "name": "The vow of the torc",
+   "line": "A torc from Roman spoils vowed to Mars, and Roman arms to Vulcan.",
+   "text": "Florus tells that the Gauls under a leader named Ariovistus, not the one whom Caesar fought, vowed to their Mars a torc made from the spoils of Roman soldiers. Under Viridomarus they promised the Roman arms to Vulcan. The Romans turned both vows round. The consul Flaminius set up to Jupiter a golden trophy made of the torcs of the Gauls, and Marcellus hung the arms of Viridomarus in the temple of Jupiter Feretrius. Both sides promised the enemy's gold and iron to their gods before the battle.",
+   "links": [
+    "in-immovable",
+    "gl-booty",
+    "ct-torc"
+   ]
+  }
+ ]
+}

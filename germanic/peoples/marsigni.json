@@ -1,0 +1,77 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "marsigni",
+  "order": 45,
+  "name": "Marsigni",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 50.6,
+   "lon": 15.6
+  },
+  "years": [
+   1,
+   200
+  ],
+  "forms": [
+   "Marsigni (Tacitus)"
+  ],
+  "span": "The first and second centuries",
+  "lands": "Behind the Marcomanni and Quadi, perhaps in the north of Bohemia or in Lusatia.",
+  "summary": "Tacitus names the Marsigni with the Cotini, Osi and Buri as peoples who close in the back of the Marcomanni and Quadi, and says that in speech and dress they recall the Suebi. Nothing else is known of them.",
+  "witnesses": [
+   "Tacitus, Germania 43."
+  ],
+  "timeline": [
+   {
+    "when": "98 CE",
+    "year": 98,
+    "text": "Tacitus lists the Marsigni."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      15.81,
+      50.64
+     ],
+     [
+      16.08,
+      50.47
+     ],
+     [
+      16.05,
+      50.24
+     ],
+     [
+      15.19,
+      50.27
+     ],
+     [
+      14.84,
+      50.52
+     ],
+     [
+      15.01,
+      50.65
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Marsigni is named in the sources. The gods of their kin are told on the page of the Suebi.",
+   "festival": "No feast of the Marsigni is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Marsigni is named in the sources.",
+   "rite": "No rite of the Marsigni is described in the sources. The rites of their kin are told on the page of the Suebi.",
+   "lore": "No old account of how the Marsigni pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

@@ -1,0 +1,316 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "galatians",
+  "order": 11,
+  "name": "Galatians",
+  "native": "Galatai",
+  "family": "Celtic",
+  "branch": "Galatian",
+  "centre": {
+   "lat": 39.7,
+   "lon": 32.9
+  },
+  "years": [
+   -278,
+   500
+  ],
+  "forms": [
+   "Galatai (Greek)",
+   "Galli; Gallograeci (Latin)",
+   "Koinon Galaton, 'the commonwealth of the Galatians'"
+  ],
+  "span": "From their crossing into Asia in 278 BCE to the sixth century, when their language is last heard of",
+  "lands": "The highlands of central Anatolia round Ankara, on the Sangarius and the Halys.",
+  "summary": "In 278 BCE three peoples, twenty thousand strong with their families, crossed into Asia as hired soldiers of the king of Bithynia. They settled on the plateau and for fifty years took tribute from the Greek cities, until the kings of Pergamon beat them and carved their defeat in marble. Each of the three peoples was in four parts under a tetrarch, with a judge and a war leader, and the council of the twelve parts met at the oak sanctuary of Drunemeton. They kept their Celtic speech for seven centuries. Paul's letter to the Galatians was written to churches of the province that bore their name.",
+  "witnesses": [
+   "Strabo XII.5.",
+   "Livy XXXVIII.12-27.",
+   "Plutarch, On the Bravery of Women 20.",
+   "Cicero, On Divination.",
+   "Jerome, Commentary on Galatians II.3.",
+   "Pausanias X.19-23."
+  ],
+  "timeline": [
+   {
+    "when": "279 BCE",
+    "year": -279,
+    "text": "Brennus marches on Delphi."
+   },
+   {
+    "when": "278 BCE",
+    "year": -278,
+    "text": "Leonnorius and Lutarius cross into Asia."
+   },
+   {
+    "when": "c. 240-230 BCE",
+    "year": -240,
+    "text": "Attalus of Pergamon defeats the Galatians."
+   },
+   {
+    "when": "189 BCE",
+    "year": -189,
+    "text": "The consul Manlius Vulso defeats them on Mount Olympus and Mount Magaba."
+   },
+   {
+    "when": "c. 63-40 BCE",
+    "year": -63,
+    "text": "Deiotarus rules as king."
+   },
+   {
+    "when": "25 BCE",
+    "year": -25,
+    "text": "Galatia becomes a Roman province."
+   },
+   {
+    "when": "c. 387",
+    "year": 387,
+    "text": "Jerome reports that the Galatians still speak their own tongue."
+   }
+  ],
+  "territory": {
+   "around": -200,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "absences": {
+   "god": "The gods and spirits that are recorded stand on the page of the Tectosages of Galatia, one of the peoples beneath this one."
+  },
+  "covers": [
+   "tolistobogii",
+   "tectosages-galatia",
+   "trocmi"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -278,
+    -25
+   ],
+   "recorded": "c. 20 CE",
+   "sources": [
+    "strabo: XII.5.1"
+   ],
+   "scholarship": [
+    "Mitchell 1993",
+    "Darbyshire, Mitchell and Vardar 2000",
+    "Maier 1997"
+   ],
+   "place": {
+    "name": "Drunemeton in Galatia; the place is not known",
+    "lat": 39.6,
+    "lon": 32.55,
+    "exact": false
+   },
+   "id": "gn-drunemeton",
+   "name": "Drunemeton",
+   "forms": [
+    "Drunemeton"
+   ],
+   "line": "The oak sanctuary where the council of the three peoples met.",
+   "text": "'The council of the twelve tetrarchs consisted of three hundred men, who assembled at the place called Drunemeton. The council judged cases of murder, the tetrarchs and the judges all others.' So Strabo. The name is Celtic: nemeton is a sanctuary, and dru- is the word for oak that also stands in 'druid'. After half a century in Asia the Galatians still met as their kin did in Gaul, in a holy grove, and kept the judgement of bloodshed for the assembly that sat there. The place has not been found and lay somewhere near the meeting of the three territories, south-west of Ankara.",
+   "links": [
+    "ct-nemeton",
+    "cf-assembly",
+    "vc-lucus"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -279,
+    -278
+   ],
+   "recorded": "c. 170 CE and c. 10 BCE",
+   "sources": [
+    "pausanias: X.19-23",
+    "trogus: in Justin XXIV.6-8",
+    "diodorus: XXII.9"
+   ],
+   "scholarship": [
+    "Nachtergael 1977",
+    "Mitchell 1993"
+   ],
+   "id": "gn-delphi",
+   "name": "The march on Delphi",
+   "forms": [
+    "Brennus",
+    "Acichorius"
+   ],
+   "kind": "tale",
+   "line": "The Celtic army that reached the oracle of Apollo and was driven back by the god.",
+   "text": "In 279 BCE Brennus led a great army through Macedonia and past Thermopylae to Delphi. Diodorus says that when he entered a temple and saw the images of gods in human form, of stone and wood, he laughed at the Greeks for thinking that gods looked like men. At Delphi, the Greeks told, the god himself defended his house: the earth shook, thunderbolts fell, rocks broke from Parnassus, and a night of frost and panic followed in which the Celts killed one another. Brennus, wounded, drank unmixed wine and took his own life. The survivors went north to become the Scordisci. The peoples who crossed to Asia had parted from Brennus before he turned to Delphi. The Greeks kept a festival of the deliverance, the Soteria, ever after.",
+   "links": [
+    "oa-gold",
+    "vt-gold",
+    "eg-brennus"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -150,
+    -50
+   ],
+   "recorded": "c. 100 CE",
+   "sources": [
+    "plutarch: On the Bravery of Women 20, Dialogue on Love 22"
+   ],
+   "scholarship": [
+    "Nachtergael 1977",
+    "Mitchell 1993"
+   ],
+   "id": "gn-camma",
+   "name": "Camma, priestess of Artemis",
+   "forms": [
+    "Camma",
+    "Sinatus",
+    "Sinorix"
+   ],
+   "kind": "tale",
+   "line": "A Galatian lady who poisoned her husband's murderer at the altar and died content.",
+   "text": "Camma was the wife of the tetrarch Sinatus and held the hereditary priesthood of Artemis, 'whom the Galatians revere most', so that the people saw her in splendid dress at the processions and sacrifices. Sinorix, a kinsman of great power, fell in love with her, murdered Sinatus and asked for her hand. She received him in the temple, led him to the altar, poured a libation of milk and honey mixed with poison, drank half and gave him the rest. Then she cried aloud to the goddess that she had lived only for this day, and called on her husband's spirit. Sinorix died in his litter that evening, and Camma at dawn, rejoicing. The Greek name Artemis covers a great goddess of the Galatians whose priesthood passed down in a noble house.",
+   "links": []
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -63,
+    -40
+   ],
+   "recorded": "44 BCE",
+   "sources": [
+    "cicero: I.26-27, II.20, 76-79",
+    "trogus: XXIV.4.3"
+   ],
+   "scholarship": [
+    "Nachtergael 1977",
+    "Mitchell 1993"
+   ],
+   "id": "gn-deiotarus",
+   "name": "Deiotarus and the birds",
+   "forms": [
+    "Deiotarus"
+   ],
+   "kind": "tale",
+   "line": "The Galatian king who never acted without the birds, and was saved by an eagle.",
+   "text": "Deiotarus, king of Galatia and guest-friend of Cicero, was the most devoted of augurs. 'He never did anything without first taking the auspices.' Once he set out on a journey he had planned and announced, and turned back after many days on the road because an eagle gave him warning. The room where he would have slept that night fell in. He told Cicero that he had often turned back so, and never regretted it, and that the birds which sent him to Pompey's side had served him well, since they led him to defend the freedom of Rome. His name means 'divine bull'. The Gauls, Trogus says, were skilled in augury beyond all peoples.",
+   "links": [
+    "bg-ambigatus"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -189,
+    -160
+   ],
+   "recorded": "c. 20 BCE and c. 40 BCE",
+   "sources": [
+    "livy: XXXVIII.47",
+    "diodorus: XXXI.13"
+   ],
+   "scholarship": [
+    "Mitchell 1993",
+    "Dandoy, Selinsky and Voigt 2002"
+   ],
+   "place": {
+    "name": "Gordion on the Sangarius",
+    "lat": 39.652,
+    "lon": 31.994,
+    "exact": true
+   },
+   "id": "gn-sacrifice",
+   "name": "The sacrifice of captives",
+   "line": "The fairest prisoners crowned and given to the gods after a victory.",
+   "text": "Diodorus tells that a Galatian commander, after a victory in 167 BCE, 'gathered the prisoners together and committed an act of utter barbarity. He took the handsomest and those in the bloom of youth, crowned them with garlands and sacrificed them to the gods, if indeed any god accepts such honours.' Livy has a Roman general speak of the Galatians' slaughtered victims and children offered up. At Gordion, in a level of the time when Galatians held the town, excavators found bodies with broken necks, a skull that had been set on a stake and the bones of people and animals heaped together. The excavators see in this the practice of the sanctuaries of Gaul, carried to Asia.",
+   "links": [
+    "gl-sacrifice",
+    "ah-ribemont"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    380,
+    400
+   ],
+   "recorded": "c. 387",
+   "sources": [
+    "jerome: II.3"
+   ],
+   "scholarship": [
+    "Mitchell 1993",
+    "Freeman 2001"
+   ],
+   "id": "gn-language",
+   "name": "The Galatian tongue",
+   "kind": "tale",
+   "line": "Seven centuries after the crossing, the Galatians still spoke as the Treveri did.",
+   "text": "Jerome had lived at Trier and travelled through Ankara. 'The Galatians,' he writes, 'apart from the Greek language which all the East speaks, have their own tongue, almost the same as that of the Treveri, and it does not matter if they have corrupted something of it since.' About 120 Galatian words and names survive in Greek writers: the place name Drunemeton and names of men such as Deiotarus, Brogitarus, Sinorix and Adiatorix. In the sixth century a monk possessed by a spirit is said to have answered in Galatian. With the language the people kept, into Christian times, the memory of who they were.",
+   "links": [
+    "gn-drunemeton"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    -270,
+    -200
+   ],
+   "recorded": "c. 220 BCE",
+   "sources": [
+    "lateauthors: IV.150"
+   ],
+   "scholarship": [
+    "Mitchell 1993"
+   ],
+   "place": {
+    "name": "Galatia; told on the map near the middle of the land",
+    "lat": 39.8,
+    "lon": 32.6,
+    "exact": false
+   },
+   "id": "gn-ariamnes",
+   "name": "The year-long feast of Ariamnes",
+   "when": "A whole year",
+   "line": "A rich Galatian feasted all his people for a year.",
+   "text": "Phylarchus tells that Ariamnes, a very rich Galatian, promised to feast all the Galatians for a year. He set up booths of reeds and branches along the roads of the country, with room for four hundred men and more in each. He had great cauldrons made the year before by craftsmen called from the towns. Every day many bulls, swine and sheep were killed, and jars of wine and loaves were set out. Strangers passing by were not let go by the servants until they had eaten. It is the open-handed feast of the Celtic lord, as Posidonius describes it in Gaul.",
+   "links": [
+    "gl-feast",
+    "av-luernius"
+   ],
+   "short": "Ariamnes"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -266,
+    -265
+   ],
+   "recorded": "c. 10 BCE",
+   "sources": [
+    "trogus: XXVI.2"
+   ],
+   "scholarship": [
+    "Mitchell 1993"
+   ],
+   "place": {
+    "name": "Megara where Antigonus beat the Galatians",
+    "lat": 37.996,
+    "lon": 23.344,
+    "exact": false
+   },
+   "id": "gn-omen",
+   "name": "The omen and the killing of the households",
+   "line": "Warned by the entrails, the warriors killed their own families before the battle.",
+   "text": "On the eve of battle with Antigonus of Macedon the Galatians killed victims to read the outcome. The entrails foretold a great slaughter and the ruin of all. They were turned not to fear but to fury, and hoping to buy off the threat of the gods with the blood of their own, they killed their wives and children. Then they went into battle and fell to the last man. The battle was fought near Megara in Greece about 265 BCE, when Antigonus was also at war with Ptolemy and the Spartans, and the Galatians had come over as an army for hire. The place lies outside their land.",
+   "links": [
+    "gn-sacrifice"
+   ]
+  }
+ ]
+}

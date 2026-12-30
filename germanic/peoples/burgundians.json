@@ -1,0 +1,292 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "burgundians",
+  "order": 64,
+  "name": "Burgundians",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 49.9,
+   "lon": 9.2
+  },
+  "years": [
+   1,
+   534
+  ],
+  "forms": [
+   "Burgundiones, Burgodiones (Pliny)",
+   "Bourgountes (Ptolemy)",
+   "Burgundii (Ammianus)"
+  ],
+  "span": "From the first reports in the first century to the end of their kingdom on the Rhône in 534",
+  "lands": "First between the Oder and the Vistula, from the third century on the Main, from 413 on the Rhine round Worms, and from 443 round Lake Geneva. The light on the map shows all four homes together.",
+  "summary": "Pliny counts the Burgundians among the Vandilic peoples of the east. By 278 they stood on the Main beside the Alemanni, with whom they fought over salt springs and boundaries. Ammianus describes their two offices. The king, called hendinos, is put away if the war goes badly or the earth denies a good harvest. The chief priest, called sinistus, holds his place for life and answers to no one. In 413 they were given land on the Rhine, and in 436 the Huns destroyed their king Gundahar and his house, a fall that became the tale of the Nibelungs. The survivors were settled by Lake Geneva, as Christians.",
+  "witnesses": [
+   "Pliny, Natural History IV.99; Ammianus Marcellinus XXVIII.5.9-14.",
+   "Orosius VII.32; Socrates, Church History VII.30; Lex Burgundionum (c. 500)."
+  ],
+  "timeline": [
+   {
+    "when": "278",
+    "year": 278,
+    "text": "Probus fights Burgundians on the upper Danube."
+   },
+   {
+    "when": "370",
+    "year": 370,
+    "text": "Valentinian calls the Burgundians against the Alemanni."
+   },
+   {
+    "when": "413",
+    "year": 413,
+    "text": "They settle on the left bank of the Rhine."
+   },
+   {
+    "when": "436",
+    "year": 436,
+    "text": "Gundahar and his people are destroyed."
+   },
+   {
+    "when": "443",
+    "year": 443,
+    "text": "The remnant is settled in Sapaudia."
+   }
+  ],
+  "territory": {
+   "around": 350,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      16.73,
+      53.39
+     ],
+     [
+      17.34,
+      53.23
+     ],
+     [
+      17.66,
+      52.89
+     ],
+     [
+      17.14,
+      52.66
+     ],
+     [
+      16.07,
+      52.62
+     ],
+     [
+      15.22,
+      52.72
+     ],
+     [
+      15.0,
+      52.92
+     ],
+     [
+      15.07,
+      53.2
+     ],
+     [
+      15.45,
+      53.38
+     ]
+    ],
+    [
+     [
+      5.95,
+      46.47
+     ],
+     [
+      6.31,
+      46.76
+     ],
+     [
+      6.79,
+      46.88
+     ],
+     [
+      7.05,
+      46.78
+     ],
+     [
+      7.22,
+      46.42
+     ],
+     [
+      6.91,
+      45.94
+     ],
+     [
+      6.16,
+      45.72
+     ],
+     [
+      5.88,
+      45.77
+     ],
+     [
+      5.77,
+      45.96
+     ]
+    ],
+    [
+     [
+      10.09,
+      50.08
+     ],
+     [
+      10.31,
+      49.73
+     ],
+     [
+      10.21,
+      49.49
+     ],
+     [
+      9.97,
+      49.31
+     ],
+     [
+      9.26,
+      49.26
+     ],
+     [
+      8.9,
+      49.48
+     ],
+     [
+      8.86,
+      49.88
+     ],
+     [
+      9.08,
+      50.09
+     ],
+     [
+      9.74,
+      50.19
+     ]
+    ],
+    [
+     [
+      8.05,
+      49.94
+     ],
+     [
+      8.49,
+      49.88
+     ],
+     [
+      8.6,
+      49.65
+     ],
+     [
+      8.53,
+      49.41
+     ],
+     [
+      8.16,
+      49.33
+     ],
+     [
+      7.92,
+      49.45
+     ],
+     [
+      7.88,
+      49.73
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Burgundians is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Burgundians is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Burgundians is named in the sources."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    250,
+    440
+   ],
+   "recorded": "c. 390",
+   "sources": [
+    "ammianus XXVIII.5.14"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Wolfram 1994",
+    "Wood 1977"
+   ],
+   "place": {
+    "name": "The Burgundian land on the Main",
+    "lat": 49.9,
+    "lon": 9.2,
+    "exact": false
+   },
+   "id": "bn-hendinos",
+   "name": "The king who answers for the harvest and the priest for life",
+   "forms": [
+    "hendinos (the king); sinistus (the chief priest)"
+   ],
+   "line": "A Burgundian king was deposed for a lost war or a failed crop, while the high priest could not be removed.",
+   "text": "Ammianus writes, 'Among them the king is called by the general name hendinos, and by an old custom he is put out of his power if under him the fortune of war has wavered or the earth has refused a plentiful crop, just as the Egyptians commonly lay such chances to their rulers. The highest priest among the Burgundians is called sinistus, and he holds office for life, liable to no such dangers as the kings.' Both words are Germanic. Hendinos is kin to the Gothic kindins, a ruler, and sinistus means 'the eldest', the same word that Ulfila uses for an elder. Many have read this as a sacred kingship, in which the king carried the luck of the people and was set aside when it left him. Ammianus himself compares only the Egyptians. The north told the same of the Swedish king Domaldi, who was offered up for a good harvest.",
+   "quotes": [
+    {
+     "src": "ammianus",
+     "at": "XXVIII.5.14",
+     "lang": "Latin",
+     "orig": "Apud hos generali nomine rex appellatur Hendinos, et ritu veteri potestate deposita removetur, si sub eo fortuna titubaverit belli, vel segetum copiam negaverit terra",
+     "en": "Among them the king is called by the general name Hendinos, and by an old rite he lays down his power and is removed if under him the fortune of war has wavered or the earth has denied abundance of crops",
+     "checked": true
+    }
+   ],
+   "links": [
+    "gm-thing",
+    "tg-judge"
+   ],
+   "short": "King and priest of the Burgundians"
+  },
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    1250
+   ],
+   "recorded": "c. 500; c. 1200",
+   "sources": [
+    "lawcodes Burgundionum 3",
+    "epics Nibelungenlied"
+   ],
+   "scholarship": [
+    "Wolfram 1994",
+    "Simek 1993"
+   ],
+   "id": "bn-nibelungs",
+   "name": "The fall of Gundahar and the hoard in the Rhine",
+   "kind": "tale",
+   "forms": [
+    "Gibica, Gundomar, Gislahar, Gundahar (the old kings in the Burgundian law)",
+    "Gunther, Gernot, Giselher; Nibelungen (the Middle High German poem)"
+   ],
+   "line": "The destruction of the Burgundian kings in 436 became the greatest heroic tale of the German lands.",
+   "text": "The law book of King Gundobad, about 500, names his forefathers, Gibica, Gundomar, Gislahar and Gundahar. Gundahar and twenty thousand of his people were killed by Huns in 436. Within a few generations the event had been joined to the death of Attila in 453 beside a Germanic wife, and to the story of a dragon slayer and a treasure. In the songs Gunther and his brothers rule at Worms, win the hoard of the Nibelungs through Siegfried and murder him. Hagen sinks the gold in the Rhine, and all of them die in the hall of Etzel. The oldest parts carry the heathen sense of the tale, the gold that kills each owner, the swan women of the Danube who foretell that none will come home, and the oath that binds beyond sense. The poem was written down about 1200. The same story stands in the northern Edda.",
+   "links": [
+    "gh-ermanaric",
+    "ce-arminius",
+    "gm-wurd"
+   ],
+   "short": "The fall of Gundahar"
+  }
+ ]
+}

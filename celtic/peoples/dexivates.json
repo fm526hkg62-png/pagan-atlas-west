@@ -1,0 +1,155 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "dexivates",
+  "order": 223,
+  "name": "Dexivates",
+  "native": "Dexivates",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 43.735,
+   "lon": 5.375
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "site": "The shrine of Dexiva on the Castellar at Cadenet is told under Gods.",
+   "festival": "No feast of the Dexivates has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Dexivates has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Dexivates (Pliny)"
+  ],
+  "span": "First century BCE to the Roman age",
+  "lands": "The south side of the Luberon, round Cadenet on the Durance.",
+  "summary": "The Dexivates were a small people on the Durance. Pliny lists them. Their goddess Dexiva, who bears the people's name, had a shrine on the hill of the Castellar at Cadenet.",
+  "witnesses": [
+   "Pliny, Natural History III.34."
+  ],
+  "timeline": [
+   {
+    "when": "c. 77 CE",
+    "year": 77,
+    "text": "Pliny lists the Dexivates."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.36,
+      43.61
+     ],
+     [
+      5.25,
+      43.64
+     ],
+     [
+      5.13,
+      43.66
+     ],
+     [
+      5.16,
+      43.76
+     ],
+     [
+      5.18,
+      43.79
+     ],
+     [
+      5.2,
+      43.8
+     ],
+     [
+      5.23,
+      43.81
+     ],
+     [
+      5.31,
+      43.8
+     ],
+     [
+      5.36,
+      43.82
+     ],
+     [
+      5.38,
+      43.82
+     ],
+     [
+      5.4,
+      43.8
+     ],
+     [
+      5.54,
+      43.82
+     ],
+     [
+      5.6,
+      43.81
+     ],
+     [
+      5.61,
+      43.8
+     ],
+     [
+      5.63,
+      43.71
+     ],
+     [
+      5.63,
+      43.69
+     ],
+     [
+      5.62,
+      43.66
+     ],
+     [
+      5.42,
+      43.63
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: CIL XII 1062-1064 Cadenet"
+   ],
+   "scholarship": [
+    "Duval 1976"
+   ],
+   "place": {
+    "name": "The Castellar at Cadenet",
+    "lat": 43.735,
+    "lon": 5.375,
+    "exact": false
+   },
+   "id": "dx-dexiva",
+   "name": "Dexiva",
+   "forms": [
+    "Dexiva",
+    "Dexsiva"
+   ],
+   "line": "The goddess who bears the name of her people.",
+   "text": "On the hill of the Castellar at Cadenet stood a shrine of the goddess Dexiva. Several small altars name her, one of them together with a company called the Caudellenses. A treasure of silver and gold ornaments was found there in the eighteenth century. Her name is held to mean 'she of the right hand', the favourable one, and the Dexivates are her people.",
+   "links": [
+    "sx-glanum"
+   ]
+  }
+ ]
+}

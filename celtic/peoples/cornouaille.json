@@ -1,0 +1,543 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "cornouaille",
+  "order": 190,
+  "name": "Cornouaille",
+  "native": "Bro-Gerne",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 48.05,
+   "lon": -3.9
+  },
+  "years": [
+   450,
+   1950
+  ],
+  "forms": [
+   "Bro-Gerne; Kernev (Breton, the same name as Cornwall)",
+   "Cornouaille",
+   "Cornubia"
+  ],
+  "span": "From the sixth century to the beliefs recorded up to 1950",
+  "lands": "The south-west of Brittany, from the Monts d'Arrée to the river Ellé, round Quimper, with the Crozon peninsula and the Pointe du Raz.",
+  "summary": "Cornouaille bears the name of the British Cornwall from which its settlers came. Its legendary first king is Gradlon of Ys, and its saints are Corentin of Quimper, Gwenole of Landévennec and the hermit Ronan. In it are the bay of the drowned city, the Bay of the Dead at the end of the land, the marsh in the mountains that is a mouth of hell, and at Locronan a procession that walks the bounds of a sacred enclosure older than the saint.",
+  "witnesses": [
+   "The Lives of Gwenole and Corentin, ninth century.",
+   "Cambry, Voyage dans le Finistère, 1799.",
+   "Le Braz, Au pays des pardons, 1894."
+  ],
+  "timeline": [
+   {
+    "when": "c. 485",
+    "year": 485,
+    "text": "Gwenole founds Landévennec."
+   },
+   {
+    "when": "c. 500",
+    "year": 500,
+    "text": "Gradlon rules in the legend."
+   },
+   {
+    "when": "1799",
+    "year": 1799,
+    "text": "Cambry describes the Bay of the Dead."
+   }
+  ],
+  "territory": {
+   "around": 1500,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -4.36,
+      48.35
+     ],
+     [
+      -4.34,
+      48.39
+     ],
+     [
+      -4.34,
+      48.41
+     ],
+     [
+      -4.29,
+      48.43
+     ],
+     [
+      -4.34,
+      48.42
+     ],
+     [
+      -4.36,
+      48.43
+     ],
+     [
+      -4.36,
+      48.43
+     ],
+     [
+      -4.36,
+      48.43
+     ],
+     [
+      -4.37,
+      48.44
+     ],
+     [
+      -4.34,
+      48.46
+     ],
+     [
+      -4.3,
+      48.46
+     ],
+     [
+      -4.28,
+      48.44
+     ],
+     [
+      -4.17,
+      48.4
+     ],
+     [
+      -4.14,
+      48.39
+     ],
+     [
+      -4.11,
+      48.4
+     ],
+     [
+      -4.08,
+      48.41
+     ],
+     [
+      -4.06,
+      48.44
+     ],
+     [
+      -4.0,
+      48.49
+     ],
+     [
+      -3.85,
+      48.52
+     ],
+     [
+      -3.81,
+      48.54
+     ],
+     [
+      -3.76,
+      48.53
+     ],
+     [
+      -3.7,
+      48.5
+     ],
+     [
+      -3.66,
+      48.46
+     ],
+     [
+      -3.69,
+      48.36
+     ],
+     [
+      -3.7,
+      48.33
+     ],
+     [
+      -3.69,
+      48.31
+     ],
+     [
+      -3.67,
+      48.29
+     ],
+     [
+      -3.61,
+      48.27
+     ],
+     [
+      -3.58,
+      48.24
+     ],
+     [
+      -3.51,
+      48.13
+     ],
+     [
+      -3.49,
+      48.12
+     ],
+     [
+      -3.46,
+      48.1
+     ],
+     [
+      -3.42,
+      48.1
+     ],
+     [
+      -3.38,
+      48.11
+     ],
+     [
+      -3.31,
+      48.1
+     ],
+     [
+      -3.29,
+      48.09
+     ],
+     [
+      -3.28,
+      48.07
+     ],
+     [
+      -3.26,
+      48.03
+     ],
+     [
+      -3.26,
+      48.01
+     ],
+     [
+      -3.5,
+      47.75
+     ],
+     [
+      -3.53,
+      47.78
+     ],
+     [
+      -3.63,
+      47.78
+     ],
+     [
+      -3.72,
+      47.81
+     ],
+     [
+      -3.85,
+      47.8
+     ],
+     [
+      -3.89,
+      47.86
+     ],
+     [
+      -3.96,
+      47.9
+     ],
+     [
+      -3.99,
+      47.9
+     ],
+     [
+      -3.98,
+      47.88
+     ],
+     [
+      -4.01,
+      47.85
+     ],
+     [
+      -4.03,
+      47.86
+     ],
+     [
+      -4.0,
+      47.87
+     ],
+     [
+      -4.04,
+      47.86
+     ],
+     [
+      -4.11,
+      47.88
+     ],
+     [
+      -4.13,
+      47.92
+     ],
+     [
+      -4.11,
+      47.87
+     ],
+     [
+      -4.15,
+      47.86
+     ],
+     [
+      -4.19,
+      47.87
+     ],
+     [
+      -4.18,
+      47.84
+     ],
+     [
+      -4.15,
+      47.84
+     ],
+     [
+      -4.19,
+      47.81
+     ],
+     [
+      -4.37,
+      47.81
+     ],
+     [
+      -4.35,
+      47.86
+     ],
+     [
+      -4.43,
+      47.98
+     ],
+     [
+      -4.53,
+      48.03
+     ],
+     [
+      -4.57,
+      48.01
+     ],
+     [
+      -4.73,
+      48.04
+     ],
+     [
+      -4.7,
+      48.07
+     ],
+     [
+      -4.29,
+      48.12
+     ],
+     [
+      -4.28,
+      48.14
+     ],
+     [
+      -4.3,
+      48.2
+     ],
+     [
+      -4.38,
+      48.23
+     ],
+     [
+      -4.49,
+      48.24
+     ],
+     [
+      -4.56,
+      48.18
+     ],
+     [
+      -4.55,
+      48.25
+     ],
+     [
+      -4.63,
+      48.27
+     ],
+     [
+      -4.63,
+      48.29
+     ],
+     [
+      -4.58,
+      48.29
+     ],
+     [
+      -4.55,
+      48.35
+     ],
+     [
+      -4.53,
+      48.34
+     ],
+     [
+      -4.54,
+      48.3
+     ],
+     [
+      -4.52,
+      48.3
+     ],
+     [
+      -4.27,
+      48.29
+     ],
+     [
+      -4.19,
+      48.31
+     ],
+     [
+      -4.32,
+      48.32
+     ],
+     [
+      -4.27,
+      48.36
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of Cornouaille has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Bretons.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Bretons."
+  }
+ },
+ "entries": [
+  {
+   "cat": "festival",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "16th-20th century",
+   "sources": [
+    "lebraz: Le Braz, Au pays des pardons",
+    "samson: Ronan"
+   ],
+   "scholarship": [
+    "Laurent 1995",
+    "Le Braz 1894"
+   ],
+   "place": {
+    "name": "Locronan",
+    "lat": 48.099,
+    "lon": -4.208,
+    "exact": true
+   },
+   "id": "og-tromenie",
+   "name": "The Troménie of Locronan",
+   "forms": [
+    "an Droveni",
+    "Tro Minic'hi"
+   ],
+   "when": "The second Sunday of July, and every sixth year for a week",
+   "line": "A procession of twelve kilometres round a great rectangle on the mountain, with twelve stations and a stone of fertility.",
+   "text": "Every sixth year the pilgrims of Locronan walk the Great Troménie, 'the circuit of the sanctuary': twelve kilometres over field, moor and hill, always the same path whatever lies across it, with banners and the saint's bell at the head. There are twelve stations marked by huts of branches holding statues of saints. The path traces a rough rectangle round the mountain, and it was Saint Ronan's daily walk, fasting and barefoot. Near the top lies a great flat boulder, Kador Sant Ronan, 'Ronan's chair', also called the Stone Mare, on which women who want a child sit or lie. The forest here is Nevet, the old word nemeton, 'the sacred wood'. The circuit with twelve stations has been read as a calendar laid on the land, and the saint as the heir of the enclosure.",
+   "contested": "Donatien Laurent's reading of the route as a Celtic calendar of twelve months is widely admired and is not proven.",
+   "links": [
+    "ct-nemeton",
+    "gl-coligny"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "1799-1900",
+   "sources": [
+    "lebraz: Cambry, Voyage dans le Finistère, and Le Braz, The Legend of Death"
+   ],
+   "scholarship": [
+    "Le Braz 1893",
+    "Sébillot 1904"
+   ],
+   "id": "og-yeun",
+   "name": "The Yeun Elez, the mouth of hell",
+   "forms": [
+    "Yeun Elez",
+    "Youdig"
+   ],
+   "place": {
+    "name": "The Yeun Elez below Mont Saint-Michel de Brasparts",
+    "lat": 48.36,
+    "lon": -3.905,
+    "exact": true
+   },
+   "line": "A peat bog in the bare mountains whose bottomless centre is a door of the other world.",
+   "text": "In the hollow of the Monts d'Arrée lies a great peat bog, the Yeun Elez, under the bare summit of Saint-Michel de Brasparts. At its heart is a pool of black water and quaking ground, the Youdig, 'the little porridge', said to have no bottom. It is one of the mouths of hell. Souls too wicked or too restless to be borne were conjured by a priest into the body of a black dog, which was led on a rope from parish to parish, from priest to priest, to the rector of Commana or Brasparts, who took it at nightfall to the Youdig and threw it in, lying flat with his face in the heather while the bog heaved and flamed. On stormy nights the howling of the dogs is heard. Saint Michael on the summit keeps the gate.",
+   "links": [
+    "bb-ankou",
+    "ok-oweynagat"
+   ],
+   "short": "Yeun Elez"
+  },
+  {
+   "cat": "site",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "1799-1900",
+   "sources": [
+    "lebraz: Cambry and Le Braz",
+    "procopius: VIII.20"
+   ],
+   "scholarship": [
+    "Le Braz 1893",
+    "Sébillot 1904"
+   ],
+   "id": "og-bay",
+   "name": "The Bay of the Dead",
+   "forms": [
+    "Bae an Anaon",
+    "Baie des Trépassés"
+   ],
+   "place": {
+    "name": "The Baie des Trépassés",
+    "lat": 48.047,
+    "lon": -4.708,
+    "exact": true
+   },
+   "line": "The beach at the end of the land from which the souls embark for the islands of the west.",
+   "text": "Between the Pointe du Raz and the Pointe du Van a grey beach faces the Isle of Sein and the open ocean. It is Bae an Anaon, 'the bay of the souls'. Some hold that the name was once 'the bay of the stream', and that anaon, 'the souls', was heard in it later. The belief of the souls' crossing is told there all the same. The drowned are washed up here, and on the night of All Souls the crests of the waves are white with the souls who crowd the shore, crying for a grave. Fishermen of the coast, the story goes, are woken at midnight by a knock and a voice, and find at the shore long black boats sunk to the gunwale with a load they cannot see. They row, and reach the island in an hour instead of a day. A voice calls names, and the boats rise light in the water. Procopius had the same story in the sixth century, of fishermen on the coast opposite Britain who are free of tribute because they ferry the dead.",
+   "links": [
+    "os-sena",
+    "bb-anaon",
+    "ir-donn",
+    "oh-tech-duinn"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1400,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "lebraz",
+    "frenchfolk: Sébillot"
+   ],
+   "scholarship": [
+    "Sébillot 1904",
+    "Le Braz 1893"
+   ],
+   "place": {
+    "name": "The chapel of Saint-Herbot",
+    "lat": 48.357,
+    "lon": -3.826,
+    "exact": true
+   },
+   "id": "og-herbot",
+   "name": "Saint Herbot and the tails of the cattle",
+   "forms": [
+    "Sant Herbod"
+   ],
+   "short": "Saint Herbot",
+   "line": "The patron of horned cattle, paid in tails and butter.",
+   "text": "Saint Herbot, a hermit of the Arrée hills, is the protector of horned cattle in Cornouaille. At his pardon in the spring farmers laid tufts cut from the tails of their cows on two stone tables in his chapel, and gave butter, which was sold for the church. Beasts were led round the chapel, and the hair was kept as a charm for the byre. He matches Saint Cornély at Carnac, the other great guardian of the herds.",
+   "links": [
+    "vx-carnac"
+   ]
+  }
+ ]
+}

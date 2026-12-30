@@ -1,0 +1,165 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "anavionenses",
+  "order": 249,
+  "name": "Anavionenses",
+  "native": "Anavionenses",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 55.07,
+   "lon": -3.3
+  },
+  "years": [
+   50,
+   300
+  ],
+  "absences": {
+   "site": "The fort of Birrens, with its altars and the carving of Brigantia, lay in their land.",
+   "god": "Brigantia, carved at Birrens with wings, spear and crown, is told on the page of the Brigantes.",
+   "festival": "No feast peculiar to the Anavionenses is told here.",
+   "rite": "No rite peculiar to the Anavionenses is told here. The rites of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world peculiar to the Anavionenses is told here. What their kin told is on the page of the Britons."
+  },
+  "forms": [
+   "Brittones Anavionenses",
+   "Anava (the river Annan)"
+  ],
+  "span": "First to third century",
+  "lands": "Annandale in Dumfriesshire.",
+  "summary": "The Anavionenses were the Britons of the river Annan. A Roman officer, Haterius Nepos, held the census of the 'Brittones Anavionenses' about 100 CE, and a writing tablet from Vindolanda seems to name them. The river name Anava has been read 'the rich one'. They lived round the fort of Birrens, where the goddess Brigantia was carved with wings, spear and crown.",
+  "witnesses": [
+   "The inscription of Haterius Nepos (ILS 1338).",
+   "The Vindolanda tablets."
+  ],
+  "timeline": [
+   {
+    "when": "c. 100",
+    "year": 100,
+    "text": "Haterius Nepos holds the census of the Anavionenses."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.58,
+      54.94
+     ],
+     [
+      -3.63,
+      55.01
+     ],
+     [
+      -3.64,
+      55.05
+     ],
+     [
+      -3.64,
+      55.08
+     ],
+     [
+      -3.63,
+      55.1
+     ],
+     [
+      -3.6,
+      55.15
+     ],
+     [
+      -3.54,
+      55.18
+     ],
+     [
+      -3.47,
+      55.2
+     ],
+     [
+      -3.25,
+      55.24
+     ],
+     [
+      -3.12,
+      55.25
+     ],
+     [
+      -3.05,
+      55.23
+     ],
+     [
+      -3.01,
+      55.21
+     ],
+     [
+      -2.99,
+      55.19
+     ],
+     [
+      -2.97,
+      55.17
+     ],
+     [
+      -2.96,
+      55.14
+     ],
+     [
+      -2.97,
+      55.09
+     ],
+     [
+      -2.99,
+      55.04
+     ],
+     [
+      -3.02,
+      55.0
+     ],
+     [
+      -3.05,
+      54.98
+     ],
+     [
+      -3.5,
+      54.99
+     ],
+     [
+      -3.53,
+      54.98
+     ],
+     [
+      -3.57,
+      55.0
+     ]
+    ],
+    [
+     [
+      -3.13,
+      54.93
+     ],
+     [
+      -3.27,
+      54.91
+     ],
+     [
+      -3.32,
+      54.92
+     ],
+     [
+      -3.28,
+      54.94
+     ],
+     [
+      -3.21,
+      54.95
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": []
+}

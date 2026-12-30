@@ -1,0 +1,377 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "belgae-britain",
+  "order": 142,
+  "name": "Belgae of Britain",
+  "native": "Belgae",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 51.1,
+   "lon": -1.6
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "absences": {
+   "festival": "No feast of the Belgae of Britain has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Belgae of Britain has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "forms": [
+   "Belgae (Ptolemy)",
+   "Venta Belgarum (Winchester)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "Hampshire and Wiltshire, from the Solent to the Avon. Ptolemy gives them Winchester and the hot springs of Bath.",
+  "summary": "Caesar says that the coast of Britain was settled by people who had crossed from Belgic Gaul 'to raid and make war' and stayed to till the land, nearly all keeping the names of the states they came from. Rome made of them a canton with its town at Winchester. Ptolemy places the hot springs of Bath in their country. The goddess of those springs is told on the page of the Dobunni, on whose border they lay.",
+  "witnesses": [
+   "Caesar, Gallic War V.12.",
+   "Ptolemy II.3.13."
+  ],
+  "timeline": [
+   {
+    "when": "c. 100 BCE",
+    "year": -100,
+    "text": "Belgic settlers cross to the south coast."
+   },
+   {
+    "when": "c. 70 CE",
+    "year": 70,
+    "text": "Venta Belgarum is laid out."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.7,
+      50.81
+     ],
+     [
+      -1.72,
+      50.84
+     ],
+     [
+      -1.76,
+      50.86
+     ],
+     [
+      -2.1,
+      50.97
+     ],
+     [
+      -2.15,
+      50.99
+     ],
+     [
+      -2.19,
+      51.02
+     ],
+     [
+      -2.21,
+      51.06
+     ],
+     [
+      -2.22,
+      51.08
+     ],
+     [
+      -2.2,
+      51.12
+     ],
+     [
+      -2.16,
+      51.19
+     ],
+     [
+      -2.16,
+      51.23
+     ],
+     [
+      -2.18,
+      51.29
+     ],
+     [
+      -2.22,
+      51.34
+     ],
+     [
+      -2.36,
+      51.5
+     ],
+     [
+      -2.37,
+      51.53
+     ],
+     [
+      -2.37,
+      51.54
+     ],
+     [
+      -2.36,
+      51.56
+     ],
+     [
+      -2.29,
+      51.59
+     ],
+     [
+      -2.14,
+      51.63
+     ],
+     [
+      -2.01,
+      51.49
+     ],
+     [
+      -1.94,
+      51.42
+     ],
+     [
+      -1.91,
+      51.41
+     ],
+     [
+      -1.89,
+      51.42
+     ],
+     [
+      -1.84,
+      51.41
+     ],
+     [
+      -1.77,
+      51.36
+     ],
+     [
+      -1.73,
+      51.35
+     ],
+     [
+      -1.55,
+      51.36
+     ],
+     [
+      -1.45,
+      51.35
+     ],
+     [
+      -1.42,
+      51.34
+     ],
+     [
+      -1.37,
+      51.32
+     ],
+     [
+      -1.32,
+      51.3
+     ],
+     [
+      -1.29,
+      51.28
+     ],
+     [
+      -1.11,
+      51.15
+     ],
+     [
+      -1.08,
+      51.1
+     ],
+     [
+      -1.07,
+      51.06
+     ],
+     [
+      -1.08,
+      51.02
+     ],
+     [
+      -1.12,
+      50.97
+     ],
+     [
+      -1.15,
+      50.9
+     ],
+     [
+      -1.19,
+      50.8
+     ],
+     [
+      -1.47,
+      50.92
+     ],
+     [
+      -1.32,
+      50.8
+     ],
+     [
+      -1.56,
+      50.72
+     ],
+     [
+      -1.66,
+      50.71
+     ]
+    ],
+    [
+     [
+      -1.28,
+      50.58
+     ],
+     [
+      -1.57,
+      50.66
+     ],
+     [
+      -1.32,
+      50.77
+     ],
+     [
+      -1.2,
+      50.74
+     ],
+     [
+      -1.24,
+      50.6
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "inscriptions: RIB 88 Winchester"
+   ],
+   "scholarship": [
+    "Green 1986"
+   ],
+   "place": {
+    "name": "Winchester",
+    "lat": 51.061,
+    "lon": -1.313,
+    "exact": true
+   },
+   "id": "ei-mothers",
+   "name": "The Mothers of Winchester",
+   "forms": [
+    "Matres Italae Germanae Gallae Britannae"
+   ],
+   "line": "An altar to the Mothers of four lands.",
+   "text": "Antonius Lucretianus, an officer on the governor's staff, restored at Winchester an altar to 'the Italian, German, Gaulish and British Mothers'. The Mothers were honoured wherever soldiers and traders went, and each land had its own. Here those of Britain take their place beside the rest.",
+   "links": [
+    "gl-matres",
+    "bi-mothers"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -550,
+    -100
+   ],
+   "recorded": "6th-1st century BCE",
+   "sources": [
+    "archaeology: Danebury"
+   ],
+   "scholarship": [
+    "Cunliffe 1997",
+    "Bradley 1990"
+   ],
+   "place": {
+    "name": "Danebury",
+    "lat": 51.137,
+    "lon": -1.536,
+    "exact": true
+   },
+   "id": "ei-danebury",
+   "name": "The pits of Danebury",
+   "line": "Gifts to the powers under the ground in a hill fort's grain pits.",
+   "text": "In the hill fort of Danebury in Hampshire hundreds of grain pits, when they went out of use, received laid gifts: whole horses and dogs, ravens, iron tools, pots, human skulls and whole bodies. Four small square buildings at the centre of the fort, on the highest ground, are held to be shrines. The corn was stored in the earth and the powers of the earth were paid for keeping it. It is the best evidence in Britain for such gifts.",
+   "links": [
+    "ct-waters"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    50,
+    400
+   ],
+   "recorded": "1st-4th century",
+   "sources": [
+    "inscriptions: RIB 3053 Nettleton",
+    "archaeology: Nettleton Scrubb"
+   ],
+   "scholarship": [
+    "Green 1986",
+    "Woodward and Leach 1993"
+   ],
+   "place": {
+    "name": "Nettleton Scrubb",
+    "lat": 51.488,
+    "lon": -2.249,
+    "exact": true
+   },
+   "id": "ei-cunomaglos",
+   "name": "The temple of Apollo Cunomaglos",
+   "forms": [
+    "Apollo Cunomaglos"
+   ],
+   "short": "Apollo Cunomaglos",
+   "line": "'The hound lord', in an eight-sided temple over a stream.",
+   "text": "At Nettleton Scrubb, where the Fosse Way crosses a narrow valley, an eight-sided temple stood over a stream. An altar there was given to Apollo Cunomaglos by Corotica, son of Iutus. The name means 'hound lord'. Diana and her hound are carved on another stone from the place, and pilgrims left bronze plaques and rings. The valley lay on the border of the Belgae and the Dobunni.",
+   "links": [
+    "dc-nodens"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    43,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: RIB 97 Bitterne"
+   ],
+   "scholarship": [
+    "Ross 1967",
+    "Green 1986"
+   ],
+   "place": {
+    "name": "Bitterne by Southampton",
+    "lat": 50.915,
+    "lon": -1.377,
+    "exact": true
+   },
+   "id": "ei-ancasta",
+   "name": "Ancasta",
+   "forms": [
+    "Ancasta"
+   ],
+   "line": "A goddess known from one altar by the Itchen.",
+   "text": "An altar found at Bitterne, the Roman Clausentum on the tidal Itchen, reads: 'To the goddess Ancasta, Geminus Mantius willingly and deservedly fulfilled his vow.' She is named nowhere else. Her name may hold a word for swiftness, which would suit the goddess of the river beside the fort.",
+   "links": [
+    "bi-thames",
+    "ct-waters"
+   ]
+  }
+ ]
+}

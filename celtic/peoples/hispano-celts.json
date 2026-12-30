@@ -1,0 +1,119 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "hispano-celts",
+  "order": 12,
+  "name": "Celts of Spain and Portugal",
+  "native": "",
+  "family": "Celtic",
+  "branch": "Hispano-Celtic",
+  "centre": {
+   "lat": 41.3,
+   "lon": -5.0
+  },
+  "years": [
+   -600,
+   400
+  ],
+  "forms": [
+   "Keltoi (Herodotus, of the far west)",
+   "Celtici; Celtiberi (Latin writers)",
+   "Hispano-Celtic (the modern name for their languages)"
+  ],
+  "span": "From the sixth century BCE, when Greeks first hear of Celts in the far west, to the end of the temples about 400",
+  "lands": "The centre, west and north-west of the Iberian peninsula, from the upper Ebro to the Atlantic. The Mediterranean coast and the south were Iberian, and the western Pyrenees Basque.",
+  "summary": "Herodotus knew of Celts who lived beyond the Pillars of Heracles. In the Roman age peoples of Celtic speech held the high plateau and the Atlantic west of the peninsula: the Celtiberians of the upper Duero and Jalón, who wrote their language on bronze; the Vaccaei and Vettones of the plains and the western hills; the Lusitanians, whose tongue was a near relation of Celtic; the Celtici of the south-west; and the hill-fort peoples of the north-west and the Cantabrian coast. They resisted Rome for two centuries. Their gods are known from more than five hundred altars, and their rites from Strabo. Each people has its own page.",
+  "witnesses": [
+   "Herodotus II.33.",
+   "Strabo III.3-4.",
+   "Appian, Spanish Wars.",
+   "Pliny, Natural History III-IV.",
+   "Celtiberian and Lusitanian inscriptions; Latin altars of the west and north-west."
+  ],
+  "timeline": [
+   {
+    "when": "c. 500 BCE",
+    "year": -500,
+    "text": "Greek sailors report Celts on the Atlantic coast."
+   },
+   {
+    "when": "153-133 BCE",
+    "year": -153,
+    "text": "The Celtiberian wars end with the fall of Numantia."
+   },
+   {
+    "when": "147-139 BCE",
+    "year": -147,
+    "text": "Viriathus leads the Lusitanians."
+   },
+   {
+    "when": "29-19 BCE",
+    "year": -29,
+    "text": "Augustus conquers the Cantabri and Astures."
+   },
+   {
+    "when": "161 or 399",
+    "year": 399,
+    "text": "An altar to the god Erudinus is set up on Pico Dobra, the last dated altar to a native god if the later year is right."
+   }
+  ],
+  "territory": {
+   "around": -150,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "absences": {
+   "god": "The gods and spirits that are recorded stand on the pages of the peoples beneath this one, such as the Celtiberians, the Arevaci and the Callaeci.",
+   "festival": "The feasts that are recorded stand on the pages of the peoples beneath this one, such as the Celtiberians and the Callaeci Bracari.",
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Arevaci, the Belli and the Lusones.",
+   "lore": "The tales and pictures of the world that are recorded stand on the pages of the peoples beneath this one, such as the Celtiberians, the Callaeci and the Lusitanians."
+  },
+  "covers": [
+   "celtiberians",
+   "gallaeci",
+   "berones",
+   "turmogi",
+   "vaccaei",
+   "vettones",
+   "carpetani",
+   "lusitani",
+   "celtici",
+   "astures",
+   "cantabri",
+   "autrigones"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    -150,
+    20
+   ],
+   "recorded": "c. 20 CE",
+   "sources": [
+    "strabo: III.3.7"
+   ],
+   "scholarship": [
+    "Marco Simón 2005",
+    "García Quintela 1999"
+   ],
+   "place": {
+    "name": "The mountains of the north of Spain",
+    "lat": 43.0,
+    "lon": -6.0,
+    "exact": false
+   },
+   "id": "hi-goat",
+   "name": "The goat, the captives and the horses",
+   "line": "The sacrifices of the mountain peoples to their god of war.",
+   "text": "Strabo says of all the mountain peoples of the north, the Callaeci, Astures and Cantabri as far as the Vascones, that they sacrifice a he-goat to the god of war, and captives and horses too, and make offerings of a hundred of each kind in the Greek manner. They drink beer and eat bread of acorns. At their drinking they dance in a ring to the flute and trumpet, leaping up and dropping on the knee. They lay their sick by the road, so that those who have had the illness may advise them.",
+   "links": [
+    "ll-divination",
+    "ll-cabeco"
+   ],
+   "short": "The goat"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "angrians",
+  "order": 85,
+  "name": "Angrians",
+  "native": "Angarii",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 52.2,
+   "lon": 9.1
+  },
+  "years": [
+   700,
+   1200
+  ],
+  "forms": [
+   "Angrarii, Angarii (from 775)",
+   "Engern"
+  ],
+  "span": "From their first mention in 775 to the division of the duchy in 1180",
+  "lands": "The middle third of Saxony on both banks of the Weser, from the Diemel to the sea.",
+  "summary": "The Angrians lived along the Weser between the Westphalians and the Eastphalians, and their name continues that of the Angrivarii of Roman times. The yearly assembly of all the Saxons at Marklo met in their country, and the Eresburg stood on their southern border. Their leader Bruno submitted to Charlemagne in 775 at Bückeburg. What is recorded of the religion of the Saxons at the Irminsul and at Marklo was in the first place theirs, and it is told on the page of the Saxons. Two places of their land are told here although their record runs far beyond the years of the Angrian name: the Externsteine and the Easter fires of Lügde.",
+  "witnesses": [
+   "Royal Frankish Annals for 775; the Old Life of Lebuin."
+  ],
+  "timeline": [
+   {
+    "when": "775",
+    "year": 775,
+    "text": "The Angrians under Bruno submit in the Bucki district."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      8.98,
+      51.16
+     ],
+     [
+      8.47,
+      51.25
+     ],
+     [
+      8.38,
+      51.86
+     ],
+     [
+      8.65,
+      52.62
+     ],
+     [
+      8.51,
+      53.17
+     ],
+     [
+      8.77,
+      53.74
+     ],
+     [
+      9.27,
+      53.87
+     ],
+     [
+      9.73,
+      53.55
+     ],
+     [
+      9.74,
+      53.02
+     ],
+     [
+      9.47,
+      52.37
+     ],
+     [
+      9.71,
+      51.89
+     ],
+     [
+      10.11,
+      51.78
+     ],
+     [
+      10.26,
+      51.51
+     ],
+     [
+      9.99,
+      51.17
+     ],
+     [
+      9.46,
+      51.54
+     ],
+     [
+      9.19,
+      51.44
+     ]
+    ],
+    [
+     [
+      9.29,
+      53.88
+     ],
+     [
+      9.62,
+      53.82
+     ],
+     [
+      9.72,
+      53.57
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Angrians is named in the sources. The gods of their kin are told on the page of the Saxons.",
+   "rite": "No rite of the Angrians is described in the sources. The rites of their kin are told on the page of the Saxons.",
+   "lore": "No old account of how the Angrians pictured the world has come down. What their kin told is on the page of the Saxons."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "from 1093",
+   "sources": [
+    "charters",
+    "archaeology: Externsteine"
+   ],
+   "scholarship": [
+    "Halle 2002",
+    "Simek 1993"
+   ],
+   "id": "we-externsteine",
+   "name": "The Externsteine",
+   "forms": [
+    "Agisterstein (1093); Eggesterenstein"
+   ],
+   "line": "Five pillars of sandstone standing in a row at the edge of the Teutoburg Forest, with a rock chapel and a great carving of the Descent from the Cross.",
+   "text": "The rocks rise forty metres beside a small lake. In the twelfth century monks of Paderborn cut a chapel into one of them, a tomb niche at its foot, and a relief five metres high of Christ taken down from the cross. Below Nicodemus in the carving a bent, forked shape has been read as a palm or as a broken tree. A roofless chamber high on the second rock has a round window through which the sun rises at midsummer. In 1564 the pastor Hermann Hamelmann wrote that Charlemagne had turned a heathen shrine here into an altar, and from then on writers took the place for a Saxon shrine and for the site of the Irminsul. Excavations of the 1930s set out to prove it. The digging found flints of the old stone age and things of the Middle Ages, and nothing of Saxon times.",
+   "contested": "The standing remains are Christian work of the twelfth century, and digging has found no Saxon offerings. The belief that the rocks were holy before the monks came begins with Hamelmann in 1564 and rests on no early record.",
+   "place": {
+    "name": "Externsteine, Horn-Bad Meinberg",
+    "lat": 51.869,
+    "lon": 8.917,
+    "exact": true
+   },
+   "links": [
+    "ax-irminsul"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "from the 16th century; folk record 19th century",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "Sartori 1922"
+   ],
+   "id": "we-easter-fire",
+   "name": "The Easter fires and the wheels of Lügde",
+   "forms": [
+    "Osterfeuer, Poskefüer; Osterräderlauf"
+   ],
+   "line": "Fires on every hill on Easter evening, and at Lügde six oak wheels stuffed with rye straw sent burning down the slope into the valley.",
+   "when": "The evening of Easter Sunday",
+   "text": "In Westphalia and all Lower Saxony each village has its Easter hill. The young men drag wood there through Holy Week, and at dark the pile is lit and the people sing and walk round it. The ash is spread on the fields, and the land is fruitful as far as the light reaches. At Lügde on the Emmer six wheels of oak, each as tall as a man and weighing some three hundred kilograms, are soaked in the river, packed with twisted rye straw and set alight on the Osterberg. They run blazing down the hill, and a wheel that reaches the bottom upright and burning promises a good year. The custom of fire wheels is first described in the sixteenth century. Burning discs thrown into the dark are older in the record, for the chronicle of Lorsch tells that one set the abbey on fire in 1090.",
+   "place": {
+    "name": "The Osterberg, Lügde",
+    "lat": 51.957,
+    "lon": 9.25,
+    "exact": true
+   },
+   "links": [
+    "dh-paasvuur",
+    "ga-spark-sunday",
+    "ga-midsummer-fire"
+   ],
+   "short": "Easter fires and wheels of Lügde"
+  }
+ ]
+}

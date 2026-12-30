@@ -1,0 +1,220 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "catalauni",
+  "order": 43,
+  "name": "Catalauni",
+  "native": "Catalauni",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 48.9,
+   "lon": 4.45
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Catalauni; Catuvellauni (late Roman lists)",
+   "Durocatalaunum (Châlons-en-Champagne)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "The chalk plain of Champagne on the middle Marne, round Châlons.",
+  "summary": "The Catalauni were a small people of the Marne, dependants of the Remi in Caesar's day and a city of their own under the later empire. Their name, 'the battle leaders' or 'those excelling in battle', is the same as that of the Catuvellauni of Britain. Their plain holds the richest chariot graves of the early La Tène age, and gave its name to the battle of 451 in which Attila was turned back.",
+  "witnesses": [
+   "Ammianus XV.11.10; the Notitia Galliarum.",
+   "The chariot graves of the Marne, such as Somme-Bionne and La Gorge-Meillet."
+  ],
+  "timeline": [
+   {
+    "when": "c. 450 BCE",
+    "year": -450,
+    "text": "Warriors are buried with their chariots in the Champagne."
+   },
+   {
+    "when": "451",
+    "year": 451,
+    "text": "The battle of the Catalaunian Fields."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      4.96,
+      48.6
+     ],
+     [
+      4.91,
+      48.51
+     ],
+     [
+      4.88,
+      48.49
+     ],
+     [
+      4.84,
+      48.47
+     ],
+     [
+      4.78,
+      48.45
+     ],
+     [
+      4.71,
+      48.43
+     ],
+     [
+      4.63,
+      48.44
+     ],
+     [
+      4.55,
+      48.45
+     ],
+     [
+      4.46,
+      48.49
+     ],
+     [
+      4.17,
+      48.66
+     ],
+     [
+      4.06,
+      48.7
+     ],
+     [
+      4.03,
+      48.73
+     ],
+     [
+      3.99,
+      48.79
+     ],
+     [
+      3.99,
+      48.83
+     ],
+     [
+      4.0,
+      48.88
+     ],
+     [
+      4.04,
+      48.94
+     ],
+     [
+      4.16,
+      49.06
+     ],
+     [
+      4.25,
+      49.15
+     ],
+     [
+      4.37,
+      49.22
+     ],
+     [
+      4.42,
+      49.24
+     ],
+     [
+      4.45,
+      49.25
+     ],
+     [
+      4.53,
+      49.32
+     ],
+     [
+      4.59,
+      49.35
+     ],
+     [
+      4.62,
+      49.36
+     ],
+     [
+      4.67,
+      49.35
+     ],
+     [
+      4.74,
+      49.32
+     ],
+     [
+      4.84,
+      49.27
+     ],
+     [
+      5.14,
+      49.1
+     ],
+     [
+      5.16,
+      48.94
+     ],
+     [
+      5.16,
+      48.89
+     ],
+     [
+      5.15,
+      48.84
+     ],
+     [
+      5.13,
+      48.8
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Catalauni has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast of the Catalauni has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Catalauni has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -475,
+    -300
+   ],
+   "recorded": "5th-4th century BCE",
+   "sources": [
+    "archaeology: La Gorge-Meillet and Somme-Bionne"
+   ],
+   "scholarship": [
+    "Demoule 1999",
+    "Verger 1995"
+   ],
+   "place": {
+    "name": "La Gorge-Meillet at Somme-Tourbe",
+    "lat": 49.105,
+    "lon": 4.68,
+    "exact": true
+   },
+   "id": "cj-graves",
+   "name": "The chariot graves of the Marne",
+   "forms": [
+    "La Gorge-Meillet",
+    "Somme-Bionne"
+   ],
+   "line": "Warriors laid on two-wheeled chariots in pits in the chalk, with wine flagons from Italy.",
+   "text": "Some two hundred and fifty chariot burials of the fifth and fourth centuries BCE are known in Champagne, more than anywhere else. At La Gorge-Meillet, found in 1876, a young man lay stretched on the floor of his chariot in a deep pit cut in the chalk, with his long sword, four spears, a tall pointed bronze helmet, a gold bracelet, a bronze flagon from Etruria and joints of pork, fowl and eggs for the journey. Slots were dug for the wheels and a trench for the pole and yoke, with the harness of two horses. Above him, in the filling, lay a second man with a sword, taken to be his driver. At Somme-Bionne the dead man had a painted cup from Athens. These graves are older than the name of the Catalauni, whose country they lie in, and show the belief in a road to be travelled after death.",
+   "links": [
+    "le-chariot",
+    "ps-arras"
+   ]
+  }
+ ]
+}

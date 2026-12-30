@@ -1,0 +1,260 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "moray",
+  "order": 289,
+  "name": "Moray",
+  "native": "Moréb",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 57.5,
+   "lon": -3.5
+  },
+  "years": [
+   900,
+   1300
+  ],
+  "forms": [
+   "Moréb; Moray"
+  ],
+  "span": "From the tenth century to the thirteenth",
+  "lands": "The lands round the Moray Firth, from the Spey to the Great Glen and beyond.",
+  "summary": "Moray was the northern province of Gaelic Scotland, on the land of the Pictish Fortriu. Its rulers claimed descent from Loarn of Dál Riata and are called kings in the Irish annals. Macbeth was of that line. The house was broken by the kings of Scots in 1130.",
+  "witnesses": [
+   "Annals of Ulster 1020, 1032, 1130.",
+   "The Prophecy of Berchán."
+  ],
+  "timeline": [
+   {
+    "when": "1040",
+    "year": 1040,
+    "text": "Macbeth of Moray becomes king of Scots."
+   },
+   {
+    "when": "1130",
+    "year": 1130,
+    "text": "Angus of Moray falls at Stracathro."
+   }
+  ],
+  "territory": {
+   "around": 1100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -4.33,
+      57.62
+     ],
+     [
+      -4.2,
+      57.67
+     ],
+     [
+      -4.1,
+      57.66
+     ],
+     [
+      -4.01,
+      57.69
+     ],
+     [
+      -4.12,
+      57.59
+     ],
+     [
+      -4.1,
+      57.58
+     ],
+     [
+      -4.17,
+      57.57
+     ],
+     [
+      -4.18,
+      57.55
+     ],
+     [
+      -4.26,
+      57.55
+     ],
+     [
+      -4.21,
+      57.54
+     ],
+     [
+      -4.25,
+      57.5
+     ],
+     [
+      -4.19,
+      57.49
+     ],
+     [
+      -4.03,
+      57.56
+     ],
+     [
+      -4.08,
+      57.59
+     ],
+     [
+      -3.84,
+      57.59
+     ],
+     [
+      -3.63,
+      57.66
+     ],
+     [
+      -3.65,
+      57.64
+     ],
+     [
+      -3.59,
+      57.64
+     ],
+     [
+      -3.61,
+      57.67
+     ],
+     [
+      -3.54,
+      57.66
+     ],
+     [
+      -3.49,
+      57.71
+     ],
+     [
+      -3.41,
+      57.72
+     ],
+     [
+      -3.28,
+      57.72
+     ],
+     [
+      -3.03,
+      57.67
+     ],
+     [
+      -2.92,
+      57.7
+     ],
+     [
+      -2.79,
+      57.69
+     ],
+     [
+      -2.77,
+      57.67
+     ],
+     [
+      -2.77,
+      57.58
+     ],
+     [
+      -2.83,
+      57.47
+     ],
+     [
+      -2.91,
+      57.37
+     ],
+     [
+      -3.02,
+      57.29
+     ],
+     [
+      -3.16,
+      57.23
+     ],
+     [
+      -3.34,
+      57.17
+     ],
+     [
+      -3.52,
+      57.15
+     ],
+     [
+      -3.73,
+      57.15
+     ],
+     [
+      -3.94,
+      57.17
+     ],
+     [
+      -4.16,
+      57.23
+     ],
+     [
+      -4.32,
+      57.29
+     ],
+     [
+      -4.41,
+      57.37
+     ],
+     [
+      -4.42,
+      57.47
+     ],
+     [
+      -4.38,
+      57.58
+     ]
+    ],
+    [
+     [
+      -3.92,
+      57.79
+     ],
+     [
+      -3.86,
+      57.79
+     ],
+     [
+      -3.99,
+      57.7
+     ],
+     [
+      -4.02,
+      57.7
+     ],
+     [
+      -4.02,
+      57.72
+     ],
+     [
+      -4.04,
+      57.74
+     ],
+     [
+      -4.17,
+      57.69
+     ],
+     [
+      -4.25,
+      57.68
+     ],
+     [
+      -4.12,
+      57.74
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to Moray is told here. The gods of their kin are told on the page of the Gaels of Scotland.",
+   "festival": "No feast peculiar to Moray is told here. The year of their kin is told on the page of the Gaels of Scotland.",
+   "site": "No holy place in the land of Moray is told here.",
+   "rite": "No rite peculiar to Moray is told here. The rites of their kin are told on the page of the Gaels of Scotland.",
+   "lore": "No tale or picture of the world peculiar to Moray is told here. What their kin told is on the page of the Gaels of Scotland."
+  }
+ },
+ "entries": []
+}

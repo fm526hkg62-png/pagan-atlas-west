@@ -1,0 +1,189 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "segobrigii",
+  "order": 226,
+  "name": "Segobrigii",
+  "native": "Segobrigii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 43.32,
+   "lon": 5.42
+  },
+  "years": [
+   -600,
+   -100
+  ],
+  "absences": {
+   "festival": "The wedding feast of Gyptis and the feast of Flora are told at the head of this page.",
+   "god": "No god or spirit of the Segobrigii has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "site": "No holy place of the Segobrigii has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page.",
+   "rite": "No rite of the Segobrigii has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls."
+  },
+  "forms": [
+   "Segobrigii (Justin)"
+  ],
+  "span": "From the founding of Marseille about 600 BCE to the second century BCE",
+  "lands": "The coast and hills round the bay of Marseille.",
+  "summary": "The Segobrigii were the people on whose shore the Greeks of Phocaea founded Marseille about 600 BCE. Their king Nannus was holding the wedding feast of his daughter Gyptis when the Greek captains arrived, and she chose one of them by handing him the cup. The tale is told on the page of the Salluvii. Under Nannus's son Comanus the Segobrigii tried to take the new town at the feast of Flora and failed.",
+  "witnesses": [
+   "Justin, Epitome of Pompeius Trogus XLIII.3-5.",
+   "Athenaeus XIII.576 (from Aristotle)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 600 BCE",
+    "year": -600,
+    "text": "Gyptis chooses the Greek stranger and Marseille is founded."
+   }
+  ],
+  "territory": {
+   "around": -600,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.26,
+      43.39
+     ],
+     [
+      5.39,
+      43.44
+     ],
+     [
+      5.68,
+      43.41
+     ],
+     [
+      5.8,
+      43.39
+     ],
+     [
+      5.82,
+      43.37
+     ],
+     [
+      5.87,
+      43.16
+     ],
+     [
+      5.92,
+      43.15
+     ],
+     [
+      5.93,
+      43.13
+     ],
+     [
+      5.88,
+      43.12
+     ],
+     [
+      5.95,
+      43.08
+     ],
+     [
+      5.88,
+      43.07
+     ],
+     [
+      5.86,
+      43.04
+     ],
+     [
+      5.78,
+      43.08
+     ],
+     [
+      5.81,
+      43.11
+     ],
+     [
+      5.7,
+      43.15
+     ],
+     [
+      5.67,
+      43.18
+     ],
+     [
+      5.63,
+      43.19
+     ],
+     [
+      5.61,
+      43.16
+     ],
+     [
+      5.52,
+      43.21
+     ],
+     [
+      5.35,
+      43.22
+     ],
+     [
+      5.37,
+      43.27
+     ],
+     [
+      5.34,
+      43.33
+     ],
+     [
+      5.29,
+      43.36
+     ],
+     [
+      5.24,
+      43.33
+     ],
+     [
+      5.21,
+      43.33
+     ],
+     [
+      5.23,
+      43.36
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    -400,
+    -380
+   ],
+   "recorded": "c. 10 BCE",
+   "sources": [
+    "trogus: XLIII.5"
+   ],
+   "scholarship": [
+    "Brunaux 2006"
+   ],
+   "place": {
+    "name": "Marseille",
+    "lat": 43.296,
+    "lon": 5.37,
+    "exact": true
+   },
+   "id": "ex-catumandus",
+   "name": "The dream of Catumandus",
+   "forms": [
+    "Catumandus"
+   ],
+   "kind": "tale",
+   "line": "A chief besieging Marseille saw a goddess in his sleep and made peace.",
+   "text": "The peoples round Marseille chose a chief named Catumandus to lead the war against the city. While he besieged it he saw in his sleep a woman of fierce look, who said that she was a goddess. In terror he made peace of his own will. He asked leave to enter the city and worship its gods. In the temple on the citadel he saw the image of Minerva in the porch, and cried out that this was she who had frightened him in the night and ordered him to raise the siege. He wished the people of Marseille joy that the immortal gods cared for them, gave the goddess a torc of gold, and made a lasting friendship with the city.",
+   "links": [
+    "ct-torc",
+    "gl-belisama"
+   ]
+  }
+ ]
+}

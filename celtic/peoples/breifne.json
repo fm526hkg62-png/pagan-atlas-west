@@ -1,0 +1,373 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "breifne",
+  "order": 207,
+  "name": "Bréifne",
+  "native": "Bréifne",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 54.05,
+   "lon": -7.8
+  },
+  "years": [
+   700,
+   1200
+  ],
+  "forms": [
+   "Bréifne (Old Irish)",
+   "Uí Briúin Bréifne",
+   "Breffny"
+  ],
+  "span": "From the eighth century to the sixteenth",
+  "lands": "The lake and drumlin country of Leitrim and Cavan, between Connacht and Ulster.",
+  "summary": "Bréifne was a kingdom of the Uí Briúin, carved out in the eighth century in the hilly border between the west and the north. In it lies Mag Slécht, 'the plain of prostration', where the tales place the chief idol of Ireland, Crom Cróich, with his twelve companions of stone. A carved stone found there may be the idol itself.",
+  "witnesses": [
+   "The Dindshenchas of Mag Slécht.",
+   "The Tripartite Life of Patrick.",
+   "The Killycluggin stone."
+  ],
+  "timeline": [
+   {
+    "when": "c. 440",
+    "year": 440,
+    "text": "Patrick overthrows the idol in the legend."
+   },
+   {
+    "when": "c. 750",
+    "year": 750,
+    "text": "The Uí Briúin take Bréifne."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -8.05,
+      54.37
+     ],
+     [
+      -8.0,
+      54.37
+     ],
+     [
+      -7.96,
+      54.35
+     ],
+     [
+      -7.87,
+      54.28
+     ],
+     [
+      -7.77,
+      54.24
+     ],
+     [
+      -7.72,
+      54.25
+     ],
+     [
+      -7.63,
+      54.3
+     ],
+     [
+      -7.59,
+      54.32
+     ],
+     [
+      -7.53,
+      54.3
+     ],
+     [
+      -7.35,
+      54.21
+     ],
+     [
+      -7.35,
+      54.25
+     ],
+     [
+      -7.33,
+      54.25
+     ],
+     [
+      -7.25,
+      54.2
+     ],
+     [
+      -7.24,
+      54.18
+     ],
+     [
+      -7.24,
+      54.16
+     ],
+     [
+      -7.22,
+      54.13
+     ],
+     [
+      -7.2,
+      54.12
+     ],
+     [
+      -7.18,
+      54.11
+     ],
+     [
+      -7.07,
+      54.1
+     ],
+     [
+      -7.0,
+      54.08
+     ],
+     [
+      -6.98,
+      54.06
+     ],
+     [
+      -6.91,
+      53.99
+     ],
+     [
+      -6.89,
+      53.95
+     ],
+     [
+      -6.89,
+      53.91
+     ],
+     [
+      -6.91,
+      53.88
+     ],
+     [
+      -6.93,
+      53.87
+     ],
+     [
+      -6.99,
+      53.84
+     ],
+     [
+      -7.04,
+      53.86
+     ],
+     [
+      -7.13,
+      53.9
+     ],
+     [
+      -7.17,
+      53.91
+     ],
+     [
+      -7.21,
+      53.9
+     ],
+     [
+      -7.24,
+      53.87
+     ],
+     [
+      -7.27,
+      53.83
+     ],
+     [
+      -7.31,
+      53.81
+     ],
+     [
+      -7.36,
+      53.8
+     ],
+     [
+      -7.42,
+      53.81
+     ],
+     [
+      -7.61,
+      53.89
+     ],
+     [
+      -7.62,
+      53.88
+     ],
+     [
+      -7.73,
+      53.86
+     ],
+     [
+      -7.8,
+      53.83
+     ],
+     [
+      -7.9,
+      53.77
+     ],
+     [
+      -7.95,
+      53.76
+     ],
+     [
+      -7.99,
+      53.77
+     ],
+     [
+      -8.03,
+      53.8
+     ],
+     [
+      -8.09,
+      53.9
+     ],
+     [
+      -8.11,
+      53.93
+     ],
+     [
+      -8.11,
+      53.95
+     ],
+     [
+      -8.11,
+      53.97
+     ],
+     [
+      -8.14,
+      54.04
+     ],
+     [
+      -8.3,
+      54.28
+     ],
+     [
+      -8.3,
+      54.29
+     ],
+     [
+      -8.28,
+      54.3
+     ],
+     [
+      -8.24,
+      54.32
+     ],
+     [
+      -8.12,
+      54.36
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of Bréifne has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish.",
+   "rite": "No rite of Bréifne has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Irish."
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    -400,
+    500
+   ],
+   "recorded": "9th-12th century",
+   "sources": [
+    "dindshenchas: Mag Slécht",
+    "patrick"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Dalton 1922",
+    "Waddell 2014"
+   ],
+   "place": {
+    "name": "Mag Slécht near Ballymagauran",
+    "lat": 54.085,
+    "lon": -7.69,
+    "exact": false
+   },
+   "id": "rz-crom",
+   "name": "Crom Cróich",
+   "forms": [
+    "Crom Cróich",
+    "Cenn Crúaich",
+    "Crom Crúach"
+   ],
+   "line": "The gold idol of the plain of prostration, to whom firstborn were given for corn and milk.",
+   "text": "'Here used to be a high idol with many fights, which was named the Crom Cróich. It made every people to be without peace. To him without glory they would kill their piteous, wretched offspring with much wailing and peril, to pour their blood around Crom Cróich. Milk and corn they would ask from him speedily in return for one third of their healthy issue.' So the lore of places. The idol was of gold, and round him stood twelve idols of stone. At Samain King Tigernmas and three quarters of the men of Ireland died while bowing before him, whence the name Mag Slécht, 'plain of prostration'. The Life of Patrick says the saint raised his crozier against it and it bowed to the west with the mark of the staff in its side, and the earth swallowed the twelve others to their heads. The name is 'the bent one of the mound'. The idol belongs to the centuries before Bréifne became a kingdom, and the plain lies in its land.",
+   "links": [
+    "ir-crom-dubh",
+    "rz-killycluggin",
+    "ir-samain"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -200,
+    400
+   ],
+   "recorded": "found 1921; excavated 1974",
+   "sources": [
+    "archaeology: Killycluggin"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Dalton 1922",
+    "Waddell 2014"
+   ],
+   "place": {
+    "name": "Killycluggin",
+    "lat": 54.092,
+    "lon": -7.668,
+    "exact": true
+   },
+   "id": "rz-killycluggin",
+   "name": "The Killycluggin stone",
+   "line": "A round-topped stone carved with spirals, broken and buried beside a stone circle on the plain of prostration.",
+   "text": "At Killycluggin in Cavan, on the plain identified as Mag Slécht, a stone carved with tightly coiled spirals in the La Tène manner was found in pieces, deliberately smashed, in a pit beside a small stone circle. It had been a domed pillar like the Turoe stone. A circle of standing stones with a decorated pillar at its edge, broken and buried, is what the story of Crom Cróich and his twelve companions describes. It was carved long before Bréifne was a kingdom.",
+   "links": [
+    "rz-crom",
+    "ud-turoe"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-2nd century; found c. 1855",
+   "sources": [
+    "archaeology: the Corleck head"
+   ],
+   "scholarship": [
+    "Ross 1967",
+    "Waddell 2014"
+   ],
+   "place": {
+    "name": "Corleck Hill",
+    "lat": 53.975,
+    "lon": -6.99,
+    "exact": false
+   },
+   "id": "rz-corleck",
+   "name": "The three-faced head of Corleck",
+   "line": "A round stone head with three faces.",
+   "text": "A round stone head with three faces, of the first or second century, was found about 1855 on Corleck Hill in Cavan. The three faces look out with the same calm, narrow mouths, and there is a hole in the base for setting it on a pillar. The hill was the place of a harvest gathering on the last Sunday of July. It is the best-known stone god of Ireland.",
+   "links": [
+    "ct-three",
+    "ir-lugnasad"
+   ],
+   "short": "Corleck"
+  }
+ ]
+}

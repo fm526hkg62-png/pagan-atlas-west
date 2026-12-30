@@ -1,0 +1,300 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "ruteni",
+  "order": 56,
+  "name": "Ruteni",
+  "native": "Ruteni",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.3,
+   "lon": 2.55
+  },
+  "years": [
+   -500,
+   450
+  ],
+  "forms": [
+   "Ruteni (Caesar)",
+   "Segodunum (Rodez); Condatomagus (La Graufesenque)"
+  ],
+  "span": "From the fifth century BCE, when the warrior stelae of Les Touriès were set up, to the fourth century CE",
+  "lands": "The Rouergue, the high plateaux and gorges of the Aveyron and the Tarn.",
+  "summary": "The Ruteni worked silver mines and, under Rome, the greatest potteries of the empire at La Graufesenque, whose kiln lists are written in Gaulish. From the high plateau of the Larzac comes the longest Gaulish text known, a lead tablet that speaks of a company of women skilled in spells.",
+  "witnesses": [
+   "Caesar, Gallic War I.45, VII.7.",
+   "The lead tablet of Larzac and the potters' accounts of La Graufesenque."
+  ],
+  "timeline": [
+   {
+    "when": "121 BCE",
+    "year": -121,
+    "text": "The Ruteni fight beside the Arverni against Rome."
+   },
+   {
+    "when": "c. 20-120 CE",
+    "year": 20,
+    "text": "The potteries of La Graufesenque supply the whole empire."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      3.31,
+      43.61
+     ],
+     [
+      3.23,
+      43.52
+     ],
+     [
+      2.89,
+      43.58
+     ],
+     [
+      2.67,
+      43.66
+     ],
+     [
+      2.62,
+      43.68
+     ],
+     [
+      2.58,
+      43.68
+     ],
+     [
+      2.55,
+      43.68
+     ],
+     [
+      2.54,
+      43.66
+     ],
+     [
+      2.49,
+      43.65
+     ],
+     [
+      2.31,
+      43.63
+     ],
+     [
+      2.18,
+      43.62
+     ],
+     [
+      2.06,
+      43.63
+     ],
+     [
+      1.97,
+      43.66
+     ],
+     [
+      1.9,
+      43.72
+     ],
+     [
+      1.85,
+      43.81
+     ],
+     [
+      1.81,
+      43.88
+     ],
+     [
+      1.78,
+      43.95
+     ],
+     [
+      1.77,
+      44.01
+     ],
+     [
+      1.77,
+      44.11
+     ],
+     [
+      1.79,
+      44.16
+     ],
+     [
+      1.8,
+      44.19
+     ],
+     [
+      1.87,
+      44.25
+     ],
+     [
+      1.91,
+      44.28
+     ],
+     [
+      2.07,
+      44.36
+     ],
+     [
+      2.1,
+      44.39
+     ],
+     [
+      2.13,
+      44.42
+     ],
+     [
+      2.17,
+      44.5
+     ],
+     [
+      2.2,
+      44.52
+     ],
+     [
+      2.4,
+      44.58
+     ],
+     [
+      2.55,
+      44.62
+     ],
+     [
+      2.65,
+      44.63
+     ],
+     [
+      2.69,
+      44.62
+     ],
+     [
+      2.73,
+      44.59
+     ],
+     [
+      2.77,
+      44.54
+     ],
+     [
+      2.81,
+      44.48
+     ],
+     [
+      2.85,
+      44.42
+     ],
+     [
+      2.89,
+      44.39
+     ],
+     [
+      2.93,
+      44.37
+     ],
+     [
+      2.98,
+      44.37
+     ],
+     [
+      3.07,
+      44.34
+     ],
+     [
+      3.2,
+      44.27
+     ],
+     [
+      3.31,
+      44.23
+     ],
+     [
+      3.5,
+      44.1
+     ],
+     [
+      3.54,
+      44.02
+     ],
+     [
+      3.53,
+      43.93
+     ],
+     [
+      3.48,
+      43.83
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Ruteni has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast of the Ruteni has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    50,
+    150
+   ],
+   "recorded": "c. 100 CE",
+   "sources": [
+    "gaulish: RIG L-98"
+   ],
+   "scholarship": [
+    "Lejeune 1985",
+    "Lambert 1994",
+    "Mees 2009"
+   ],
+   "place": {
+    "name": "L'Hospitalet-du-Larzac",
+    "lat": 43.975,
+    "lon": 3.205,
+    "exact": true
+   },
+   "id": "rt-larzac",
+   "name": "The tablet of Larzac",
+   "line": "A spell in Gaulish against, or by, a company of women who work magic.",
+   "text": "In 1983 a grave at La Vayssière on the Larzac gave up a lead tablet broken in two and laid over an urn. Its sixty lines, more than 160 words, are the longest text in Gaulish. It speaks of 'this magic of women', names a seeress, Severa daughter of Tertionis, and lists a dozen women by their mothers or daughters, 'Banona daughter of Flatucia, Paulla wife of Potitus, Aia daughter of Adiega' and others. The words for the group mean 'women endowed with magic'. It seems to turn back the spells that these women had cast, and it was put into the grave so that the dead should carry it to the powers below.",
+   "contested": "Scholars differ on whether the tablet is a curse upon a group of sorceresses or the record of their own sisterhood, and much of the text is still not understood.",
+   "links": [
+    "av-tablet",
+    "os-sena"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -500,
+    -400
+   ],
+   "recorded": "5th century BCE",
+   "sources": [
+    "archaeology: Les Touriès"
+   ],
+   "scholarship": [
+    "Gruat 2011"
+   ],
+   "place": {
+    "name": "Les Touriès at Saint-Jean-et-Saint-Paul",
+    "lat": 43.93,
+    "lon": 3.01,
+    "exact": false
+   },
+   "id": "rt-touries",
+   "name": "The stelae of Les Touriès",
+   "line": "A row of standing stones carved as armoured warriors, on a spur of the Larzac.",
+   "text": "On a rocky spur at the foot of the Larzac some forty stone slabs were set up along a platform in the fifth century BCE. Several are carved as the bodies of warriors without heads, with a round breastplate hung on straps and a sword at the side. Later they were thrown down and built into a causeway on which feasts were held. They are held to be the images of heroic ancestors, older kin of the seated warriors of Provence.",
+   "links": [
+    "sx-roquepertuse"
+   ]
+  }
+ ]
+}

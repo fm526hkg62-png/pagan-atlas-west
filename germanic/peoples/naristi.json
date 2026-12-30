@@ -1,0 +1,90 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "naristi",
+  "order": 42,
+  "name": "Naristi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 49.4,
+   "lon": 12.3
+  },
+  "years": [
+   1,
+   300
+  ],
+  "forms": [
+   "Naristi, Varisti (Tacitus)",
+   "Ouaristoi (Ptolemy)"
+  ],
+  "span": "From the first century to the third",
+  "lands": "The upper Palatinate and the Bohemian Forest, between the Hermunduri and the Marcomanni.",
+  "summary": "Tacitus names the Naristi beside the Marcomanni and Quadi as peoples who form the front of Germany along the Danube and are no less brave. In the wars of Marcus Aurelius their chief Valao was killed in single combat by a Roman general, and three thousand of them were settled inside the empire. Nothing is told of their worship.",
+  "witnesses": [
+   "Tacitus, Germania 42; Cassius Dio LXXI.21."
+  ],
+  "timeline": [
+   {
+    "when": "c. 172",
+    "year": 172,
+    "text": "Valao of the Naristi falls, and part of the people is settled in the empire."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      13.72,
+      49.42
+     ],
+     [
+      13.8,
+      48.65
+     ],
+     [
+      13.7,
+      48.49
+     ],
+     [
+      12.25,
+      48.95
+     ],
+     [
+      11.59,
+      48.89
+     ],
+     [
+      11.36,
+      49.07
+     ],
+     [
+      11.51,
+      49.62
+     ],
+     [
+      11.9,
+      50.18
+     ],
+     [
+      12.81,
+      49.98
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Naristi is named in the sources. The gods of their kin are told on the page of the Suebi.",
+   "festival": "No feast of the Naristi is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Naristi is named in the sources.",
+   "rite": "No rite of the Naristi is described in the sources. The rites of their kin are told on the page of the Suebi.",
+   "lore": "No old account of how the Naristi pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

@@ -1,0 +1,175 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "ui-fidgenti",
+  "order": 262,
+  "name": "Uí Fidgenti",
+  "native": "Uí Fidgenti",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 52.45,
+   "lon": -8.95
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "forms": [
+   "Uí Fidgenti; Uí Fidgeinte"
+  ],
+  "span": "From the fifth century to the twelfth",
+  "lands": "The plain of west Limerick, south of the Shannon.",
+  "summary": "The Uí Fidgenti were a strong kingdom of west Munster, kin by their own account to the Eóganachta. In their land stands Knockfierna, the hill of Donn Fírinne, lord of the dead and of the weather.",
+  "witnesses": [
+   "Annals of Inisfallen.",
+   "The genealogies."
+  ],
+  "timeline": [
+   {
+    "when": "c. 650",
+    "year": 650,
+    "text": "The Uí Fidgenti are at the height of their power."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -9.27,
+      52.55
+     ],
+     [
+      -9.3,
+      52.55
+     ],
+     [
+      -9.31,
+      52.58
+     ],
+     [
+      -9.27,
+      52.58
+     ],
+     [
+      -8.84,
+      52.66
+     ],
+     [
+      -8.74,
+      52.63
+     ],
+     [
+      -8.72,
+      52.6
+     ],
+     [
+      -8.68,
+      52.43
+     ],
+     [
+      -8.67,
+      52.39
+     ],
+     [
+      -8.68,
+      52.35
+     ],
+     [
+      -8.7,
+      52.32
+     ],
+     [
+      -8.74,
+      52.26
+     ],
+     [
+      -8.77,
+      52.23
+     ],
+     [
+      -8.81,
+      52.21
+     ],
+     [
+      -8.86,
+      52.2
+     ],
+     [
+      -9.13,
+      52.22
+     ],
+     [
+      -9.14,
+      52.23
+     ],
+     [
+      -9.15,
+      52.24
+     ],
+     [
+      -9.21,
+      52.39
+     ],
+     [
+      -9.22,
+      52.42
+     ],
+     [
+      -9.26,
+      52.48
+     ],
+     [
+      -9.27,
+      52.51
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Uí Fidgenti has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish.",
+   "site": "No holy place of the Uí Fidgenti has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page. Holy places of their kin are told on the page of the Irish.",
+   "rite": "No rite of the Uí Fidgenti has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Irish."
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "1825-1945",
+   "sources": [
+    "irishfolk: Crofton Croker, 1825"
+   ],
+   "scholarship": [
+    "Müller-Lisowski 1948",
+    "Ó hÓgáin 2006"
+   ],
+   "place": {
+    "name": "Knockfierna",
+    "lat": 52.45,
+    "lon": -8.85,
+    "exact": false
+   },
+   "id": "uv-donn-firinne",
+   "name": "Donn Fírinne of Knockfierna",
+   "forms": [
+    "Donn Fírinne",
+    "Cnoc Fírinne"
+   ],
+   "short": "Donn Fírinne",
+   "line": "The lord of the hill, who gathers the clouds and the dead.",
+   "text": "Donn Fírinne lives in Knockfierna, 'the hill of truth', in Limerick. People left gifts at a hole on the hill that was the door of his house. The clouds on its top told the weather: 'Donn is gathering,' they said, when rain was coming. He rode out at night on a white horse at the head of his host, to a hurling match with the hosts of other hills that decided the harvest. Those who died were said to have gone to him. He is Donn of the house of the dead, at home on a Munster hill.",
+   "links": [
+    "ir-donn",
+    "ir-sid"
+   ]
+  }
+ ]
+}

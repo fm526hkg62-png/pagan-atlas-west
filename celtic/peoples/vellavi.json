@@ -1,0 +1,200 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "vellavi",
+  "order": 59,
+  "name": "Vellavi",
+  "native": "Vellavi",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 45.1,
+   "lon": 3.85
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "site": "The rock of Adido at Le Puy is told under Gods.",
+   "festival": "No feast of the Vellavi has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Vellavi has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Vellavii (Caesar)",
+   "Ruessium (Saint-Paulien); Anicium (Le Puy)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "The Velay, the volcanic uplands at the head of the Loire.",
+  "summary": "The Vellavi were dependants of the Arverni who became a free city under Augustus. Their first town was at Saint-Paulien. The rock of Le Puy, which later drew pilgrims from all Europe to its black Virgin, was a holy place before, with a god named on a stone now in the cathedral wall.",
+  "witnesses": [
+   "Caesar, Gallic War VII.75.",
+   "Inscriptions of Le Puy and Saint-Paulien."
+  ],
+  "timeline": [
+   {
+    "when": "52 BCE",
+    "year": -52,
+    "text": "The Vellavi send men to the relief of Alesia."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      3.7,
+      44.83
+     ],
+     [
+      3.66,
+      44.86
+     ],
+     [
+      3.63,
+      44.88
+     ],
+     [
+      3.57,
+      44.95
+     ],
+     [
+      3.5,
+      45.02
+     ],
+     [
+      3.5,
+      45.05
+     ],
+     [
+      3.5,
+      45.1
+     ],
+     [
+      3.53,
+      45.16
+     ],
+     [
+      3.62,
+      45.36
+     ],
+     [
+      3.65,
+      45.45
+     ],
+     [
+      3.66,
+      45.48
+     ],
+     [
+      3.68,
+      45.5
+     ],
+     [
+      3.71,
+      45.5
+     ],
+     [
+      3.78,
+      45.49
+     ],
+     [
+      4.01,
+      45.37
+     ],
+     [
+      4.27,
+      45.33
+     ],
+     [
+      4.41,
+      45.29
+     ],
+     [
+      4.45,
+      45.27
+     ],
+     [
+      4.52,
+      45.23
+     ],
+     [
+      4.3,
+      45.07
+     ],
+     [
+      4.23,
+      45.01
+     ],
+     [
+      4.11,
+      44.88
+     ],
+     [
+      4.07,
+      44.81
+     ],
+     [
+      4.03,
+      44.77
+     ],
+     [
+      3.99,
+      44.74
+     ],
+     [
+      3.95,
+      44.74
+     ],
+     [
+      3.88,
+      44.78
+     ],
+     [
+      3.84,
+      44.8
+     ],
+     [
+      3.74,
+      44.82
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: CIL XIII 1576 Le Puy, with 1577 for the gutuater"
+   ],
+   "scholarship": [
+    "Duval 1976"
+   ],
+   "place": {
+    "name": "The rock of Le Puy-en-Velay",
+    "lat": 45.046,
+    "lon": 3.885,
+    "exact": true
+   },
+   "id": "vv-adido",
+   "name": "Adido",
+   "forms": [
+    "Adido"
+   ],
+   "line": "The god of the rock of Le Puy.",
+   "text": "A stone built into the cathedral of Le Puy reads 'To Adido and Augustus'. Sextus Talonius Musicus set it up at his own cost. Another stone of Le Puy names a man who had been gutuater, prefect of the colony and overseer of the ironworks. Adido was the god of Mont Anis, the volcanic rock on which the cathedral stands. Inside the church a slab of dark stone, said to be the top of a dolmen, was long known as the Fever Stone, and the sick lay on it to be healed.",
+   "links": [
+    "cf-gutuater"
+   ]
+  }
+ ]
+}

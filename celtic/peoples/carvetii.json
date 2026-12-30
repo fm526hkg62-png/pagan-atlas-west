@@ -1,0 +1,384 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "carvetii",
+  "order": 155,
+  "name": "Carvetii",
+  "native": "Carvetii",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 54.75,
+   "lon": -2.9
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "forms": [
+   "Carvetii (inscriptions)",
+   "Luguvalium (Carlisle)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "The Eden valley, the Solway plain and the Lake District, in Cumbria.",
+  "summary": "The Carvetii, 'the deer people', are known only from three stones. They were part of the Brigantian league and became a canton of their own in the third century, with their town at Carlisle, Luguvalium, 'strong in Lugus'. Their corner of Britain is the home of three gods found almost nowhere else: Belatucadrus, Cocidius and the divine youth Maponus. The British kingdom of Rheged later grew in the same country.",
+  "witnesses": [
+   "RIB 933, the tombstone of a senator of the Carvetii, and two milestones.",
+   "Inscriptions of Cumbria and the western Wall."
+  ],
+  "timeline": [
+   {
+    "when": "c. 72 CE",
+    "year": 72,
+    "text": "A Roman fort is built at Carlisle."
+   },
+   {
+    "when": "c. 223",
+    "year": 223,
+    "text": "The canton of the Carvetii is first recorded."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.6,
+      55.04
+     ],
+     [
+      -3.52,
+      55.18
+     ],
+     [
+      -3.49,
+      55.17
+     ],
+     [
+      -3.22,
+      55.21
+     ],
+     [
+      -3.18,
+      55.22
+     ],
+     [
+      -3.09,
+      55.2
+     ],
+     [
+      -2.93,
+      55.11
+     ],
+     [
+      -2.9,
+      55.1
+     ],
+     [
+      -2.84,
+      55.14
+     ],
+     [
+      -2.67,
+      55.28
+     ],
+     [
+      -2.62,
+      55.31
+     ],
+     [
+      -2.57,
+      55.33
+     ],
+     [
+      -2.5,
+      55.33
+     ],
+     [
+      -2.48,
+      55.32
+     ],
+     [
+      -2.46,
+      55.3
+     ],
+     [
+      -2.46,
+      55.28
+     ],
+     [
+      -2.47,
+      55.23
+     ],
+     [
+      -2.52,
+      55.09
+     ],
+     [
+      -2.57,
+      54.99
+     ],
+     [
+      -2.59,
+      54.9
+     ],
+     [
+      -2.59,
+      54.82
+     ],
+     [
+      -2.55,
+      54.75
+     ],
+     [
+      -2.49,
+      54.69
+     ],
+     [
+      -2.45,
+      54.63
+     ],
+     [
+      -2.44,
+      54.57
+     ],
+     [
+      -2.46,
+      54.51
+     ],
+     [
+      -2.49,
+      54.45
+     ],
+     [
+      -2.55,
+      54.4
+     ],
+     [
+      -2.63,
+      54.38
+     ],
+     [
+      -2.73,
+      54.37
+     ],
+     [
+      -3.05,
+      54.4
+     ],
+     [
+      -3.09,
+      54.36
+     ],
+     [
+      -3.22,
+      54.22
+     ],
+     [
+      -3.21,
+      54.26
+     ],
+     [
+      -3.31,
+      54.19
+     ],
+     [
+      -3.63,
+      54.51
+     ],
+     [
+      -3.39,
+      54.88
+     ],
+     [
+      -3.02,
+      54.98
+     ],
+     [
+      -3.57,
+      55.0
+     ],
+     [
+      -3.58,
+      54.88
+     ],
+     [
+      -3.68,
+      54.88
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Carvetii has an entry of its own. See the other headings of this page.",
+   "site": "No holy place of the Carvetii has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page. Holy places of their kin are told on the page of the Britons.",
+   "rite": "No rite of the Carvetii has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    100,
+    400
+   ],
+   "recorded": "2nd-4th century",
+   "scholarship": [
+    "Ross 1967",
+    "Birley 1986",
+    "Fairless 1984"
+   ],
+   "id": "rl-belatucadrus",
+   "name": "Belatucadrus",
+   "forms": [
+    "Belatucadrus",
+    "Balatucairus",
+    "Mars Belatucadrus"
+   ],
+   "sources": [
+    "inscriptions: RIB 759, 772-777, 887-889, 948, 1976-1977 and some 28 in all"
+   ],
+   "line": "'The fair shining one', a horned war god of the Cumbrian countryside.",
+   "text": "Twenty-eight altars name Belatucadrus, all in Cumbria and the western end of the Wall, thickest at Brougham, Old Carlisle and Carvoran. They are small and plain, the spelling wavers from stone to stone, and only one giver names an army rank. Five join him with Mars. No inscribed image is known, but reliefs from the same sites show a naked god with horns, a spear and a shield, who is thought to be he. The name is read 'the fair shining one' or 'fair slayer'. He was the god of the people of the land, the Carvetii themselves.",
+   "links": [
+    "rl-cocidius"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    100,
+    400
+   ],
+   "recorded": "2nd-4th century",
+   "scholarship": [
+    "Ross 1967",
+    "Birley 1986",
+    "Fairless 1984"
+   ],
+   "id": "rl-cocidius",
+   "name": "Cocidius",
+   "forms": [
+    "Cocidius",
+    "Mars Cocidius",
+    "Silvanus Cocidius",
+    "Fanum Cocidi"
+   ],
+   "sources": [
+    "inscriptions: RIB 966, 985-989, 993, 1577-1578, 1955-1956, 2015, 2024",
+    "ravenna: 107"
+   ],
+   "place": {
+    "name": "Bewcastle",
+    "lat": 55.064,
+    "lon": -2.682,
+    "exact": true
+   },
+   "line": "A god of war and of the wild, whose shrine stood north of the Wall at Bewcastle.",
+   "text": "Cocidius has some twenty-five altars from the Solway to the middle of the Wall. Soldiers of the legions and officers gave them, and in the west they call him Mars, in the east Silvanus, where one stone shows him as a hunter with a dog and a stag. The Ravenna list names a Fanum Cocidi, 'shrine of Cocidius', which is the outpost fort of Bewcastle: six altars to him come from it, with two small silver plaques that show a figure with spear and shield punched in outline and his name beneath. His name may mean 'the red one'.",
+   "links": [
+    "rl-belatucadrus"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    100,
+    400
+   ],
+   "recorded": "2nd-4th century",
+   "scholarship": [
+    "Ross 1967",
+    "Birley 1986",
+    "Fairless 1984"
+   ],
+   "id": "rl-maponus",
+   "name": "Maponus",
+   "forms": [
+    "Apollo Maponus",
+    "Locus Maponi"
+   ],
+   "sources": [
+    "inscriptions: RIB 583 Ribchester, 1120-1122 Corbridge, 2431.2 Vindolanda",
+    "ravenna: 108"
+   ],
+   "place": {
+    "name": "The Clochmabenstane near Gretna",
+    "lat": 54.985,
+    "lon": -3.085,
+    "exact": true
+   },
+   "line": "'The divine son', the Apollo of the north, with his meeting place on the Solway.",
+   "text": "Maponus is named on six stones in the north. Three altars at Corbridge were given to Apollo Maponus by officers of the Sixth Legion, and at Ribchester he stands with a lyre between two goddesses. A silver crescent from Vindolanda bears his name. The Ravenna list has a Locus Maponi, 'place of Maponus', among the meeting places of the north. On the shore of the Solway a granite boulder two metres high, once one of a ring, is called the Clochmabenstane, 'the stone of Mabon', and the border wardens of Scotland and England met at it into the sixteenth century. Lochmaben near by has the same name. He is the Mabon son of Modron of Welsh story.",
+   "links": [
+    "gl-maponos",
+    "wh-mabon"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "inscriptions: RIB 1897 Birdoswald, 2043 Burgh-by-Sands"
+   ],
+   "scholarship": [
+    "Ross 1967"
+   ],
+   "place": {
+    "name": "Burgh-by-Sands",
+    "lat": 54.922,
+    "lon": -3.05,
+    "exact": true
+   },
+   "id": "rl-latis",
+   "name": "Latis",
+   "forms": [
+    "Latis"
+   ],
+   "line": "A goddess of pools, or of beer.",
+   "text": "Two rough altars, from Birdoswald and from Burgh-by-Sands on the Solway, are given 'to the goddess Latis'. Her name may mean 'she of the pool' or 'she of the beer'. Both readings suit a goddess of the marshes at the head of the firth.",
+   "links": [
+    "rl-cocidius"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "inscriptions: RIB 841 Maryport"
+   ],
+   "scholarship": [
+    "Ross 1967",
+    "Birley 1986"
+   ],
+   "place": {
+    "name": "Maryport",
+    "lat": 54.721,
+    "lon": -3.494,
+    "exact": true
+   },
+   "id": "rl-setlocenia",
+   "name": "Setlocenia",
+   "forms": [
+    "Setlocenia"
+   ],
+   "line": "'She of the long life', on an altar by the Solway.",
+   "text": "An altar from the fort of Maryport on the Cumbrian coast is given to the goddess Setlocenia by Labareus, a German. Her name is read 'she of the long life'. She is known from this stone alone.",
+   "links": [
+    "rl-belatucadrus"
+   ]
+  }
+ ]
+}

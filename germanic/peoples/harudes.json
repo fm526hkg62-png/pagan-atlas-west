@@ -1,0 +1,87 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "harudes",
+  "order": 136,
+  "name": "Harudes",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Early Germanic",
+  "centre": {
+   "lat": 48.3,
+   "lon": 7.75
+  },
+  "years": [
+   -70,
+   -50
+  ],
+  "forms": [
+   "Harudes (Caesar)",
+   "Charydes (the record of Augustus); Charudes (Ptolemy), their kin in Jutland"
+  ],
+  "span": "On the upper Rhine in 58 BCE; their kin in Jutland to the second century",
+  "lands": "The upper Rhine plain, where they joined Ariovistus. Their home country is usually held to have been Jutland, where a people of the same name is known later.",
+  "summary": "In 58 BCE twenty-four thousand Harudes crossed the Rhine to join Ariovistus, who demanded a third of the land of the Sequani for them. They are the first people Caesar names in his battle line. Their name is the same as that of the Charudes of Jutland, to whom the fleet of Augustus came in 5 CE, and of the Hordar of western Norway, who have a page among the peoples of the North. The lots and the waiting for the new moon in the army of Ariovistus are told on the page of the Suebi.",
+  "witnesses": [
+   "Caesar, Gallic War I.31, 37, 51.",
+   "Res gestae divi Augusti 26."
+  ],
+  "timeline": [
+   {
+    "when": "58 BCE",
+    "year": -58,
+    "text": "The Harudes join Ariovistus and are defeated with him."
+   }
+  ],
+  "territory": {
+   "around": -58,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.57,
+      48.49
+     ],
+     [
+      7.7,
+      48.62
+     ],
+     [
+      7.8,
+      48.63
+     ],
+     [
+      7.93,
+      48.52
+     ],
+     [
+      7.98,
+      48.24
+     ],
+     [
+      7.9,
+      48.04
+     ],
+     [
+      7.69,
+      48.0
+     ],
+     [
+      7.54,
+      48.11
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Harudes is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Harudes is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Harudes is named in the sources.",
+   "rite": "No rite of the Harudes is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Harudes pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

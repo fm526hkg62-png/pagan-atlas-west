@@ -1,0 +1,156 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "cilternsaete",
+  "order": 111,
+  "name": "Cilternsæte",
+  "native": "Cilternsæte",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 51.75,
+   "lon": -0.85
+  },
+  "years": [
+   550,
+   800
+  ],
+  "forms": [
+   "Ciltern sætna (Tribal Hidage)",
+   "Cilternsæte ('dwellers in the Chilterns')"
+  ],
+  "span": "Named in the Tribal Hidage of the seventh or eighth century",
+  "lands": "The Chiltern hills and the land at their foot, between the upper Thames and the Lea.",
+  "summary": "The Tribal Hidage counts the Chiltern people at four thousand hides, a large province. The hills held a British population late, and the English took Aylesbury, Limbury, Benson and Eynsham only in 571, the Chronicle says. No king or bishop of theirs is named. Along the hills run several earthworks called Grim's Ditch, the name the English gave to works they thought Woden had made, and Weedon keeps the word weoh, a shrine. What they shared with the other English is told on the English page.",
+  "witnesses": [
+   "The Tribal Hidage; Anglo-Saxon Chronicle for 571.",
+   "Place names."
+  ],
+  "timeline": [
+   {
+    "when": "571",
+    "year": 571,
+    "text": "Cuthwulf takes four towns below the Chilterns."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.53,
+      51.71
+     ],
+     [
+      -0.74,
+      51.4
+     ],
+     [
+      -0.98,
+      51.64
+     ],
+     [
+      -1.1,
+      51.96
+     ],
+     [
+      -0.79,
+      52.04
+     ],
+     [
+      -0.6,
+      51.98
+     ],
+     [
+      -0.4,
+      52.0
+     ],
+     [
+      -0.35,
+      51.87
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Chiltern people is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Chiltern people is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "rite": "No rite of the Chiltern people is described in the sources. The rites of their kin are told on the page of the Anglo-Saxons and English.",
+   "lore": "No old account of how the Chiltern people pictured the world has come down. What their kin told is on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    450,
+    700
+   ],
+   "recorded": "place names from the 12th century",
+   "sources": [
+    "charters"
+   ],
+   "scholarship": [
+    "Gelling 1978",
+    "Wilson 1992"
+   ],
+   "id": "cl-grims-ditch",
+   "name": "Grim's Ditch and Weedon",
+   "forms": [
+    "Grim's Ditch, from Old English *Grimes dic ('the ditch of Grim')",
+    "Weodun ('hill with a shrine')"
+   ],
+   "line": "Banks that run for miles along the Chiltern scarp bear the name Grim, held to be Woden's byname, and a hill above Aylesbury is named for a shrine.",
+   "text": "Grim, 'the masked one', is a name the northern poets give to Odin, and the English are held to have used it for the great linear earthworks whose makers they did not know, in the Chilterns, on the Berkshire downs, in Wiltshire and at Harrow. The Chiltern Grim's Ditch runs in lengths from Bradenham to Berkhamsted. Weedon, on its hill north of Aylesbury, is weoh-dun, the hill of the shrine, one of three places of that name in the midlands. The English page tells of Woden.",
+   "place": {
+    "name": "Grim's Ditch near Great Hampden; Weedon lies 14 km to the north",
+    "lat": 51.72,
+    "lon": -0.78,
+    "exact": false
+   },
+   "links": [
+    "ao-woden",
+    "ws-wansdyke",
+    "md-harrow"
+   ],
+   "contested": "Grim was also an ordinary man's name and later a name for the devil, and Margaret Gelling warned against taking every Grim for Woden. For the great dykes, whose makers were unknown to the English, most scholars accept the god."
+  },
+  {
+   "cat": "site",
+   "years": [
+    450,
+    700
+   ],
+   "recorded": "excavated 1883",
+   "sources": [
+    "archaeology: Taplow"
+   ],
+   "scholarship": [
+    "Gelling 1978",
+    "Wilson 1992",
+    "Stenton 1971",
+    "Reynolds & Langlands 2006"
+   ],
+   "id": "ws-taplow",
+   "name": "The Taplow mound",
+   "forms": [
+    "Tæppas hlæw ('Tæppa's mound')"
+   ],
+   "line": "A great barrow in an old churchyard above the Thames, the grave of a prince of about 620 with drinking horns, a lyre and gold-woven clothes.",
+   "text": "The mound stands five metres high beside the site of the first church of Taplow and gave the village its name. It was opened in 1883. The man lay in a chamber of timber with a sword, three shields, spears, a Coptic bronze bowl, four glass beakers, six drinking horns and cups with gilt mounts cut with faces and beasts, a lyre, thirty gaming pieces and a great gold buckle set with garnets. His coat was edged with gold thread. It lies north of the Thames, on the border of the West Saxons, the Chiltern people and Kent, and the goods are Kentish. The church was built in its shadow, and the mound was left alone.",
+   "place": {
+    "name": "Taplow Court, the old churchyard",
+    "lat": 51.531,
+    "lon": -0.695,
+    "exact": true
+   },
+   "links": [
+    "ao-burial",
+    "et-prittlewell",
+    "en-sutton-hoo"
+   ]
+  }
+ ]
+}

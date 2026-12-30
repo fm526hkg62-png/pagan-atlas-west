@@ -1,0 +1,86 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "angrivarii",
+  "order": 29,
+  "name": "Angrivarii",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Weser-Rhine Germanic",
+  "centre": {
+   "lat": 52.5,
+   "lon": 9.0
+  },
+  "years": [
+   1,
+   300
+  ],
+  "forms": [
+   "Angrivarii (Tacitus)",
+   "Angarii, Engern (their later name as a part of the Saxons)"
+  ],
+  "span": "From the first century to the third, when they merge into the Saxons",
+  "lands": "Both banks of the middle Weser, north of the Cherusci.",
+  "summary": "The Angrivarii took their name from the meadows of the Weser. They raised a broad earthen wall as a border against the Cherusci, and by it Germanicus fought his last battle in 16 CE. They later ransomed Romans shipwrecked on the coast and sent them home. Their name passed to Engern, the middle of the three parts of Saxony, and the later Angrians have a page of their own.",
+  "witnesses": [
+   "Tacitus, Germania 33; Annals II.8, 19-22, 24, 41."
+  ],
+  "timeline": [
+   {
+    "when": "16 CE",
+    "year": 16,
+    "text": "The battle at the Angrivarian wall."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      8.72,
+      52.95
+     ],
+     [
+      9.32,
+      52.83
+     ],
+     [
+      9.39,
+      52.69
+     ],
+     [
+      9.21,
+      52.43
+     ],
+     [
+      8.65,
+      52.21
+     ],
+     [
+      8.51,
+      52.29
+     ],
+     [
+      8.45,
+      52.55
+     ],
+     [
+      8.53,
+      52.84
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Angrivarii is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Angrivarii is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Angrivarii is named in the sources.",
+   "rite": "No rite of the Angrivarii is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Angrivarii pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

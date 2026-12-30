@@ -1,0 +1,257 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "eoganachta",
+  "order": 256,
+  "name": "Eóganachta",
+  "native": "Eóganachta",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 52.47,
+   "lon": -8.16
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "lore": "Áine of Knockainey, whom later story made their ancestress, is told with Mumu.",
+   "site": "The Rock of Cashel is told on the page of Mumu.",
+   "festival": "No feast of the Eóganachta has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish.",
+   "rite": "No rite of the Eóganachta has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish."
+  },
+  "forms": [
+   "Eóganachta; Eóganacht Chaisil, Áine, Glendamnach, Locha Léin, Raithlind (their branches)"
+  ],
+  "span": "From the fifth century to the twelfth",
+  "lands": "The plains of Tipperary, Limerick and north Cork, with their royal rock at Cashel.",
+  "summary": "The Eóganachta were the kindreds that ruled Munster from Cashel until the Dál Cais overtook them in the tenth century. They took their name from Eógan, son of Ailill Ólomm, the king who met the goddess Áine at Samain. Later story made her their ancestress. The finding of Cashel by two swineherds, and Áine of Knockainey, are told on the page of Mumu.",
+  "witnesses": [
+   "The Finding of Cashel.",
+   "Annals of Inisfallen.",
+   "The genealogies of the Eóganachta."
+  ],
+  "timeline": [
+   {
+    "when": "c. 400",
+    "year": 400,
+    "text": "Conall Corc founds Cashel in the legend."
+   },
+   {
+    "when": "978",
+    "year": 978,
+    "text": "Brian Bóruma defeats the Eóganachta at Belach Lechta."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -8.28,
+      52.52
+     ],
+     [
+      -8.26,
+      52.54
+     ],
+     [
+      -8.17,
+      52.59
+     ],
+     [
+      -8.12,
+      52.68
+     ],
+     [
+      -8.1,
+      52.71
+     ],
+     [
+      -8.07,
+      52.72
+     ],
+     [
+      -8.05,
+      52.72
+     ],
+     [
+      -8.0,
+      52.69
+     ],
+     [
+      -7.95,
+      52.65
+     ],
+     [
+      -7.95,
+      52.6
+     ],
+     [
+      -8.02,
+      52.45
+     ],
+     [
+      -7.77,
+      52.32
+     ],
+     [
+      -7.77,
+      52.3
+     ],
+     [
+      -7.79,
+      52.28
+     ],
+     [
+      -7.94,
+      52.21
+     ],
+     [
+      -7.99,
+      52.19
+     ],
+     [
+      -8.04,
+      52.19
+     ],
+     [
+      -8.07,
+      52.2
+     ],
+     [
+      -8.13,
+      52.27
+     ],
+     [
+      -8.14,
+      52.3
+     ],
+     [
+      -8.16,
+      52.3
+     ],
+     [
+      -8.29,
+      52.27
+     ],
+     [
+      -8.33,
+      52.27
+     ],
+     [
+      -8.41,
+      52.27
+     ],
+     [
+      -8.42,
+      52.26
+     ],
+     [
+      -8.43,
+      52.24
+     ],
+     [
+      -8.46,
+      52.16
+     ],
+     [
+      -8.47,
+      52.14
+     ],
+     [
+      -8.49,
+      52.13
+     ],
+     [
+      -8.59,
+      52.16
+     ],
+     [
+      -8.66,
+      52.19
+     ],
+     [
+      -8.7,
+      52.22
+     ],
+     [
+      -8.72,
+      52.26
+     ],
+     [
+      -8.72,
+      52.29
+     ],
+     [
+      -8.67,
+      52.34
+     ],
+     [
+      -8.63,
+      52.36
+     ],
+     [
+      -8.62,
+      52.36
+     ],
+     [
+      -8.52,
+      52.34
+     ],
+     [
+      -8.46,
+      52.31
+     ],
+     [
+      -8.44,
+      52.32
+     ],
+     [
+      -8.38,
+      52.37
+     ],
+     [
+      -8.31,
+      52.44
+     ],
+     [
+      -8.29,
+      52.47
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1200
+   ],
+   "recorded": "9th-10th century",
+   "sources": [
+    "kingtales: Mór Muman and the Death of Cuanu mac Ailchine"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Mac Cana 1970"
+   ],
+   "id": "oq-mor",
+   "name": "Mór Muman",
+   "forms": [
+    "Mór Muman"
+   ],
+   "line": "The queen who was the kingship of Munster.",
+   "text": "Mór of Munster was driven mad by a voice in the air. She wandered Ireland in rags for two years until she came to Cashel, slept with the king, and her wits and her beauty came back. She became wife to king after king. The saying was that a king's luck in Munster went with Mór. In Kerry the sun on the sea was said to be 'on Mór's seat', and her house stood at the western end of the Dingle peninsula. She is the land's own power, who is ugly without a rightful king and bright with one.",
+   "links": [
+    "ir-sovereignty",
+    "ms-aine"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "uaithni",
+  "order": 261,
+  "name": "Uaithni",
+  "native": "Uaithni",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 52.7,
+   "lon": -8.3
+  },
+  "years": [
+   -100,
+   1200
+  ],
+  "forms": [
+   "Uaithni; Auteinoi (Ptolemy)"
+  ],
+  "span": "From the second century to the twelfth",
+  "lands": "The hills east of the lower Shannon, in the later baronies of Owney in Limerick and Tipperary.",
+  "summary": "The Uaithni are held to be the Auteinoi whom Ptolemy sets in the west of Ireland about 150 CE. In the Middle Ages they were a small subject people under the Slieve Felim hills. The name of Owney keeps theirs.",
+  "witnesses": [
+   "Ptolemy, Geography II.2.",
+   "The genealogies."
+  ],
+  "timeline": [
+   {
+    "when": "c. 150",
+    "year": 150,
+    "text": "Ptolemy names the Auteinoi."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -8.22,
+      52.57
+     ],
+     [
+      -8.28,
+      52.53
+     ],
+     [
+      -8.29,
+      52.53
+     ],
+     [
+      -8.31,
+      52.54
+     ],
+     [
+      -8.37,
+      52.59
+     ],
+     [
+      -8.45,
+      52.64
+     ],
+     [
+      -8.47,
+      52.66
+     ],
+     [
+      -8.48,
+      52.68
+     ],
+     [
+      -8.48,
+      52.69
+     ],
+     [
+      -8.44,
+      52.74
+     ],
+     [
+      -8.38,
+      52.84
+     ],
+     [
+      -8.3,
+      52.95
+     ],
+     [
+      -8.19,
+      52.96
+     ],
+     [
+      -8.16,
+      52.95
+     ],
+     [
+      -8.13,
+      52.93
+     ],
+     [
+      -8.12,
+      52.89
+     ],
+     [
+      -8.09,
+      52.76
+     ],
+     [
+      -8.1,
+      52.72
+     ],
+     [
+      -8.15,
+      52.61
+     ],
+     [
+      -8.19,
+      52.58
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Uaithni is told here. The gods of their kin are told on the page of the Irish.",
+   "festival": "No feast peculiar to the Uaithni is told here. The year of their kin is told on the page of the Irish.",
+   "site": "No holy place in the land of the Uaithni is told here. Holy places of their kin are told on the page of the Irish.",
+   "rite": "No rite peculiar to the Uaithni is told here. The rites of their kin are told on the page of the Irish.",
+   "lore": "No tale or picture of the world peculiar to the Uaithni is told here. What their kin told is on the page of the Irish."
+  }
+ },
+ "entries": []
+}

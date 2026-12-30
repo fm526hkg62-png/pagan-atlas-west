@@ -1,0 +1,158 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "middle-angles",
+  "order": 118,
+  "name": "Middle Angles",
+  "native": "Middelengle",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 52.5,
+   "lon": -0.9
+  },
+  "years": [
+   500,
+   800
+  ],
+  "forms": [
+   "Middelengle (Old English)",
+   "Mediterranei Angli, Angli Mediterranei (Bede)"
+  ],
+  "span": "From the settlement in the fifth century to their baptism under Peada in 653",
+  "lands": "The east midlands between the Fens and the Mercian heartland, on the Nene, Welland and Ouse.",
+  "summary": "The Middle Angles were a gathering of small peoples, the Gyrwe, Spalda, Sweordora, Gifla, Hicce, the Færpingas, the Widerigga and others, whom King Penda of Mercia put under his son Peada. Peada was baptised in 653 to win a Northumbrian bride, and four priests came home with him. Penda, who stayed heathen to his death, allowed them to preach. The country has names of the old religion, Weedon and Weedon Lois, 'the hill of the shrine', and Harrowden, 'the hill of the heathen sanctuary', and great cemeteries of mixed burning and burial.",
+  "witnesses": [
+   "Bede, Ecclesiastical History III.21; the Tribal Hidage.",
+   "Place names; cemeteries of the Nene and Welland valleys."
+  ],
+  "timeline": [
+   {
+    "when": "653",
+    "year": 653,
+    "text": "Peada, prince of the Middle Angles, is baptised."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.45,
+      52.02
+     ],
+     [
+      -0.6,
+      51.98
+     ],
+     [
+      -0.79,
+      52.04
+     ],
+     [
+      -1.15,
+      51.99
+     ],
+     [
+      -1.23,
+      52.26
+     ],
+     [
+      -1.42,
+      52.49
+     ],
+     [
+      -1.33,
+      52.74
+     ],
+     [
+      -0.9,
+      52.81
+     ],
+     [
+      -0.78,
+      52.98
+     ],
+     [
+      -0.64,
+      52.96
+     ],
+     [
+      -0.42,
+      52.85
+     ],
+     [
+      -0.35,
+      52.25
+     ]
+    ],
+    [
+     [
+      -0.01,
+      52.01
+     ],
+     [
+      -0.08,
+      52.13
+     ],
+     [
+      0.06,
+      52.37
+     ],
+     [
+      0.26,
+      52.22
+     ],
+     [
+      0.2,
+      52.12
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Middle Angles is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Middle Angles is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "rite": "No rite of the Middle Angles is described in the sources. The rites of their kin are told on the page of the Anglo-Saxons and English.",
+   "lore": "No old account of how the Middle Angles pictured the world has come down. What their kin told is on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    450,
+    660
+   ],
+   "recorded": "place names in Domesday Book",
+   "sources": [
+    "charters"
+   ],
+   "scholarship": [
+    "Gelling 1978",
+    "Wilson 1992"
+   ],
+   "id": "mg-weedon",
+   "name": "Weedon and Harrowden",
+   "forms": [
+    "Weodun ('hill with a shrine'): Weedon Bec and Weedon Lois",
+    "Hearg-dun ('hill of the sanctuary'): Great and Little Harrowden"
+   ],
+   "line": "Hills in Northamptonshire named for the two kinds of English holy place, the weoh and the hearg.",
+   "text": "Old English had two words for a place of worship. The weoh was a shrine, often small, by a road or belonging to one man, and it gave the names Weedon, Weeford, Wyham, Wysall and Willey. The hearg was a sanctuary on high ground. Northamptonshire has both within a day's walk. Weedon Bec stands where Watling Street crosses the upper Nene, and a royal Mercian nunnery was founded there in the seventh century on the holy place. Great Harrowden looks over the Ise valley north of Wellingborough. The Middle Angles shared the gods of the other English, who are told of on the English page.",
+   "place": {
+    "name": "Weedon Bec; Great Harrowden lies 28 km to the north-east",
+    "lat": 52.23,
+    "lon": -1.08,
+    "exact": false
+   },
+   "links": [
+    "md-harrow",
+    "ld-wyham",
+    "ao-gregory"
+   ]
+  }
+ ]
+}

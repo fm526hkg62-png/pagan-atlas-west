@@ -1,0 +1,560 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "lingones",
+  "order": 31,
+  "name": "Lingones",
+  "native": "Lingones",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 47.86,
+   "lon": 5.33
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Lingones (Caesar, Tacitus)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "The plateau of Langres, where the Seine, the Aube, the Marne and the Meuse have their sources.",
+  "summary": "The Lingones held the watershed of Gaul. Four great rivers rise in their country, and at the spring of the Seine the goddess Sequana had her house. They stayed loyal to Rome under Caesar and their town of Langres grew rich. A Lingon of the second century left a will that orders his hunting gear to be burned with him, the fullest view we have of a Gaulish nobleman's funeral.",
+  "witnesses": [
+   "Caesar, Gallic War I.26, 40.",
+   "Tacitus, Histories IV.55-67.",
+   "Inscriptions of Langres, Bourbonne, the Sources of the Seine and Mâlain."
+  ],
+  "timeline": [
+   {
+    "when": "58 BCE",
+    "year": -58,
+    "text": "The Lingones supply Caesar with grain."
+   },
+   {
+    "when": "70 CE",
+    "year": 70,
+    "text": "Julius Sabinus of the Lingones claims descent from Caesar and proclaims himself emperor."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.0,
+      47.3
+     ],
+     [
+      4.92,
+      47.26
+     ],
+     [
+      4.87,
+      47.22
+     ],
+     [
+      4.82,
+      47.19
+     ],
+     [
+      4.76,
+      47.17
+     ],
+     [
+      4.7,
+      47.16
+     ],
+     [
+      4.55,
+      47.17
+     ],
+     [
+      4.53,
+      47.17
+     ],
+     [
+      4.5,
+      47.2
+     ],
+     [
+      4.51,
+      47.23
+     ],
+     [
+      4.56,
+      47.32
+     ],
+     [
+      4.62,
+      47.53
+     ],
+     [
+      4.63,
+      47.59
+     ],
+     [
+      4.63,
+      47.64
+     ],
+     [
+      4.62,
+      47.68
+     ],
+     [
+      4.59,
+      47.72
+     ],
+     [
+      4.54,
+      47.75
+     ],
+     [
+      4.35,
+      47.86
+     ],
+     [
+      4.33,
+      47.91
+     ],
+     [
+      4.34,
+      47.99
+     ],
+     [
+      4.39,
+      48.09
+     ],
+     [
+      4.48,
+      48.22
+     ],
+     [
+      4.56,
+      48.32
+     ],
+     [
+      4.64,
+      48.39
+     ],
+     [
+      4.71,
+      48.43
+     ],
+     [
+      4.78,
+      48.45
+     ],
+     [
+      4.84,
+      48.45
+     ],
+     [
+      4.9,
+      48.43
+     ],
+     [
+      4.94,
+      48.39
+     ],
+     [
+      4.98,
+      48.33
+     ],
+     [
+      5.03,
+      48.27
+     ],
+     [
+      5.09,
+      48.23
+     ],
+     [
+      5.16,
+      48.2
+     ],
+     [
+      5.24,
+      48.17
+     ],
+     [
+      5.32,
+      48.16
+     ],
+     [
+      5.4,
+      48.16
+     ],
+     [
+      5.48,
+      48.17
+     ],
+     [
+      5.7,
+      48.24
+     ],
+     [
+      5.72,
+      48.24
+     ],
+     [
+      5.83,
+      48.22
+     ],
+     [
+      5.91,
+      48.19
+     ],
+     [
+      6.0,
+      48.13
+     ],
+     [
+      6.08,
+      48.06
+     ],
+     [
+      6.09,
+      48.04
+     ],
+     [
+      6.08,
+      47.96
+     ],
+     [
+      6.04,
+      47.79
+     ],
+     [
+      6.02,
+      47.71
+     ],
+     [
+      5.99,
+      47.66
+     ],
+     [
+      5.95,
+      47.62
+     ],
+     [
+      5.91,
+      47.6
+     ],
+     [
+      5.86,
+      47.6
+     ],
+     [
+      5.8,
+      47.6
+     ],
+     [
+      5.75,
+      47.62
+     ],
+     [
+      5.63,
+      47.67
+     ],
+     [
+      5.56,
+      47.68
+     ],
+     [
+      5.45,
+      47.64
+     ],
+     [
+      5.43,
+      47.59
+     ],
+     [
+      5.42,
+      47.49
+     ],
+     [
+      5.41,
+      47.35
+     ],
+     [
+      5.41,
+      47.17
+     ],
+     [
+      5.4,
+      47.06
+     ],
+     [
+      5.36,
+      47.02
+     ],
+     [
+      5.3,
+      47.05
+     ],
+     [
+      5.16,
+      47.23
+     ],
+     [
+      5.11,
+      47.28
+     ],
+     [
+      5.07,
+      47.3
+     ],
+     [
+      5.04,
+      47.31
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Lingones has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "scholarship": [
+    "Deyts 1983",
+    "Green 1992"
+   ],
+   "id": "lo-sequana",
+   "name": "Sequana at the source of the Seine",
+   "forms": [
+    "Dea Sequana"
+   ],
+   "place": {
+    "name": "The sources of the Seine",
+    "lat": 47.486,
+    "lon": 4.717,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: CIL XIII 2858-2865",
+    "archaeology: Sources de la Seine"
+   ],
+   "line": "The goddess of the Seine, to whom pilgrims brought their own images in oak.",
+   "text": "In a small valley north-west of Dijon the Seine rises, and here the goddess Sequana had her house. A bronze shows her standing in a boat whose prow is the head of a duck. In 1963 some three hundred wooden figures were lifted from the wet ground by the spring: men and women in the hooded cloak of the country, heads, limbs, bodies with the organs shown, and animals. Stone and bronze offerings followed in the Roman age, many of them models of eyes, breasts and legs. A pot held 830 coins and 120 bronze cut-outs of parts of the body, with the name of the man, Rufus, who gave it to Sequana.",
+   "links": [
+    "av-chamalieres",
+    "ad-souconna"
+   ],
+   "short": "Source of the Seine"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "scholarship": [
+    "Deyts 1983",
+    "Green 1992"
+   ],
+   "id": "lo-bourbonne",
+   "name": "The springs of Bourbonne",
+   "forms": [
+    "Borvo",
+    "Damona"
+   ],
+   "place": {
+    "name": "Bourbonne-les-Bains",
+    "lat": 47.954,
+    "lon": 5.748,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: CIL XIII 5911-5920"
+   ],
+   "line": "Hot springs where Borvo and Damona were thanked for cures.",
+   "text": "The waters of Bourbonne rise at sixty-six degrees. Ten inscriptions from the Roman baths are addressed to Borvo and Damona, more than from any other place. One was set up by a man from Langres 'for the health of his daughter'. Some four thousand coins and many bronze figures were taken from the main well when it was cleaned in 1875.",
+   "links": [
+    "gl-borvo",
+    "gl-damona"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "scholarship": [
+    "Deyts 1983",
+    "Green 1992"
+   ],
+   "id": "lo-vindonnus",
+   "name": "Apollo Vindonnus at Essarois",
+   "forms": [
+    "Vindonnus"
+   ],
+   "place": {
+    "name": "La Cave at Essarois",
+    "lat": 47.752,
+    "lon": 4.782,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: CIL XIII 5644-5646",
+    "archaeology: Essarois"
+   ],
+   "line": "'The white one', a healer of the eyes.",
+   "text": "At a spring in the woods of Essarois stood a temple of Apollo Vindonnus, whose name means 'the fair' or 'the white'. On its gable he was shown as a sun god with rays about his head. The offerings were small plaques of bronze with a pair of eyes, wooden limbs, and hands holding fruit or a cake. The sick came here above all for their sight.",
+   "links": [
+    "gl-belenus"
+   ],
+   "short": "Essarois"
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "lo-cicolluis",
+   "name": "Mars Cicolluis and Litavis",
+   "forms": [
+    "Cicolluis",
+    "Cicollus",
+    "Litavis"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 5597-5604 Mâlain and Aignay-le-Duc"
+   ],
+   "line": "'Great breast', the Mars of the Lingones, and his partner 'the broad earth'.",
+   "text": "Mars Cicolluis is named on altars at Mâlain, Aignay-le-Duc and Dijon. His name is read 'all breast' or 'great chested', the mighty one. With him stands Litavis, whose name is the same word as Letavia, the Welsh Llydaw, an old name of the land of Brittany, and means 'the broad one', the earth. At Mâlain he is paired instead with the Roman Bellona. A warlike protector and the wide land were worshipped together as husband and wife.",
+   "links": []
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "lo-moccus",
+   "name": "Mercury Moccus",
+   "forms": [
+    "Moccus"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 5676 Langres"
+   ],
+   "line": "Mercury 'the pig', honoured at Langres.",
+   "text": "A single altar from Langres is dedicated to Mercury Moccus. Moccus is the Gaulish for pig, Welsh moch and Irish mucc. The boar was the bravest of the beasts of the chase and its meat was the food of the Otherworld feast. A god who gave wealth was here joined with it. In the Welsh tale it is Gwydion, the clever one, who brings the first pigs from the south by a trick.",
+   "links": [
+    "gl-artio-gods",
+    "wh-gwydion"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    100,
+    200
+   ],
+   "recorded": "2nd century",
+   "sources": [
+    "inscriptions: CIL XIII 5708"
+   ],
+   "scholarship": [
+    "Le Bohec 1991"
+   ],
+   "place": {
+    "name": "Langres",
+    "lat": 47.863,
+    "lon": 5.333,
+    "exact": false
+   },
+   "id": "lo-testament",
+   "name": "The will of the Lingon",
+   "line": "A nobleman orders his hunting gear burned with him and feasts held at his tomb.",
+   "text": "A tenth-century copy preserves the will of a rich man of Langres. He orders a chapel built with his statue seated in marble or bronze, and an altar before it to hold his bones. 'And I wish all my equipment that I got for hunting and fowling to be burned with me, with my lances, swords, knives, nets, snares, nooses, reed traps, tents, scares, bath gear, litters, sedan chair, and all the medicines and gear of that pursuit, and my boat of rushes.' His freedmen are to feast at the tomb each year on the first of April, May, June, July, August and October. Two centuries after Caesar the dead of Gaul still took what they loved through the fire.",
+   "links": [
+    "gl-funeral"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -300,
+    300
+   ],
+   "recorded": "3rd century BCE-3rd century CE",
+   "sources": [
+    "archaeology: Mirebeau-sur-Bèze"
+   ],
+   "scholarship": [
+    "Brunaux 2000"
+   ],
+   "place": {
+    "name": "Mirebeau-sur-Bèze",
+    "lat": 47.397,
+    "lon": 5.32,
+    "exact": true
+   },
+   "id": "lo-mirebeau",
+   "name": "The sanctuary of Mirebeau-sur-Bèze",
+   "short": "The sanctuary of Mirebeau",
+   "line": "Ditches, weapons and thousands of small pots.",
+   "text": "At La Fenotte a sanctuary was laid out in the third or second century BCE. Its ditches held weapons, ornaments, coins and great numbers of small pots made only to be given. It was rebuilt in stone in the Roman age. It is the best known holy place of the Lingones from the time before the conquest.",
+   "links": [
+    "bp-gournay"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: Mâlain"
+   ],
+   "scholarship": [
+    "Deyts 1983"
+   ],
+   "place": {
+    "name": "Mâlain",
+    "lat": 47.33,
+    "lon": 4.8,
+    "exact": true
+   },
+   "id": "lo-sirona",
+   "name": "Sirona and Apollo at Mâlain",
+   "line": "A bronze pair with their names.",
+   "text": "From Mâlain, the Roman Mediolanum west of Dijon, comes a pair of bronze figures with the names of Apollo and Sirona on the base. She holds a serpent round her arm. The town lay near the sources of the Seine, in a country full of healing springs.",
+   "links": [
+    "gl-sirona",
+    "lo-sequana"
+   ],
+   "short": "Mâlain"
+  }
+ ]
+}

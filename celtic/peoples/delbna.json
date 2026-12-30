@@ -1,0 +1,141 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "delbna",
+  "order": 277,
+  "name": "Delbna",
+  "native": "Delbna",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 53.25,
+   "lon": -7.95
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "rite": "The druid's fire of Lugaid Delbáeth is told at the head of this page.",
+   "lore": "The five streams of fire of Lugaid Delbáeth are told at the head of this page.",
+   "god": "No god or spirit peculiar to the Delbna is told here. The gods of their kin are told on the page of the Irish.",
+   "festival": "No feast peculiar to the Delbna is told here. The year of their kin is told on the page of the Irish.",
+   "site": "No holy place in the land of the Delbna is told here. Holy places of their kin are told on the page of the Irish."
+  },
+  "forms": [
+   "Delbna; Delbna Bethra; Delbna Mór"
+  ],
+  "span": "From the fifth century to the twelfth",
+  "lands": "Several lands in the midlands and Connacht. Delbna Bethra lay on the east bank of the Shannon round Clonmacnoise.",
+  "summary": "The Delbna were an old people settled in seven lands from Meath to Galway. They claimed descent from Lugaid Delbáeth, who was told by a druid to light a fire, and five streams of flame burst from it, one for each of his sons. On the land of Delbna Bethra stood Clonmacnoise.",
+  "witnesses": [
+   "The genealogies.",
+   "Annals of Clonmacnoise."
+  ],
+  "timeline": [
+   {
+    "when": "c. 548",
+    "year": 548,
+    "text": "Clonmacnoise is founded in Delbna Bethra."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -7.88,
+      53.11
+     ],
+     [
+      -7.99,
+      53.0
+     ],
+     [
+      -8.03,
+      52.99
+     ],
+     [
+      -8.07,
+      52.98
+     ],
+     [
+      -8.09,
+      52.99
+     ],
+     [
+      -8.1,
+      53.0
+     ],
+     [
+      -8.14,
+      53.12
+     ],
+     [
+      -8.17,
+      53.22
+     ],
+     [
+      -8.18,
+      53.27
+     ],
+     [
+      -8.17,
+      53.3
+     ],
+     [
+      -8.14,
+      53.32
+     ],
+     [
+      -8.03,
+      53.37
+     ],
+     [
+      -7.93,
+      53.45
+     ],
+     [
+      -7.89,
+      53.5
+     ],
+     [
+      -7.88,
+      53.5
+     ],
+     [
+      -7.85,
+      53.5
+     ],
+     [
+      -7.84,
+      53.5
+     ],
+     [
+      -7.83,
+      53.48
+     ],
+     [
+      -7.82,
+      53.44
+     ],
+     [
+      -7.8,
+      53.29
+     ],
+     [
+      -7.78,
+      53.22
+     ],
+     [
+      -7.79,
+      53.18
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

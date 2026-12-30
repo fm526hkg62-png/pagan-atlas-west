@@ -1,0 +1,133 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "graioceli",
+  "order": 237,
+  "name": "Graioceli",
+  "native": "Graioceli",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 45.2,
+   "lon": 6.95
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Graioceli (Caesar)",
+   "Ocelum"
+  ],
+  "span": "First century BCE",
+  "lands": "The high valleys under the Mont Cenis, on the way from Susa into Gaul.",
+  "summary": "In 58 BCE the Graioceli, with the Ceutrones and the Caturiges, 'seized the higher ground' and tried to bar Caesar's road over the Alps with five legions. He beat them off in several fights. Ocelum, where his march began, was the last town of the nearer province.",
+  "witnesses": [
+   "Caesar, Gallic War I.10."
+  ],
+  "timeline": [
+   {
+    "when": "58 BCE",
+    "year": -58,
+    "text": "The Graioceli try to bar Caesar's road over the Alps."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.75,
+      45.12
+     ],
+     [
+      6.74,
+      45.15
+     ],
+     [
+      6.74,
+      45.19
+     ],
+     [
+      6.74,
+      45.32
+     ],
+     [
+      6.76,
+      45.36
+     ],
+     [
+      6.82,
+      45.41
+     ],
+     [
+      6.88,
+      45.44
+     ],
+     [
+      7.07,
+      45.48
+     ],
+     [
+      7.12,
+      45.47
+     ],
+     [
+      7.17,
+      45.44
+     ],
+     [
+      7.17,
+      45.42
+     ],
+     [
+      7.07,
+      45.21
+     ],
+     [
+      7.05,
+      45.19
+     ],
+     [
+      7.0,
+      45.15
+     ],
+     [
+      6.96,
+      45.13
+     ],
+     [
+      6.87,
+      45.06
+     ],
+     [
+      6.85,
+      45.06
+     ],
+     [
+      6.83,
+      45.06
+     ],
+     [
+      6.8,
+      45.07
+     ],
+     [
+      6.78,
+      45.09
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Graioceli is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Graioceli is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Graioceli is told here.",
+   "rite": "No rite peculiar to the Graioceli is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Graioceli is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

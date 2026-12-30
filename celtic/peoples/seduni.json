@@ -1,0 +1,174 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "seduni",
+  "order": 94,
+  "name": "Seduni",
+  "native": "Seduni",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 46.23,
+   "lon": 7.45
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Seduni (Caesar, Livy)",
+   "Sedunum (Sion)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "The middle Valais round Sion.",
+  "summary": "The Seduni held the central Valais, and Sion bears their name. With the Veragri they fought Galba at Octodurus in 57 BCE, and Livy names them as the people who knew the god Poeninus. Under Augustus they set up a stone at Sion in honour of the emperor as their patron. A stone from Lens above Sion names their goddess Cantismerta.",
+  "witnesses": [
+   "Caesar, Gallic War III.1-6.",
+   "Livy XXI.38.",
+   "CIL XII 136."
+  ],
+  "timeline": [
+   {
+    "when": "57 BCE",
+    "year": -57,
+    "text": "The Seduni attack Galba's camp."
+   },
+   {
+    "when": "8-6 BCE",
+    "year": -8,
+    "text": "The city of the Seduni honours Augustus."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.8,
+      45.95
+     ],
+     [
+      7.73,
+      45.95
+     ],
+     [
+      7.46,
+      45.95
+     ],
+     [
+      7.43,
+      45.95
+     ],
+     [
+      7.41,
+      45.97
+     ],
+     [
+      7.35,
+      46.05
+     ],
+     [
+      7.32,
+      46.06
+     ],
+     [
+      7.28,
+      46.11
+     ],
+     [
+      7.16,
+      46.29
+     ],
+     [
+      7.2,
+      46.38
+     ],
+     [
+      7.24,
+      46.4
+     ],
+     [
+      7.41,
+      46.45
+     ],
+     [
+      7.49,
+      46.5
+     ],
+     [
+      7.51,
+      46.52
+     ],
+     [
+      7.58,
+      46.52
+     ],
+     [
+      7.62,
+      46.52
+     ],
+     [
+      7.65,
+      46.5
+     ],
+     [
+      7.67,
+      46.48
+     ],
+     [
+      7.69,
+      46.44
+     ],
+     [
+      7.7,
+      46.35
+     ],
+     [
+      7.79,
+      45.97
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Seduni has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place of the Seduni has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page.",
+   "rite": "No rite of the Seduni has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: CIL XII 131 Lens"
+   ],
+   "scholarship": [
+    "Wiblé 2008"
+   ],
+   "place": {
+    "name": "Lens above Sion",
+    "lat": 46.282,
+    "lon": 7.45,
+    "exact": false
+   },
+   "id": "ec-cantismerta",
+   "name": "Cantismerta",
+   "forms": [
+    "Cantismerta"
+   ],
+   "line": "A goddess of the Valais, kin by name to Rosmerta.",
+   "text": "A stone found in 1858 by the chapel of Saint-Clément at Lens, above Sion, is dedicated to the goddess Cantismerta by Lucius Quartillius Quartinus. Her name holds the same word smert-, 'to provide', as that of Rosmerta. She is named nowhere else.",
+   "links": [
+    "gl-rosmerta"
+   ]
+  }
+ ]
+}

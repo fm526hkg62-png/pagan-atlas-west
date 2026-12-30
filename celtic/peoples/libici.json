@@ -1,0 +1,167 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "libici",
+  "order": 295,
+  "name": "Libici",
+  "native": "Libici; Libui",
+  "family": "Celtic",
+  "branch": "Cisalpine Gaulish",
+  "centre": {
+   "lat": 45.33,
+   "lon": 8.42
+  },
+  "years": [
+   -400,
+   -50
+  ],
+  "forms": [
+   "Libici (Pliny)",
+   "Libui (Livy)",
+   "Lebekioi (Polybius)"
+  ],
+  "span": "Fourth to first century BCE",
+  "lands": "The plain about Vercelli on the river Sesia, at the foot of the western Alps.",
+  "summary": "The Libici were among the first Gauls to settle in Italy. Polybius sets them by the springs of the Po, and Livy has them cross the Alps with the Salluvii and settle beside the old Laevi on the Ticino. Pliny gives them Vercellae. In their country stood the boundary stone of Vercelli, which gave a field to gods and men together.",
+  "witnesses": [
+   "Polybius II.17.4",
+   "Livy V.35.2",
+   "Pliny, Natural History III.124"
+  ],
+  "timeline": [
+   {
+    "when": "c. 400 BCE",
+    "year": -400,
+    "text": "The Libici settle about the Sesia."
+   },
+   {
+    "when": "c. 100 BCE",
+    "year": -100,
+    "text": "The boundary stone of Vercelli is set up."
+   }
+  ],
+  "absences": {
+   "god": "The Gaulish word for 'gods and men' stands on the stone of Vercelli, told under Sacred Sites. No god of the Libici is named.",
+   "festival": "No feast of the Libici has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Libici has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls of Italy.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls of Italy."
+  },
+  "territory": {
+   "around": -300,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      8.62,
+      45.04
+     ],
+     [
+      8.39,
+      45.16
+     ],
+     [
+      8.35,
+      45.19
+     ],
+     [
+      8.32,
+      45.21
+     ],
+     [
+      8.31,
+      45.24
+     ],
+     [
+      8.34,
+      45.51
+     ],
+     [
+      8.37,
+      45.51
+     ],
+     [
+      8.39,
+      45.5
+     ],
+     [
+      8.45,
+      45.46
+     ],
+     [
+      8.47,
+      45.42
+     ],
+     [
+      8.56,
+      45.37
+     ],
+     [
+      8.6,
+      45.3
+     ],
+     [
+      8.63,
+      45.28
+     ],
+     [
+      8.65,
+      45.22
+     ],
+     [
+      8.65,
+      45.17
+     ],
+     [
+      8.65,
+      45.11
+     ],
+     [
+      8.65,
+      45.07
+     ],
+     [
+      8.64,
+      45.05
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    -50
+   ],
+   "recorded": "early 1st century BCE",
+   "sources": [
+    "gaulish: stone of Vercelli, RIG II.1 E-2"
+   ],
+   "scholarship": [
+    "Lejeune 1971",
+    "Kruta 2000"
+   ],
+   "place": {
+    "name": "Vercelli",
+    "lat": 45.335,
+    "lon": 8.442,
+    "exact": true
+   },
+   "id": "fu-vercelli",
+   "name": "The field common to gods and men",
+   "forms": [
+    "atom teuoxtonion"
+   ],
+   "short": "The stone of Vercelli",
+   "line": "A boundary stone in Latin and Gaulish that founds a holy field.",
+   "text": "A boundary stone found in 1960 by the river Sesia at Vercelli bears one text in Latin and one in Gaulish. Acisius Argantocomaterecus gave a field 'common to gods and men', and marked it with four stones. The Gaulish text calls it atom teuoxtonion, a word that joins the names for gods and for men. It is the only holy precinct of the Gauls of Italy whose founding deed survives. The giver's second name means 'he who measures the silver', the title of a magistrate.",
+   "links": [
+    "lp-writing",
+    "ct-nemeton"
+   ]
+  }
+ ]
+}

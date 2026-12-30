@@ -1,0 +1,288 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "cornovii",
+  "order": 146,
+  "name": "Cornovii",
+  "native": "Cornovii",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 52.75,
+   "lon": -2.6
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "forms": [
+   "Cornovii (Ptolemy)",
+   "Viroconium Cornoviorum (Wroxeter)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "Shropshire, Cheshire and parts of Staffordshire, on the upper Severn and the Dee.",
+  "summary": "The Cornovii, 'the people of the horn', lived in the hill forts of the Welsh border, among them the Wrekin, and worked the salt of Cheshire. Their town at Wroxeter became the fourth city of Roman Britain. They made no coins and little pottery and are almost silent in the record. A peat bog on their northern edge has kept the body of a man killed with great ceremony about the time of the conquest. The English who later held their land called themselves the dwellers by the Wrekin.",
+  "witnesses": [
+   "Ptolemy II.3.11.",
+   "Excavations at Wroxeter; Lindow Moss."
+  ],
+  "timeline": [
+   {
+    "when": "c. 58 CE",
+    "year": 58,
+    "text": "A legion is stationed at Wroxeter."
+   },
+   {
+    "when": "c. 130",
+    "year": 130,
+    "text": "The forum of Viroconium is dedicated."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -2.86,
+      52.93
+     ],
+     [
+      -2.83,
+      53.22
+     ],
+     [
+      -2.81,
+      53.31
+     ],
+     [
+      -2.7,
+      53.35
+     ],
+     [
+      -2.79,
+      53.35
+     ],
+     [
+      -2.77,
+      53.38
+     ],
+     [
+      -2.75,
+      53.4
+     ],
+     [
+      -2.71,
+      53.42
+     ],
+     [
+      -2.64,
+      53.42
+     ],
+     [
+      -2.62,
+      53.42
+     ],
+     [
+      -2.57,
+      53.39
+     ],
+     [
+      -2.52,
+      53.38
+     ],
+     [
+      -2.36,
+      53.4
+     ],
+     [
+      -2.24,
+      53.42
+     ],
+     [
+      -2.16,
+      53.4
+     ],
+     [
+      -2.11,
+      53.34
+     ],
+     [
+      -2.1,
+      53.24
+     ],
+     [
+      -2.13,
+      53.09
+     ],
+     [
+      -2.14,
+      52.98
+     ],
+     [
+      -2.13,
+      52.88
+     ],
+     [
+      -2.11,
+      52.8
+     ],
+     [
+      -2.07,
+      52.75
+     ],
+     [
+      -2.05,
+      52.7
+     ],
+     [
+      -2.06,
+      52.65
+     ],
+     [
+      -2.1,
+      52.61
+     ],
+     [
+      -2.29,
+      52.48
+     ],
+     [
+      -2.51,
+      52.31
+     ],
+     [
+      -2.59,
+      52.23
+     ],
+     [
+      -2.61,
+      52.2
+     ],
+     [
+      -2.64,
+      52.17
+     ],
+     [
+      -2.67,
+      52.14
+     ],
+     [
+      -2.78,
+      52.09
+     ],
+     [
+      -2.89,
+      52.05
+     ],
+     [
+      -3.02,
+      52.09
+     ],
+     [
+      -3.16,
+      52.15
+     ],
+     [
+      -3.26,
+      52.2
+     ],
+     [
+      -3.29,
+      52.22
+     ],
+     [
+      -3.31,
+      52.26
+     ],
+     [
+      -3.33,
+      52.3
+     ],
+     [
+      -3.34,
+      52.35
+     ],
+     [
+      -3.35,
+      52.47
+     ],
+     [
+      -3.34,
+      52.55
+     ],
+     [
+      -3.32,
+      52.59
+     ],
+     [
+      -3.27,
+      52.66
+     ],
+     [
+      -3.24,
+      52.69
+     ],
+     [
+      -3.15,
+      52.75
+     ],
+     [
+      -3.05,
+      52.8
+     ],
+     [
+      -2.92,
+      52.84
+     ],
+     [
+      -2.87,
+      52.9
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Cornovii has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Britons.",
+   "festival": "No feast of the Cornovii has an entry of its own. See the other headings of this page.",
+   "site": "No holy place of the Cornovii has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page. Holy places of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    -50,
+    120
+   ],
+   "recorded": "1st century BCE or CE",
+   "sources": [
+    "archaeology: Lindow Moss"
+   ],
+   "scholarship": [
+    "Stead, Bourke and Brothwell 1986",
+    "Joy 2009",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "Lindow Moss near Wilmslow",
+    "lat": 53.323,
+    "lon": -2.268,
+    "exact": true
+   },
+   "id": "od-lindow",
+   "name": "The man of Lindow Moss",
+   "line": "A young man struck, strangled and cut, and laid face down in a bog pool.",
+   "text": "In August 1984 peat cutters on Lindow Moss found the upper half of a man in his twenties. His nails were trimmed and his hands unused to rough work. He had eaten a griddle cake of mixed grains, part of it burned, and there were grains of mistletoe pollen in his gut. He had been struck twice on the crown of the head with a narrow axe, a cord of sinew had been twisted tight round his neck, his throat had been cut, and he was put naked, but for a band of fox fur on his arm, face down in a pool. Three deaths were dealt to one man. Many hold him a sacrifice made to the gods at a time of great danger, perhaps the Roman advance.",
+   "contested": "Some forensic scholars read the neck cord as a necklace and the injuries as an ordinary killing. The dating by radiocarbon ranges from the first century BCE to the second century CE.",
+   "links": [
+    "gl-sacrifice",
+    "gl-mistletoe",
+    "ct-three"
+   ]
+  }
+ ]
+}

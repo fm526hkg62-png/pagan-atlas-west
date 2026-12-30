@@ -1,0 +1,413 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "arevaci",
+  "order": 120,
+  "name": "Arevaci",
+  "native": "Arevaci",
+  "family": "Celtic",
+  "branch": "Celtiberian",
+  "centre": {
+   "lat": 41.75,
+   "lon": -2.6
+  },
+  "years": [
+   -400,
+   300
+  ],
+  "absences": {
+   "rite": "The place of sacrifice cut in the rock at Termes is told under Sacred Sites.",
+   "festival": "No feast of the Arevaci has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Celtiberians.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Celtiberians."
+  },
+  "forms": [
+   "Arevaci; Arvaci (Livy, Pliny)",
+   "Arouakoi (Polybius, Appian)"
+  ],
+  "span": "From the fourth century BCE to the third century",
+  "lands": "The upper Duero, with the towns of Numantia, Uxama, Termes and Clunia.",
+  "summary": "The Arevaci were the strongest of the Celtiberians. Their town of Numantia beat off Roman armies for twenty years and fell to Scipio only by famine in 133 BCE, when the last defenders chose death. Its painted pottery shows the dances, the horse-headed figures and the vultures of their religion, and the rock town of Termes has a place of sacrifice cut in the stone.",
+  "witnesses": [
+   "Appian, Spanish Wars 45-98.",
+   "Pliny, Natural History III.27.",
+   "Excavations at Numantia from 1905, Tiermes and Clunia."
+  ],
+  "timeline": [
+   {
+    "when": "153 BCE",
+    "year": -153,
+    "text": "The Arevaci shelter the people of Segeda and defeat Nobilior."
+   },
+   {
+    "when": "137 BCE",
+    "year": -137,
+    "text": "The consul Mancinus surrenders to Numantia."
+   },
+   {
+    "when": "133 BCE",
+    "year": -133,
+    "text": "Scipio starves out Numantia."
+   }
+  ],
+  "territory": {
+   "around": -150,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.92,
+      40.72
+     ],
+     [
+      -4.03,
+      40.71
+     ],
+     [
+      -4.1,
+      40.73
+     ],
+     [
+      -4.22,
+      40.83
+     ],
+     [
+      -4.23,
+      40.92
+     ],
+     [
+      -4.21,
+      41.08
+     ],
+     [
+      -4.18,
+      41.17
+     ],
+     [
+      -4.12,
+      41.26
+     ],
+     [
+      -4.03,
+      41.35
+     ],
+     [
+      -3.91,
+      41.43
+     ],
+     [
+      -3.83,
+      41.52
+     ],
+     [
+      -3.78,
+      41.6
+     ],
+     [
+      -3.77,
+      41.68
+     ],
+     [
+      -3.78,
+      41.76
+     ],
+     [
+      -3.79,
+      41.87
+     ],
+     [
+      -3.79,
+      41.9
+     ],
+     [
+      -3.74,
+      41.94
+     ],
+     [
+      -3.56,
+      42.05
+     ],
+     [
+      -3.49,
+      42.07
+     ],
+     [
+      -3.42,
+      42.06
+     ],
+     [
+      -3.35,
+      42.04
+     ],
+     [
+      -3.2,
+      41.9
+     ],
+     [
+      -3.17,
+      41.85
+     ],
+     [
+      -3.12,
+      41.79
+     ],
+     [
+      -2.93,
+      41.66
+     ],
+     [
+      -2.86,
+      41.68
+     ],
+     [
+      -2.83,
+      41.7
+     ],
+     [
+      -2.79,
+      41.73
+     ],
+     [
+      -2.68,
+      41.87
+     ],
+     [
+      -2.64,
+      41.89
+     ],
+     [
+      -2.62,
+      41.9
+     ],
+     [
+      -2.57,
+      41.89
+     ],
+     [
+      -2.52,
+      41.89
+     ],
+     [
+      -2.23,
+      41.98
+     ],
+     [
+      -2.16,
+      41.98
+     ],
+     [
+      -2.12,
+      41.94
+     ],
+     [
+      -2.08,
+      41.87
+     ],
+     [
+      -2.07,
+      41.77
+     ],
+     [
+      -2.08,
+      41.68
+     ],
+     [
+      -2.1,
+      41.61
+     ],
+     [
+      -2.15,
+      41.55
+     ],
+     [
+      -2.32,
+      41.43
+     ],
+     [
+      -2.47,
+      41.24
+     ],
+     [
+      -2.69,
+      40.99
+     ],
+     [
+      -2.73,
+      40.95
+     ],
+     [
+      -2.86,
+      40.74
+     ],
+     [
+      -2.89,
+      40.7
+     ],
+     [
+      -2.92,
+      40.69
+     ],
+     [
+      -2.94,
+      40.68
+     ],
+     [
+      -2.98,
+      40.69
+     ],
+     [
+      -3.05,
+      40.71
+     ],
+     [
+      -3.22,
+      40.79
+     ],
+     [
+      -3.34,
+      40.81
+     ],
+     [
+      -3.47,
+      40.81
+     ],
+     [
+      -3.62,
+      40.79
+     ],
+     [
+      -3.78,
+      40.74
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -300,
+    100
+   ],
+   "recorded": "2nd-1st century BCE",
+   "scholarship": [
+    "Jimeno 2005",
+    "Wattenberg 1963",
+    "Sopeña 2005"
+   ],
+   "id": "rb-numantia",
+   "name": "Numantia",
+   "place": {
+    "name": "Numantia at Garray",
+    "lat": 41.81,
+    "lon": -2.444,
+    "exact": true
+   },
+   "sources": [
+    "appian: Spanish Wars 95-98",
+    "archaeology: Numantia"
+   ],
+   "line": "The hill town of the last stand, and the painted vases that show its rites.",
+   "text": "Numantia stood on a low hill where two rivers join the Duero. Scipio ringed it with nine kilometres of wall and seven forts. At the end of the siege, Appian says, the people ate hides and then the dead, and most killed themselves, 'each in his own way', before the surrender. In the ruins were found hundreds of vases painted in black, white and red: warriors in single combat, a man in a horse's head and tail, dancers with their arms sheathed in bulls' horns, women in tall headdresses, fish, birds and the dead beneath the vulture. In the cemetery the swords were bent and laid with the ashes, and only a little burnt bone was put in each grave.",
+   "links": [
+    "cd-vultures"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -300,
+    100
+   ],
+   "recorded": "2nd-1st century BCE",
+   "scholarship": [
+    "Jimeno 2005",
+    "Wattenberg 1963",
+    "Sopeña 2005"
+   ],
+   "id": "rb-termes",
+   "name": "The rock sanctuary of Termes",
+   "place": {
+    "name": "Tiermes",
+    "lat": 41.332,
+    "lon": -3.148,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Tiermes"
+   ],
+   "line": "A town cut into red sandstone, with a stepped rock for sacrifice at its edge.",
+   "text": "Termes, 1,200 metres up on the edge of the Arevacan country, is carved out of the living rock: gates, streets, houses and stairways. At the southern end, beside the old way up, a platform of rock is cut with basins, channels and a flight of steps, and animal bones and knives were found at its foot. It is held to be the place of sacrifice of the Celtiberian town. A rock-cut bank of seats near it may have held the assembly. Bronze votive bulls come from the same site.",
+   "links": [
+    "vk-ulaca"
+   ],
+   "short": "Termes"
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: the cave of La Griega"
+   ],
+   "scholarship": [
+    "Marco Simón 2005"
+   ],
+   "place": {
+    "name": "The cave of La Griega at Pedraza",
+    "lat": 41.13,
+    "lon": -3.81,
+    "exact": false
+   },
+   "id": "rb-nemedus",
+   "name": "Nemedus in the cave of La Griega",
+   "forms": [
+    "Nemedus Augustus"
+   ],
+   "short": "Nemedus",
+   "line": "Visitors wrote a god's name beside engravings of the Ice Age.",
+   "text": "In the cave of La Griega at Pedraza visitors of the Roman age scratched more than a hundred short texts on the rock, beside horses engraved in the Ice Age. Some name Nemedus Augustus, a god whose name holds nemeton, the holy place. The cave with its ancient pictures was itself the sanctuary.",
+   "links": [
+    "ct-nemeton"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: Clunia"
+   ],
+   "scholarship": [
+    "Olivares 2002",
+    "Marco Simón 2005"
+   ],
+   "place": {
+    "name": "Clunia",
+    "lat": 41.78,
+    "lon": -3.37,
+    "exact": true
+   },
+   "id": "rb-matres",
+   "name": "The Mothers at Clunia",
+   "forms": [
+    "Matres",
+    "Matres Brigeacae",
+    "Matres Gallaicae"
+   ],
+   "line": "Altars to the Mothers of two peoples in a Celtiberian town.",
+   "text": "At Clunia several altars are given to the Mothers. Some name them alone, one names the Matres Brigeacae and another the Matres Gallaicae, the Mothers of the Callaeci. The Mothers are rare in Spain and nearly all their stones are in Celtiberia. Here, as on the Rhine, each people or place had its own.",
+   "links": [
+    "gl-matres",
+    "vj-duillae"
+   ]
+  }
+ ]
+}

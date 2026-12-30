@@ -1,0 +1,132 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "ambibarii",
+  "order": 235,
+  "name": "Ambibarii",
+  "native": "Ambibarii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 48.4,
+   "lon": -0.65
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Ambibarii (Caesar)"
+  ],
+  "span": "First century BCE",
+  "lands": "Among the states 'that touch the Ocean'. The place is not known, and the map sets them between the Abrincatui and the Diablintes.",
+  "summary": "Caesar names the Ambibarii among the Armorican states that were to send men to Alesia in 52 BCE, with the Coriosolites, Redones, Caleti, Osismii, Lemovices and Unelli. They are named nowhere else.",
+  "witnesses": [
+   "Caesar, Gallic War VII.75."
+  ],
+  "timeline": [
+   {
+    "when": "52 BCE",
+    "year": -52,
+    "text": "The Ambibarii are called up with the Armorican states."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.6,
+      48.29
+     ],
+     [
+      -0.72,
+      48.24
+     ],
+     [
+      -0.76,
+      48.21
+     ],
+     [
+      -0.85,
+      48.13
+     ],
+     [
+      -0.89,
+      48.12
+     ],
+     [
+      -0.92,
+      48.14
+     ],
+     [
+      -0.95,
+      48.19
+     ],
+     [
+      -0.98,
+      48.41
+     ],
+     [
+      -0.93,
+      48.47
+     ],
+     [
+      -0.77,
+      48.67
+     ],
+     [
+      -0.74,
+      48.7
+     ],
+     [
+      -0.72,
+      48.72
+     ],
+     [
+      -0.63,
+      48.7
+     ],
+     [
+      -0.43,
+      48.67
+     ],
+     [
+      -0.41,
+      48.65
+     ],
+     [
+      -0.37,
+      48.59
+     ],
+     [
+      -0.38,
+      48.54
+     ],
+     [
+      -0.47,
+      48.43
+     ],
+     [
+      -0.5,
+      48.38
+     ],
+     [
+      -0.57,
+      48.34
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Ambibarii is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Ambibarii is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Ambibarii is told here. Holy places of their kin are told on the page of the Armorican peoples.",
+   "rite": "No rite peculiar to the Ambibarii is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Ambibarii is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,178 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "abrincatui",
+  "order": 83,
+  "name": "Abrincatui",
+  "native": "Abrincatui",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 48.65,
+   "lon": -1.2
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Abrincatui (Pliny, Ptolemy)",
+   "Ingena; Legedia (Avranches)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "The south-west of the Cotentin round the bay of Mont-Saint-Michel.",
+  "summary": "The Abrincatui were a small people on the bay that now holds Mont-Saint-Michel. Avranches keeps their name. Caesar does not name them, and they may have been counted with the Unelli in his day. The mount in the bay was called Mons Tumba, 'the tomb hill', before the archangel's church was built on it in 708. No god of theirs is recorded.",
+  "witnesses": [
+   "Pliny, Natural History IV.107.",
+   "Ptolemy II.8."
+  ],
+  "timeline": [
+   {
+    "when": "708",
+    "year": 708,
+    "text": "Bishop Aubert of Avranches founds the oratory on Mons Tumba."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.43,
+      48.35
+     ],
+     [
+      -1.48,
+      48.34
+     ],
+     [
+      -1.52,
+      48.35
+     ],
+     [
+      -1.62,
+      48.41
+     ],
+     [
+      -1.7,
+      48.46
+     ],
+     [
+      -1.73,
+      48.5
+     ],
+     [
+      -1.75,
+      48.55
+     ],
+     [
+      -1.77,
+      48.62
+     ],
+     [
+      -1.36,
+      48.64
+     ],
+     [
+      -1.55,
+      48.75
+     ],
+     [
+      -1.6,
+      48.84
+     ],
+     [
+      -1.48,
+      48.87
+     ],
+     [
+      -1.29,
+      48.93
+     ],
+     [
+      -1.23,
+      48.96
+     ],
+     [
+      -1.16,
+      49.01
+     ],
+     [
+      -1.1,
+      49.02
+     ],
+     [
+      -1.07,
+      49.01
+     ],
+     [
+      -0.96,
+      48.93
+     ],
+     [
+      -0.87,
+      48.89
+     ],
+     [
+      -0.82,
+      48.85
+     ],
+     [
+      -0.78,
+      48.78
+     ],
+     [
+      -0.77,
+      48.74
+     ],
+     [
+      -0.78,
+      48.69
+     ],
+     [
+      -0.81,
+      48.63
+     ],
+     [
+      -0.86,
+      48.56
+     ],
+     [
+      -0.98,
+      48.41
+     ],
+     [
+      -1.15,
+      48.43
+     ],
+     [
+      -1.22,
+      48.43
+     ],
+     [
+      -1.28,
+      48.42
+     ],
+     [
+      -1.33,
+      48.4
+     ],
+     [
+      -1.38,
+      48.37
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Abrincatui is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Abrincatui is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Abrincatui is told here. Holy places of their kin are told on the page of the Armorican peoples.",
+   "rite": "No rite peculiar to the Abrincatui is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Abrincatui is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

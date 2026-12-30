@@ -1,0 +1,155 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "cisalpine-gauls",
+  "order": 9,
+  "name": "Gauls of Italy",
+  "native": "",
+  "family": "Celtic",
+  "branch": "Gaulish and Lepontic",
+  "centre": {
+   "lat": 45.2,
+   "lon": 10.0
+  },
+  "years": [
+   -600,
+   -50
+  ],
+  "forms": [
+   "Galli (Livy); Galli Cisalpini (the Roman name)",
+   "Keltoi; Galatai (Polybius)",
+   "Gallia Cisalpina, 'Gaul on this side of the Alps'"
+  ],
+  "span": "From the sixth century BCE, when Celtic is first written by the lakes, to the Roman settlement of the second and first centuries BCE",
+  "lands": "The plain of the Po from the Alps to the Apennines and down the Adriatic coast to Ancona.",
+  "summary": "Livy and Polybius tell that Gaulish peoples crossed the Alps in waves, drove the Etruscans from the plain of the Po and settled it from Milan to the Adriatic. In 387 BCE or near it the Senones took Rome. For two centuries the Gauls of Italy were Rome's most feared enemies, until the Boii were broken in 191. Their holy places were temples where golden standards were kept and spoils and the heads of enemies laid up. Their descendants became Romans, and among them Virgil and Catullus were born on what had been Gaulish land. Each people has its own page.",
+  "witnesses": [
+   "Polybius II.14-35.",
+   "Livy V.33-49 and books XXI-XXXVI.",
+   "Graves and inscriptions of Lombardy, Emilia and the Marche."
+  ],
+  "timeline": [
+   {
+    "when": "c. 600 BCE",
+    "year": -600,
+    "text": "Lepontic, a Celtic tongue, is written round the lakes."
+   },
+   {
+    "when": "by about 400 BCE",
+    "year": -400,
+    "text": "Insubres, Cenomani, Boii, Lingones and Senones hold the plain."
+   },
+   {
+    "when": "c. 387 BCE",
+    "year": -387,
+    "text": "The sack of Rome."
+   },
+   {
+    "when": "225 BCE",
+    "year": -225,
+    "text": "The Gauls are beaten at Telamon."
+   },
+   {
+    "when": "191 BCE",
+    "year": -191,
+    "text": "The Boii submit."
+   },
+   {
+    "when": "49 BCE",
+    "year": -49,
+    "text": "The people north of the Po receive Roman citizenship."
+   }
+  ],
+  "territory": {
+   "around": -300,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "absences": {
+   "god": "The gods and spirits that are recorded stand on the page of the Cenomani of Italy, one of the peoples beneath this one.",
+   "festival": "No feast of the Gauls of Italy has an entry of its own. See the other headings of this page.",
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Lepontii, the Insubres and the Boii of Italy."
+  },
+  "covers": [
+   "lepontii",
+   "insubres",
+   "cenomani-italy",
+   "boii-italy",
+   "lingones-italy",
+   "senones-italy",
+   "anares",
+   "libici",
+   "orobii",
+   "vertamocori",
+   "carni"
+  ],
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    -600,
+    -380
+   ],
+   "recorded": "c. 20 BCE",
+   "sources": [
+    "livy: V.33-35",
+    "polybius: II.17",
+    "pliny: XII.5"
+   ],
+   "scholarship": [
+    "Kruta 2000",
+    "Williams 2001"
+   ],
+   "id": "cs-crossing",
+   "name": "The crossing of the Alps",
+   "forms": [
+    "Bellovesus",
+    "Elitovius",
+    "Arruns of Clusium"
+   ],
+   "kind": "tale",
+   "line": "How the Gauls came into Italy, drawn by wine and led by the gods.",
+   "text": "Two stories were told. In one a man of Clusium, Arruns, whose wife had been taken by a powerful youth, carried wine over the Alps to tempt the Gauls into avenging him. Pliny names a Helvetian smith, Helico, who had worked in Rome and brought home dried figs, grapes, oil and wine. In the other, older in Livy's reckoning, Bellovesus led the surplus of seven peoples over the passes with the favour of the gods, defeated the Etruscans by the Ticino and founded Milan. After him came the Cenomani under Elitovius, then the Libui and the Salluvii, then the Boii and Lingones over the Poenine pass, and last the Senones. Each people took its land in the order of its coming.",
+   "links": [
+    "bg-ambigatus",
+    "in-mediolanum",
+    "eg-brennus"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -225,
+    -225
+   ],
+   "recorded": "c. 150 BCE",
+   "sources": [
+    "polybius: II.28-31"
+   ],
+   "scholarship": [
+    "Kruta 2000"
+   ],
+   "place": {
+    "name": "Telamon on the coast of Etruria",
+    "lat": 42.555,
+    "lon": 11.133,
+    "exact": false
+   },
+   "id": "cs-gaesatae",
+   "name": "The naked spearmen at Telamon",
+   "forms": [
+    "Gaisatai"
+   ],
+   "line": "Warriors from beyond the Alps who fought without clothes, in gold alone.",
+   "text": "In 225 BCE the Insubres and Boii called in the Gaesatae, spearmen from the Rhône and the Alps who served for hire. At Telamon, Polybius says, the Insubres and Boii wore trousers and light cloaks, 'but the Gaesatae, from love of glory and daring, threw these off and stood in front of the whole army naked, with nothing but their arms'. The sight and the din were terrifying, 'for there were countless horns and trumpets, and the whole army shouting its war cry together', and the men of the front ranks were in the prime of life and adorned with gold torcs and armlets. Polybius adds that they thought the brambles on the ground would catch in their clothes. Many scholars see in the nakedness an offering of the self to the gods of war, and the figure of the naked warrior with torc and horn is found in Celtic art from Italy to Bohemia.",
+   "links": [
+    "ct-torc",
+    "lm-tintignac"
+   ],
+   "short": "Telamon"
+  }
+ ]
+}

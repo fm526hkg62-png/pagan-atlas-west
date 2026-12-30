@@ -1,0 +1,171 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "salassi",
+  "order": 100,
+  "name": "Salassi",
+  "native": "Salassi",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 45.72,
+   "lon": 7.4
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "god": "The god Poeninus of the Great Saint Bernard is told with the Veragri.",
+   "site": "The sanctuary of Poeninus on the Great Saint Bernard, at the head of their valley, is told on the page of the Veragri.",
+   "festival": "No feast peculiar to the Salassi is told here. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite peculiar to the Salassi is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Salassi is told here. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Salassi (Polybius, Strabo, Livy)"
+  ],
+  "span": "From the second century BCE to their conquest in 25 BCE",
+  "lands": "The valley of Aosta, between the Great and the Little Saint Bernard.",
+  "summary": "The Salassi held the valley of the Dora Baltea and both passes above it. They washed gold from the river and fought Rome for a century over the water. In 25 BCE Varro Murena conquered them, sold thirty-six thousand into slavery and founded Aosta in their land. The god Poeninus of the Great Saint Bernard, on their northern border, is told with the Veragri.",
+  "witnesses": [
+   "Strabo IV.6.7.",
+   "Cassius Dio LIII.25.",
+   "Livy, Periochae 53 and 135."
+  ],
+  "timeline": [
+   {
+    "when": "143 BCE",
+    "year": -143,
+    "text": "Appius Claudius attacks the Salassi for their gold."
+   },
+   {
+    "when": "25 BCE",
+    "year": -25,
+    "text": "The Salassi are conquered and Augusta Praetoria (Aosta) founded."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.1,
+      45.66
+     ],
+     [
+      7.12,
+      45.71
+     ],
+     [
+      7.15,
+      45.74
+     ],
+     [
+      7.27,
+      45.83
+     ],
+     [
+      7.31,
+      45.9
+     ],
+     [
+      7.34,
+      45.92
+     ],
+     [
+      7.38,
+      45.95
+     ],
+     [
+      7.42,
+      45.96
+     ],
+     [
+      7.51,
+      45.95
+     ],
+     [
+      7.76,
+      45.95
+     ],
+     [
+      7.81,
+      45.95
+     ],
+     [
+      7.9,
+      45.9
+     ],
+     [
+      7.96,
+      45.71
+     ],
+     [
+      7.97,
+      45.64
+     ],
+     [
+      7.97,
+      45.58
+     ],
+     [
+      7.96,
+      45.52
+     ],
+     [
+      7.94,
+      45.48
+     ],
+     [
+      7.89,
+      45.43
+     ],
+     [
+      7.83,
+      45.39
+     ],
+     [
+      7.75,
+      45.36
+     ],
+     [
+      7.52,
+      45.3
+     ],
+     [
+      7.49,
+      45.28
+     ],
+     [
+      7.48,
+      45.27
+     ],
+     [
+      7.19,
+      45.43
+     ],
+     [
+      7.12,
+      45.47
+     ],
+     [
+      7.11,
+      45.49
+     ],
+     [
+      7.09,
+      45.56
+     ],
+     [
+      7.09,
+      45.62
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,398 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "cantabri",
+  "order": 133,
+  "name": "Cantabri",
+  "native": "Cantabri",
+  "family": "Celtic",
+  "branch": "Hispano-Celtic",
+  "centre": {
+   "lat": 43.1,
+   "lon": -4.2
+  },
+  "years": [
+   -400,
+   400
+  ],
+  "forms": [
+   "Cantabri (Caesar, Pliny, Florus)",
+   "Kantabroi (Strabo)"
+  ],
+  "span": "From the fourth century BCE to the end of the fourth century",
+  "lands": "The mountains of the north coast between the Sella and the Asón, in Cantabria and the north of Palencia and Burgos.",
+  "summary": "The Cantabri were the last people of the peninsula to be conquered. Augustus came in person in 26 BCE and Agrippa finished the war in 19, after men had killed themselves and mothers their children rather than be taken. Strabo tells that prisoners nailed to crosses went on singing their hymn of victory. Among them, he says, the husband brought the dowry and daughters inherited. Great round stones carved with sun signs are their monuments, and an altar to their god Erudinus may be the latest dated dedication to any native god of the peninsula.",
+  "witnesses": [
+   "Strabo III.4.16-18.",
+   "Florus II.33.",
+   "Cassius Dio LIII.25, LIV.5, 11.",
+   "Horace, Odes III.4.34.",
+   "The stelae of Barros and Zurita; the altar of Pico Dobra."
+  ],
+  "timeline": [
+   {
+    "when": "26 BCE",
+    "year": -26,
+    "text": "Augustus opens the Cantabrian war."
+   },
+   {
+    "when": "19 BCE",
+    "year": -19,
+    "text": "Agrippa ends it."
+   },
+   {
+    "when": "161 or 399",
+    "year": 399,
+    "text": "Cornelius of the Aunigainum sets up an altar to Erudinus."
+   }
+  ],
+  "territory": {
+   "around": -150,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -4.84,
+      42.37
+     ],
+     [
+      -4.91,
+      42.38
+     ],
+     [
+      -4.97,
+      42.39
+     ],
+     [
+      -5.04,
+      42.42
+     ],
+     [
+      -5.1,
+      42.47
+     ],
+     [
+      -5.15,
+      42.52
+     ],
+     [
+      -5.19,
+      42.59
+     ],
+     [
+      -5.23,
+      42.76
+     ],
+     [
+      -5.24,
+      42.83
+     ],
+     [
+      -5.23,
+      42.9
+     ],
+     [
+      -5.22,
+      42.97
+     ],
+     [
+      -5.22,
+      43.05
+     ],
+     [
+      -5.23,
+      43.15
+     ],
+     [
+      -5.29,
+      43.41
+     ],
+     [
+      -5.27,
+      43.5
+     ],
+     [
+      -5.23,
+      43.52
+     ],
+     [
+      -4.48,
+      43.38
+     ],
+     [
+      -3.94,
+      43.48
+     ],
+     [
+      -3.78,
+      43.47
+     ],
+     [
+      -3.84,
+      43.45
+     ],
+     [
+      -3.81,
+      43.43
+     ],
+     [
+      -3.7,
+      43.47
+     ],
+     [
+      -3.66,
+      43.47
+     ],
+     [
+      -3.63,
+      43.45
+     ],
+     [
+      -3.6,
+      43.41
+     ],
+     [
+      -3.59,
+      43.35
+     ],
+     [
+      -3.58,
+      43.28
+     ],
+     [
+      -3.59,
+      43.2
+     ],
+     [
+      -3.62,
+      43.14
+     ],
+     [
+      -3.67,
+      43.08
+     ],
+     [
+      -3.86,
+      42.93
+     ],
+     [
+      -3.9,
+      42.92
+     ],
+     [
+      -4.01,
+      42.88
+     ],
+     [
+      -4.29,
+      42.55
+     ],
+     [
+      -4.39,
+      42.45
+     ],
+     [
+      -4.43,
+      42.43
+     ],
+     [
+      -4.49,
+      42.41
+     ],
+     [
+      -4.56,
+      42.43
+     ],
+     [
+      -4.6,
+      42.43
+     ],
+     [
+      -4.65,
+      42.42
+     ],
+     [
+      -4.77,
+      42.38
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Cantabri has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Cantabri has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Celts of Spain and Portugal."
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    300,
+    400
+   ],
+   "recorded": "161 or 399 CE",
+   "sources": [
+    "inscriptions: AE 1950, 26 Pico Dobra"
+   ],
+   "scholarship": [
+    "Iglesias Gil 1976",
+    "Olivares 2002"
+   ],
+   "place": {
+    "name": "Pico Dobra",
+    "lat": 43.27,
+    "lon": -4.07,
+    "exact": true
+   },
+   "id": "nf-erudinus",
+   "name": "Erudinus",
+   "forms": [
+    "Erudinus"
+   ],
+   "line": "A mountain god of Cantabria, honoured in 161 or in 399.",
+   "text": "On the summit of Pico Dobra, above Torrelavega, an altar was found in 1925. It reads, 'Cornelius, of the village of the Aunigainum, son of Cestius, set up this altar to the god Erudinus on the tenth day before the Kalends of August.' A last line names the consuls in shortened form, and it is hard to read. Read as Mallius and Eutropius it gives the year 399, when the emperors had forbidden every sacrifice, and this would be the last dated altar to a native god in Spain. Others read the consuls of the year 161. In either year a man of a native clan climbed a mountain of the north coast to pay his vow to the god of the height.",
+   "links": [
+    "tw-tilenus"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -300,
+    200
+   ],
+   "recorded": "3rd century BCE-2nd century",
+   "sources": [
+    "archaeology: stelae of Barros, Zurita and Lombera"
+   ],
+   "scholarship": [
+    "Peralta 2003"
+   ],
+   "place": {
+    "name": "The stele of Barros",
+    "lat": 43.283,
+    "lon": -4.075,
+    "exact": true
+   },
+   "id": "nf-stelae",
+   "name": "The great disc stones of Cantabria",
+   "line": "Round stones taller than a man, carved with wheeling suns, moons and the dead warrior.",
+   "text": "In the valley of the Besaya and by the Pas stand stone discs up to two metres across, each cut from one block. The stele of Barros, now the emblem of Cantabria, shows four crescents round a central disc inside rings. That of Zurita has on its other face a warrior lying under a vulture, with two armed men and a horse beside him. They may have marked burial places. The wheeling sun and the quartered moon may stand for the turning sky to which the vulture carried the fallen, as the Celtiberians believed.",
+   "links": [
+    "cd-vultures",
+    "gl-wheel"
+   ],
+   "short": "Cantabrian stelae"
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -100,
+    20
+   ],
+   "recorded": "c. 20 CE",
+   "sources": [
+    "strabo: III.4.17-18",
+    "silius: III.360-361"
+   ],
+   "scholarship": [
+    "Peralta 2003"
+   ],
+   "id": "nf-paean",
+   "name": "The song on the cross",
+   "kind": "tale",
+   "line": "Prisoners who sang their victory hymn while they were crucified.",
+   "text": "Strabo tells of 'the madness of the Cantabri': when some were taken prisoner and nailed to crosses, they went on singing their paean of victory. Mothers killed their children before capture, a boy at his father's command killed his bound parents and brothers with a sword, and a man called to a drinking party threw himself on the fire. They kept a poison made from a plant like celery, 'which kills without pain, so as to have it ready against any mishap'. The poets add that the Concani, a Cantabrian people, drank the blood of horses. Death chosen freely was to them a victory, and the song belonged to it.",
+   "links": [
+    "cd-devotio"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    100
+   ],
+   "recorded": "c. 77 CE",
+   "sources": [
+    "pliny: XXXI.23-24"
+   ],
+   "scholarship": [
+    "Peralta 2003"
+   ],
+   "place": {
+    "name": "La Reana at Velilla del Río Carrión",
+    "lat": 42.823,
+    "lon": -4.846,
+    "exact": false
+   },
+   "id": "nf-tamaric",
+   "name": "The Tamaric springs",
+   "forms": [
+    "Fontes Tamarici"
+   ],
+   "line": "Three springs that gave omens by flowing or failing.",
+   "text": "In Cantabria, says Pliny, are three springs eight feet apart that run together into one stream. They are called Tamaric and are held to give omens. They often run dry twelve times in a day, and sometimes twenty, without a trace of water, while a full spring flows on beside them. It is a dread sign if they are not flowing for those who come to see them. The legate Larcius Licinius found them dry and died seven days after. The place is commonly shown at Velilla del Río Carrión, where a spring still comes and goes. Others look for it at La Fuentona near Ruente.",
+   "links": [
+    "ct-waters"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    60,
+    120
+   ],
+   "recorded": "c. 120 CE",
+   "sources": [
+    "suetonius: Galba 8.2"
+   ],
+   "scholarship": [
+    "Peralta 2003"
+   ],
+   "id": "nf-axes",
+   "name": "The twelve axes in the lake",
+   "kind": "tale",
+   "line": "Lightning fell into a lake, and twelve axes were found in it.",
+   "text": "When Galba governed in Spain, lightning fell into a lake in Cantabria, and twelve axes were found in it. It was taken as a plain sign that he would hold the highest power. The axes may well have been old gifts laid in the water, of the kind found in the lakes and rivers of all the Celtic lands.",
+   "links": [
+    "ct-waters",
+    "gc-mountain"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: Monte Cildá"
+   ],
+   "scholarship": [
+    "Olivares 2002",
+    "Peralta 2003"
+   ],
+   "place": {
+    "name": "Monte Cildá at Olleros de Pisuerga",
+    "lat": 42.745,
+    "lon": -4.275,
+    "exact": false
+   },
+   "id": "nf-candamius",
+   "name": "Jupiter Candamius at Monte Cildá",
+   "forms": [
+    "Candamius"
+   ],
+   "short": "Candamius at Monte Cildá",
+   "line": "The god of the high pass, honoured in Cantabrian land too.",
+   "text": "An altar from the hill town of Monte Cildá above the Pisuerga is given to Jupiter Candamius. The same god had an altar on the pass of Candanedo among the Astures. A god of the sky and the summits was shared by the mountain peoples on both sides of the range.",
+   "links": [
+    "tw-candamius",
+    "nf-erudinus"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "unelli",
+  "order": 84,
+  "name": "Unelli",
+  "native": "Unelli",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 49.4,
+   "lon": -1.45
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Unelli; Venelli (Caesar)",
+   "Crociatonum (Carentan)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "The Cotentin peninsula.",
+  "summary": "The Unelli held the Cotentin. Their leader Viridovix gathered the peoples of the north-west against Caesar's lieutenant Sabinus in 56 BCE and was routed when they rushed a Roman camp uphill carrying brushwood to fill its ditches. No god or sanctuary of theirs is recorded by name.",
+  "witnesses": [
+   "Caesar, Gallic War II.34, III.11, 17-19, VII.75."
+  ],
+  "timeline": [
+   {
+    "when": "56 BCE",
+    "year": -56,
+    "text": "Viridovix of the Unelli is defeated by Sabinus."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.15,
+      49.35
+     ],
+     [
+      -1.12,
+      49.32
+     ],
+     [
+      -1.15,
+      49.27
+     ],
+     [
+      -1.16,
+      49.22
+     ],
+     [
+      -1.16,
+      49.13
+     ],
+     [
+      -1.14,
+      49.07
+     ],
+     [
+      -1.14,
+      49.04
+     ],
+     [
+      -1.16,
+      49.01
+     ],
+     [
+      -1.19,
+      48.98
+     ],
+     [
+      -1.23,
+      48.96
+     ],
+     [
+      -1.29,
+      48.93
+     ],
+     [
+      -1.48,
+      48.87
+     ],
+     [
+      -1.6,
+      48.84
+     ],
+     [
+      -1.6,
+      48.85
+     ],
+     [
+      -1.51,
+      49.03
+     ],
+     [
+      -1.59,
+      49.03
+     ],
+     [
+      -1.61,
+      49.22
+     ],
+     [
+      -1.55,
+      49.23
+     ],
+     [
+      -1.62,
+      49.22
+     ],
+     [
+      -1.7,
+      49.36
+     ],
+     [
+      -1.82,
+      49.38
+     ],
+     [
+      -1.88,
+      49.53
+     ],
+     [
+      -1.84,
+      49.62
+     ],
+     [
+      -1.95,
+      49.68
+     ],
+     [
+      -1.94,
+      49.72
+     ],
+     [
+      -1.61,
+      49.65
+     ],
+     [
+      -1.41,
+      49.71
+     ],
+     [
+      -1.26,
+      49.7
+     ],
+     [
+      -1.23,
+      49.62
+     ],
+     [
+      -1.31,
+      49.56
+     ],
+     [
+      -1.18,
+      49.42
+     ],
+     [
+      -1.18,
+      49.36
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Unelli is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Unelli is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Unelli is told here. Holy places of their kin are told on the page of the Armorican peoples.",
+   "rite": "No rite peculiar to the Unelli is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Unelli is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

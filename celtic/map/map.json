@@ -1,0 +1,8 @@
+{
+  "schema": "atlas-map/1",
+  "bounds": [-11, 36, 36, 60.75],
+  "view": { "lat": 47.3, "lon": -1, "distance": 0.5 },
+  "maxHeight": 0,
+  "tones": { "Celtic": "#ff8f78", "Prehistoric": "#dccfae" },
+  "credits": []
+}

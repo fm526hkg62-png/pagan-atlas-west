@@ -1,0 +1,157 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "albici",
+  "order": 225,
+  "name": "Albici",
+  "native": "Albici",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.0,
+   "lon": 5.72
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Albici (Caesar); Albioeci (Strabo); Reii Albioeci"
+  ],
+  "span": "Second century BCE to the Roman age",
+  "lands": "The hills north-east of Marseille as far as the Montagne de Lure and the plateau that is still called Albion.",
+  "summary": "The Albici were hill men 'who had been under the protection of the people of Marseille from of old'. In 49 BCE they came down to fight for the city against Caesar's fleet and army, and Caesar says they were hardly less brave than the Romans. Their name is kin to that of Albiorix, 'king of the world', a god of their Vocontian neighbours. On the Montagne de Lure stood one of the great country sanctuaries of the south.",
+  "witnesses": [
+   "Caesar, Civil War I.34, 56-58, II.2, 6.",
+   "Strabo, Geography IV.6.4."
+  ],
+  "timeline": [
+   {
+    "when": "49 BCE",
+    "year": -49,
+    "text": "The Albici fight for Marseille against Caesar."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.6,
+      43.82
+     ],
+     [
+      5.5,
+      44.02
+     ],
+     [
+      5.5,
+      44.08
+     ],
+     [
+      5.51,
+      44.22
+     ],
+     [
+      5.53,
+      44.28
+     ],
+     [
+      5.56,
+      44.32
+     ],
+     [
+      5.6,
+      44.35
+     ],
+     [
+      5.73,
+      44.28
+     ],
+     [
+      5.86,
+      44.22
+     ],
+     [
+      5.92,
+      44.19
+     ],
+     [
+      5.93,
+      44.17
+     ],
+     [
+      5.96,
+      44.05
+     ],
+     [
+      5.96,
+      44.02
+     ],
+     [
+      5.93,
+      43.96
+     ],
+     [
+      5.87,
+      43.9
+     ],
+     [
+      5.72,
+      43.85
+     ],
+     [
+      5.66,
+      43.82
+     ],
+     [
+      5.62,
+      43.8
+     ],
+     [
+      5.61,
+      43.8
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Albici has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast of the Albici has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Albici has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    300
+   ],
+   "recorded": "1st century BCE-3rd century",
+   "sources": [
+    "archaeology: Le Chastelard at Lardiers"
+   ],
+   "scholarship": [
+    "Fauduet 1993"
+   ],
+   "place": {
+    "name": "Le Chastelard at Lardiers",
+    "lat": 44.07,
+    "lon": 5.71,
+    "exact": false
+   },
+   "id": "ik-lardiers",
+   "name": "The sanctuary of Le Chastelard at Lardiers",
+   "short": "The sanctuary of Lardiers",
+   "line": "A hill of pilgrims who left lamps and rings by the thousand.",
+   "text": "On a hill fort of the Montagne de Lure a great country sanctuary rose in the first century. A long sacred way led up through the old ramparts to the temple. The pilgrims left many thousands of small clay lamps and bronze rings, and little plates of bronze pierced for hanging. The name of the god is lost.",
+   "links": [
+    "vc-albiorix"
+   ]
+  }
+ ]
+}

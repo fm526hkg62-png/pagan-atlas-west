@@ -1,0 +1,217 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "south-saxons",
+  "order": 105,
+  "name": "South Saxons",
+  "native": "Suþseaxe",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 50.9,
+   "lon": -0.4
+  },
+  "years": [
+   470,
+   800
+  ],
+  "forms": [
+   "Suðseaxe (Old English)",
+   "Australes Saxones (Bede)",
+   "Sussex"
+  ],
+  "span": "From the landing of Ælle, set in 477, to the mission of Wilfrid in 681-686",
+  "lands": "The coast plain and downs between the Weald and the Channel.",
+  "summary": "The South Saxons were cut off by the great forest of the Weald and kept their gods longer than any other kingdom of the English mainland. Ælle, their first king, heads Bede's list of the overlords of the south. When Bishop Wilfrid was shipwrecked on their coast in 666 a priest of the old religion stood on a high mound and tried to bind the hands of the strangers with his spells. Wilfrid came back in 681. Bede tells that no rain had fallen for three years and that people in their hunger joined hands, forty or fifty together, and leapt from the cliffs. Harrow Hill on the downs is named for a heathen shrine, and ox skulls were found there in great number.",
+  "witnesses": [
+   "Bede, Ecclesiastical History IV.13; Stephen of Ripon, Life of Wilfrid 13, 41.",
+   "Anglo-Saxon Chronicle for 477-491."
+  ],
+  "timeline": [
+   {
+    "when": "477",
+    "year": 477,
+    "text": "The Chronicle's date for Ælle's landing at Cymenesora."
+   },
+   {
+    "when": "666",
+    "year": 666,
+    "text": "Wilfrid's ship is attacked on the Sussex shore."
+   },
+   {
+    "when": "681",
+    "year": 681,
+    "text": "Wilfrid begins to preach to the South Saxons."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.54,
+      51.05
+     ],
+     [
+      -0.33,
+      51.16
+     ],
+     [
+      -0.14,
+      51.07
+     ],
+     [
+      0.07,
+      51.08
+     ],
+     [
+      0.23,
+      50.94
+     ],
+     [
+      0.29,
+      50.76
+     ],
+     [
+      -0.21,
+      50.83
+     ],
+     [
+      -0.76,
+      50.78
+     ],
+     [
+      -0.79,
+      50.73
+     ],
+     [
+      -0.91,
+      50.78
+     ],
+     [
+      -0.86,
+      50.81
+     ],
+     [
+      -0.93,
+      50.84
+     ],
+     [
+      -0.76,
+      51.01
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the South Saxons is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the South Saxons is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "lore": "No old account of how the South Saxons pictured the world has come down. What their kin told is on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    450,
+    690
+   ],
+   "recorded": "place name; excavated 1924 and 1936",
+   "sources": [
+    "archaeology: Harrow Hill",
+    "charters"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Gelling 1978",
+    "Welch 1983"
+   ],
+   "id": "oo-harrow-hill",
+   "name": "Harrow Hill",
+   "forms": [
+    "Harrow, from hearg ('heathen shrine')"
+   ],
+   "line": "A round hill on the downs above Patching whose name means the shrine, with a small earthwork on its top in which many ox skulls lay.",
+   "text": "The hill is pitted with the flint mines of the Stone Age. On its summit is a small four-sided enclosure of the late Bronze Age, about a third of a hectare in size. When a small part was dug, the skulls of fifty to a hundred oxen were found with hardly any other bones, and the excavators reckoned that the whole might hold more than a thousand. The English who named the hill knew it as a hearg, a place of sacrifice on a height. Pope Gregory wrote that the English were used to killing many oxen in sacrifice, and November was their month of blood offering. Local belief held the hill to be the last home of the fairies in England.",
+   "contested": "The earthwork is a thousand years older than the English, and the skulls may belong to either age. The name shows that the South Saxons worshipped on the hill.",
+   "place": {
+    "name": "Harrow Hill, near Patching",
+    "lat": 50.879,
+    "lon": -0.464,
+    "exact": true
+   },
+   "links": [
+    "md-harrow",
+    "ao-gregory",
+    "ao-months"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    450,
+    690
+   ],
+   "recorded": "c. 715",
+   "sources": [
+    "vitae Stephen of Ripon's Life of Wilfrid 13"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Welch 1983"
+   ],
+   "place": {
+    "name": "The Sussex coast",
+    "lat": 50.77,
+    "lon": -0.6,
+    "exact": false
+   },
+   "id": "oo-priest",
+   "name": "The priest on the mound",
+   "forms": [
+    "princeps sacerdotum idolatriae ('chief of the priests of idolatry')"
+   ],
+   "line": "A heathen priest stood on a high mound over the beach and tried to curse the shipwrecked bishop's company and bind their hands by magic.",
+   "text": "Wilfrid's ship was driven ashore on the South Saxon coast, and the sea drew back and left it dry. The people came down in great numbers to take the ship and the men. 'The chief of the priests of idolatry stood before the heathen on a high mound, and like Balaam strove to curse the people of God and to bind their hands by his magical arts.' One of the bishop's men slung a stone that struck him in the forehead and killed him. The company fought the people off three times, and the tide came early and floated the ship. The priest's place on a height, his spoken curse and the binding of hands are of one kind with the 'fetters of war' named in the Merseburg charm.",
+   "links": [
+    "gm-idisi",
+    "gm-merseburg",
+    "de-coifi"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    480,
+    765
+   ],
+   "recorded": "charter of c. 765",
+   "sources": [
+    "charters S 50"
+   ],
+   "scholarship": [
+    "Gelling 1978",
+    "Welch 1983"
+   ],
+   "place": {
+    "name": "Patchway Field, Stanmer",
+    "lat": 50.868,
+    "lon": -0.098,
+    "exact": false
+   },
+   "id": "oo-patchway",
+   "name": "Patchway, Pæccel's shrine",
+   "forms": [
+    "Petteleswige (charter), from Pæcceles weoh, 'the shrine of Pæccel'"
+   ],
+   "line": "A shrine on the downs behind Brighton that bore the name of the man who owned or kept it.",
+   "text": "A charter by which King Ealdwulf of the South Saxons gave land at Stanmer to the church names Petteleswige among the places granted. It is one of the few English shrines named for a person, like Cusanweoh in Surrey, 'Cusa's shrine'. Such a weoh was the holy place of a household or a small kindred, set on their own land, in contrast to the hearg of a whole people on Harrow Hill some sixteen miles to the west. The name lived on in Patchway Field.",
+   "links": [
+    "oo-harrow-hill",
+    "ao-hearg"
+   ]
+  }
+ ]
+}

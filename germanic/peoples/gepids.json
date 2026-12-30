@@ -1,0 +1,170 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "gepids",
+  "order": 67,
+  "name": "Gepids",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 46.6,
+   "lon": 22.0
+  },
+  "years": [
+   250,
+   570
+  ],
+  "forms": [
+   "Gepidae, Gipedes (Jordanes and others)",
+   "Gifþas (Widsith, Beowulf)"
+  ],
+  "span": "From the third century to the fall of their kingdom in 567",
+  "lands": "First the lower Vistula, then the northern Carpathians, and from 454 the old Dacia and the plain of the Tisza.",
+  "summary": "The Gepids were close kin of the Goths. Jordanes tells that when the Goths sailed from Scandza in three ships, one lagged behind, and its people were called gepanta, 'the slow ones'. After Attila's death their king Ardaric led the revolt that broke the Huns in 454, and for a century they held the land within the Carpathians. Princely graves at Apahida and the treasure of Szilágysomlyó show the splendour of their court. The Lombards and Avars destroyed them in 567. They were Arian Christians by the fifth century, and no account of their earlier worship survives.",
+  "witnesses": [
+   "Jordanes, Getica 94-100, 260-264; Procopius, Wars VII.33-34, VIII.25.",
+   "The graves of Apahida and the treasures of Szilágysomlyó."
+  ],
+  "timeline": [
+   {
+    "when": "c. 260",
+    "year": 260,
+    "text": "King Fastida fights the Burgundians and the Goths."
+   },
+   {
+    "when": "454",
+    "year": 454,
+    "text": "Ardaric defeats the sons of Attila on the Nedao."
+   },
+   {
+    "when": "567",
+    "year": 567,
+    "text": "Lombards and Avars end the Gepid kingdom."
+   }
+  ],
+  "territory": {
+   "around": 500,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      22.19,
+      48.02
+     ],
+     [
+      23.25,
+      47.88
+     ],
+     [
+      24.16,
+      47.53
+     ],
+     [
+      24.69,
+      47.01
+     ],
+     [
+      24.81,
+      46.69
+     ],
+     [
+      24.69,
+      46.15
+     ],
+     [
+      24.06,
+      45.76
+     ],
+     [
+      22.75,
+      45.42
+     ],
+     [
+      21.36,
+      45.37
+     ],
+     [
+      20.36,
+      45.62
+     ],
+     [
+      20.06,
+      46.05
+     ],
+     [
+      20.12,
+      47.49
+     ],
+     [
+      20.62,
+      47.87
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Gepids is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "site": "No holy place of the Gepids is named in the sources.",
+   "rite": "No rite of the Gepids is described in the sources. The rites of their kin are told on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    250,
+    570
+   ],
+   "recorded": "c. 551",
+   "sources": [
+    "jordanes 94-95"
+   ],
+   "scholarship": [
+    "Wolfram 1988",
+    "Pohl 2000"
+   ],
+   "id": "gi-slow-ship",
+   "name": "The slow ship",
+   "kind": "tale",
+   "forms": [
+    "gepanta ('slow, sluggish'; Jordanes)"
+   ],
+   "line": "Of the three ships that carried the Goths from the northern island, one came late, and its crew became the Gepids.",
+   "text": "Jordanes took the story from the lost history of Cassiodorus, who had it from Gothic tradition. 'You must surely remember that I said at the beginning the Goths went out from the bosom of the island of Scandza with their king Berig, carried in only three ships to the shore of the nearer Ocean. One of these three ships, as often happens, was slower than the others, and is said to have given the people its name, for in their language gepanta means slow.' The joke is the Goths' own, made at the expense of cousins. It keeps the memory that the two peoples counted themselves as one in origin.",
+   "links": [
+    "gu-berig"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    600
+   ],
+   "recorded": "c. 630",
+   "sources": [
+    "theophylact VIII.3"
+   ],
+   "scholarship": [
+    "Pohl 2000"
+   ],
+   "place": {
+    "name": "The lower Tisza",
+    "lat": 45.9,
+    "lon": 20.4,
+    "exact": false
+   },
+   "id": "gi-feast",
+   "name": "The feast of the three villages",
+   "when": "Not recorded; the attack fell in summer",
+   "line": "In 599 a Roman army fell by night on three Gepid villages that were keeping a feast of their country and killed the sleepers.",
+   "text": "Theophylact tells that the general Priscus sent four thousand men across the Tisza. 'They came upon three settlements of Gepids. The barbarians knew nothing of what had happened the day before, and were holding a drinking party and keeping a local feast. They had given their cares to drink and were passing the whole night in revel.' Before dawn the Romans attacked and killed thirty thousand, the writer says. The Gepid kings had been Christian for a century, and their villagers under Avar rule still kept a night feast of their own with drinking, as the Marsi did in the days of Germanicus.",
+   "links": [
+    "mr-feast"
+   ]
+  }
+ ]
+}

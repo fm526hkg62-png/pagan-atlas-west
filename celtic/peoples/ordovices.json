@@ -1,0 +1,306 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "ordovices",
+  "order": 150,
+  "name": "Ordovices",
+  "native": "Ordovices",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 52.8,
+   "lon": -3.7
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "forms": [
+   "Ordovices (Tacitus, Ptolemy)",
+   "Mona (Anglesey)"
+  ],
+  "span": "From the first century BCE to the fifth century, and as the kingdom of Gwynedd after",
+  "lands": "North-west and central Wales, with Snowdonia and the island of Anglesey.",
+  "summary": "The Ordovices, 'the hammer fighters', held the mountains of north Wales. Caratacus made his last stand among them in 51, and Agricola all but destroyed them in 78. Off their coast lay Mona, Anglesey, the island of the druids, 'strong in its people and a refuge for fugitives'. The Roman assault on it in the year 60 is the only account of druids met face to face, and a lake on the island has given up the offerings of two centuries.",
+  "witnesses": [
+   "Tacitus, Annals XII.33-35, XIV.29-30 and Agricola 14, 18.",
+   "The finds of Llyn Cerrig Bach."
+  ],
+  "timeline": [
+   {
+    "when": "51 CE",
+    "year": 51,
+    "text": "Caratacus is defeated in the land of the Ordovices."
+   },
+   {
+    "when": "60",
+    "year": 60,
+    "text": "Suetonius Paulinus attacks Mona."
+   },
+   {
+    "when": "78",
+    "year": 78,
+    "text": "Agricola takes Mona."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.82,
+      53.33
+     ],
+     [
+      -3.8,
+      53.17
+     ],
+     [
+      -3.78,
+      53.12
+     ],
+     [
+      -3.74,
+      53.07
+     ],
+     [
+      -3.69,
+      53.03
+     ],
+     [
+      -3.55,
+      52.94
+     ],
+     [
+      -3.49,
+      52.88
+     ],
+     [
+      -3.43,
+      52.82
+     ],
+     [
+      -3.35,
+      52.68
+     ],
+     [
+      -3.33,
+      52.63
+     ],
+     [
+      -3.32,
+      52.59
+     ],
+     [
+      -3.34,
+      52.55
+     ],
+     [
+      -3.35,
+      52.47
+     ],
+     [
+      -3.34,
+      52.35
+     ],
+     [
+      -3.37,
+      52.29
+     ],
+     [
+      -3.44,
+      52.22
+     ],
+     [
+      -3.54,
+      52.16
+     ],
+     [
+      -3.68,
+      52.09
+     ],
+     [
+      -3.8,
+      52.05
+     ],
+     [
+      -3.92,
+      52.05
+     ],
+     [
+      -4.01,
+      52.09
+     ],
+     [
+      -4.21,
+      52.29
+     ],
+     [
+      -4.11,
+      52.37
+     ],
+     [
+      -4.06,
+      52.53
+     ],
+     [
+      -3.95,
+      52.55
+     ],
+     [
+      -4.05,
+      52.54
+     ],
+     [
+      -4.13,
+      52.6
+     ],
+     [
+      -3.99,
+      52.73
+     ],
+     [
+      -4.05,
+      52.72
+     ],
+     [
+      -4.15,
+      52.81
+     ],
+     [
+      -4.08,
+      52.93
+     ],
+     [
+      -4.41,
+      52.89
+     ],
+     [
+      -4.52,
+      52.79
+     ],
+     [
+      -4.76,
+      52.79
+     ],
+     [
+      -4.36,
+      53.03
+     ],
+     [
+      -4.34,
+      53.11
+     ],
+     [
+      -4.18,
+      53.22
+     ],
+     [
+      -3.83,
+      53.29
+     ],
+     [
+      -3.88,
+      53.34
+     ]
+    ],
+    [
+     [
+      -4.57,
+      53.39
+     ],
+     [
+      -4.32,
+      53.42
+     ],
+     [
+      -4.2,
+      53.3
+     ],
+     [
+      -4.04,
+      53.3
+     ],
+     [
+      -4.37,
+      53.13
+     ],
+     [
+      -4.57,
+      53.28
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Ordovices has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Britons.",
+   "festival": "No feast of the Ordovices has an entry of its own. See the other headings of this page.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    60,
+    60
+   ],
+   "recorded": "c. 115 CE",
+   "sources": [
+    "tacitus: XIV.29-30"
+   ],
+   "scholarship": [
+    "Piggott 1968",
+    "Aldhouse-Green 2010",
+    "Hutton 2009"
+   ],
+   "place": {
+    "name": "The shore of Anglesey on the Menai Strait",
+    "lat": 53.18,
+    "lon": -4.23,
+    "exact": false
+   },
+   "id": "or-mona",
+   "name": "The druids of Mona",
+   "line": "The Roman army faces druids and black-robed women on the shore of Anglesey.",
+   "text": "'On the shore stood the opposing line, dense with arms and men, and women running among them like Furies, in funeral black, hair streaming, holding torches before them. Round about were druids, pouring out dreadful curses with hands raised to heaven. The strangeness of the sight struck the soldiers so that they stood as if their limbs were bound and offered their bodies to wounds.' Urged by their general, they charged, cut down all they met and wrapped them in their own flames. 'A garrison was then set over the conquered, and the groves sacred to savage superstitions were cut down, for they held it right to drench their altars with the blood of captives and to consult the gods by human entrails.' News of Boudica's rising called the army away.",
+   "links": [
+    "bi-druids",
+    "gl-druids",
+    "or-llyn-cerrig"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -300,
+    100
+   ],
+   "recorded": "3rd century BCE-1st century CE",
+   "sources": [
+    "archaeology: Llyn Cerrig Bach"
+   ],
+   "scholarship": [
+    "Fox 1946",
+    "Macdonald 2007"
+   ],
+   "place": {
+    "name": "Llyn Cerrig Bach on Anglesey",
+    "lat": 53.259,
+    "lon": -4.542,
+    "exact": true
+   },
+   "id": "or-llyn-cerrig",
+   "name": "Llyn Cerrig Bach",
+   "line": "A small lake on the island of the druids, filled with swords, chariot gear and slave chains.",
+   "text": "In 1942, when peat was dug to make an airfield, a gang chain was dragged out of the bog and used to haul lorries before anyone saw what it was: an iron chain with five neck rings for prisoners. More than 150 objects followed. There were eleven swords, eight spearheads, the fittings of chariots, horse bits, a trumpet, cauldrons, iron bars for trading, a crescent plaque with a triskele of birds' heads, and bones of cattle, horses, pigs and dogs. They had been thrown from a rock ledge into the lake over some two hundred years, and came from all over Britain and from Ireland. The last pieces went in about the time the Romans came.",
+   "links": [
+    "ct-waters",
+    "or-mona"
+   ]
+  }
+ ]
+}

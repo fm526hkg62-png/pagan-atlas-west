@@ -1,0 +1,112 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "gwrtheyrnion",
+  "order": 286,
+  "name": "Gwrtheyrnion",
+  "native": "Gwrtheyrnion",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 52.35,
+   "lon": -3.45
+  },
+  "years": [
+   450,
+   1300
+  ],
+  "forms": [
+   "Gwrtheyrnion"
+  ],
+  "span": "From the fifth century to the thirteenth",
+  "lands": "The hills between the Wye and the Ithon, north of Builth.",
+  "summary": "Gwrtheyrnion is 'the land of Gwrtheyrn', Vortigern, the king who brought the Saxons into Britain. The History of the Britons says that Saint Germanus drove him here, and that his line ruled it and Buellt in the ninth century. His tower and the two dragons under it are told on the page of Gwynedd.",
+  "witnesses": [
+   "History of the Britons 47-49."
+  ],
+  "timeline": [
+   {
+    "when": "c. 450",
+    "year": 450,
+    "text": "Vortigern flees to the land that bears his name."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.45,
+      52.26
+     ],
+     [
+      -3.53,
+      52.31
+     ],
+     [
+      -3.62,
+      52.34
+     ],
+     [
+      -3.64,
+      52.35
+     ],
+     [
+      -3.66,
+      52.39
+     ],
+     [
+      -3.65,
+      52.41
+     ],
+     [
+      -3.64,
+      52.44
+     ],
+     [
+      -3.5,
+      52.57
+     ],
+     [
+      -3.48,
+      52.55
+     ],
+     [
+      -3.39,
+      52.45
+     ],
+     [
+      -3.35,
+      52.42
+     ],
+     [
+      -3.33,
+      52.39
+     ],
+     [
+      -3.37,
+      52.28
+     ],
+     [
+      -3.4,
+      52.26
+     ],
+     [
+      -3.43,
+      52.26
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to Gwrtheyrnion is told here. The gods of their kin are told on the page of the Welsh.",
+   "festival": "No feast peculiar to Gwrtheyrnion is told here. The year of their kin is told on the page of the Welsh.",
+   "site": "No holy place in the land of Gwrtheyrnion is told here.",
+   "rite": "No rite peculiar to Gwrtheyrnion is told here. The rites of their kin are told on the page of the Welsh.",
+   "lore": "No tale or picture of the world peculiar to Gwrtheyrnion is told here. What their kin told is on the page of the Welsh."
+  }
+ },
+ "entries": []
+}

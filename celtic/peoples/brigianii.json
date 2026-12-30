@@ -1,0 +1,154 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "brigianii",
+  "order": 243,
+  "name": "Brigianii",
+  "native": "Brigianii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.9,
+   "lon": 6.64
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "site": "The shrine on the pass of Mont Genèvre is told under Gods with Albiorix and the Mothers.",
+   "festival": "No feast of the Brigianii has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Brigianii has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Brigiani",
+   "Brigantio (Briançon)"
+  ],
+  "span": "First century BCE to the Roman age",
+  "lands": "The upper Durance round Briançon, under the pass of Mont Genèvre.",
+  "summary": "The Brigianii were the people of Brigantio, 'the high place', now Briançon, the highest town of the road from Italy to Gaul. They stand on the trophy of the Alps. At the shrine on the pass above them travellers gave thanks to the god Albiorix and to the Mothers.",
+  "witnesses": [
+   "Pliny, Natural History III.137 (the inscription of the trophy)."
+  ],
+  "timeline": [
+   {
+    "when": "7-6 BCE",
+    "year": -7,
+    "text": "The Brigiani are listed on the trophy of the Alps."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.6,
+      44.77
+     ],
+     [
+      6.6,
+      44.79
+     ],
+     [
+      6.61,
+      44.88
+     ],
+     [
+      6.59,
+      45.05
+     ],
+     [
+      6.64,
+      45.07
+     ],
+     [
+      6.7,
+      45.1
+     ],
+     [
+      6.72,
+      45.11
+     ],
+     [
+      6.75,
+      45.11
+     ],
+     [
+      6.8,
+      45.07
+     ],
+     [
+      6.85,
+      45.03
+     ],
+     [
+      6.88,
+      44.99
+     ],
+     [
+      6.88,
+      44.96
+     ],
+     [
+      6.85,
+      44.92
+     ],
+     [
+      6.83,
+      44.9
+     ],
+     [
+      6.78,
+      44.88
+     ],
+     [
+      6.7,
+      44.86
+     ],
+     [
+      6.64,
+      44.79
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: Mont Genèvre"
+   ],
+   "scholarship": [
+    "Fauduet 1993"
+   ],
+   "place": {
+    "name": "The pass of Mont Genèvre",
+    "lat": 44.931,
+    "lon": 6.724,
+    "exact": true
+   },
+   "id": "it-genevre",
+   "name": "Albiorix and the Mothers on Mont Genèvre",
+   "forms": [
+    "Albiorix",
+    "Matres"
+   ],
+   "short": "The shrine of Mont Genèvre",
+   "line": "A shrine at the top of the pass, where travellers thanked the gods of the mountain.",
+   "text": "At the top of the pass of Mont Genèvre, the easiest way between Gaul and Italy, stood a shrine where those who had crossed left their thanks. Stones found there name Albiorix, 'king of the world', and the Mothers. The road of Cottius ran through it, and the Brigianii of Briançon held the western foot of the pass.",
+   "links": [
+    "vc-albiorix",
+    "gl-matres"
+   ]
+  }
+ ]
+}

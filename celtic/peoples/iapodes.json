@@ -1,0 +1,187 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "iapodes",
+  "order": 299,
+  "name": "Iapodes",
+  "native": "Iapodes",
+  "family": "Celtic",
+  "branch": "Illyrian, with Celtic settlers",
+  "centre": {
+   "lat": 44.81,
+   "lon": 15.87
+  },
+  "years": [
+   -400,
+   200
+  ],
+  "absences": {
+   "god": "Bindus Neptunus, the god of the spring of Privilica, is told under Sacred Sites.",
+   "festival": "No feast of the Iapodes has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Iapodes has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Celtic peoples.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Celtic peoples."
+  },
+  "forms": [
+   "Iapodes; Iapydes"
+  ],
+  "span": "Fourth century BCE to second century CE",
+  "lands": "The mountains behind the northern Adriatic, from the Kapela range to the river Una about Bihać.",
+  "summary": "Strabo calls the Iapodes a mixed people of Celts and Illyrians who bore Celtic arms and were tattooed like the other Illyrians and Thracians. Their old stock was Illyrian, and Celtic settlers joined them in the fourth century BCE. Augustus broke their stronghold Metulum in 35 BCE. By the spring of Privilica their chiefs honoured Bindus Neptunus.",
+  "witnesses": [
+   "Strabo IV.6.10, VII.5.2, VII.5.4",
+   "Appian, Illyrian Wars 16-21"
+  ],
+  "timeline": [
+   {
+    "when": "129 BCE",
+    "year": -129,
+    "text": "Sempronius Tuditanus triumphs over the Iapodes."
+   },
+   {
+    "when": "35 BCE",
+    "year": -35,
+    "text": "Octavian takes Metulum."
+   }
+  ],
+  "territory": {
+   "around": -35,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      15.02,
+      45.18
+     ],
+     [
+      15.11,
+      45.29
+     ],
+     [
+      15.22,
+      45.38
+     ],
+     [
+      15.38,
+      45.42
+     ],
+     [
+      15.53,
+      45.44
+     ],
+     [
+      15.68,
+      45.41
+     ],
+     [
+      15.82,
+      45.35
+     ],
+     [
+      15.97,
+      45.25
+     ],
+     [
+      16.09,
+      45.14
+     ],
+     [
+      16.16,
+      45.03
+     ],
+     [
+      16.2,
+      44.91
+     ],
+     [
+      16.2,
+      44.79
+     ],
+     [
+      16.16,
+      44.67
+     ],
+     [
+      16.09,
+      44.58
+     ],
+     [
+      15.97,
+      44.49
+     ],
+     [
+      15.82,
+      44.41
+     ],
+     [
+      15.67,
+      44.38
+     ],
+     [
+      15.51,
+      44.38
+     ],
+     [
+      15.34,
+      44.41
+     ],
+     [
+      15.16,
+      44.49
+     ],
+     [
+      15.04,
+      44.59
+     ],
+     [
+      14.96,
+      44.71
+     ],
+     [
+      14.94,
+      44.86
+     ],
+     [
+      14.96,
+      45.04
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1,
+    200
+   ],
+   "recorded": "1st-2nd century",
+   "sources": [
+    "inscriptions: CIL III 14323-14328 Privilica"
+   ],
+   "scholarship": [
+    "Šašel Kos 1999"
+   ],
+   "place": {
+    "name": "The spring of Privilica at Bihać",
+    "lat": 44.81,
+    "lon": 15.85,
+    "exact": false
+   },
+   "id": "pp-bindus",
+   "name": "Bindus Neptunus at the spring of Privilica",
+   "forms": [
+    "Bindus Neptunus"
+   ],
+   "short": "Bindus Neptunus",
+   "line": "The chiefs of the people set up altars to the god of the spring.",
+   "text": "By the spring of Privilica near Bihać stood a row of altars to Bindus Neptunus. Several were given by the heads of the people, who call themselves 'chief of the Iapodes'. On one a he-goat is carved, the beast of offering, and bones of goats lay round the stones. Bindus is the native god of the spring, whom the Romans matched with Neptune as lord of fresh waters. His name is set beside the Celtic word for a drop or a spring, and others hold it Illyrian.",
+   "contested": "Whether Bindus is a Celtic or an Illyrian name is not agreed, as the people itself was of both stocks.",
+   "links": [
+    "ct-waters"
+   ]
+  }
+ ]
+}

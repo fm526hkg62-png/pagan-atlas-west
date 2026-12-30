@@ -1,0 +1,125 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "wreocensaete",
+  "order": 122,
+  "name": "Wreocensæte",
+  "native": "Wreocensæte",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 52.7,
+   "lon": -2.6
+  },
+  "years": [
+   600,
+   850
+  ],
+  "forms": [
+   "Wocensætna (Tribal Hidage)",
+   "Wreocensæte ('dwellers by the Wrekin')"
+  ],
+  "span": "Named from the seventh to the tenth century",
+  "lands": "The upper Severn valley round the Wrekin, the later north Shropshire.",
+  "summary": "The Wrekin dwellers, seven thousand hides in the Tribal Hidage, took their name from the great hill that stands alone above the Severn, and through it from the Roman city of Wroxeter at its foot. They were a people of mixed British and English descent on the Welsh border. English rule came late, in the seventh century, and probably with Christian kings, so that no shrine name is known in their land. Shropshire people of the nineteenth century told that the giant who made the Wrekin dropped it from his spade, and that Wild Edric sleeps under the western hills. The tale of the Wrekin giant was written down in their old land long after the people's name had gone.",
+  "witnesses": [
+   "The Tribal Hidage; charters of 855 and 963."
+  ],
+  "timeline": [
+   {
+    "when": "855",
+    "year": 855,
+    "text": "A charter records heathen Danes in the land of the Wreocensæte."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.03,
+      52.54
+     ],
+     [
+      -3.1,
+      52.66
+     ],
+     [
+      -3.1,
+      52.88
+     ],
+     [
+      -3.05,
+      53.11
+     ],
+     [
+      -2.99,
+      53.15
+     ],
+     [
+      -2.77,
+      53.13
+     ],
+     [
+      -2.37,
+      52.95
+     ],
+     [
+      -2.36,
+      52.81
+     ],
+     [
+      -2.41,
+      52.73
+     ],
+     [
+      -2.74,
+      52.55
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Wrekin dwellers is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Wrekin dwellers is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "site": "No holy place of the Wrekin dwellers is named in the sources. Holy places of their kin are told on the page of the Anglo-Saxons and English.",
+   "rite": "No rite of the Wrekin dwellers is described in the sources. The rites of their kin are told on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    650,
+    1950
+   ],
+   "recorded": "1883",
+   "sources": [
+    "englishfolk Burne and Jackson, Shropshire Folk-Lore (1883)"
+   ],
+   "scholarship": [
+    "Westwood & Simpson 2005"
+   ],
+   "id": "wn-wrekin",
+   "name": "The giant of the Wrekin",
+   "kind": "tale",
+   "forms": [
+    "the Wrekin; the Needle's Eye; the Raven's Bowl"
+   ],
+   "line": "The hill was a spadeful of earth dropped by a giant who meant to dam the Severn and drown Shrewsbury.",
+   "text": "A giant from Wales had a grudge against the mayor and people of Shrewsbury and set out with a spade of earth to block the river. He lost his way and met a cobbler carrying a sack of worn shoes to mend. The giant asked how far it was to Shrewsbury. The cobbler, guessing his purpose, said he had worn out all those shoes walking from there. The giant dropped his load in disgust, and it became the Wrekin, and the earth he scraped from his boots is the little hill beside it. On the summit a cleft rock called the Needle's Eye must be climbed through by every girl who goes up, and a hollow called the Raven's Bowl is never dry. In the older telling two giants built the hill and fought on it with spades.",
+   "place": {
+    "name": "The Wrekin",
+    "lat": 52.6697,
+    "lon": -2.5514,
+    "exact": true
+   },
+   "links": [
+    "ao-giants",
+    "ao-herne"
+   ]
+  }
+ ]
+}

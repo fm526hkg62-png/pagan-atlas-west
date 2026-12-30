@@ -1,0 +1,180 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "nuitones",
+  "order": 54,
+  "name": "Nuitones",
+  "native": "",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 53.7,
+   "lon": 12.9
+  },
+  "years": [
+   1,
+   200
+  ],
+  "forms": [
+   "Nuitones, Nuithones (Tacitus)",
+   "perhaps a copyist's form of Teutones or Euthiones"
+  ],
+  "span": "The first century",
+  "lands": "The south-western Baltic, east of the Suardones.",
+  "summary": "The Nuitones close Tacitus's list of the seven peoples of Nerthus. The name stands in no other writer, and the manuscripts spell it in several ways, so that it may hide the Teutones or the Jutes. Whoever they were, they sent their people to meet the wagon of the goddess.",
+  "witnesses": [
+   "Tacitus, Germania 40."
+  ],
+  "timeline": [
+   {
+    "when": "98 CE",
+    "year": 98,
+    "text": "Tacitus lists the Nuitones."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      13.95,
+      53.4
+     ],
+     [
+      13.82,
+      53.23
+     ],
+     [
+      13.31,
+      53.13
+     ],
+     [
+      12.46,
+      53.21
+     ],
+     [
+      12.42,
+      53.56
+     ],
+     [
+      12.59,
+      54.37
+     ],
+     [
+      13.03,
+      54.43
+     ],
+     [
+      13.11,
+      54.28
+     ],
+     [
+      13.48,
+      54.09
+     ],
+     [
+      13.71,
+      54.17
+     ],
+     [
+      13.91,
+      53.94
+     ],
+     [
+      13.81,
+      53.87
+     ],
+     [
+      13.95,
+      53.79
+     ]
+    ],
+    [
+     [
+      13.71,
+      54.33
+     ],
+     [
+      13.5,
+      54.34
+     ],
+     [
+      13.41,
+      54.23
+     ],
+     [
+      13.15,
+      54.29
+     ],
+     [
+      13.27,
+      54.48
+     ],
+     [
+      13.14,
+      54.54
+     ],
+     [
+      13.3,
+      54.52
+     ],
+     [
+      13.37,
+      54.59
+     ],
+     [
+      13.51,
+      54.49
+     ],
+     [
+      13.52,
+      54.57
+     ],
+     [
+      13.44,
+      54.56
+     ],
+     [
+      13.37,
+      54.61
+     ],
+     [
+      13.25,
+      54.56
+     ],
+     [
+      13.22,
+      54.63
+     ],
+     [
+      13.45,
+      54.68
+     ],
+     [
+      13.41,
+      54.59
+     ],
+     [
+      13.67,
+      54.57
+     ],
+     [
+      13.58,
+      54.47
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Nuitones is named in the sources. The gods of their kin are told on the page of the Peoples of Nerthus.",
+   "festival": "No feast of the Nuitones is described in the sources. The year of their kin is told on the page of the Peoples of Nerthus.",
+   "site": "No holy place of the Nuitones is named in the sources. Holy places of their kin are told on the page of the Peoples of Nerthus.",
+   "rite": "No rite of the Nuitones is described in the sources. The rites of their kin are told on the page of the Peoples of Nerthus.",
+   "lore": "No old account of how the Nuitones pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

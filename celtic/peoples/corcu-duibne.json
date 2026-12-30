@@ -1,0 +1,273 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "corcu-duibne",
+  "order": 204,
+  "name": "Corcu Duibne",
+  "native": "Corcu Duibne",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 52.17,
+   "lon": -10.2
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "rite": "The rounds of Mount Brandon are told under Festivals.",
+   "site": "Mount Brandon, their holy mountain, is told under Festivals.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Irish."
+  },
+  "forms": [
+   "Corcu Duibne (Old Irish, 'the seed of Duibne')",
+   "Dovinia (the ancestress on the ogham stones)",
+   "Corca Dhuibhne"
+  ],
+  "span": "From the fourth century to the Norman period",
+  "lands": "The Dingle and Iveragh peninsulas of Kerry, with the Blasket and Skellig islands.",
+  "summary": "The Corcu Duibne held the two great western peninsulas of Kerry. More ogham stones stand in their country than anywhere else, about sixty on the Dingle peninsula alone, and several name the dead as descendants of Dovinia, the divine ancestress from whom the people took its name. Their holy mountain is Brandon, climbed at the harvest feast. The druid Mug Ruith came from Valentia in their land.",
+  "witnesses": [
+   "The ogham stones of Dingle and Iveragh.",
+   "The genealogies.",
+   "Folklore of the harvest pilgrimage to Mount Brandon."
+  ],
+  "timeline": [
+   {
+    "when": "c. 400-550",
+    "year": 400,
+    "text": "The ogham stones of Dingle are cut."
+   },
+   {
+    "when": "c. 600",
+    "year": 600,
+    "text": "The monastery of Skellig Michael is founded."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -10.39,
+      51.85
+     ],
+     [
+      -10.4,
+      51.88
+     ],
+     [
+      -10.25,
+      51.91
+     ],
+     [
+      -10.31,
+      51.95
+     ],
+     [
+      -10.27,
+      51.99
+     ],
+     [
+      -9.89,
+      52.11
+     ],
+     [
+      -9.85,
+      52.09
+     ],
+     [
+      -9.81,
+      52.08
+     ],
+     [
+      -9.63,
+      51.97
+     ],
+     [
+      -9.54,
+      51.9
+     ],
+     [
+      -9.52,
+      51.88
+     ],
+     [
+      -9.51,
+      51.87
+     ],
+     [
+      -9.54,
+      51.81
+     ],
+     [
+      -9.62,
+      51.73
+     ],
+     [
+      -9.66,
+      51.71
+     ],
+     [
+      -9.71,
+      51.7
+     ],
+     [
+      -9.75,
+      51.71
+     ],
+     [
+      -9.86,
+      51.78
+     ],
+     [
+      -9.58,
+      51.88
+     ],
+     [
+      -10.14,
+      51.74
+     ],
+     [
+      -10.22,
+      51.78
+     ],
+     [
+      -10.19,
+      51.84
+     ],
+     [
+      -10.34,
+      51.79
+     ],
+     [
+      -10.34,
+      51.84
+     ]
+    ],
+    [
+     [
+      -9.96,
+      52.19
+     ],
+     [
+      -9.92,
+      52.14
+     ],
+     [
+      -10.44,
+      52.1
+     ],
+     [
+      -10.45,
+      52.19
+     ],
+     [
+      -10.38,
+      52.17
+     ],
+     [
+      -10.37,
+      52.23
+     ],
+     [
+      -10.17,
+      52.29
+     ],
+     [
+      -10.17,
+      52.23
+     ],
+     [
+      -10.1,
+      52.24
+     ],
+     [
+      -10.06,
+      52.31
+     ],
+     [
+      -9.98,
+      52.26
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    350,
+    600
+   ],
+   "recorded": "4th-6th century",
+   "sources": [
+    "ogham: Dunmore Head and Ballintaggart stones, with others of the peninsula"
+   ],
+   "scholarship": [
+    "McManus 1991",
+    "Macalister 1945",
+    "MacNeill 1962"
+   ],
+   "place": {
+    "name": "The ogham stone on Dunmore Head",
+    "lat": 52.108,
+    "lon": -10.471,
+    "exact": true
+   },
+   "id": "oj-dovinia",
+   "name": "Dovinia, mother of the people",
+   "forms": [
+    "Dovinia",
+    "Duibne",
+    "Dovvinias"
+   ],
+   "line": "The ancestress named on the ogham stones of Dingle, from whom the Corcu Duibne descend.",
+   "text": "On Dunmore Head, the westernmost point of the Irish mainland, a tall stone reads in ogham, 'Of Erc, son of the son of Erca, descendant of Dovinia.' Three more stones in the peninsula name men 'of the descendants of Dovinias'. She is the Duibne of the people's name, Corcu Duibne, 'the seed of Duibne'. The genealogists made her a daughter of King Conaire, but on the stones of the fifth century she stands where other peoples put a god. A kindred that reckoned itself from a woman of the other world is of a piece with the Old Woman of Beare, whom the same genealogists give to this people.",
+   "links": [
+    "ir-ogam",
+    "oh-cailleach"
+   ],
+   "short": "Dovinia"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "9th-20th century",
+   "sources": [
+    "irishfolk: Cloghane and Mount Brandon"
+   ],
+   "scholarship": [
+    "MacNeill 1962"
+   ],
+   "place": {
+    "name": "Mount Brandon",
+    "lat": 52.235,
+    "lon": -10.254,
+    "exact": true
+   },
+   "id": "oj-brandon",
+   "name": "The harvest climb of Mount Brandon",
+   "forms": [
+    "Domhnach Chrom Dubh",
+    "Cnoc Bréanainn"
+   ],
+   "when": "The last Sunday of July",
+   "line": "The ascent of the holy mountain on Crom Dubh's Sunday, with a pattern at its foot.",
+   "text": "Mount Brandon, 952 metres, falls straight into the Atlantic. On the last Sunday of July, Domhnach Chrom Dubh, people climbed it by the Saints' Road to the ruined oratory and well on the summit, made the rounds and came down to the pattern at Cloghane, which lasted days with dancing, courting and the first new potatoes. The story told there is that Crom Dubh was the pagan lord of the place. He promised Saint Brendan a bull for his church and sent a wild one, which the saint tamed. Crom Dubh was converted, and his stone head was built into the wall of the old church at Cloghane, where it was kissed for toothache until it was stolen in 1993. Before Brendan the mountain was Sliabh nDaidche. The harvest feast of Lug was kept on it under the saint's name.",
+   "links": [
+    "ir-crom-dubh",
+    "ir-lugnasad",
+    "ok-cruach"
+   ],
+   "short": "Mount Brandon"
+  }
+ ]
+}

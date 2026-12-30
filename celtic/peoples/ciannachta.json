@@ -1,0 +1,168 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "ciannachta",
+  "order": 278,
+  "name": "Ciannachta",
+  "native": "Ciannachta",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 54.93,
+   "lon": -6.92
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "god": "The sea god to whom the gold of Broighter is held to have been given is told under Sacred Sites.",
+   "festival": "No feast of the Ciannachta has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish.",
+   "rite": "No rite of the Ciannachta has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Irish."
+  },
+  "forms": [
+   "Ciannachta; Ciannachta Glinne Geimin; Ciannachta Breg"
+  ],
+  "span": "From the fifth century to the twelfth",
+  "lands": "The valley of the Roe round Dungiven in the north, and the coast of Brega between the Boyne and the Delvin.",
+  "summary": "The Ciannachta claimed descent from Cian, father of Tadg, and through him were kin to the Luigne and Gailenga. One branch held the valley of the Roe, where the barony of Keenaght keeps the name. The other held the mouth of the Boyne, with the great mounds, until the kings of Brega took it.",
+  "witnesses": [
+   "The Battle of Crinna.",
+   "Annals of Ulster.",
+   "The genealogies."
+  ],
+  "timeline": [
+   {
+    "when": "688",
+    "year": 688,
+    "text": "The Ciannachta of Brega are broken at Imlech Pich."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -6.98,
+      55.17
+     ],
+     [
+      -6.92,
+      55.18
+     ],
+     [
+      -6.91,
+      55.19
+     ],
+     [
+      -6.75,
+      55.18
+     ],
+     [
+      -6.73,
+      55.19
+     ],
+     [
+      -6.7,
+      55.11
+     ],
+     [
+      -6.59,
+      54.85
+     ],
+     [
+      -6.6,
+      54.84
+     ],
+     [
+      -6.66,
+      54.8
+     ],
+     [
+      -6.71,
+      54.78
+     ],
+     [
+      -6.76,
+      54.77
+     ],
+     [
+      -6.8,
+      54.76
+     ],
+     [
+      -6.83,
+      54.77
+     ],
+     [
+      -6.9,
+      54.82
+     ],
+     [
+      -7.03,
+      54.85
+     ],
+     [
+      -7.11,
+      54.9
+     ],
+     [
+      -7.13,
+      54.93
+     ],
+     [
+      -7.14,
+      54.95
+     ],
+     [
+      -7.14,
+      54.99
+     ],
+     [
+      -7.15,
+      55.05
+     ],
+     [
+      -7.05,
+      55.05
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    1
+   ],
+   "recorded": "1st century BCE",
+   "sources": [
+    "archaeology: Broighter"
+   ],
+   "scholarship": [
+    "Raftery 1994",
+    "Waddell 2014"
+   ],
+   "place": {
+    "name": "Broighter by Lough Foyle",
+    "lat": 55.07,
+    "lon": -7.0,
+    "exact": false
+   },
+   "id": "hf-broighter",
+   "name": "The Broighter gold",
+   "line": "A gold boat with oars and mast, laid in the ground by the sea lough.",
+   "text": "In 1896 two ploughmen at Broighter, on the flat shore of Lough Foyle near the mouth of the Roe, turned up a hoard of gold: a great hollow collar with raised leaf scrolls, two chains, two twisted torcs, a small bowl, and a boat seven inches long with benches, oars, a steering oar and a mast. It was made about the first century BCE. The place was then at the edge of the tide. It is widely held to have been a gift to a god of the sea, and Manannán is named in the lore of this shore.",
+   "links": [
+    "ir-manannan",
+    "ct-waters",
+    "ct-torc"
+   ]
+  }
+ ]
+}

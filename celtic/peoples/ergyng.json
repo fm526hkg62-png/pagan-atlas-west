@@ -1,0 +1,188 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "ergyng",
+  "order": 183,
+  "name": "Ergyng",
+  "native": "Ergyng",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 51.93,
+   "lon": -2.75
+  },
+  "years": [
+   450,
+   900
+  ],
+  "forms": [
+   "Ergyng (Welsh, from the Roman town Ariconium)",
+   "Archenfield (English)"
+  ],
+  "span": "From the fifth century to its absorption into Herefordshire in the ninth to eleventh centuries",
+  "lands": "The land between the Wye and the Monnow, now south-west Herefordshire.",
+  "summary": "Ergyng was a small British kingdom on the middle Wye, named from the Roman iron town of Ariconium. It was the home of Saint Dyfrig, whose mother was a king's daughter cast into the river and the fire and unharmed. It kept Welsh law and speech under English rule until the Middle Ages. One of the wonders of Britain lay in it: the grave of Arthur's son, which was never twice the same length.",
+  "witnesses": [
+   "Nennius, the Wonders of Britain 73.",
+   "The Book of Llandaf.",
+   "Domesday Book on the customs of Archenfield."
+  ],
+  "timeline": [
+   {
+    "when": "c. 475",
+    "year": 475,
+    "text": "Dyfrig is born at Madley."
+   },
+   {
+    "when": "c. 620",
+    "year": 620,
+    "text": "Its kings are subject to Gwent."
+   },
+   {
+    "when": "1086",
+    "year": 1086,
+    "text": "Domesday records the Welsh customs of Archenfield."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -2.72,
+      51.82
+     ],
+     [
+      -2.78,
+      51.83
+     ],
+     [
+      -2.86,
+      51.83
+     ],
+     [
+      -3.0,
+      51.96
+     ],
+     [
+      -3.04,
+      52.01
+     ],
+     [
+      -3.04,
+      52.02
+     ],
+     [
+      -3.03,
+      52.04
+     ],
+     [
+      -3.0,
+      52.05
+     ],
+     [
+      -2.95,
+      52.05
+     ],
+     [
+      -2.6,
+      52.05
+     ],
+     [
+      -2.56,
+      51.88
+     ],
+     [
+      -2.56,
+      51.84
+     ],
+     [
+      -2.58,
+      51.79
+     ],
+     [
+      -2.59,
+      51.77
+     ],
+     [
+      -2.62,
+      51.77
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of Ergyng has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Welsh.",
+   "festival": "No feast of Ergyng has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Welsh.",
+   "rite": "No rite of Ergyng has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Welsh.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Welsh."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    400,
+    900
+   ],
+   "recorded": "829",
+   "sources": [
+    "nennius: 73"
+   ],
+   "scholarship": [
+    "Padel 2000",
+    "Sims-Williams 2011"
+   ],
+   "place": {
+    "name": "Gamber Head, the spring of the Gamber",
+    "lat": 51.955,
+    "lon": -2.77,
+    "exact": false
+   },
+   "id": "ey-amr",
+   "name": "The grave of Amr",
+   "forms": [
+    "Licat Amr",
+    "Gamber Head"
+   ],
+   "line": "A tomb beside a spring that measured a different length every time.",
+   "text": "'There is another wonder in the country called Ergyng. There is a tomb there by a spring called Licat Amr, and the name of the man buried in the tomb was Amr. He was the son of the warrior Arthur, and he himself killed him there and buried him. People come to measure the tomb, and it is sometimes six feet long, sometimes nine, sometimes twelve, sometimes fifteen. Whatever measure you measure it at one time, you will not find it the same again. And I have tried it myself.' Licat Amr is 'the eye of Amr', the source of the little river Gamber. A mound that would not be measured, at the eye of a spring, was a place apart long before the story of Arthur was laid on it.",
+   "links": [
+    "wh-arthur"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    500,
+    1150
+   ],
+   "recorded": "c. 1130",
+   "sources": [
+    "welshsaints: Life of Dyfrig in the Book of Llandaf"
+   ],
+   "scholarship": [
+    "Charles-Edwards 2013"
+   ],
+   "place": {
+    "name": "Moccas",
+    "lat": 52.078,
+    "lon": -2.935,
+    "exact": true
+   },
+   "id": "ey-moccas",
+   "name": "The white sow of Moccas",
+   "forms": [
+    "Mochros"
+   ],
+   "line": "A church founded where a white sow lay with her young.",
+   "text": "The Life of Saint Dyfrig says that an angel told him to found his church where he should find a white sow with her piglets. He found her at a bend of the Wye. The place was called Mochros, 'the moor of pigs', now Moccas. Swine lead saints and heroes to the right place all through Welsh story, as the sow Henwen and the sow that led Gwydion to Lleu.",
+   "links": [
+    "wh-gwydion"
+   ]
+  }
+ ]
+}

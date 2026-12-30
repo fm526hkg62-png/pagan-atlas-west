@@ -1,0 +1,409 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "ostrogoths",
+  "order": 162,
+  "name": "Ostrogoths",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 44.42,
+   "lon": 12.2
+  },
+  "years": [
+   400,
+   553
+  ],
+  "forms": [
+   "Ostrogothae, Austrogothi (Latin writers)",
+   "Greuthungi (their name on the steppe)"
+  ],
+  "span": "From their time under the Huns to the end of their kingdom in Italy in 553",
+  "lands": "Pannonia after 455 and Italy from 489, with the royal seat at Ravenna.",
+  "summary": "The Ostrogoths came in large part from the Greuthungi, the Goths of the steppe. They had been Christians of the Arian confession for some generations when Theoderic led them into Italy in 489, and no heathen worship of theirs is recorded there. What is known of their old religion belongs to the centuries on the Black Sea and is told on the pages of the Greuthungi and of the Goths. At Theoderic's court Cassiodorus wrote down the line of the Amal kings back to Gapt and the half-gods called Ansis, and the songs of the old kings were still sung.",
+  "witnesses": [
+   "Jordanes, Getica 78-81 (from Cassiodorus).",
+   "Procopius, Wars V-VIII."
+  ],
+  "timeline": [
+   {
+    "when": "455",
+    "year": 455,
+    "text": "The Ostrogoths settle in Pannonia after the fall of the Huns."
+   },
+   {
+    "when": "493",
+    "year": 493,
+    "text": "Theoderic rules Italy from Ravenna."
+   },
+   {
+    "when": "552 or 553",
+    "year": 552,
+    "text": "King Teia, the last king, falls near Vesuvius."
+   }
+  ],
+  "territory": {
+   "around": 520,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.97,
+      45.5
+     ],
+     [
+      7.22,
+      45.8
+     ],
+     [
+      7.62,
+      46.02
+     ],
+     [
+      10.12,
+      46.51
+     ],
+     [
+      11.55,
+      46.62
+     ],
+     [
+      12.68,
+      46.59
+     ],
+     [
+      13.71,
+      46.25
+     ],
+     [
+      13.84,
+      46.06
+     ],
+     [
+      13.8,
+      45.62
+     ],
+     [
+      13.57,
+      45.79
+     ],
+     [
+      13.4,
+      45.68
+     ],
+     [
+      13.12,
+      45.77
+     ],
+     [
+      13.08,
+      45.64
+     ],
+     [
+      12.42,
+      45.44
+     ],
+     [
+      12.58,
+      45.55
+     ],
+     [
+      12.4,
+      45.54
+     ],
+     [
+      12.15,
+      45.31
+     ],
+     [
+      12.31,
+      45.23
+     ],
+     [
+      12.37,
+      45.01
+     ],
+     [
+      12.53,
+      44.97
+     ],
+     [
+      12.42,
+      44.8
+     ],
+     [
+      12.27,
+      44.83
+     ],
+     [
+      12.35,
+      44.29
+     ],
+     [
+      12.93,
+      43.92
+     ],
+     [
+      13.25,
+      43.25
+     ],
+     [
+      14.75,
+      41.94
+     ],
+     [
+      17.75,
+      40.38
+     ],
+     [
+      17.82,
+      40.29
+     ],
+     [
+      17.51,
+      40.3
+     ],
+     [
+      17.2,
+      40.42
+     ],
+     [
+      17.32,
+      40.5
+     ],
+     [
+      17.05,
+      40.52
+     ],
+     [
+      16.6,
+      40.08
+     ],
+     [
+      16.52,
+      39.69
+     ],
+     [
+      17.16,
+      39.41
+     ],
+     [
+      17.17,
+      38.96
+     ],
+     [
+      16.59,
+      38.8
+     ],
+     [
+      16.57,
+      38.43
+     ],
+     [
+      16.31,
+      38.28
+     ],
+     [
+      16.12,
+      38.0
+     ],
+     [
+      15.73,
+      38.12
+     ],
+     [
+      15.65,
+      38.24
+     ],
+     [
+      15.81,
+      38.3
+     ],
+     [
+      15.92,
+      38.52
+     ],
+     [
+      15.84,
+      38.65
+     ],
+     [
+      16.15,
+      38.73
+     ],
+     [
+      16.22,
+      38.9
+     ],
+     [
+      15.62,
+      40.08
+     ],
+     [
+      15.26,
+      40.03
+     ],
+     [
+      14.91,
+      40.24
+     ],
+     [
+      15.0,
+      40.4
+     ],
+     [
+      14.78,
+      40.67
+     ],
+     [
+      14.34,
+      40.57
+     ],
+     [
+      14.47,
+      40.73
+     ],
+     [
+      14.29,
+      40.84
+     ],
+     [
+      14.05,
+      40.79
+     ],
+     [
+      13.72,
+      41.25
+     ],
+     [
+      13.04,
+      41.23
+     ],
+     [
+      12.24,
+      41.74
+     ],
+     [
+      12.02,
+      41.99
+     ],
+     [
+      11.83,
+      42.03
+     ],
+     [
+      11.66,
+      42.28
+     ],
+     [
+      11.11,
+      42.39
+     ],
+     [
+      11.16,
+      42.56
+     ],
+     [
+      10.73,
+      42.8
+     ],
+     [
+      10.76,
+      42.92
+     ],
+     [
+      10.5,
+      42.94
+     ],
+     [
+      10.53,
+      43.25
+     ],
+     [
+      10.09,
+      44.03
+     ],
+     [
+      8.76,
+      44.43
+     ],
+     [
+      8.47,
+      44.3
+     ],
+     [
+      8.07,
+      43.9
+     ],
+     [
+      7.77,
+      43.81
+     ],
+     [
+      7.55,
+      43.92
+     ],
+     [
+      7.15,
+      44.27
+     ],
+     [
+      6.92,
+      44.67
+     ],
+     [
+      6.88,
+      45.12
+     ]
+    ],
+    [
+     [
+      13.63,
+      45.27
+     ],
+     [
+      13.51,
+      45.51
+     ],
+     [
+      13.8,
+      45.61
+     ],
+     [
+      13.79,
+      45.58
+     ]
+    ],
+    [
+     [
+      10.1,
+      42.79
+     ],
+     [
+      10.41,
+      42.87
+     ],
+     [
+      10.44,
+      42.85
+     ],
+     [
+      10.42,
+      42.71
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Ostrogoths is named in the sources. The gods of their kin are told on the page of the Goths.",
+   "festival": "No feast of the Ostrogoths is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Ostrogoths is named in the sources.",
+   "rite": "No rite of the Ostrogoths is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Ostrogoths pictured the world has come down. What their kin told is on the page of the Goths."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

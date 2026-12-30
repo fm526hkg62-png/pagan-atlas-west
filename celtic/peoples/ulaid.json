@@ -1,0 +1,587 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "ulaid",
+  "order": 192,
+  "name": "Ulaid",
+  "native": "Ulaid",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 54.45,
+   "lon": -5.9
+  },
+  "years": [
+   -100,
+   1200
+  ],
+  "forms": [
+   "Ulaid (Old Irish)",
+   "Voluntii (Ptolemy)",
+   "Ulster, 'the land of the Ulaid'",
+   "Dál Fiatach (their ruling line in historical times)"
+  ],
+  "span": "From the Iron Age to the fall of the kingdom to John de Courcy in 1177",
+  "lands": "In the sagas the whole north of Ireland, ruled from Emain Macha. In historical times only the east, in Down and south Antrim, with its seat at Downpatrick.",
+  "summary": "The Ulaid gave Ulster its name. Their heroic age is told in the Ulster Cycle, the oldest body of saga in western Europe outside Greek and Latin: King Conchobar and his warriors of the Red Branch at Emain Macha, the boy hero Cú Chulainn, and the great cattle raid of Cooley. The tales set these events about the time of Christ. By the fifth century the Ulaid had lost Emain and the centre of the province and held only the land east of the Bann and Lough Neagh, where the light on the map shows them. Their capital of the sagas therefore lies west of that land, in country that passed to the Airgíalla.",
+  "witnesses": [
+   "Táin Bó Cúailnge and the Ulster tales.",
+   "Ptolemy II.2.8.",
+   "The annals.",
+   "Excavations at Navan Fort, 1961-1971."
+  ],
+  "timeline": [
+   {
+    "when": "95 BCE",
+    "year": -95,
+    "text": "The great timber temple of Emain Macha is built, burned and buried."
+   },
+   {
+    "when": "c. 450 CE",
+    "year": 450,
+    "text": "Emain is lost and the Ulaid withdraw east of the Bann."
+   },
+   {
+    "when": "637",
+    "year": 637,
+    "text": "Battle of Mag Roth."
+   },
+   {
+    "when": "1177",
+    "year": 1177,
+    "text": "John de Courcy takes Downpatrick."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -6.04,
+      54.04
+     ],
+     [
+      -6.13,
+      54.07
+     ],
+     [
+      -6.15,
+      54.08
+     ],
+     [
+      -6.16,
+      54.09
+     ],
+     [
+      -6.21,
+      54.11
+     ],
+     [
+      -6.22,
+      54.16
+     ],
+     [
+      -6.19,
+      54.21
+     ],
+     [
+      -6.1,
+      54.34
+     ],
+     [
+      -6.08,
+      54.38
+     ],
+     [
+      -6.07,
+      54.4
+     ],
+     [
+      -6.07,
+      54.42
+     ],
+     [
+      -6.09,
+      54.44
+     ],
+     [
+      -6.12,
+      54.46
+     ],
+     [
+      -6.22,
+      54.49
+     ],
+     [
+      -6.26,
+      54.51
+     ],
+     [
+      -6.29,
+      54.54
+     ],
+     [
+      -6.3,
+      54.57
+     ],
+     [
+      -6.3,
+      54.6
+     ],
+     [
+      -6.28,
+      54.63
+     ],
+     [
+      -6.24,
+      54.65
+     ],
+     [
+      -6.18,
+      54.65
+     ],
+     [
+      -6.04,
+      54.66
+     ],
+     [
+      -5.99,
+      54.67
+     ],
+     [
+      -5.95,
+      54.69
+     ],
+     [
+      -5.82,
+      54.84
+     ],
+     [
+      -5.8,
+      54.82
+     ],
+     [
+      -5.72,
+      54.78
+     ],
+     [
+      -5.8,
+      54.84
+     ],
+     [
+      -5.75,
+      54.86
+     ],
+     [
+      -5.69,
+      54.79
+     ],
+     [
+      -5.73,
+      54.73
+     ],
+     [
+      -5.89,
+      54.67
+     ],
+     [
+      -5.91,
+      54.61
+     ],
+     [
+      -5.75,
+      54.68
+     ],
+     [
+      -5.57,
+      54.68
+     ],
+     [
+      -5.43,
+      54.49
+     ],
+     [
+      -5.52,
+      54.34
+     ],
+     [
+      -5.58,
+      54.4
+     ],
+     [
+      -5.56,
+      54.51
+     ],
+     [
+      -5.7,
+      54.58
+     ],
+     [
+      -5.72,
+      54.54
+     ],
+     [
+      -5.63,
+      54.52
+     ],
+     [
+      -5.67,
+      54.51
+     ],
+     [
+      -5.63,
+      54.44
+     ],
+     [
+      -5.71,
+      54.35
+     ],
+     [
+      -5.58,
+      54.38
+     ],
+     [
+      -5.54,
+      54.33
+     ],
+     [
+      -5.58,
+      54.28
+     ],
+     [
+      -5.86,
+      54.23
+     ],
+     [
+      -5.89,
+      54.1
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "rite": "No rite of the Ulaid has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    450
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "tain",
+    "archaeology: Navan Fort",
+    "dindshenchas: Emain Macha"
+   ],
+   "scholarship": [
+    "Lynn 2003",
+    "Waddell 2014",
+    "Mallory and McNeill 1991"
+   ],
+   "place": {
+    "name": "Navan Fort, Emain Macha",
+    "lat": 54.348,
+    "lon": -6.697,
+    "exact": true
+   },
+   "id": "ul-emain",
+   "name": "Emain Macha",
+   "forms": [
+    "Emain Macha",
+    "Navan Fort",
+    "Isamnion (Ptolemy)"
+   ],
+   "line": "The royal seat of Ulster in the sagas, where a huge round temple was built, filled with stones, burned and buried.",
+   "text": "Navan Fort is a hilltop ringed by a bank with its ditch on the inside, the mark of a sacred enclosure and no fortress. About 95 BCE, a date fixed by the tree rings of its centre post, a round building forty metres across was raised there, with five rings of oak posts round a trunk some thirteen metres high. It was never lived in. It was filled to the roof with limestone boulders, the timber was set on fire, and the burned cairn was covered with turf to make the mound that stands today. The skull of a Barbary ape, a gift from the Mediterranean, was found in an earlier house. In the tales this is Emain, where Conchobar's three halls stood. It lies west of the Ulaid's later land, which had shrunk to the eastern coast by the time the tales were written.",
+   "links": [
+    "ul-macha",
+    "ul-loughnashade",
+    "ok-cruachan",
+    "ly-ailinne"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -200,
+    50
+   ],
+   "recorded": "found 1798",
+   "sources": [
+    "archaeology: Loughnashade"
+   ],
+   "scholarship": [
+    "Lynn 2003",
+    "Waddell 2014",
+    "Mallory and McNeill 1991"
+   ],
+   "place": {
+    "name": "Loughnashade below Navan Fort",
+    "lat": 54.351,
+    "lon": -6.69,
+    "exact": true
+   },
+   "id": "ul-loughnashade",
+   "name": "Loughnashade, the lake of the treasures",
+   "line": "Four great bronze trumpets and human skulls given to the small lake under Emain.",
+   "text": "In 1798 men digging at the edge of the small lake below Navan found four bronze horns, with human skulls and bones. One survives, nearly two metres long, a curved tube of riveted sheet bronze ending in a disc worked with flowing La Tène ornament of the first century BCE. The lake's name is Loch na Séad, 'the lake of the treasures'. The voice of the assembly and the heads of the dead were given to the water beside the sanctuary. The lake again lies west of the later land of the Ulaid.",
+   "links": [
+    "ct-waters",
+    "vq-deskford",
+    "ul-emain"
+   ],
+   "short": "Loughnashade"
+  },
+  {
+   "cat": "god",
+   "years": [
+    -400,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "tain",
+    "dindshenchas: Emain Macha and Ard Macha"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Carey 1983",
+    "Toner 2010"
+   ],
+   "id": "ul-macha",
+   "name": "Macha",
+   "line": "The goddess of Emain and Armagh, who outran the king's horses and laid her curse on the men of Ulster.",
+   "text": "Three stories are told of Macha. She was a seer, wife of Nemed, who foresaw the cattle raid and died of grief. She was Macha Mongrúad, 'of the red hair', who won the kingship of Ireland in battle and marked out the rampart of Emain with the pin of her brooch, forcing her captives to dig it. And she was the woman of the other world who came to the house of the widower Crunnchu and made it prosper. He boasted at the king's fair that his wife could outrun the royal horses. She was brought, heavy with child, and begged for delay. 'A mother bore each of you.' She ran, won, and gave birth to twins at the winning post, and screamed that the men of Ulster should suffer the weakness of a woman in childbed in their hour of greatest need, for five days and four nights, for nine generations. 'The heads of slaughtered men' are called 'the mast of Macha'. Armagh, Ard Macha, is her height.",
+   "links": [
+    "ir-morrigan",
+    "gl-epona",
+    "ul-emain",
+    "ul-cu-chulainn"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -400,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "tain: Boyhood Deeds, The Wooing of Emer, The Death of Cú Chulainn"
+   ],
+   "scholarship": [
+    "Jackson 1964",
+    "Mallory 1992",
+    "Kinsella 1969"
+   ],
+   "id": "ul-cu-chulainn",
+   "name": "Cú Chulainn",
+   "forms": [
+    "Cú Chulainn",
+    "Sétanta"
+   ],
+   "kind": "tale",
+   "line": "The Hound of Culann, son of Lug, who chose a short life and lasting fame.",
+   "text": "Sétanta was the son of the king's sister Deichtine and the god Lug. At seven he came to Emain and beat the boy troop at their games. He killed the smith Culann's great hound and offered to guard the house in its place, and so was named Cú Chulainn, 'the hound of Culann'. Hearing the druid Cathbad say that whoever took arms that day would be famous for ever but short-lived, he took them: 'Provided I am famous, I am content to be only one day on earth.' In battle the warp spasm seized him: he turned in his skin, one eye sank and the other bulged, his hair stood on end with a spark on each tip, and the hero's light rose from his head. Alone, while the Ulstermen lay in Macha's weakness, he held the ford against the armies of Ireland. He died at twenty-seven, tied to a pillar stone so as to die on his feet, and no one dared come near until a crow settled on his shoulder.",
+   "links": [
+    "ir-lug",
+    "ul-macha",
+    "ir-morrigan",
+    "ir-geis",
+    "ul-tain"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -400,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "tain"
+   ],
+   "scholarship": [
+    "Jackson 1964",
+    "Mallory 1992",
+    "Kinsella 1969"
+   ],
+   "id": "ul-tain",
+   "name": "The cattle raid of Cooley",
+   "forms": [
+    "Táin Bó Cúailnge",
+    "Donn Cúailnge",
+    "Finnbennach"
+   ],
+   "kind": "tale",
+   "line": "The war of two bulls, who were two swineherds of the gods reborn.",
+   "text": "Medb of Connacht and her husband compared their wealth in bed and found it equal but for one bull, the White-horned, which had left her herd for his, 'thinking it unworthy to be counted as a woman's property'. Its only match was the Brown Bull of Cooley in Ulster, and she raised the armies of four provinces to take it. The two bulls had been the swineherds of two kings of the síd, who quarrelled and fought through many shapes: ravens, water beasts, stags, warriors, phantoms, dragons and worms that two cows swallowed. The Brown Bull could shelter a hundred warriors in his shadow and fifty boys played on his back. When the armies had fought themselves out the bulls met and fought across the whole of Ireland in one night. In the morning the Brown came by Cruachan with the White on his horns, scattered him over the country, and went home to Cooley, where his heart burst.",
+   "links": [
+    "ok-medb",
+    "ul-cu-chulainn",
+    "ir-sid"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -400,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "tain: Bricriu's Feast and The Tale of Mac Da Thó's Pig"
+   ],
+   "scholarship": [
+    "Jackson 1964",
+    "Mallory 1992",
+    "Kinsella 1969"
+   ],
+   "id": "ul-bricriu",
+   "name": "Bricriu and the champion's portion",
+   "forms": [
+    "Bricriu Nemthenga",
+    "curadmír"
+   ],
+   "kind": "tale",
+   "line": "The poison-tongued host who set the heroes against each other for the best cut of meat.",
+   "text": "Bricriu of the Poison Tongue built a hall to rival the king's and invited all Ulster, threatening to set father against son if they refused. He promised the champion's portion, a cauldron of wine, a boar fed seven years on milk and nuts and an ox, secretly to each of three heroes, and their wives raced for first entry. To settle it a giant churl came into the hall with an axe and offered a bargain: cut off my head tonight and I will cut off yours tomorrow. Two heroes struck and did not return. Cú Chulainn struck, and next night laid his neck on the block, and the axe came down blunt side on the floor. Posidonius had described the same custom among the Gauls: 'the bravest hero took the thigh piece, and if another claimed it they stood up and fought in single combat to the death.'",
+   "links": [
+    "gl-feast",
+    "ul-cu-chulainn"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -400,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "tain: Exile of the Sons of Uisliu"
+   ],
+   "scholarship": [
+    "Jackson 1964",
+    "Mallory 1992",
+    "Kinsella 1969"
+   ],
+   "id": "ul-deirdre",
+   "name": "Deirdre and the sons of Uisnech",
+   "forms": [
+    "Derdriu",
+    "Deirdre",
+    "Noísiu"
+   ],
+   "kind": "tale",
+   "line": "The girl who cried out in the womb and brought exile and ruin to Ulster.",
+   "text": "While the Ulstermen feasted, the child in the womb of the storyteller's wife screamed so that all heard. Cathbad the druid laid his hand on the woman's belly and said, 'A woman with twisted yellow tresses, green-irised eyes of great beauty, cheeks flushed like the foxglove. There will be great slaughter on her account among the chariot fighters of Ulster.' The king had her reared apart for himself. She saw a raven drinking a calf's blood on the snow and said she could love a man with those three colours, and it was Noísiu. She shamed him into flight to Scotland with his brothers. Lured home under false guarantees, the brothers were killed. Deirdre lived a year with the king without smiling, and then dashed her head against a rock. It is the first of the three sorrows of storytelling.",
+   "links": [
+    "ir-druids",
+    "ir-geis"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    400,
+    1900
+   ],
+   "recorded": "12th-19th century",
+   "sources": [
+    "archaeology: Struell Wells",
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Harrington 2002",
+    "Danaher 1972"
+   ],
+   "place": {
+    "name": "Struell Wells",
+    "lat": 54.325,
+    "lon": -5.68,
+    "exact": true
+   },
+   "id": "ul-struell",
+   "name": "Struell Wells",
+   "line": "Four wells of Patrick, and a hill climbed on the knees at midsummer.",
+   "text": "East of Downpatrick a stream feeds four stone-roofed wells and bath houses given to Saint Patrick. On St John's Eve, when the water was said to rise, great crowds climbed the hill on their knees, made rounds of the cairns, sat in 'Patrick's chair' and bathed. The custom is described until the nineteenth century.",
+   "links": [
+    "ir-midsummer",
+    "ir-wells"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    400,
+    1099
+   ],
+   "recorded": "1099-1111",
+   "sources": [
+    "annals: 1099, 1111"
+   ],
+   "scholarship": [
+    "FitzPatrick 2004",
+    "Byrne 1973"
+   ],
+   "place": {
+    "name": "Crew Hill by Glenavy",
+    "lat": 54.587,
+    "lon": -6.2,
+    "exact": true
+   },
+   "id": "ul-craeb-telcha",
+   "name": "The tree of Craeb Telcha",
+   "forms": [
+    "Craeb Telcha"
+   ],
+   "line": "The holy tree under which the kings of Ulaid were made.",
+   "text": "The kings of Ulaid were made at Craeb Telcha, 'the branch of the mound', on Crew Hill by Glenavy. In 1099 the Cenél nEógain defeated them there and cut down the tree. To fell the tree of a people's kingship was the deepest insult. In 1111 the Ulaid cut down the trees of Tullaghoge in revenge.",
+   "links": [
+    "nl-tullaghoge",
+    "ir-trees"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "12th-20th century",
+   "sources": [
+    "irishfolk",
+    "giraldus"
+   ],
+   "scholarship": [
+    "MacNeill 1962"
+   ],
+   "place": {
+    "name": "Slieve Donard",
+    "lat": 54.18,
+    "lon": -5.921,
+    "exact": true
+   },
+   "id": "ul-donard",
+   "name": "The harvest climb of Slieve Donard",
+   "forms": [
+    "Slíab Slánga",
+    "Slieve Donard"
+   ],
+   "when": "The end of July, on the feast of Saint James, 25 July",
+   "line": "The highest mountain of the north, climbed at the harvest feast.",
+   "text": "Slieve Donard, the highest of the Mournes, was Slíab Slánga, the mountain of Slánga son of Partholón, who was buried in the cairn on its top. Saint Domangart, a disciple of Patrick, made his cell in the cairn, and it was said that he never died and still says Mass there. Until the nineteenth century people climbed to the two cairns every year on 25 July. Máire MacNeill counted the climb among the mountain assemblies of Lugnasad.",
+   "links": [
+    "ir-lugnasad",
+    "ok-cruach"
+   ],
+   "short": "Slieve Donard"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "taifali",
+  "order": 72,
+  "name": "Taifali",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic, as most scholars hold",
+  "centre": {
+   "lat": 44.5,
+   "lon": 24.0
+  },
+  "years": [
+   250,
+   400
+  ],
+  "forms": [
+   "Taifali, Taifalae (Ammianus and the Latin panegyrics)"
+  ],
+  "span": "From their first mention in 291 to their settlement inside the empire after 377",
+  "lands": "Oltenia and the plain north of the lower Danube, beside the Tervingi.",
+  "summary": "The Taifali were horsemen who rode with the Tervingi and shared their land. Whether they were Goths by descent is not certain, but they belonged to the Gothic league. Ammianus reports a custom of theirs with disgust. Their boys lived in a bond with grown warriors until each had killed a boar or a great bear alone, and only that deed set him free. After 377 survivors were settled in Italy and in Gaul, where the district of Tiffauges in Poitou kept their name.",
+  "witnesses": [
+   "Ammianus Marcellinus XVII.13.19, XXXI.3.7, XXXI.9.3-5."
+  ],
+  "timeline": [
+   {
+    "when": "291",
+    "year": 291,
+    "text": "The Taifali are named with the Tervingi."
+   },
+   {
+    "when": "377",
+    "year": 377,
+    "text": "Defeated by Frigeridus, they are settled round Modena, Reggio and Parma."
+   }
+  ],
+  "territory": {
+   "around": 350,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      24.6,
+      43.74
+     ],
+     [
+      22.89,
+      43.92
+     ],
+     [
+      22.48,
+      44.58
+     ],
+     [
+      22.6,
+      45.0
+     ],
+     [
+      23.23,
+      45.29
+     ],
+     [
+      24.25,
+      45.36
+     ],
+     [
+      24.34,
+      44.57
+     ],
+     [
+      24.68,
+      43.86
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Taifali is named in the sources. The gods of their kin are told on the page of the Goths.",
+   "festival": "No feast of the Taifali is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Taifali is named in the sources.",
+   "lore": "No old account of how the Taifali pictured the world has come down. What their kin told is on the page of the Goths."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    250,
+    400
+   ],
+   "recorded": "c. 390",
+   "sources": [
+    "ammianus XXXI.9.5"
+   ],
+   "scholarship": [
+    "Thompson 1966",
+    "Wolfram 1988"
+   ],
+   "place": {
+    "name": "The land of the Taifali north of the Danube",
+    "lat": 44.5,
+    "lon": 24.0,
+    "exact": false
+   },
+   "id": "ta-boar",
+   "name": "The boar or bear that made a man",
+   "forms": [
+    "aprum exceperit solus vel interemerit ursum immanem ('has taken a boar alone or killed a huge bear')"
+   ],
+   "line": "A youth was released from his bond to an older warrior when he had brought down a wild boar or a bear by himself.",
+   "text": "Ammianus says that among the Taifali the growing boys are joined to grown men in a bond he finds shameful, and spend their youth so. 'But if one of them, grown up, has caught a boar alone or killed a huge bear, he is freed from the stain.' Behind the Roman's disapproval stands a rite of passage known from many warrior peoples. The boy leaves his family and belongs to a man who trains him, until a single-handed kill of the most dangerous game proves him. The boar was the beast of warriors among all Germanic peoples, worn on helmets from Sweden to Mercia.",
+   "links": [
+    "cb-iron-ring",
+    "pe-benty-grange"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "cenomani-italy",
+  "order": 103,
+  "name": "Cenomani of Italy",
+  "native": "Cenomani",
+  "family": "Celtic",
+  "branch": "Cisalpine Gaulish",
+  "centre": {
+   "lat": 45.5,
+   "lon": 10.4
+  },
+  "years": [
+   -400,
+   -50
+  ],
+  "absences": {
+   "festival": "The feast of Epona on the eighteenth of December, marked in the calendar of Guidizzolo in their country, is told on the page of the Gauls.",
+   "site": "No holy place of the Cenomani of Italy has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page.",
+   "rite": "No rite of the Cenomani of Italy has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls of Italy.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls of Italy."
+  },
+  "forms": [
+   "Cenomani (Polybius, Livy)",
+   "Gonomanoi (Polybius)",
+   "Brixia (Brescia)"
+  ],
+  "span": "From the settlement of the fourth century BCE to their grant of Latin rights in 89 BCE",
+  "lands": "Between the Adda and the Adige, round Brescia and Verona.",
+  "summary": "The Cenomani came over the Alps under Elitovius, Livy says, and settled where Brescia and Verona stand. They bore the name of the Aulerci Cenomani of Gaul. Unlike their neighbours they usually stood with Rome, and they kept their lands. A god of Brescia, Bergimus, is theirs. A farm calendar found in their country marks a day for Epona.",
+  "witnesses": [
+   "Polybius II.17, 23-24.",
+   "Livy V.35, XXXII.30.",
+   "Inscriptions of Brescia."
+  ],
+  "timeline": [
+   {
+    "when": "c. 390 BCE",
+    "year": -390,
+    "text": "The Cenomani settle round Brescia."
+   },
+   {
+    "when": "225 BCE",
+    "year": -225,
+    "text": "The Cenomani side with Rome against the Insubres."
+   },
+   {
+    "when": "197 BCE",
+    "year": -197,
+    "text": "The Cenomani are brought to terms."
+   }
+  ],
+  "territory": {
+   "around": -300,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      10.48,
+      45.07
+     ],
+     [
+      10.43,
+      45.1
+     ],
+     [
+      10.37,
+      45.11
+     ],
+     [
+      10.23,
+      45.09
+     ],
+     [
+      10.16,
+      45.06
+     ],
+     [
+      10.03,
+      45.05
+     ],
+     [
+      9.98,
+      45.06
+     ],
+     [
+      9.93,
+      45.1
+     ],
+     [
+      9.88,
+      45.14
+     ],
+     [
+      9.83,
+      45.2
+     ],
+     [
+      9.76,
+      45.3
+     ],
+     [
+      9.75,
+      45.34
+     ],
+     [
+      9.75,
+      45.38
+     ],
+     [
+      9.74,
+      45.41
+     ],
+     [
+      9.71,
+      45.44
+     ],
+     [
+      9.61,
+      45.5
+     ],
+     [
+      9.57,
+      45.55
+     ],
+     [
+      9.55,
+      45.62
+     ],
+     [
+      9.55,
+      45.72
+     ],
+     [
+      9.6,
+      46.03
+     ],
+     [
+      9.66,
+      46.13
+     ],
+     [
+      9.71,
+      46.15
+     ],
+     [
+      9.78,
+      46.15
+     ],
+     [
+      9.88,
+      46.15
+     ],
+     [
+      10.21,
+      46.1
+     ],
+     [
+      10.44,
+      45.98
+     ],
+     [
+      10.53,
+      45.93
+     ],
+     [
+      10.61,
+      45.88
+     ],
+     [
+      10.89,
+      45.62
+     ],
+     [
+      11.01,
+      45.52
+     ],
+     [
+      11.33,
+      45.3
+     ],
+     [
+      11.36,
+      45.26
+     ],
+     [
+      11.36,
+      45.22
+     ],
+     [
+      11.34,
+      45.18
+     ],
+     [
+      11.25,
+      45.08
+     ],
+     [
+      11.22,
+      45.04
+     ],
+     [
+      11.19,
+      45.01
+     ],
+     [
+      11.12,
+      44.98
+     ],
+     [
+      10.84,
+      44.89
+     ],
+     [
+      10.73,
+      44.89
+     ],
+     [
+      10.65,
+      44.91
+     ],
+     [
+      10.58,
+      44.95
+     ],
+     [
+      10.53,
+      45.02
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    -100,
+    300
+   ],
+   "recorded": "1st century BCE-2nd century",
+   "sources": [
+    "inscriptions: CIL V 4200-4202, 4981"
+   ],
+   "scholarship": [
+    "Pascal 1964"
+   ],
+   "place": {
+    "name": "Brescia",
+    "lat": 45.54,
+    "lon": 10.225,
+    "exact": false
+   },
+   "id": "ef-bergimus",
+   "name": "Bergimus",
+   "forms": [
+    "Bergimus"
+   ],
+   "line": "The god of the hill of Brescia.",
+   "text": "Four inscriptions from Brescia and its country are dedicated to Bergimus, and one of them records that a public slave of the town paid his vow to him. One altar, given by Lucius Vibius Nymphodotus, is dated to 8 BCE. A stone from Arco, far up in the valley of the Sarca, tells of work done for him by a magistrate. The name is built on the Celtic word for a height, the same as in Bergamo, the next town to the west, and in Brescia itself, which comes from briga, a hill fort. He was the god of the high place on which the Cenomani built their town.",
+   "links": [
+    "ef-alus"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: CIL V 4197-4198"
+   ],
+   "scholarship": [
+    "Arslan 1982"
+   ],
+   "place": {
+    "name": "The country south of Brescia",
+    "lat": 45.4,
+    "lon": 10.25,
+    "exact": false
+   },
+   "id": "ef-alus",
+   "name": "Alus",
+   "forms": [
+    "Alus",
+    "Saturnus Alus"
+   ],
+   "line": "A native god of the fields in the country of Brescia.",
+   "text": "Two stones of the Brescia country honour the god Alus, once joined with Saturn. Saturn was the Roman god of sowing, so that Alus was a god of the fields and their growth. His name may hold the Celtic word for nourishing.",
+   "links": [
+    "ef-bergimus"
+   ]
+  }
+ ]
+}

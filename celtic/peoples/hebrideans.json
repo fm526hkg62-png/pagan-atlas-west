@@ -1,0 +1,1351 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "hebrideans",
+  "order": 210,
+  "name": "Hebrideans",
+  "native": "Gàidheil; Eileanaich",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 57.5,
+   "lon": -7.2
+  },
+  "years": [
+   500,
+   1950
+  ],
+  "absences": {
+   "god": "The sea god Shony, the gruagach of the cattle fold, the Blue Men and the seal people are told under the other headings of this page."
+  },
+  "forms": [
+   "Innse Gall (Gaelic, 'the islands of the foreigners')",
+   "Ebudae (Ptolemy); Hebudes (Pliny)",
+   "Na h-Eileanan Siar"
+  ],
+  "span": "From the Gaelic and Norse settlements to the customs recorded up to 1950",
+  "lands": "The Outer Hebrides, from Lewis to Barra, with Skye and the Small Isles.",
+  "summary": "The outer islands were Pictish, then under Norse rule and largely Norse in speech for four centuries, and Gaelic in speech from the later Middle Ages. Far from any town, their people kept the old year whole. Martin Martin, a Skye man, wrote down in the 1690s how ale had been poured to a sea god on Lewis within living memory, and two centuries later Alexander Carmichael wrote down in Uist and Barra the hymns, charms and blessings with which every act of the day was begun: the kindling and smooring of the fire, the milking, the first sight of the new moon.",
+  "witnesses": [
+   "Martin Martin, Description of the Western Islands, 1703.",
+   "Alexander Carmichael, Carmina Gadelica, collected 1860-1900.",
+   "The stones of Callanish."
+  ],
+  "timeline": [
+   {
+    "when": "c. 800",
+    "year": 800,
+    "text": "Norse settlement begins."
+   },
+   {
+    "when": "1266",
+    "year": 1266,
+    "text": "The isles pass from Norway to Scotland."
+   },
+   {
+    "when": "1695",
+    "year": 1695,
+    "text": "Martin Martin travels the islands."
+   },
+   {
+    "when": "1860",
+    "year": 1860,
+    "text": "Carmichael begins collecting in Uist."
+   }
+  ],
+  "territory": {
+   "around": 1700,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -6.87,
+      57.92
+     ],
+     [
+      -6.84,
+      57.94
+     ],
+     [
+      -7.11,
+      57.99
+     ],
+     [
+      -6.93,
+      58.05
+     ],
+     [
+      -7.06,
+      58.04
+     ],
+     [
+      -7.02,
+      58.05
+     ],
+     [
+      -7.05,
+      58.06
+     ],
+     [
+      -7.02,
+      58.08
+     ],
+     [
+      -7.08,
+      58.06
+     ],
+     [
+      -7.11,
+      58.1
+     ],
+     [
+      -7.12,
+      58.14
+     ],
+     [
+      -7.09,
+      58.17
+     ],
+     [
+      -7.11,
+      58.18
+     ],
+     [
+      -7.02,
+      58.19
+     ],
+     [
+      -7.06,
+      58.21
+     ],
+     [
+      -7.03,
+      58.24
+     ],
+     [
+      -6.91,
+      58.22
+     ],
+     [
+      -6.94,
+      58.21
+     ],
+     [
+      -6.86,
+      58.11
+     ],
+     [
+      -6.89,
+      58.17
+     ],
+     [
+      -6.87,
+      58.19
+     ],
+     [
+      -6.8,
+      58.2
+     ],
+     [
+      -6.74,
+      58.17
+     ],
+     [
+      -6.71,
+      58.19
+     ],
+     [
+      -6.78,
+      58.23
+     ],
+     [
+      -6.81,
+      58.26
+     ],
+     [
+      -6.79,
+      58.27
+     ],
+     [
+      -6.82,
+      58.29
+     ],
+     [
+      -6.72,
+      58.34
+     ],
+     [
+      -6.56,
+      58.37
+     ],
+     [
+      -6.27,
+      58.51
+     ],
+     [
+      -6.21,
+      58.48
+     ],
+     [
+      -6.17,
+      58.42
+     ],
+     [
+      -6.22,
+      58.37
+     ],
+     [
+      -6.17,
+      58.35
+     ],
+     [
+      -6.32,
+      58.27
+     ],
+     [
+      -6.32,
+      58.24
+     ],
+     [
+      -6.37,
+      58.24
+     ],
+     [
+      -6.27,
+      58.22
+     ],
+     [
+      -6.15,
+      58.26
+     ],
+     [
+      -6.16,
+      58.22
+     ],
+     [
+      -6.23,
+      58.18
+     ],
+     [
+      -6.4,
+      58.21
+     ],
+     [
+      -6.37,
+      58.14
+     ],
+     [
+      -6.62,
+      58.09
+     ],
+     [
+      -6.41,
+      58.11
+     ],
+     [
+      -6.37,
+      58.06
+     ],
+     [
+      -6.4,
+      58.05
+     ],
+     [
+      -6.35,
+      58.04
+     ],
+     [
+      -6.42,
+      58.0
+     ],
+     [
+      -6.54,
+      58.02
+     ],
+     [
+      -6.46,
+      57.97
+     ],
+     [
+      -6.51,
+      57.94
+     ],
+     [
+      -6.55,
+      57.94
+     ],
+     [
+      -6.54,
+      57.92
+     ],
+     [
+      -6.56,
+      57.92
+     ],
+     [
+      -6.63,
+      57.96
+     ],
+     [
+      -6.62,
+      57.92
+     ],
+     [
+      -6.67,
+      57.93
+     ],
+     [
+      -6.7,
+      57.92
+     ],
+     [
+      -6.66,
+      57.88
+     ],
+     [
+      -6.79,
+      57.9
+     ],
+     [
+      -6.81,
+      57.88
+     ],
+     [
+      -6.76,
+      57.87
+     ],
+     [
+      -6.74,
+      57.83
+     ],
+     [
+      -6.79,
+      57.83
+     ],
+     [
+      -6.78,
+      57.81
+     ],
+     [
+      -6.85,
+      57.83
+     ],
+     [
+      -6.84,
+      57.81
+     ],
+     [
+      -6.89,
+      57.78
+     ],
+     [
+      -6.87,
+      57.78
+     ],
+     [
+      -6.97,
+      57.73
+     ],
+     [
+      -7.12,
+      57.83
+     ],
+     [
+      -7.1,
+      57.84
+     ],
+     [
+      -7.08,
+      57.81
+     ],
+     [
+      -6.98,
+      57.86
+     ],
+     [
+      -6.91,
+      57.87
+     ],
+     [
+      -6.96,
+      57.89
+     ],
+     [
+      -6.83,
+      57.9
+     ]
+    ],
+    [
+     [
+      -5.67,
+      57.22
+     ],
+     [
+      -5.69,
+      57.19
+     ],
+     [
+      -5.78,
+      57.17
+     ],
+     [
+      -5.8,
+      57.12
+     ],
+     [
+      -5.93,
+      57.04
+     ],
+     [
+      -6.01,
+      57.03
+     ],
+     [
+      -6.03,
+      57.06
+     ],
+     [
+      -5.99,
+      57.12
+     ],
+     [
+      -5.85,
+      57.19
+     ],
+     [
+      -5.99,
+      57.17
+     ],
+     [
+      -6.04,
+      57.23
+     ],
+     [
+      -6.02,
+      57.2
+     ],
+     [
+      -6.09,
+      57.13
+     ],
+     [
+      -6.11,
+      57.19
+     ],
+     [
+      -6.16,
+      57.2
+     ],
+     [
+      -6.18,
+      57.18
+     ],
+     [
+      -6.32,
+      57.16
+     ],
+     [
+      -6.28,
+      57.2
+     ],
+     [
+      -6.35,
+      57.19
+     ],
+     [
+      -6.38,
+      57.22
+     ],
+     [
+      -6.35,
+      57.24
+     ],
+     [
+      -6.41,
+      57.24
+     ],
+     [
+      -6.48,
+      57.31
+     ],
+     [
+      -6.42,
+      57.33
+     ],
+     [
+      -6.31,
+      57.3
+     ],
+     [
+      -6.32,
+      57.31
+     ],
+     [
+      -6.41,
+      57.35
+     ],
+     [
+      -6.46,
+      57.35
+     ],
+     [
+      -6.45,
+      57.36
+     ],
+     [
+      -6.48,
+      57.37
+     ],
+     [
+      -6.48,
+      57.4
+     ],
+     [
+      -6.52,
+      57.38
+     ],
+     [
+      -6.53,
+      57.42
+     ],
+     [
+      -6.57,
+      57.39
+     ],
+     [
+      -6.58,
+      57.34
+     ],
+     [
+      -6.67,
+      57.36
+     ],
+     [
+      -6.78,
+      57.46
+     ],
+     [
+      -6.72,
+      57.46
+     ],
+     [
+      -6.75,
+      57.49
+     ],
+     [
+      -6.72,
+      57.51
+     ],
+     [
+      -6.64,
+      57.45
+     ],
+     [
+      -6.6,
+      57.47
+     ],
+     [
+      -6.63,
+      57.5
+     ],
+     [
+      -6.56,
+      57.5
+     ],
+     [
+      -6.65,
+      57.55
+     ],
+     [
+      -6.63,
+      57.58
+     ],
+     [
+      -6.64,
+      57.61
+     ],
+     [
+      -6.46,
+      57.51
+     ],
+     [
+      -6.42,
+      57.52
+     ],
+     [
+      -6.44,
+      57.49
+     ],
+     [
+      -6.4,
+      57.52
+     ],
+     [
+      -6.31,
+      57.46
+     ],
+     [
+      -6.39,
+      57.55
+     ],
+     [
+      -6.36,
+      57.59
+     ],
+     [
+      -6.4,
+      57.6
+     ],
+     [
+      -6.42,
+      57.65
+     ],
+     [
+      -6.31,
+      57.7
+     ],
+     [
+      -6.15,
+      57.59
+     ],
+     [
+      -6.13,
+      57.48
+     ],
+     [
+      -6.15,
+      57.43
+     ],
+     [
+      -6.19,
+      57.39
+     ],
+     [
+      -6.13,
+      57.41
+     ],
+     [
+      -6.14,
+      57.36
+     ],
+     [
+      -6.1,
+      57.33
+     ],
+     [
+      -6.15,
+      57.31
+     ],
+     [
+      -6.05,
+      57.31
+     ],
+     [
+      -6.08,
+      57.28
+     ],
+     [
+      -6.01,
+      57.29
+     ],
+     [
+      -5.9,
+      57.24
+     ],
+     [
+      -5.77,
+      57.28
+     ],
+     [
+      -5.68,
+      57.27
+     ]
+    ],
+    [
+     [
+      -7.11,
+      57.59
+     ],
+     [
+      -7.15,
+      57.56
+     ],
+     [
+      -7.24,
+      57.55
+     ],
+     [
+      -7.26,
+      57.57
+     ],
+     [
+      -7.31,
+      57.55
+     ],
+     [
+      -7.13,
+      57.54
+     ],
+     [
+      -7.16,
+      57.51
+     ],
+     [
+      -7.24,
+      57.5
+     ],
+     [
+      -7.31,
+      57.51
+     ],
+     [
+      -7.35,
+      57.54
+     ],
+     [
+      -7.32,
+      57.55
+     ],
+     [
+      -7.54,
+      57.59
+     ],
+     [
+      -7.48,
+      57.66
+     ],
+     [
+      -7.39,
+      57.66
+     ],
+     [
+      -7.41,
+      57.65
+     ],
+     [
+      -7.4,
+      57.64
+     ],
+     [
+      -7.31,
+      57.69
+     ],
+     [
+      -7.33,
+      57.66
+     ],
+     [
+      -7.26,
+      57.65
+     ],
+     [
+      -7.28,
+      57.66
+     ],
+     [
+      -7.18,
+      57.69
+     ],
+     [
+      -7.17,
+      57.67
+     ],
+     [
+      -7.19,
+      57.66
+     ],
+     [
+      -7.07,
+      57.63
+     ],
+     [
+      -7.1,
+      57.61
+     ],
+     [
+      -7.22,
+      57.64
+     ],
+     [
+      -7.2,
+      57.61
+     ],
+     [
+      -7.15,
+      57.59
+     ]
+    ],
+    [
+     [
+      -7.28,
+      57.15
+     ],
+     [
+      -7.22,
+      57.11
+     ],
+     [
+      -7.35,
+      57.1
+     ],
+     [
+      -7.39,
+      57.13
+     ],
+     [
+      -7.41,
+      57.22
+     ],
+     [
+      -7.46,
+      57.24
+     ],
+     [
+      -7.39,
+      57.31
+     ],
+     [
+      -7.43,
+      57.39
+     ],
+     [
+      -7.35,
+      57.41
+     ],
+     [
+      -7.22,
+      57.34
+     ],
+     [
+      -7.39,
+      57.38
+     ],
+     [
+      -7.37,
+      57.36
+     ],
+     [
+      -7.2,
+      57.31
+     ],
+     [
+      -7.26,
+      57.24
+     ],
+     [
+      -7.35,
+      57.24
+     ],
+     [
+      -7.26,
+      57.2
+     ],
+     [
+      -7.27,
+      57.15
+     ],
+     [
+      -7.31,
+      57.16
+     ],
+     [
+      -7.35,
+      57.15
+     ]
+    ],
+    [
+     [
+      -6.28,
+      56.95
+     ],
+     [
+      -6.34,
+      56.94
+     ],
+     [
+      -6.46,
+      57.0
+     ],
+     [
+      -6.33,
+      57.06
+     ],
+     [
+      -6.25,
+      57.03
+     ],
+     [
+      -6.27,
+      57.01
+     ],
+     [
+      -6.24,
+      57.01
+     ]
+    ],
+    [
+     [
+      -5.75,
+      57.42
+     ],
+     [
+      -5.71,
+      57.36
+     ],
+     [
+      -5.81,
+      57.35
+     ],
+     [
+      -5.82,
+      57.39
+     ],
+     [
+      -5.81,
+      57.44
+     ],
+     [
+      -5.86,
+      57.45
+     ],
+     [
+      -5.87,
+      57.49
+     ],
+     [
+      -5.86,
+      57.53
+     ]
+    ],
+    [
+     [
+      -7.4,
+      57.46
+     ],
+     [
+      -7.37,
+      57.49
+     ],
+     [
+      -7.3,
+      57.49
+     ],
+     [
+      -7.2,
+      57.46
+     ],
+     [
+      -7.26,
+      57.45
+     ],
+     [
+      -7.21,
+      57.42
+     ],
+     [
+      -7.32,
+      57.41
+     ],
+     [
+      -7.4,
+      57.43
+     ]
+    ],
+    [
+     [
+      -7.44,
+      57.06
+     ],
+     [
+      -7.41,
+      57.04
+     ],
+     [
+      -7.43,
+      57.02
+     ],
+     [
+      -7.37,
+      56.98
+     ],
+     [
+      -7.46,
+      56.94
+     ],
+     [
+      -7.56,
+      56.95
+     ],
+     [
+      -7.52,
+      56.98
+     ],
+     [
+      -7.52,
+      57.01
+     ],
+     [
+      -7.46,
+      57.03
+     ]
+    ],
+    [
+     [
+      -5.99,
+      57.35
+     ],
+     [
+      -6.07,
+      57.33
+     ],
+     [
+      -6.07,
+      57.44
+     ],
+     [
+      -6.02,
+      57.46
+     ],
+     [
+      -6.04,
+      57.49
+     ],
+     [
+      -6.0,
+      57.49
+     ],
+     [
+      -6.01,
+      57.51
+     ],
+     [
+      -5.98,
+      57.5
+     ],
+     [
+      -6.02,
+      57.39
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1700
+   ],
+   "recorded": "1695",
+   "sources": [
+    "martin"
+   ],
+   "scholarship": [
+    "Black 2005",
+    "Hutton 1996",
+    "Banks 1937"
+   ],
+   "id": "hd-shony",
+   "name": "The ale poured to Shony",
+   "forms": [
+    "Shony",
+    "Seonaidh"
+   ],
+   "place": {
+    "name": "The church of St Mulvay at Eoropie in Ness",
+    "lat": 58.497,
+    "lon": -6.262,
+    "exact": true
+   },
+   "line": "At Hallowtide a man waded into the sea at night and offered a cup of ale to the god of the sea for seaweed.",
+   "text": "'The inhabitants of this island had an ancient custom to sacrifice to a sea god called Shony at Hallowtide, in the manner following. The inhabitants round the island came to the church of St Mulvay, having each man his provision along with him. Every family furnished a peck of malt, and this was brewed into ale. One of their number was picked out to wade into the sea up to the middle, and carrying a cup of ale in his hand, standing still in that posture, cried out with a loud voice, saying: Shony, I give you this cup of ale, hoping that you will be so kind as to send us plenty of sea-ware for enriching our ground the ensuing year. And so threw the cup of ale into the sea. This was performed in the night time. At his return to land they all went to church, where there was a candle burning upon the altar, and then standing silent for a little time, one of them gave a signal, at which the candle was put out, and immediately all of them went to the fields, where they fell a-drinking their ale and spent the remainder of the night in dancing and singing.' The ministers had ended it some thirty years before Martin wrote.",
+   "links": [
+    "dl-iona",
+    "ct-waters",
+    "ir-manannan"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "1695-1900",
+   "sources": [
+    "carmichael",
+    "martin"
+   ],
+   "scholarship": [
+    "Black 2005",
+    "Hutton 1996",
+    "Banks 1937"
+   ],
+   "id": "hd-michaelmas",
+   "name": "The feast of Michael",
+   "forms": [
+    "Là Fhèill Mìcheil",
+    "strùthan"
+   ],
+   "when": "29 September and its eve",
+   "place": {
+    "name": "South Uist and Benbecula",
+    "lat": 57.25,
+    "lon": -7.33,
+    "exact": false
+   },
+   "line": "The harvest feast of the isles: the great cake of all the grains, the lamb, the circuit of the graves and the horse race.",
+   "text": "'Michael of the white steeds' was patron of the sea, of horses and of the dead. On his eve carrots were dug with a three-pronged tool and tied in bunches with red thread, to be given by women to men. Each house baked the strùthan, a cake of all the kinds of grain grown on the farm, moistened with sheep's milk and marked with the cross, on a lambskin, by the eldest daughter, and it was unlucky if it broke. A male lamb without blemish was killed. At dawn everyone rode to the burial ground and went round it sunwise, husband and wife on one horse. Then came the oda, the horse race, bareback, with seaweed for whips. It was lawful that night to take a neighbour's horse for the ride. Martin describes the cavalcade on several of the islands in the 1690s.",
+   "links": [
+    "ir-lugnasad",
+    "dl-iona",
+    "so-deiseil"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "1695-1900",
+   "sources": [
+    "martin",
+    "pennant",
+    "carmichael"
+   ],
+   "scholarship": [
+    "Black 2005",
+    "Hutton 1996",
+    "Banks 1937"
+   ],
+   "id": "hd-milk-stones",
+   "name": "The gruagach stones",
+   "place": {
+    "name": "Trotternish in Skye and the Long Island",
+    "lat": 57.6,
+    "lon": -6.3,
+    "exact": false
+   },
+   "line": "Hollowed stones on which milk was poured each evening for the guardian of the cattle.",
+   "text": "Martin writes of 'a spirit by the country people called Browny', a tall man with long brown hair, and adds, 'They had a universal custom of pouring a cow's milk upon a little hill, or big stone, where the spirit called Browny was believed to lodge.' In Skye the stones were clach na gruagaich. Carmichael was shown several and heard the milking songs that asked her blessing. A dairymaid of South Uist poured her offering every night of her life and said the cattle had never been lost on the hill.",
+   "links": [
+    "so-glaistig"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "1860-1900",
+   "sources": [
+    "carmichael"
+   ],
+   "scholarship": [
+    "Black 2005",
+    "Hutton 1996",
+    "Banks 1937"
+   ],
+   "id": "hd-charms",
+   "name": "The blessings of the day",
+   "forms": [
+    "Ortha nan Gàidheal"
+   ],
+   "contested": "Carmichael smoothed and sometimes enlarged the texts before he printed them. The customs and most of the prayers are confirmed by other collectors, but not always the wording.",
+   "place": {
+    "name": "South Uist and Barra",
+    "lat": 57.1,
+    "lon": -7.35,
+    "exact": false
+   },
+   "line": "Hymns and charms for kindling and smooring the fire, for milking, journeying, the new moon and the sun.",
+   "text": "Carmichael heard old people in Uist and Barra greet the rising sun with bared head: 'The eye of the great God, the eye of the God of glory, pouring upon us at each time and season. Glory to thee, thou glorious sun, face of the God of life.' They bowed to the new moon, 'the lovely leader of the way', and turned a coin in the pocket. At night the woman of the house spread the embers in a circle divided into three, laid a peat in each division in the name of the God of life, of peace and of grace, and covered it with ash, saying the smooring prayer. There were charms for a sprain, 'bone to bone, sinew to sinew', for the evil eye with water lifted from under a bridge, for the milking and the churn. Christ, Mary, Bride and Michael are named in them where older powers once were.",
+   "links": [
+    "so-bride",
+    "ir-dian-cecht"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "19th-20th century",
+   "sources": [
+    "jgcampbell",
+    "laterfolk: Donald A. Mackenzie, 1917"
+   ],
+   "scholarship": [
+    "Black 2005",
+    "Thomson 1954"
+   ],
+   "id": "hd-blue-men",
+   "name": "The Blue Men of the Minch",
+   "forms": [
+    "Na Fir Ghorma"
+   ],
+   "kind": "tale",
+   "place": {
+    "name": "The Sound of Shiant in the Minch",
+    "lat": 57.93,
+    "lon": -6.42,
+    "exact": false
+   },
+   "line": "Sea people of the strait between Lewis and the Shiant Isles, who wreck any skipper unable to cap their verses.",
+   "text": "Between Lewis and the Shiant Isles runs a strait where the tide is never still, Sruth nam Fear Gorma, 'the stream of the blue men'. They are of human size, blue-grey, and float upright with their heads and shoulders out of the water, sleeping in caves under the sea in fine weather. When a boat enters the strait their chief rises and calls two lines of verse to the skipper. If the skipper answers at once with two lines in the same metre, and has the last word, the boat is let pass. If not, they drag it down.",
+   "links": []
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "jgcampbell",
+    "martin"
+   ],
+   "scholarship": [
+    "Black 2005",
+    "Thomson 1954"
+   ],
+   "id": "hd-seals",
+   "name": "The seal people",
+   "forms": [
+    "ròin",
+    "sliochd nan ròn",
+    "selkies"
+   ],
+   "kind": "tale",
+   "line": "Seals that are kings' children under a spell, who put off their skins on the shore and marry mortals.",
+   "text": "The grey seals of the western skerries are the children of the king of Lochlann under enchantment, and on certain nights they put off their skins and dance on the sand as men and women. A man who hides a seal woman's skin can keep her as his wife. She bears his children and is a good mother, with a way of looking at the sea, until one of the children finds the skin in the thatch or the corn stack. Then she goes, and is seen offshore watching the house. The MacCodrums of North Uist were 'of the seals' and would not kill one. People with webbed fingers were pointed out as her descendants.",
+   "links": [
+    "so-each-uisge"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "1695 and 20th century",
+   "sources": [
+    "martin",
+    "archaeology: Callanish",
+    "laterfolk: The Outer Hebrides and their Legends, 1966"
+   ],
+   "scholarship": [
+    "Ashmore 2016",
+    "Burl 2000"
+   ],
+   "place": {
+    "name": "The stones of Callanish",
+    "lat": 58.1975,
+    "lon": -6.7451,
+    "exact": true
+   },
+   "id": "hd-callanish",
+   "name": "The stones of Callanish",
+   "forms": [
+    "Calanais",
+    "Na Fir Bhrèige, 'the false men'"
+   ],
+   "short": "Callanish",
+   "line": "A cross-shaped setting of tall stones on Lewis, said to be men turned to stone, where 'the shining one' walked at midsummer.",
+   "text": "Above Loch Roag stands a ring of thirteen thin slabs of gneiss round a pillar nearly five metres high, with an avenue running north and rows to east, west and south, set up about 2900 BCE. Martin was told in 1695 that 'it was a place appointed for worship in the time of heathenism, and that the chief druid or priest stood near the big stone in the centre, from whence he addressed himself to the people'. The islanders called the stones Na Fir Bhrèige, 'the false men', giants who refused baptism and were turned to stone by Saint Kieran. It was said that at sunrise on midsummer day 'the shining one' walked up the avenue, heralded by the call of the cuckoo, and that certain families 'belonged to the stones' and visited them in secret on May Day and midsummer after the ministers forbade it. Couples made their vows there. The stories of the shining one, the cuckoo and the giants turned to stone were printed in the twentieth century, by Otta Swire in 1966 from what she had heard in the islands.",
+   "links": [
+    "ch-stones"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1900
+   ],
+   "recorded": "1695-1703",
+   "sources": [
+    "martin"
+   ],
+   "scholarship": [
+    "Black 2005"
+   ],
+   "place": {
+    "name": "Eilean Mòr in the Flannan Isles",
+    "lat": 58.288,
+    "lon": -7.588,
+    "exact": true
+   },
+   "id": "hd-flannan",
+   "name": "The turning in the Flannan Isles",
+   "line": "Fowlers bared their heads, turned sunwise and never spoke a common name.",
+   "text": "Men from Lewis went each summer to the Flannan Isles for birds and sheep. On landing they uncovered their heads, turned about sunwise and thanked God. They stripped off their upper clothes near the chapel and prayed three times, on their knees, going round it. On the islands they never called things by their common names. Water was 'burn', a rock was 'hard', the shore was 'the cave', and Hirta might not be named at all.",
+   "links": [
+    "so-deiseil"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    500,
+    1900
+   ],
+   "recorded": "1698",
+   "sources": [
+    "martin: Late Voyage to St Kilda, 1698"
+   ],
+   "scholarship": [
+    "Black 2005"
+   ],
+   "place": {
+    "name": "Hirta in St Kilda",
+    "lat": 57.813,
+    "lon": -8.585,
+    "exact": true
+   },
+   "id": "hd-st-kilda",
+   "name": "Saint Kilda",
+   "line": "The well of virtues, the house of the warrior woman and the ride of All Saints.",
+   "text": "Martin Martin sailed to St Kilda in 1697. He tells of Tobar nam Buadh, the well of virtues, where a small gift was left on a stone before drinking. In the Great Glen stood the house of a warrior woman, with stone beds, who hunted when the sea between the islands was dry land. On All Saints' Day each family baked a great three-cornered cake that must be eaten that night, and the men rode their few horses without saddle from the shore to the houses.",
+   "links": [
+    "so-samhain",
+    "so-wells"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1800
+   ],
+   "recorded": "1703",
+   "sources": [
+    "martin"
+   ],
+   "scholarship": [
+    "Black 2005"
+   ],
+   "place": {
+    "name": "Fladda-chuain",
+    "lat": 57.743,
+    "lon": -6.43,
+    "exact": true
+   },
+   "id": "hd-blue-stone",
+   "name": "The blue stone of Fladda-chuain",
+   "line": "A stone washed with water to raise a fair wind.",
+   "text": "On the altar of Columba's chapel on Fladda-chuain, an island north of Skye, lay a round blue stone that was always moist. Fishermen held by contrary winds washed it all round with water to get a fair wind. Oaths were sworn on it, and it was laid on the side of the sick to take away a stitch.",
+   "links": [
+    "hd-shony"
+   ],
+   "short": "Fladda-chuain"
+  }
+ ]
+}

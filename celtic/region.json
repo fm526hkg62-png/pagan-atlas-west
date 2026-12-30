@@ -1,0 +1,7040 @@
+{
+ "schema": "atlas-region-pack/1",
+ "id": "celtic",
+ "name": "The Celtic lands",
+ "note": "The Celtic peoples from Ireland and Spain to Anatolia, from the salt lords of Hallstatt and the tribes that Caesar met in Gaul and Britain to the Gaels, Welsh, Cornish, Manx and Bretons, each tribe and people on a page of its own, with the folk religion that the countryside kept into the nineteenth and twentieth centuries.",
+ "families": {
+  "Celtic": "Indo-European, Celtic branch",
+  "Prehistoric": "Before any language is recorded"
+ },
+ "eras": [
+  {
+   "id": "prehistory",
+   "name": "Before the Celts are named",
+   "years": [
+    -3000,
+    -600
+   ]
+  },
+  {
+   "id": "early",
+   "name": "Hallstatt and La Tène",
+   "years": [
+    -600,
+    -125
+   ]
+  },
+  {
+   "id": "conquest",
+   "name": "The tribes and the Roman conquest",
+   "years": [
+    -125,
+    70
+   ]
+  },
+  {
+   "id": "roman",
+   "name": "Gods under Roman rule",
+   "years": [
+    70,
+    400
+   ]
+  },
+  {
+   "id": "saints",
+   "name": "Kingdoms and saints",
+   "years": [
+    400,
+    800
+   ]
+  },
+  {
+   "id": "memory",
+   "name": "The written memory of the gods",
+   "years": [
+    800,
+    1250
+   ]
+  },
+  {
+   "id": "persistence",
+   "name": "Persistence under Christianity",
+   "years": [
+    1250,
+    1800
+   ]
+  },
+  {
+   "id": "ethnographic",
+   "name": "The ethnographic record",
+   "years": [
+    1800,
+    1950
+   ]
+  }
+ ],
+ "categories": {
+  "god": "Gods",
+  "festival": "Festivals",
+  "site": "Sacred Sites",
+  "rite": "Mysteries and Rites",
+  "lore": "Cosmos and Lore"
+ },
+ "lore_kinds": {
+  "cosmos": "The shape of the world",
+  "otherworld": "The land of the dead",
+  "object": "Sacred objects and signs",
+  "tale": "Founders, heroes and tales"
+ },
+ "sources": "sources.json",
+ "peoples": [
+  {
+   "id": "celts",
+   "name": "Celtic peoples",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Common Celtic",
+   "centre": {
+    "lat": 47.0,
+    "lon": 4.0
+   },
+   "years": [
+    -800,
+    1950
+   ],
+   "file": "peoples/celts.json",
+   "counts": {
+    "lore": 3,
+    "rite": 3
+   },
+   "covers": [
+    "hallstatt",
+    "la-tene",
+    "gauls",
+    "cisalpine-gauls",
+    "danube-celts",
+    "galatians",
+    "hispano-celts",
+    "britons",
+    "picts",
+    "welsh",
+    "north-britons",
+    "cornish",
+    "bretons",
+    "irish",
+    "scottish-gaels",
+    "manx"
+   ]
+  },
+  {
+   "id": "hallstatt",
+   "name": "Celts of the Hallstatt age",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Early Celtic",
+   "centre": {
+    "lat": 47.56,
+    "lon": 13.65
+   },
+   "years": [
+    -800,
+    -450
+   ],
+   "file": "peoples/hallstatt.json",
+   "counts": {
+    "site": 6
+   },
+   "earlier": true
+  },
+  {
+   "id": "la-tene",
+   "name": "Celts of the La Tène age",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Early Celtic",
+   "centre": {
+    "lat": 47.0,
+    "lon": 7.02
+   },
+   "years": [
+    -450,
+    -50
+   ],
+   "file": "peoples/la-tene.json",
+   "counts": {
+    "site": 2,
+    "rite": 1,
+    "lore": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "gauls",
+   "name": "Gauls",
+   "native": "Galli; Celtae",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.0,
+    "lon": 2.9
+   },
+   "years": [
+    -600,
+    500
+   ],
+   "file": "peoples/gauls.json",
+   "counts": {
+    "god": 26,
+    "rite": 12,
+    "festival": 3,
+    "lore": 8
+   },
+   "covers": [
+    "belgae",
+    "armoricans",
+    "aulerci",
+    "alpine-gauls",
+    "aedui",
+    "arverni",
+    "sequani",
+    "helvetii",
+    "tigurini",
+    "rauraci",
+    "lingones",
+    "senones",
+    "carnutes",
+    "bituriges-cubi",
+    "bituriges-vivisci",
+    "pictones",
+    "santones",
+    "lemovices",
+    "turones",
+    "parisii",
+    "meldi",
+    "tricasses",
+    "catalauni",
+    "mandubii",
+    "segusiavi",
+    "ambarri",
+    "allobroges",
+    "segovellauni",
+    "tricastini",
+    "vocontii",
+    "cavares",
+    "salluvii",
+    "volcae-arecomici",
+    "volcae-tectosages",
+    "helvii",
+    "ruteni",
+    "cadurci",
+    "gabali",
+    "vellavi",
+    "nitiobroges",
+    "petrocorii",
+    "andecavi",
+    "leuci",
+    "mediomatrici",
+    "treveri",
+    "boii-gaul",
+    "blannovii",
+    "ambivareti",
+    "eleuteti",
+    "vadicasses",
+    "atacini",
+    "tulingi",
+    "latobrigi",
+    "verbigeni",
+    "memini",
+    "vulgientes",
+    "dexivates",
+    "reii",
+    "albici",
+    "segobrigii",
+    "avatici",
+    "anatilii",
+    "anagnutes",
+    "cambolectri",
+    "ambiliati"
+   ]
+  },
+  {
+   "id": "belgae",
+   "name": "Belgae",
+   "native": "Belgae",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.8,
+    "lon": 3.3
+   },
+   "years": [
+    -300,
+    500
+   ],
+   "file": "peoples/belgae.json",
+   "counts": {},
+   "covers": [
+    "remi",
+    "suessiones",
+    "bellovaci",
+    "ambiani",
+    "atrebates",
+    "morini",
+    "menapii",
+    "nervii",
+    "viromandui",
+    "caleti",
+    "veliocasses",
+    "silvanectes",
+    "catuslugi"
+   ]
+  },
+  {
+   "id": "armoricans",
+   "name": "Armorican peoples",
+   "native": "Aremorici",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.3,
+    "lon": -2.6
+   },
+   "years": [
+    -300,
+    500
+   ],
+   "file": "peoples/armoricans.json",
+   "counts": {
+    "site": 1
+   },
+   "covers": [
+    "veneti-gaul",
+    "osismii",
+    "coriosolites",
+    "redones",
+    "namnetes",
+    "abrincatui",
+    "unelli",
+    "baiocasses",
+    "viducasses",
+    "lexovii",
+    "esuvii",
+    "corisopiti",
+    "ambibarii",
+    "arvii"
+   ]
+  },
+  {
+   "id": "aulerci",
+   "name": "Aulerci",
+   "native": "Aulerci",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.4,
+    "lon": 0.4
+   },
+   "years": [
+    -300,
+    500
+   ],
+   "file": "peoples/aulerci.json",
+   "counts": {},
+   "covers": [
+    "aulerci-cenomani",
+    "aulerci-eburovices",
+    "aulerci-diablintes",
+    "aulerci-brannovices"
+   ]
+  },
+  {
+   "id": "alpine-gauls",
+   "name": "Peoples of the western Alps",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.6,
+    "lon": 6.9
+   },
+   "years": [
+    -300,
+    500
+   ],
+   "file": "peoples/alpine-gauls.json",
+   "counts": {},
+   "covers": [
+    "nantuates",
+    "veragri",
+    "seduni",
+    "uberi",
+    "ceutrones",
+    "medulli",
+    "caturiges",
+    "segusini",
+    "salassi",
+    "graioceli",
+    "tricorii",
+    "ucenni",
+    "bodiontici",
+    "avantici",
+    "quariates",
+    "brigianii"
+   ]
+  },
+  {
+   "id": "cisalpine-gauls",
+   "name": "Gauls of Italy",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Gaulish and Lepontic",
+   "centre": {
+    "lat": 45.2,
+    "lon": 10.0
+   },
+   "years": [
+    -600,
+    -50
+   ],
+   "file": "peoples/cisalpine-gauls.json",
+   "counts": {
+    "lore": 1,
+    "rite": 1
+   },
+   "covers": [
+    "lepontii",
+    "insubres",
+    "cenomani-italy",
+    "boii-italy",
+    "lingones-italy",
+    "senones-italy",
+    "anares",
+    "libici",
+    "orobii",
+    "vertamocori",
+    "carni"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "danube-celts",
+   "name": "Celts of the Danube and the East",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Eastern Celtic",
+   "centre": {
+    "lat": 47.5,
+    "lon": 16.5
+   },
+   "years": [
+    -450,
+    300
+   ],
+   "file": "peoples/danube-celts.json",
+   "counts": {},
+   "covers": [
+    "boii",
+    "vindelici",
+    "norici",
+    "taurisci",
+    "latobici",
+    "scordisci",
+    "eravisci",
+    "cotini",
+    "tylis",
+    "iapodes"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "galatians",
+   "name": "Galatians",
+   "native": "Galatai",
+   "family": "Celtic",
+   "branch": "Galatian",
+   "centre": {
+    "lat": 39.7,
+    "lon": 32.9
+   },
+   "years": [
+    -278,
+    500
+   ],
+   "file": "peoples/galatians.json",
+   "counts": {
+    "site": 1,
+    "lore": 4,
+    "rite": 2,
+    "festival": 1
+   },
+   "covers": [
+    "tolistobogii",
+    "tectosages-galatia",
+    "trocmi"
+   ]
+  },
+  {
+   "id": "hispano-celts",
+   "name": "Celts of Spain and Portugal",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 41.3,
+    "lon": -5.0
+   },
+   "years": [
+    -600,
+    400
+   ],
+   "file": "peoples/hispano-celts.json",
+   "counts": {
+    "rite": 1
+   },
+   "covers": [
+    "celtiberians",
+    "gallaeci",
+    "berones",
+    "turmogi",
+    "vaccaei",
+    "vettones",
+    "carpetani",
+    "lusitani",
+    "celtici",
+    "astures",
+    "cantabri",
+    "autrigones"
+   ]
+  },
+  {
+   "id": "celtiberians",
+   "name": "Celtiberians",
+   "native": "Celtiberi",
+   "family": "Celtic",
+   "branch": "Celtiberian",
+   "centre": {
+    "lat": 41.35,
+    "lon": -2.2
+   },
+   "years": [
+    -500,
+    300
+   ],
+   "file": "peoples/celtiberians.json",
+   "counts": {
+    "festival": 1,
+    "rite": 2,
+    "lore": 3,
+    "god": 2
+   },
+   "covers": [
+    "arevaci",
+    "pelendones",
+    "belli",
+    "titti",
+    "lusones"
+   ]
+  },
+  {
+   "id": "gallaeci",
+   "name": "Callaeci",
+   "native": "Callaeci",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic of the north-west",
+   "centre": {
+    "lat": 42.3,
+    "lon": -8.0
+   },
+   "years": [
+    -500,
+    400
+   ],
+   "file": "peoples/gallaeci.json",
+   "counts": {
+    "lore": 2,
+    "rite": 1,
+    "site": 1,
+    "god": 1
+   },
+   "covers": [
+    "bracari",
+    "lucenses"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "britons",
+   "name": "Britons",
+   "native": "Brittones; Pritani",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.3,
+    "lon": -1.6
+   },
+   "years": [
+    -600,
+    700
+   ],
+   "file": "peoples/britons.json",
+   "counts": {
+    "rite": 3,
+    "site": 3,
+    "god": 5,
+    "lore": 4
+   },
+   "covers": [
+    "northern-britons-early",
+    "cantiaci",
+    "trinovantes",
+    "catuvellauni",
+    "iceni",
+    "atrebates-britain",
+    "regni",
+    "belgae-britain",
+    "durotriges",
+    "dumnonii",
+    "dobunni",
+    "cornovii",
+    "corieltauvi",
+    "silures",
+    "demetae",
+    "ordovices",
+    "deceangli",
+    "parisi",
+    "brigantes",
+    "brigantian-peoples",
+    "carvetii",
+    "votadini",
+    "selgovae",
+    "novantae",
+    "damnonii",
+    "segontiaci",
+    "ancalites",
+    "bibroci",
+    "cassi",
+    "cenimagni",
+    "anavionenses",
+    "silura"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "northern-britons-early",
+   "name": "Peoples of Caledonia",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Brittonic and Pictish",
+   "centre": {
+    "lat": 57.0,
+    "lon": -4.0
+   },
+   "years": [
+    50,
+    300
+   ],
+   "file": "peoples/northern-britons-early.json",
+   "counts": {
+    "rite": 1
+   },
+   "covers": [
+    "caledonii",
+    "vacomagi",
+    "taexali",
+    "venicones",
+    "epidii",
+    "maeatae",
+    "far-north-peoples",
+    "ebudae"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "picts",
+   "name": "Picts",
+   "native": "Picti; Cruithni",
+   "family": "Celtic",
+   "branch": "Pictish",
+   "centre": {
+    "lat": 57.0,
+    "lon": -3.4
+   },
+   "years": [
+    297,
+    900
+   ],
+   "file": "peoples/picts.json",
+   "counts": {
+    "lore": 5,
+    "rite": 2
+   },
+   "covers": [
+    "fortriu",
+    "ce",
+    "circinn",
+    "fib",
+    "fotla",
+    "cait",
+    "fidach",
+    "orcs"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "welsh",
+   "name": "Welsh",
+   "native": "Cymry",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.4,
+    "lon": -3.7
+   },
+   "years": [
+    400,
+    1950
+   ],
+   "file": "peoples/welsh.json",
+   "counts": {
+    "god": 24,
+    "lore": 6,
+    "festival": 5,
+    "rite": 4
+   },
+   "covers": [
+    "gwynedd",
+    "powys",
+    "ceredigion",
+    "dyfed",
+    "ystrad-tywi",
+    "brycheiniog",
+    "glywysing",
+    "gwent",
+    "ergyng",
+    "tegeingl",
+    "rhos",
+    "meirionnydd",
+    "buellt",
+    "gwrtheyrnion",
+    "deheubarth"
+   ]
+  },
+  {
+   "id": "north-britons",
+   "name": "Britons of the Old North",
+   "native": "Gwŷr y Gogledd",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 55.2,
+    "lon": -3.4
+   },
+   "years": [
+    400,
+    1100
+   ],
+   "file": "peoples/north-britons.json",
+   "counts": {
+    "lore": 1
+   },
+   "covers": [
+    "rheged",
+    "strathclyde",
+    "gododdin",
+    "elmet",
+    "bryneich",
+    "deifr",
+    "craven"
+   ],
+   "earlier": true
+  },
+  {
+   "id": "cornish",
+   "name": "Cornish",
+   "native": "Kernowyon",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 50.35,
+    "lon": -4.9
+   },
+   "years": [
+    400,
+    1950
+   ],
+   "file": "peoples/cornish.json",
+   "counts": {
+    "god": 4,
+    "festival": 8,
+    "site": 3,
+    "lore": 5,
+    "rite": 1
+   }
+  },
+  {
+   "id": "bretons",
+   "name": "Bretons",
+   "native": "Bretoned",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 48.2,
+    "lon": -3.0
+   },
+   "years": [
+    450,
+    1950
+   ],
+   "file": "peoples/bretons.json",
+   "counts": {
+    "god": 5,
+    "lore": 3,
+    "festival": 2,
+    "rite": 1
+   },
+   "covers": [
+    "leon",
+    "tregor",
+    "cornouaille",
+    "vannetais",
+    "upper-brittany",
+    "domnonee",
+    "poher",
+    "goelo",
+    "nantes-land"
+   ]
+  },
+  {
+   "id": "irish",
+   "name": "Irish",
+   "native": "Goídil; Éireannaigh",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.4,
+    "lon": -7.9
+   },
+   "years": [
+    -500,
+    1950
+   ],
+   "file": "peoples/irish.json",
+   "counts": {
+    "lore": 19,
+    "god": 33,
+    "site": 2,
+    "rite": 11,
+    "festival": 7
+   },
+   "covers": [
+    "ulaid",
+    "cruthin",
+    "airgialla",
+    "northern-ui-neill",
+    "mide",
+    "brega",
+    "laigin",
+    "osraige",
+    "mumu",
+    "deisi",
+    "corcu-loigde",
+    "ciarraige",
+    "corcu-duibne",
+    "connachta",
+    "ui-maine",
+    "breifne",
+    "ptolemy-ireland",
+    "dal-cais",
+    "eoganachta",
+    "muscraige",
+    "fir-maige",
+    "corcu-baiscinn",
+    "eile",
+    "uaithni",
+    "ui-fidgenti",
+    "conaille-muirthemne",
+    "fir-manach",
+    "mugdorna",
+    "ui-meic-uais",
+    "ui-failge",
+    "loigis",
+    "fothairt",
+    "ui-fiachrach",
+    "conmaicne",
+    "partraige",
+    "umall",
+    "ciarraige-ai",
+    "luigne",
+    "gailenga",
+    "delbna",
+    "ciannachta",
+    "erainn",
+    "fir-domnann",
+    "gailioin"
+   ]
+  },
+  {
+   "id": "scottish-gaels",
+   "name": "Gaels of Scotland",
+   "native": "Gàidheil",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 57.1,
+    "lon": -5.3
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/scottish-gaels.json",
+   "counts": {
+    "god": 7,
+    "festival": 4,
+    "rite": 7,
+    "lore": 1
+   },
+   "covers": [
+    "dal-riata",
+    "hebrideans",
+    "galloway-gaels",
+    "moray",
+    "atholl"
+   ]
+  },
+  {
+   "id": "manx",
+   "name": "Manx",
+   "native": "Manninee",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.23,
+    "lon": -4.55
+   },
+   "years": [
+    400,
+    1950
+   ],
+   "file": "peoples/manx.json",
+   "counts": {
+    "god": 7,
+    "festival": 9,
+    "site": 1,
+    "rite": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "aedui",
+   "name": "Aedui",
+   "native": "Aedui",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.92,
+    "lon": 4.03
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/aedui.json",
+   "counts": {
+    "site": 5,
+    "god": 4,
+    "festival": 1
+   }
+  },
+  {
+   "id": "arverni",
+   "name": "Arverni",
+   "native": "Arverni",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.71,
+    "lon": 3.12
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/arverni.json",
+   "counts": {
+    "site": 7,
+    "rite": 1,
+    "lore": 1,
+    "festival": 1
+   }
+  },
+  {
+   "id": "sequani",
+   "name": "Sequani",
+   "native": "Sequani",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.1,
+    "lon": 6.0
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/sequani.json",
+   "counts": {
+    "god": 2,
+    "site": 3
+   },
+   "earlier": true
+  },
+  {
+   "id": "helvetii",
+   "name": "Helvetii",
+   "native": "Helvetii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.95,
+    "lon": 7.4
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/helvetii.json",
+   "counts": {
+    "god": 4,
+    "site": 3
+   },
+   "earlier": true
+  },
+  {
+   "id": "tigurini",
+   "name": "Tigurini",
+   "native": "Tigurini",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.88,
+    "lon": 7.04
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/tigurini.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "rauraci",
+   "name": "Rauraci",
+   "native": "Rauraci",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.5,
+    "lon": 7.6
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/rauraci.json",
+   "counts": {
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "lingones",
+   "name": "Lingones",
+   "native": "Lingones",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.86,
+    "lon": 5.33
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/lingones.json",
+   "counts": {
+    "site": 4,
+    "god": 3,
+    "rite": 1
+   }
+  },
+  {
+   "id": "senones",
+   "name": "Senones",
+   "native": "Senones",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.2,
+    "lon": 3.28
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/senones.json",
+   "counts": {
+    "god": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "carnutes",
+   "name": "Carnutes",
+   "native": "Carnutes",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.2,
+    "lon": 1.6
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/carnutes.json",
+   "counts": {
+    "rite": 4,
+    "site": 2,
+    "god": 2
+   }
+  },
+  {
+   "id": "bituriges-cubi",
+   "name": "Bituriges Cubi",
+   "native": "Bituriges",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.0,
+    "lon": 2.3
+   },
+   "years": [
+    -600,
+    450
+   ],
+   "file": "peoples/bituriges-cubi.json",
+   "counts": {
+    "lore": 1,
+    "god": 3,
+    "site": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "bituriges-vivisci",
+   "name": "Bituriges Vivisci",
+   "native": "Bituriges Vivisci",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.9,
+    "lon": -0.6
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/bituriges-vivisci.json",
+   "counts": {
+    "site": 2,
+    "lore": 1
+   }
+  },
+  {
+   "id": "pictones",
+   "name": "Pictones",
+   "native": "Pictones",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.6,
+    "lon": -0.2
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/pictones.json",
+   "counts": {
+    "site": 2,
+    "god": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "santones",
+   "name": "Santones",
+   "native": "Santones",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.75,
+    "lon": -0.63
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/santones.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "lemovices",
+   "name": "Lemovices",
+   "native": "Lemovices",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.75,
+    "lon": 1.5
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/lemovices.json",
+   "counts": {
+    "site": 2,
+    "festival": 1
+   }
+  },
+  {
+   "id": "turones",
+   "name": "Turones",
+   "native": "Turones",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.3,
+    "lon": 0.75
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/turones.json",
+   "counts": {
+    "rite": 2,
+    "site": 1
+   }
+  },
+  {
+   "id": "parisii",
+   "name": "Parisii",
+   "native": "Parisii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.85,
+    "lon": 2.35
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/parisii.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "meldi",
+   "name": "Meldi",
+   "native": "Meldi",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.96,
+    "lon": 2.95
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/meldi.json",
+   "counts": {
+    "site": 1,
+    "god": 1
+   }
+  },
+  {
+   "id": "tricasses",
+   "name": "Tricasses",
+   "native": "Tricasses",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.3,
+    "lon": 4.1
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/tricasses.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "catalauni",
+   "name": "Catalauni",
+   "native": "Catalauni",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.9,
+    "lon": 4.45
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/catalauni.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "mandubii",
+   "name": "Mandubii",
+   "native": "Mandubii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.54,
+    "lon": 4.5
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/mandubii.json",
+   "counts": {
+    "god": 4,
+    "rite": 1
+   }
+  },
+  {
+   "id": "segusiavi",
+   "name": "Segusiavi",
+   "native": "Segusiavi",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.75,
+    "lon": 4.2
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/segusiavi.json",
+   "counts": {
+    "god": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "ambarri",
+   "name": "Ambarri",
+   "native": "Ambarri",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.0,
+    "lon": 5.15
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/ambarri.json",
+   "counts": {}
+  },
+  {
+   "id": "allobroges",
+   "name": "Allobroges",
+   "native": "Allobroges",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.55,
+    "lon": 5.6
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/allobroges.json",
+   "counts": {
+    "god": 6
+   }
+  },
+  {
+   "id": "segovellauni",
+   "name": "Segovellauni",
+   "native": "Segovellauni",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.93,
+    "lon": 5.0
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/segovellauni.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "tricastini",
+   "name": "Tricastini",
+   "native": "Tricastini",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.38,
+    "lon": 4.85
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/tricastini.json",
+   "counts": {}
+  },
+  {
+   "id": "vocontii",
+   "name": "Vocontii",
+   "native": "Vocontii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.5,
+    "lon": 5.35
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/vocontii.json",
+   "counts": {
+    "site": 2,
+    "god": 9,
+    "lore": 1
+   }
+  },
+  {
+   "id": "cavares",
+   "name": "Cavares",
+   "native": "Cavares",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.05,
+    "lon": 4.9
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/cavares.json",
+   "counts": {}
+  },
+  {
+   "id": "salluvii",
+   "name": "Salluvii",
+   "native": "Salyes",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 43.55,
+    "lon": 5.45
+   },
+   "years": [
+    -600,
+    450
+   ],
+   "file": "peoples/salluvii.json",
+   "counts": {
+    "site": 4,
+    "lore": 1
+   }
+  },
+  {
+   "id": "volcae-arecomici",
+   "name": "Volcae Arecomici",
+   "native": "Volcae Arecomici",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 43.84,
+    "lon": 4.2
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/volcae-arecomici.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "volcae-tectosages",
+   "name": "Volcae Tectosages",
+   "native": "Volcae Tectosages",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 43.6,
+    "lon": 1.6
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/volcae-tectosages.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "helvii",
+   "name": "Helvii",
+   "native": "Helvii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.6,
+    "lon": 4.45
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/helvii.json",
+   "counts": {}
+  },
+  {
+   "id": "ruteni",
+   "name": "Ruteni",
+   "native": "Ruteni",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.3,
+    "lon": 2.55
+   },
+   "years": [
+    -500,
+    450
+   ],
+   "file": "peoples/ruteni.json",
+   "counts": {
+    "rite": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "cadurci",
+   "name": "Cadurci",
+   "native": "Cadurci",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.5,
+    "lon": 1.5
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/cadurci.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "gabali",
+   "name": "Gabali",
+   "native": "Gabali",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.6,
+    "lon": 3.4
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/gabali.json",
+   "counts": {
+    "festival": 1
+   }
+  },
+  {
+   "id": "vellavi",
+   "name": "Vellavi",
+   "native": "Vellavi",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.1,
+    "lon": 3.85
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/vellavi.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "nitiobroges",
+   "name": "Nitiobroges",
+   "native": "Nitiobroges",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.25,
+    "lon": 0.6
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/nitiobroges.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "petrocorii",
+   "name": "Petrocorii",
+   "native": "Petrocorii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.15,
+    "lon": 0.75
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/petrocorii.json",
+   "counts": {
+    "site": 1,
+    "god": 1
+   }
+  },
+  {
+   "id": "andecavi",
+   "name": "Andecavi",
+   "native": "Andes",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.45,
+    "lon": -0.6
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/andecavi.json",
+   "counts": {}
+  },
+  {
+   "id": "leuci",
+   "name": "Leuci",
+   "native": "Leuci",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.5,
+    "lon": 5.8
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/leuci.json",
+   "counts": {
+    "site": 2,
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "mediomatrici",
+   "name": "Mediomatrici",
+   "native": "Mediomatrici",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.1,
+    "lon": 6.4
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/mediomatrici.json",
+   "counts": {
+    "site": 3
+   },
+   "earlier": true
+  },
+  {
+   "id": "treveri",
+   "name": "Treveri",
+   "native": "Treveri",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.8,
+    "lon": 6.7
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/treveri.json",
+   "counts": {
+    "god": 8,
+    "site": 4
+   },
+   "earlier": true
+  },
+  {
+   "id": "remi",
+   "name": "Remi",
+   "native": "Remi",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.3,
+    "lon": 4.1
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/remi.json",
+   "counts": {
+    "god": 3,
+    "site": 1
+   }
+  },
+  {
+   "id": "suessiones",
+   "name": "Suessiones",
+   "native": "Suessiones",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.35,
+    "lon": 3.35
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/suessiones.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "bellovaci",
+   "name": "Bellovaci",
+   "native": "Bellovaci",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.45,
+    "lon": 2.1
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/bellovaci.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "ambiani",
+   "name": "Ambiani",
+   "native": "Ambiani",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.9,
+    "lon": 2.3
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/ambiani.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "atrebates",
+   "name": "Atrebates",
+   "native": "Atrebates",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 50.3,
+    "lon": 2.8
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/atrebates.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "morini",
+   "name": "Morini",
+   "native": "Morini",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 50.7,
+    "lon": 2.1
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/morini.json",
+   "counts": {}
+  },
+  {
+   "id": "menapii",
+   "name": "Menapii",
+   "native": "Menapii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 51.0,
+    "lon": 3.4
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/menapii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "nervii",
+   "name": "Nervii",
+   "native": "Nervii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 50.4,
+    "lon": 4.0
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/nervii.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "viromandui",
+   "name": "Viromandui",
+   "native": "Viromandui",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.85,
+    "lon": 3.2
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/viromandui.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "caleti",
+   "name": "Caleti",
+   "native": "Caleti",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.65,
+    "lon": 0.6
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/caleti.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "veliocasses",
+   "name": "Veliocasses",
+   "native": "Veliocasses",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.4,
+    "lon": 1.3
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/veliocasses.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "silvanectes",
+   "name": "Silvanectes",
+   "native": "Silvanectes",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.2,
+    "lon": 2.65
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/silvanectes.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "veneti-gaul",
+   "name": "Veneti",
+   "native": "Veneti",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.7,
+    "lon": -2.8
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/veneti-gaul.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "osismii",
+   "name": "Osismii",
+   "native": "Osismii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.3,
+    "lon": -3.9
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/osismii.json",
+   "counts": {
+    "rite": 1,
+    "site": 1,
+    "god": 2
+   }
+  },
+  {
+   "id": "coriosolites",
+   "name": "Coriosolites",
+   "native": "Coriosolites",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.45,
+    "lon": -2.3
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/coriosolites.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "redones",
+   "name": "Redones",
+   "native": "Redones",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.1,
+    "lon": -1.6
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/redones.json",
+   "counts": {
+    "god": 2
+   }
+  },
+  {
+   "id": "namnetes",
+   "name": "Namnetes",
+   "native": "Namnetes",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.35,
+    "lon": -1.6
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/namnetes.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "abrincatui",
+   "name": "Abrincatui",
+   "native": "Abrincatui",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.65,
+    "lon": -1.2
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/abrincatui.json",
+   "counts": {}
+  },
+  {
+   "id": "unelli",
+   "name": "Unelli",
+   "native": "Unelli",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.4,
+    "lon": -1.45
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/unelli.json",
+   "counts": {}
+  },
+  {
+   "id": "baiocasses",
+   "name": "Baiocasses",
+   "native": "Baiocasses",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.25,
+    "lon": -0.8
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/baiocasses.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "viducasses",
+   "name": "Viducasses",
+   "native": "Viducasses",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.0,
+    "lon": -0.45
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/viducasses.json",
+   "counts": {
+    "festival": 1
+   }
+  },
+  {
+   "id": "lexovii",
+   "name": "Lexovii",
+   "native": "Lexovii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.1,
+    "lon": 0.25
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/lexovii.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "esuvii",
+   "name": "Esuvii",
+   "native": "Esuvii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.6,
+    "lon": 0.1
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/esuvii.json",
+   "counts": {}
+  },
+  {
+   "id": "aulerci-cenomani",
+   "name": "Aulerci Cenomani",
+   "native": "Cenomani",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.0,
+    "lon": 0.2
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/aulerci-cenomani.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "aulerci-eburovices",
+   "name": "Aulerci Eburovices",
+   "native": "Eburovices",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.0,
+    "lon": 1.1
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/aulerci-eburovices.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "aulerci-diablintes",
+   "name": "Aulerci Diablintes",
+   "native": "Diablintes",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.25,
+    "lon": -0.5
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/aulerci-diablintes.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "nantuates",
+   "name": "Nantuates",
+   "native": "Nantuates",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.3,
+    "lon": 6.9
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/nantuates.json",
+   "counts": {}
+  },
+  {
+   "id": "veragri",
+   "name": "Veragri",
+   "native": "Veragri",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.05,
+    "lon": 7.1
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/veragri.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "seduni",
+   "name": "Seduni",
+   "native": "Seduni",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.23,
+    "lon": 7.45
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/seduni.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "uberi",
+   "name": "Uberi",
+   "native": "Uberi",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.35,
+    "lon": 8.05
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/uberi.json",
+   "counts": {}
+  },
+  {
+   "id": "ceutrones",
+   "name": "Ceutrones",
+   "native": "Ceutrones",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.56,
+    "lon": 6.65
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/ceutrones.json",
+   "counts": {
+    "site": 1,
+    "god": 1
+   }
+  },
+  {
+   "id": "medulli",
+   "name": "Medulli",
+   "native": "Medulli",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.22,
+    "lon": 6.45
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/medulli.json",
+   "counts": {}
+  },
+  {
+   "id": "caturiges",
+   "name": "Caturiges",
+   "native": "Caturiges",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.55,
+    "lon": 6.4
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/caturiges.json",
+   "counts": {}
+  },
+  {
+   "id": "segusini",
+   "name": "Segusini",
+   "native": "Segusini",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.1,
+    "lon": 7.0
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/segusini.json",
+   "counts": {
+    "site": 2,
+    "god": 1
+   }
+  },
+  {
+   "id": "salassi",
+   "name": "Salassi",
+   "native": "Salassi",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.72,
+    "lon": 7.4
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/salassi.json",
+   "counts": {}
+  },
+  {
+   "id": "lepontii",
+   "name": "Lepontii",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 46.05,
+    "lon": 8.9
+   },
+   "years": [
+    -700,
+    -15
+   ],
+   "file": "peoples/lepontii.json",
+   "counts": {
+    "lore": 1,
+    "site": 1,
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "insubres",
+   "name": "Insubres",
+   "native": "Insubres",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 45.5,
+    "lon": 9.2
+   },
+   "years": [
+    -400,
+    -50
+   ],
+   "file": "peoples/insubres.json",
+   "counts": {
+    "site": 1,
+    "rite": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "cenomani-italy",
+   "name": "Cenomani of Italy",
+   "native": "Cenomani",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 45.5,
+    "lon": 10.4
+   },
+   "years": [
+    -400,
+    -50
+   ],
+   "file": "peoples/cenomani-italy.json",
+   "counts": {
+    "god": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "boii-italy",
+   "name": "Boii of Italy",
+   "native": "Boii",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 44.6,
+    "lon": 11.2
+   },
+   "years": [
+    -400,
+    -190
+   ],
+   "file": "peoples/boii-italy.json",
+   "counts": {
+    "rite": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "lingones-italy",
+   "name": "Lingones of Italy",
+   "native": "Lingones",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 44.8,
+    "lon": 11.9
+   },
+   "years": [
+    -400,
+    -190
+   ],
+   "file": "peoples/lingones-italy.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "senones-italy",
+   "name": "Senones of Italy",
+   "native": "Senones",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 43.75,
+    "lon": 13.0
+   },
+   "years": [
+    -400,
+    -283
+   ],
+   "file": "peoples/senones-italy.json",
+   "counts": {
+    "lore": 1,
+    "site": 1,
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "anares",
+   "name": "Anares",
+   "native": "Anares",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 44.95,
+    "lon": 9.6
+   },
+   "years": [
+    -400,
+    -190
+   ],
+   "file": "peoples/anares.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "boii",
+   "name": "Boii",
+   "native": "Boii",
+   "family": "Celtic",
+   "branch": "Eastern Celtic",
+   "centre": {
+    "lat": 49.9,
+    "lon": 14.4
+   },
+   "years": [
+    -400,
+    -40
+   ],
+   "file": "peoples/boii.json",
+   "counts": {
+    "site": 5
+   },
+   "earlier": true
+  },
+  {
+   "id": "vindelici",
+   "name": "Vindelici",
+   "native": "Vindelici",
+   "family": "Celtic",
+   "branch": "Eastern Celtic",
+   "centre": {
+    "lat": 48.5,
+    "lon": 11.3
+   },
+   "years": [
+    -300,
+    300
+   ],
+   "file": "peoples/vindelici.json",
+   "counts": {
+    "site": 3
+   },
+   "earlier": true
+  },
+  {
+   "id": "norici",
+   "name": "Norici",
+   "native": "Norici",
+   "family": "Celtic",
+   "branch": "Eastern Celtic",
+   "centre": {
+    "lat": 46.8,
+    "lon": 14.3
+   },
+   "years": [
+    -300,
+    400
+   ],
+   "file": "peoples/norici.json",
+   "counts": {
+    "god": 4,
+    "site": 2,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "taurisci",
+   "name": "Taurisci",
+   "native": "Taurisci",
+   "family": "Celtic",
+   "branch": "Eastern Celtic",
+   "centre": {
+    "lat": 46.0,
+    "lon": 14.7
+   },
+   "years": [
+    -300,
+    100
+   ],
+   "file": "peoples/taurisci.json",
+   "counts": {
+    "god": 4
+   },
+   "earlier": true
+  },
+  {
+   "id": "latobici",
+   "name": "Latobici",
+   "native": "Latobici",
+   "family": "Celtic",
+   "branch": "Eastern Celtic",
+   "centre": {
+    "lat": 45.9,
+    "lon": 15.5
+   },
+   "years": [
+    -100,
+    300
+   ],
+   "file": "peoples/latobici.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "scordisci",
+   "name": "Scordisci",
+   "native": "Scordisci",
+   "family": "Celtic",
+   "branch": "Eastern Celtic",
+   "centre": {
+    "lat": 44.8,
+    "lon": 20.3
+   },
+   "years": [
+    -279,
+    100
+   ],
+   "file": "peoples/scordisci.json",
+   "counts": {
+    "lore": 1,
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "eravisci",
+   "name": "Eravisci",
+   "native": "Eravisci",
+   "family": "Celtic",
+   "branch": "Eastern Celtic",
+   "centre": {
+    "lat": 47.4,
+    "lon": 18.9
+   },
+   "years": [
+    -100,
+    300
+   ],
+   "file": "peoples/eravisci.json",
+   "counts": {
+    "god": 1,
+    "festival": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "cotini",
+   "name": "Cotini",
+   "native": "Cotini",
+   "family": "Celtic",
+   "branch": "Eastern Celtic",
+   "centre": {
+    "lat": 48.8,
+    "lon": 19.5
+   },
+   "years": [
+    -200,
+    180
+   ],
+   "file": "peoples/cotini.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "tylis",
+   "name": "Celts of Tylis",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Eastern Celtic",
+   "centre": {
+    "lat": 42.6,
+    "lon": 26.4
+   },
+   "years": [
+    -279,
+    -212
+   ],
+   "file": "peoples/tylis.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "tolistobogii",
+   "name": "Tolistobogii",
+   "native": "Tolistobogioi",
+   "family": "Celtic",
+   "branch": "Galatian",
+   "centre": {
+    "lat": 39.4,
+    "lon": 31.6
+   },
+   "years": [
+    -278,
+    500
+   ],
+   "file": "peoples/tolistobogii.json",
+   "counts": {
+    "site": 1,
+    "lore": 2
+   }
+  },
+  {
+   "id": "tectosages-galatia",
+   "name": "Tectosages of Galatia",
+   "native": "Tektosages",
+   "family": "Celtic",
+   "branch": "Galatian",
+   "centre": {
+    "lat": 39.95,
+    "lon": 32.85
+   },
+   "years": [
+    -278,
+    500
+   ],
+   "file": "peoples/tectosages-galatia.json",
+   "counts": {
+    "god": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "trocmi",
+   "name": "Trocmi",
+   "native": "Trokmoi",
+   "family": "Celtic",
+   "branch": "Galatian",
+   "centre": {
+    "lat": 39.85,
+    "lon": 34.5
+   },
+   "years": [
+    -278,
+    500
+   ],
+   "file": "peoples/trocmi.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "arevaci",
+   "name": "Arevaci",
+   "native": "Arevaci",
+   "family": "Celtic",
+   "branch": "Celtiberian",
+   "centre": {
+    "lat": 41.75,
+    "lon": -2.6
+   },
+   "years": [
+    -400,
+    300
+   ],
+   "file": "peoples/arevaci.json",
+   "counts": {
+    "site": 3,
+    "god": 1
+   }
+  },
+  {
+   "id": "pelendones",
+   "name": "Pelendones",
+   "native": "Pelendones",
+   "family": "Celtic",
+   "branch": "Celtiberian",
+   "centre": {
+    "lat": 42.0,
+    "lon": -2.9
+   },
+   "years": [
+    -400,
+    300
+   ],
+   "file": "peoples/pelendones.json",
+   "counts": {}
+  },
+  {
+   "id": "belli",
+   "name": "Belli",
+   "native": "Belli",
+   "family": "Celtic",
+   "branch": "Celtiberian",
+   "centre": {
+    "lat": 41.3,
+    "lon": -1.55
+   },
+   "years": [
+    -400,
+    300
+   ],
+   "file": "peoples/belli.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "titti",
+   "name": "Titti",
+   "native": "Titti",
+   "family": "Celtic",
+   "branch": "Celtiberian",
+   "centre": {
+    "lat": 41.05,
+    "lon": -2.0
+   },
+   "years": [
+    -400,
+    300
+   ],
+   "file": "peoples/titti.json",
+   "counts": {}
+  },
+  {
+   "id": "lusones",
+   "name": "Lusones",
+   "native": "Lusones",
+   "family": "Celtic",
+   "branch": "Celtiberian",
+   "centre": {
+    "lat": 41.65,
+    "lon": -1.6
+   },
+   "years": [
+    -400,
+    300
+   ],
+   "file": "peoples/lusones.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "berones",
+   "name": "Berones",
+   "native": "Berones",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 42.4,
+    "lon": -2.55
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/berones.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "turmogi",
+   "name": "Turmogi",
+   "native": "Turmogi",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 42.45,
+    "lon": -3.9
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/turmogi.json",
+   "counts": {}
+  },
+  {
+   "id": "vaccaei",
+   "name": "Vaccaei",
+   "native": "Vaccaei",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 41.8,
+    "lon": -4.8
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/vaccaei.json",
+   "counts": {
+    "rite": 1,
+    "site": 1,
+    "god": 1
+   }
+  },
+  {
+   "id": "vettones",
+   "name": "Vettones",
+   "native": "Vettones",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 40.4,
+    "lon": -5.5
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/vettones.json",
+   "counts": {
+    "site": 2,
+    "god": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "carpetani",
+   "name": "Carpetani",
+   "native": "Carpetani",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 39.9,
+    "lon": -3.7
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/carpetani.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "lusitani",
+   "name": "Lusitani",
+   "native": "Lusitani",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 39.9,
+    "lon": -7.6
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/lusitani.json",
+   "counts": {
+    "rite": 5,
+    "god": 6,
+    "lore": 2
+   }
+  },
+  {
+   "id": "celtici",
+   "name": "Celtici",
+   "native": "Celtici",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 38.1,
+    "lon": -7.4
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/celtici.json",
+   "counts": {
+    "god": 2,
+    "site": 3
+   }
+  },
+  {
+   "id": "astures",
+   "name": "Astures",
+   "native": "Astures",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 42.75,
+    "lon": -6.0
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/astures.json",
+   "counts": {
+    "god": 4
+   }
+  },
+  {
+   "id": "cantabri",
+   "name": "Cantabri",
+   "native": "Cantabri",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 43.1,
+    "lon": -4.2
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/cantabri.json",
+   "counts": {
+    "god": 2,
+    "site": 2,
+    "lore": 2
+   }
+  },
+  {
+   "id": "bracari",
+   "name": "Callaeci Bracari",
+   "native": "Bracari",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic of the north-west",
+   "centre": {
+    "lat": 41.6,
+    "lon": -8.3
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/bracari.json",
+   "counts": {
+    "site": 3,
+    "festival": 1,
+    "god": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "lucenses",
+   "name": "Callaeci Lucenses",
+   "native": "Lucenses",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic of the north-west",
+   "centre": {
+    "lat": 43.0,
+    "lon": -7.7
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/lucenses.json",
+   "counts": {
+    "site": 2,
+    "god": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "cantiaci",
+   "name": "Cantiaci",
+   "native": "Cantii",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.25,
+    "lon": 0.9
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/cantiaci.json",
+   "counts": {
+    "site": 2,
+    "god": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "trinovantes",
+   "name": "Trinovantes",
+   "native": "Trinovantes",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.9,
+    "lon": 0.75
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/trinovantes.json",
+   "counts": {
+    "site": 2,
+    "god": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "catuvellauni",
+   "name": "Catuvellauni",
+   "native": "Catuvellauni",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.85,
+    "lon": -0.4
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/catuvellauni.json",
+   "counts": {
+    "site": 2,
+    "god": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "iceni",
+   "name": "Iceni",
+   "native": "Iceni",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.6,
+    "lon": 1.0
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/iceni.json",
+   "counts": {
+    "god": 2,
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "atrebates-britain",
+   "name": "Atrebates of Britain",
+   "native": "Atrebates",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.4,
+    "lon": -1.05
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/atrebates-britain.json",
+   "counts": {
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "regni",
+   "name": "Regni",
+   "native": "Regni",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 50.9,
+    "lon": -0.6
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/regni.json",
+   "counts": {
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "belgae-britain",
+   "name": "Belgae of Britain",
+   "native": "Belgae",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.1,
+    "lon": -1.6
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/belgae-britain.json",
+   "counts": {
+    "god": 2,
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "durotriges",
+   "name": "Durotriges",
+   "native": "Durotriges",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 50.8,
+    "lon": -2.4
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/durotriges.json",
+   "counts": {
+    "site": 3,
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "dumnonii",
+   "name": "Dumnonii",
+   "native": "Dumnonii",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 50.6,
+    "lon": -3.9
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/dumnonii.json",
+   "counts": {
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "dobunni",
+   "name": "Dobunni",
+   "native": "Dobunni",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.8,
+    "lon": -2.1
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/dobunni.json",
+   "counts": {
+    "site": 4,
+    "rite": 1,
+    "god": 3
+   },
+   "earlier": true
+  },
+  {
+   "id": "cornovii",
+   "name": "Cornovii",
+   "native": "Cornovii",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.75,
+    "lon": -2.6
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/cornovii.json",
+   "counts": {
+    "rite": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "corieltauvi",
+   "name": "Corieltauvi",
+   "native": "Corieltauvi",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.8,
+    "lon": -0.9
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/corieltauvi.json",
+   "counts": {
+    "site": 4
+   },
+   "earlier": true
+  },
+  {
+   "id": "silures",
+   "name": "Silures",
+   "native": "Silures",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.7,
+    "lon": -3.2
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/silures.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "demetae",
+   "name": "Demetae",
+   "native": "Demetae",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.9,
+    "lon": -4.5
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/demetae.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "ordovices",
+   "name": "Ordovices",
+   "native": "Ordovices",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.8,
+    "lon": -3.7
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/ordovices.json",
+   "counts": {
+    "rite": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "deceangli",
+   "name": "Deceangli",
+   "native": "Deceangli",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 53.2,
+    "lon": -3.3
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/deceangli.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "parisi",
+   "name": "Parisi",
+   "native": "Parisi",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 53.9,
+    "lon": -0.55
+   },
+   "years": [
+    -400,
+    450
+   ],
+   "file": "peoples/parisi.json",
+   "counts": {
+    "site": 2,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "brigantes",
+   "name": "Brigantes",
+   "native": "Brigantes",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 54.1,
+    "lon": -1.9
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/brigantes.json",
+   "counts": {
+    "god": 7,
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "brigantian-peoples",
+   "name": "Smaller peoples of the Brigantian land",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 54.0,
+    "lon": -2.75
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/brigantian-peoples.json",
+   "counts": {
+    "god": 3
+   },
+   "earlier": true
+  },
+  {
+   "id": "carvetii",
+   "name": "Carvetii",
+   "native": "Carvetii",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 54.75,
+    "lon": -2.9
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/carvetii.json",
+   "counts": {
+    "god": 5
+   },
+   "earlier": true
+  },
+  {
+   "id": "votadini",
+   "name": "Votadini",
+   "native": "Votadini",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 55.8,
+    "lon": -2.5
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/votadini.json",
+   "counts": {
+    "site": 1,
+    "god": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "selgovae",
+   "name": "Selgovae",
+   "native": "Selgovae",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 55.45,
+    "lon": -3.1
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/selgovae.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "novantae",
+   "name": "Novantae",
+   "native": "Novantae",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 54.95,
+    "lon": -4.5
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/novantae.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "damnonii",
+   "name": "Damnonii",
+   "native": "Damnonii",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 55.8,
+    "lon": -4.3
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/damnonii.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "caledonii",
+   "name": "Caledonii",
+   "native": "Caledonii",
+   "family": "Celtic",
+   "branch": "Brittonic and Pictish",
+   "centre": {
+    "lat": 56.95,
+    "lon": -4.3
+   },
+   "years": [
+    50,
+    300
+   ],
+   "file": "peoples/caledonii.json",
+   "counts": {
+    "lore": 1,
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "vacomagi",
+   "name": "Vacomagi",
+   "native": "Vacomagi",
+   "family": "Celtic",
+   "branch": "Brittonic and Pictish",
+   "centre": {
+    "lat": 57.5,
+    "lon": -3.3
+   },
+   "years": [
+    50,
+    300
+   ],
+   "file": "peoples/vacomagi.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "taexali",
+   "name": "Taexali",
+   "native": "Taexali",
+   "family": "Celtic",
+   "branch": "Brittonic and Pictish",
+   "centre": {
+    "lat": 57.3,
+    "lon": -2.4
+   },
+   "years": [
+    50,
+    300
+   ],
+   "file": "peoples/taexali.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "venicones",
+   "name": "Venicones",
+   "native": "Venicones",
+   "family": "Celtic",
+   "branch": "Brittonic and Pictish",
+   "centre": {
+    "lat": 56.55,
+    "lon": -3.1
+   },
+   "years": [
+    50,
+    300
+   ],
+   "file": "peoples/venicones.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "epidii",
+   "name": "Epidii",
+   "native": "Epidii",
+   "family": "Celtic",
+   "branch": "Brittonic and Pictish",
+   "centre": {
+    "lat": 55.7,
+    "lon": -5.55
+   },
+   "years": [
+    50,
+    300
+   ],
+   "file": "peoples/epidii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "maeatae",
+   "name": "Maeatae",
+   "native": "Maeatae",
+   "family": "Celtic",
+   "branch": "Brittonic and Pictish",
+   "centre": {
+    "lat": 56.15,
+    "lon": -3.95
+   },
+   "years": [
+    200,
+    600
+   ],
+   "file": "peoples/maeatae.json",
+   "counts": {
+    "site": 3
+   },
+   "earlier": true
+  },
+  {
+   "id": "far-north-peoples",
+   "name": "Peoples of the far north of Britain",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Brittonic and Pictish",
+   "centre": {
+    "lat": 58.1,
+    "lon": -4.7
+   },
+   "years": [
+    50,
+    300
+   ],
+   "file": "peoples/far-north-peoples.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "fortriu",
+   "name": "Fortriu",
+   "native": "Fortriu",
+   "family": "Celtic",
+   "branch": "Pictish",
+   "centre": {
+    "lat": 57.55,
+    "lon": -3.7
+   },
+   "years": [
+    300,
+    900
+   ],
+   "file": "peoples/fortriu.json",
+   "counts": {
+    "site": 2,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "ce",
+   "name": "Cé",
+   "native": "Cé",
+   "family": "Celtic",
+   "branch": "Pictish",
+   "centre": {
+    "lat": 57.3,
+    "lon": -2.6
+   },
+   "years": [
+    300,
+    900
+   ],
+   "file": "peoples/ce.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "circinn",
+   "name": "Circinn",
+   "native": "Circinn",
+   "family": "Celtic",
+   "branch": "Pictish",
+   "centre": {
+    "lat": 56.8,
+    "lon": -2.75
+   },
+   "years": [
+    300,
+    900
+   ],
+   "file": "peoples/circinn.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "fib",
+   "name": "Fib",
+   "native": "Fib",
+   "family": "Celtic",
+   "branch": "Pictish",
+   "centre": {
+    "lat": 56.25,
+    "lon": -3.1
+   },
+   "years": [
+    300,
+    900
+   ],
+   "file": "peoples/fib.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "fotla",
+   "name": "Fotla",
+   "native": "Athfotla",
+   "family": "Celtic",
+   "branch": "Pictish",
+   "centre": {
+    "lat": 56.75,
+    "lon": -3.9
+   },
+   "years": [
+    300,
+    900
+   ],
+   "file": "peoples/fotla.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "cait",
+   "name": "Cait",
+   "native": "Cait",
+   "family": "Celtic",
+   "branch": "Pictish",
+   "centre": {
+    "lat": 58.3,
+    "lon": -3.8
+   },
+   "years": [
+    300,
+    900
+   ],
+   "file": "peoples/cait.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "fidach",
+   "name": "Fidach",
+   "native": "Fidach",
+   "family": "Celtic",
+   "branch": "Pictish",
+   "centre": {
+    "lat": 57.35,
+    "lon": -4.6
+   },
+   "years": [
+    300,
+    900
+   ],
+   "file": "peoples/fidach.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "orcs",
+   "name": "Picts of Orkney",
+   "native": "Orc",
+   "family": "Celtic",
+   "branch": "Pictish",
+   "centre": {
+    "lat": 59.0,
+    "lon": -3.1
+   },
+   "years": [
+    300,
+    900
+   ],
+   "file": "peoples/orcs.json",
+   "counts": {
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "gwynedd",
+   "name": "Gwynedd",
+   "native": "Gwynedd",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 53.05,
+    "lon": -4.0
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/gwynedd.json",
+   "counts": {
+    "site": 8,
+    "rite": 1
+   }
+  },
+  {
+   "id": "powys",
+   "name": "Powys",
+   "native": "Powys",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.65,
+    "lon": -3.3
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/powys.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "ceredigion",
+   "name": "Ceredigion",
+   "native": "Ceredigion",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.3,
+    "lon": -4.0
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/ceredigion.json",
+   "counts": {
+    "lore": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "dyfed",
+   "name": "Dyfed",
+   "native": "Dyfed",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.9,
+    "lon": -4.8
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/dyfed.json",
+   "counts": {
+    "site": 3,
+    "lore": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "ystrad-tywi",
+   "name": "Ystrad Tywi and Gower",
+   "native": "Ystrad Tywi",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.85,
+    "lon": -4.05
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/ystrad-tywi.json",
+   "counts": {
+    "site": 2
+   }
+  },
+  {
+   "id": "brycheiniog",
+   "name": "Brycheiniog",
+   "native": "Brycheiniog",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.95,
+    "lon": -3.4
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/brycheiniog.json",
+   "counts": {
+    "lore": 3,
+    "festival": 1
+   }
+  },
+  {
+   "id": "glywysing",
+   "name": "Glywysing and Morgannwg",
+   "native": "Glywysing",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.55,
+    "lon": -3.5
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/glywysing.json",
+   "counts": {
+    "festival": 1,
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "gwent",
+   "name": "Gwent",
+   "native": "Gwent",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.7,
+    "lon": -2.95
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/gwent.json",
+   "counts": {
+    "lore": 1,
+    "god": 2,
+    "site": 1
+   }
+  },
+  {
+   "id": "ergyng",
+   "name": "Ergyng",
+   "native": "Ergyng",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.93,
+    "lon": -2.75
+   },
+   "years": [
+    450,
+    900
+   ],
+   "file": "peoples/ergyng.json",
+   "counts": {
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "rheged",
+   "name": "Rheged",
+   "native": "Rheged",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 54.8,
+    "lon": -3.3
+   },
+   "years": [
+    450,
+    730
+   ],
+   "file": "peoples/rheged.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "strathclyde",
+   "name": "Strathclyde",
+   "native": "Alt Clut; Ystrad Clud",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 55.85,
+    "lon": -4.5
+   },
+   "years": [
+    400,
+    1100
+   ],
+   "file": "peoples/strathclyde.json",
+   "counts": {
+    "site": 1,
+    "lore": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "gododdin",
+   "name": "Gododdin",
+   "native": "Gododdin",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 55.9,
+    "lon": -2.9
+   },
+   "years": [
+    400,
+    640
+   ],
+   "file": "peoples/gododdin.json",
+   "counts": {
+    "lore": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "elmet",
+   "name": "Elmet",
+   "native": "Elfed",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 53.8,
+    "lon": -1.45
+   },
+   "years": [
+    400,
+    620
+   ],
+   "file": "peoples/elmet.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "leon",
+   "name": "Léon",
+   "native": "Bro-Leon",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 48.55,
+    "lon": -4.2
+   },
+   "years": [
+    450,
+    1950
+   ],
+   "file": "peoples/leon.json",
+   "counts": {
+    "rite": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "tregor",
+   "name": "Trégor",
+   "native": "Bro-Dreger",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 48.7,
+    "lon": -3.3
+   },
+   "years": [
+    450,
+    1950
+   ],
+   "file": "peoples/tregor.json",
+   "counts": {
+    "rite": 1,
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "cornouaille",
+   "name": "Cornouaille",
+   "native": "Bro-Gerne",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 48.05,
+    "lon": -3.9
+   },
+   "years": [
+    450,
+    1950
+   ],
+   "file": "peoples/cornouaille.json",
+   "counts": {
+    "festival": 1,
+    "site": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "vannetais",
+   "name": "Vannetais",
+   "native": "Bro-Gwened",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 47.75,
+    "lon": -2.8
+   },
+   "years": [
+    450,
+    1950
+   ],
+   "file": "peoples/vannetais.json",
+   "counts": {
+    "site": 3,
+    "lore": 1
+   }
+  },
+  {
+   "id": "ulaid",
+   "name": "Ulaid",
+   "native": "Ulaid",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.45,
+    "lon": -5.9
+   },
+   "years": [
+    -100,
+    1200
+   ],
+   "file": "peoples/ulaid.json",
+   "counts": {
+    "site": 4,
+    "god": 1,
+    "lore": 4,
+    "festival": 1
+   }
+  },
+  {
+   "id": "cruthin",
+   "name": "Cruthin of Ireland",
+   "native": "Cruithni",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.8,
+    "lon": -6.2
+   },
+   "years": [
+    400,
+    1000
+   ],
+   "file": "peoples/cruthin.json",
+   "counts": {
+    "lore": 2
+   }
+  },
+  {
+   "id": "airgialla",
+   "name": "Airgíalla",
+   "native": "Airgíalla",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.25,
+    "lon": -7.0
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/airgialla.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "northern-ui-neill",
+   "name": "Northern Uí Néill",
+   "native": "Uí Néill in Tuaiscirt",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.9,
+    "lon": -7.7
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/northern-ui-neill.json",
+   "counts": {
+    "site": 4,
+    "rite": 2
+   }
+  },
+  {
+   "id": "mide",
+   "name": "Mide",
+   "native": "Mide",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.5,
+    "lon": -7.3
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/mide.json",
+   "counts": {
+    "site": 2,
+    "lore": 1
+   }
+  },
+  {
+   "id": "brega",
+   "name": "Brega",
+   "native": "Brega",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.65,
+    "lon": -6.5
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/brega.json",
+   "counts": {
+    "site": 5,
+    "rite": 1,
+    "god": 1
+   }
+  },
+  {
+   "id": "laigin",
+   "name": "Laigin",
+   "native": "Laigin",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.95,
+    "lon": -6.8
+   },
+   "years": [
+    -100,
+    1200
+   ],
+   "file": "peoples/laigin.json",
+   "counts": {
+    "site": 3,
+    "festival": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "osraige",
+   "name": "Osraige",
+   "native": "Osraige",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.7,
+    "lon": -7.35
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/osraige.json",
+   "counts": {
+    "lore": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "mumu",
+   "name": "Mumu",
+   "native": "Mumu",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.45,
+    "lon": -8.4
+   },
+   "years": [
+    -100,
+    1200
+   ],
+   "file": "peoples/mumu.json",
+   "counts": {
+    "god": 2,
+    "site": 3,
+    "lore": 1
+   }
+  },
+  {
+   "id": "deisi",
+   "name": "Déisi",
+   "native": "Déisi Muman",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.15,
+    "lon": -7.6
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/deisi.json",
+   "counts": {
+    "god": 2,
+    "lore": 1,
+    "festival": 1
+   }
+  },
+  {
+   "id": "corcu-loigde",
+   "name": "Corcu Loígde",
+   "native": "Corcu Loígde",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 51.6,
+    "lon": -9.2
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/corcu-loigde.json",
+   "counts": {
+    "site": 1,
+    "god": 2,
+    "lore": 1
+   }
+  },
+  {
+   "id": "ciarraige",
+   "name": "Ciarraige Luachra",
+   "native": "Ciarraige",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.25,
+    "lon": -9.55
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/ciarraige.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "corcu-duibne",
+   "name": "Corcu Duibne",
+   "native": "Corcu Duibne",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.17,
+    "lon": -10.2
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/corcu-duibne.json",
+   "counts": {
+    "god": 1,
+    "festival": 1
+   }
+  },
+  {
+   "id": "connachta",
+   "name": "Connachta",
+   "native": "Connachta",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.75,
+    "lon": -8.7
+   },
+   "years": [
+    -100,
+    1200
+   ],
+   "file": "peoples/connachta.json",
+   "counts": {
+    "god": 2,
+    "site": 5,
+    "rite": 2
+   }
+  },
+  {
+   "id": "ui-maine",
+   "name": "Uí Maine",
+   "native": "Uí Maine",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.35,
+    "lon": -8.4
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/ui-maine.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "breifne",
+   "name": "Bréifne",
+   "native": "Bréifne",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.05,
+    "lon": -7.8
+   },
+   "years": [
+    700,
+    1200
+   ],
+   "file": "peoples/breifne.json",
+   "counts": {
+    "god": 1,
+    "site": 2
+   }
+  },
+  {
+   "id": "ptolemy-ireland",
+   "name": "Peoples of Ireland named by Ptolemy",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.3,
+    "lon": -7.8
+   },
+   "years": [
+    100,
+    200
+   ],
+   "file": "peoples/ptolemy-ireland.json",
+   "counts": {
+    "god": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "dal-riata",
+   "name": "Dál Riata",
+   "native": "Dál Riata",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 56.08,
+    "lon": -5.5
+   },
+   "years": [
+    450,
+    900
+   ],
+   "file": "peoples/dal-riata.json",
+   "counts": {
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "hebrideans",
+   "name": "Hebrideans",
+   "native": "Gàidheil; Eileanaich",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 57.5,
+    "lon": -7.2
+   },
+   "years": [
+    500,
+    1950
+   ],
+   "file": "peoples/hebrideans.json",
+   "counts": {
+    "rite": 5,
+    "festival": 1,
+    "lore": 2,
+    "site": 2
+   }
+  },
+  {
+   "id": "upper-brittany",
+   "name": "Upper Brittany",
+   "native": "Breizh-Uhel",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 48.15,
+    "lon": -2.0
+   },
+   "years": [
+    450,
+    1950
+   ],
+   "file": "peoples/upper-brittany.json",
+   "counts": {
+    "site": 2,
+    "lore": 3
+   }
+  },
+  {
+   "id": "boii-gaul",
+   "name": "Boii of Gorgobina",
+   "native": "Boii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.85,
+    "lon": 3.1
+   },
+   "years": [
+    -58,
+    450
+   ],
+   "file": "peoples/boii-gaul.json",
+   "counts": {}
+  },
+  {
+   "id": "blannovii",
+   "name": "Blannovii",
+   "native": "Blannovii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.48,
+    "lon": 4.73
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/blannovii.json",
+   "counts": {}
+  },
+  {
+   "id": "ambivareti",
+   "name": "Ambivareti",
+   "native": "Ambivareti",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.25,
+    "lon": 3.5
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/ambivareti.json",
+   "counts": {}
+  },
+  {
+   "id": "eleuteti",
+   "name": "Eleuteti",
+   "native": "Eleuteti",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.9,
+    "lon": 2.45
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/eleuteti.json",
+   "counts": {}
+  },
+  {
+   "id": "vadicasses",
+   "name": "Vadicasses",
+   "native": "Vadicasses",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 49.15,
+    "lon": 3.05
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/vadicasses.json",
+   "counts": {}
+  },
+  {
+   "id": "atacini",
+   "name": "Atacini",
+   "native": "Atacini",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 43.2,
+    "lon": 2.75
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/atacini.json",
+   "counts": {}
+  },
+  {
+   "id": "tulingi",
+   "name": "Tulingi",
+   "native": "Tulingi",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.75,
+    "lon": 8.5
+   },
+   "years": [
+    -100,
+    -50
+   ],
+   "file": "peoples/tulingi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "latobrigi",
+   "name": "Latobrigi",
+   "native": "Latobrigi",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.95,
+    "lon": 8.55
+   },
+   "years": [
+    -100,
+    -50
+   ],
+   "file": "peoples/latobrigi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "verbigeni",
+   "name": "Verbigeni",
+   "native": "Verbigeni",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.2,
+    "lon": 7.55
+   },
+   "years": [
+    -100,
+    100
+   ],
+   "file": "peoples/verbigeni.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "memini",
+   "name": "Memini",
+   "native": "Memini",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.055,
+    "lon": 5.05
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/memini.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "vulgientes",
+   "name": "Vulgientes",
+   "native": "Vulgientes",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 43.876,
+    "lon": 5.397
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/vulgientes.json",
+   "counts": {}
+  },
+  {
+   "id": "dexivates",
+   "name": "Dexivates",
+   "native": "Dexivates",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 43.735,
+    "lon": 5.375
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/dexivates.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "reii",
+   "name": "Reii",
+   "native": "Reii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 43.82,
+    "lon": 6.09
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/reii.json",
+   "counts": {}
+  },
+  {
+   "id": "albici",
+   "name": "Albici",
+   "native": "Albici",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.0,
+    "lon": 5.72
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/albici.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "segobrigii",
+   "name": "Segobrigii",
+   "native": "Segobrigii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 43.32,
+    "lon": 5.42
+   },
+   "years": [
+    -600,
+    -100
+   ],
+   "file": "peoples/segobrigii.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "avatici",
+   "name": "Avatici",
+   "native": "Avatici",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 43.405,
+    "lon": 5.05
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/avatici.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "anatilii",
+   "name": "Anatilii",
+   "native": "Anatilii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 43.55,
+    "lon": 4.75
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/anatilii.json",
+   "counts": {}
+  },
+  {
+   "id": "anagnutes",
+   "name": "Anagnutes",
+   "native": "Anagnutes",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.5,
+    "lon": -1.7
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/anagnutes.json",
+   "counts": {}
+  },
+  {
+   "id": "cambolectri",
+   "name": "Cambolectri Agesinates",
+   "native": "Cambolectri",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.72,
+    "lon": -1.45
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/cambolectri.json",
+   "counts": {}
+  },
+  {
+   "id": "ambiliati",
+   "name": "Ambiliati",
+   "native": "Ambiliati",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 47.0,
+    "lon": -1.8
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/ambiliati.json",
+   "counts": {}
+  },
+  {
+   "id": "catuslugi",
+   "name": "Catuslugi",
+   "native": "Catuslugi",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 50.03,
+    "lon": 1.45
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/catuslugi.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "aulerci-brannovices",
+   "name": "Aulerci Brannovices",
+   "native": "Brannovices",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 46.25,
+    "lon": 4.1
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/aulerci-brannovices.json",
+   "counts": {}
+  },
+  {
+   "id": "corisopiti",
+   "name": "Corisopiti",
+   "native": "Corisopiti",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.0,
+    "lon": -4.1
+   },
+   "years": [
+    300,
+    500
+   ],
+   "file": "peoples/corisopiti.json",
+   "counts": {}
+  },
+  {
+   "id": "ambibarii",
+   "name": "Ambibarii",
+   "native": "Ambibarii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.4,
+    "lon": -0.65
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/ambibarii.json",
+   "counts": {}
+  },
+  {
+   "id": "arvii",
+   "name": "Arvii",
+   "native": "Arvii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 48.05,
+    "lon": -0.35
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/arvii.json",
+   "counts": {}
+  },
+  {
+   "id": "graioceli",
+   "name": "Graioceli",
+   "native": "Graioceli",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.2,
+    "lon": 6.95
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/graioceli.json",
+   "counts": {}
+  },
+  {
+   "id": "tricorii",
+   "name": "Tricorii",
+   "native": "Tricorii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.85,
+    "lon": 5.9
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/tricorii.json",
+   "counts": {}
+  },
+  {
+   "id": "ucenni",
+   "name": "Ucenni",
+   "native": "Ucenni",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 45.05,
+    "lon": 6.03
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/ucenni.json",
+   "counts": {}
+  },
+  {
+   "id": "bodiontici",
+   "name": "Bodiontici",
+   "native": "Bodiontici",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.09,
+    "lon": 6.24
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/bodiontici.json",
+   "counts": {}
+  },
+  {
+   "id": "avantici",
+   "name": "Avantici",
+   "native": "Avantici",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.45,
+    "lon": 6.15
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/avantici.json",
+   "counts": {}
+  },
+  {
+   "id": "quariates",
+   "name": "Quariates",
+   "native": "Quariates",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.75,
+    "lon": 6.8
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/quariates.json",
+   "counts": {}
+  },
+  {
+   "id": "brigianii",
+   "name": "Brigianii",
+   "native": "Brigianii",
+   "family": "Celtic",
+   "branch": "Gaulish",
+   "centre": {
+    "lat": 44.9,
+    "lon": 6.64
+   },
+   "years": [
+    -300,
+    450
+   ],
+   "file": "peoples/brigianii.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "segontiaci",
+   "name": "Segontiaci",
+   "native": "Segontiaci",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.4,
+    "lon": -1.0
+   },
+   "years": [
+    -100,
+    100
+   ],
+   "file": "peoples/segontiaci.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "ancalites",
+   "name": "Ancalites",
+   "native": "Ancalites",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.55,
+    "lon": -0.9
+   },
+   "years": [
+    -100,
+    43
+   ],
+   "file": "peoples/ancalites.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "bibroci",
+   "name": "Bibroci",
+   "native": "Bibroci",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.45,
+    "lon": -0.72
+   },
+   "years": [
+    -100,
+    43
+   ],
+   "file": "peoples/bibroci.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "cassi",
+   "name": "Cassi",
+   "native": "Cassi",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.75,
+    "lon": -0.45
+   },
+   "years": [
+    -100,
+    43
+   ],
+   "file": "peoples/cassi.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "cenimagni",
+   "name": "Cenimagni",
+   "native": "Cenimagni",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.25,
+    "lon": 0.45
+   },
+   "years": [
+    -100,
+    43
+   ],
+   "file": "peoples/cenimagni.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "anavionenses",
+   "name": "Anavionenses",
+   "native": "Anavionenses",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 55.07,
+    "lon": -3.3
+   },
+   "years": [
+    50,
+    300
+   ],
+   "file": "peoples/anavionenses.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "silura",
+   "name": "Islanders of Silura (Scilly)",
+   "native": "",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 49.93,
+    "lon": -6.3
+   },
+   "years": [
+    -100,
+    450
+   ],
+   "file": "peoples/silura.json",
+   "counts": {
+    "rite": 1,
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "ebudae",
+   "name": "People of the Ebudae",
+   "native": "Ebudae",
+   "family": "Celtic",
+   "branch": "Brittonic and Pictish",
+   "centre": {
+    "lat": 57.3,
+    "lon": -6.3
+   },
+   "years": [
+    -300,
+    500
+   ],
+   "file": "peoples/ebudae.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "bryneich",
+   "name": "Bryneich",
+   "native": "Bryneich",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 55.6,
+    "lon": -1.9
+   },
+   "years": [
+    400,
+    600
+   ],
+   "file": "peoples/bryneich.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "deifr",
+   "name": "Deifr",
+   "native": "Deifr",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 54.0,
+    "lon": -0.8
+   },
+   "years": [
+    400,
+    600
+   ],
+   "file": "peoples/deifr.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "craven",
+   "name": "Craven",
+   "native": "Craven",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 54.05,
+    "lon": -2.15
+   },
+   "years": [
+    400,
+    700
+   ],
+   "file": "peoples/craven.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "dal-cais",
+   "name": "Dál Cais",
+   "native": "Dál gCais",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.85,
+    "lon": -8.75
+   },
+   "years": [
+    700,
+    1200
+   ],
+   "file": "peoples/dal-cais.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "eoganachta",
+   "name": "Eóganachta",
+   "native": "Eóganachta",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.47,
+    "lon": -8.16
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/eoganachta.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "muscraige",
+   "name": "Múscraige",
+   "native": "Múscraige",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 51.95,
+    "lon": -8.95
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/muscraige.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "fir-maige",
+   "name": "Fir Maige Féne",
+   "native": "Fir Maige",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.14,
+    "lon": -8.28
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/fir-maige.json",
+   "counts": {}
+  },
+  {
+   "id": "corcu-baiscinn",
+   "name": "Corcu Baiscinn",
+   "native": "Corcu Baiscinn",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.65,
+    "lon": -9.5
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/corcu-baiscinn.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "eile",
+   "name": "Éile",
+   "native": "Éile",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.78,
+    "lon": -7.85
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/eile.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "uaithni",
+   "name": "Uaithni",
+   "native": "Uaithni",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.7,
+    "lon": -8.3
+   },
+   "years": [
+    -100,
+    1200
+   ],
+   "file": "peoples/uaithni.json",
+   "counts": {}
+  },
+  {
+   "id": "ui-fidgenti",
+   "name": "Uí Fidgenti",
+   "native": "Uí Fidgenti",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.45,
+    "lon": -8.95
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/ui-fidgenti.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "conaille-muirthemne",
+   "name": "Conaille Muirthemne",
+   "native": "Conaille Muirthemne",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.98,
+    "lon": -6.45
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/conaille-muirthemne.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "fir-manach",
+   "name": "Fir Manach",
+   "native": "Fir Manach",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.35,
+    "lon": -7.6
+   },
+   "years": [
+    -100,
+    1200
+   ],
+   "file": "peoples/fir-manach.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "mugdorna",
+   "name": "Mugdorna",
+   "native": "Mugdorna",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.1,
+    "lon": -6.85
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/mugdorna.json",
+   "counts": {}
+  },
+  {
+   "id": "ui-meic-uais",
+   "name": "Uí Meic Uais",
+   "native": "Uí Meic Uais",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.75,
+    "lon": -7.0
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/ui-meic-uais.json",
+   "counts": {}
+  },
+  {
+   "id": "ui-failge",
+   "name": "Uí Failge",
+   "native": "Uí Failge",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.3,
+    "lon": -7.2
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/ui-failge.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "loigis",
+   "name": "Loígis",
+   "native": "Loígis",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.0,
+    "lon": -7.3
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/loigis.json",
+   "counts": {}
+  },
+  {
+   "id": "fothairt",
+   "name": "Fothairt",
+   "native": "Fothairt",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 52.72,
+    "lon": -6.8
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/fothairt.json",
+   "counts": {}
+  },
+  {
+   "id": "ui-fiachrach",
+   "name": "Uí Fiachrach",
+   "native": "Uí Fiachrach",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.15,
+    "lon": -9.15
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/ui-fiachrach.json",
+   "counts": {
+    "rite": 1,
+    "site": 1
+   }
+  },
+  {
+   "id": "conmaicne",
+   "name": "Conmaicne",
+   "native": "Conmaicne",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.5,
+    "lon": -9.8
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/conmaicne.json",
+   "counts": {
+    "lore": 1
+   }
+  },
+  {
+   "id": "partraige",
+   "name": "Partraige",
+   "native": "Partraige",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.7,
+    "lon": -9.4
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/partraige.json",
+   "counts": {}
+  },
+  {
+   "id": "umall",
+   "name": "Umall",
+   "native": "Umall",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.82,
+    "lon": -9.55
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/umall.json",
+   "counts": {}
+  },
+  {
+   "id": "ciarraige-ai",
+   "name": "Ciarraige Aí",
+   "native": "Ciarraige Aí",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.78,
+    "lon": -8.95
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/ciarraige-ai.json",
+   "counts": {}
+  },
+  {
+   "id": "luigne",
+   "name": "Luigne",
+   "native": "Luigne",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.05,
+    "lon": -8.7
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/luigne.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "gailenga",
+   "name": "Gailenga",
+   "native": "Gailenga",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.97,
+    "lon": -8.95
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/gailenga.json",
+   "counts": {}
+  },
+  {
+   "id": "delbna",
+   "name": "Delbna",
+   "native": "Delbna",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.25,
+    "lon": -7.95
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/delbna.json",
+   "counts": {}
+  },
+  {
+   "id": "ciannachta",
+   "name": "Ciannachta",
+   "native": "Ciannachta",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.93,
+    "lon": -6.92
+   },
+   "years": [
+    400,
+    1200
+   ],
+   "file": "peoples/ciannachta.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "erainn",
+   "name": "Érainn",
+   "native": "Érainn",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 51.9,
+    "lon": -8.9
+   },
+   "years": [
+    -100,
+    700
+   ],
+   "file": "peoples/erainn.json",
+   "counts": {
+    "god": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "fir-domnann",
+   "name": "Fir Domnann of Erris",
+   "native": "Fir Domnann",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.2,
+    "lon": -9.9
+   },
+   "years": [
+    -100,
+    1200
+   ],
+   "file": "peoples/fir-domnann.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "gailioin",
+   "name": "Gailióin",
+   "native": "Gailióin",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 53.05,
+    "lon": -6.95
+   },
+   "years": [
+    -100,
+    700
+   ],
+   "file": "peoples/gailioin.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "tegeingl",
+   "name": "Tegeingl",
+   "native": "Tegeingl",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 53.25,
+    "lon": -3.25
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/tegeingl.json",
+   "counts": {}
+  },
+  {
+   "id": "rhos",
+   "name": "Rhos",
+   "native": "Rhos",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 53.27,
+    "lon": -3.72
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/rhos.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "meirionnydd",
+   "name": "Meirionnydd",
+   "native": "Meirionnydd",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.7,
+    "lon": -3.95
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/meirionnydd.json",
+   "counts": {}
+  },
+  {
+   "id": "buellt",
+   "name": "Buellt",
+   "native": "Buellt",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.15,
+    "lon": -3.4
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/buellt.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "gwrtheyrnion",
+   "name": "Gwrtheyrnion",
+   "native": "Gwrtheyrnion",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 52.35,
+    "lon": -3.45
+   },
+   "years": [
+    450,
+    1300
+   ],
+   "file": "peoples/gwrtheyrnion.json",
+   "counts": {}
+  },
+  {
+   "id": "deheubarth",
+   "name": "Deheubarth",
+   "native": "Deheubarth",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 51.88,
+    "lon": -4.02
+   },
+   "years": [
+    920,
+    1300
+   ],
+   "file": "peoples/deheubarth.json",
+   "counts": {}
+  },
+  {
+   "id": "galloway-gaels",
+   "name": "Gaels of Galloway and Carrick",
+   "native": "Gall-Ghàidheil",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 54.95,
+    "lon": -4.4
+   },
+   "years": [
+    900,
+    1750
+   ],
+   "file": "peoples/galloway-gaels.json",
+   "counts": {
+    "festival": 1
+   }
+  },
+  {
+   "id": "moray",
+   "name": "Moray",
+   "native": "Moréb",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 57.5,
+    "lon": -3.5
+   },
+   "years": [
+    900,
+    1300
+   ],
+   "file": "peoples/moray.json",
+   "counts": {}
+  },
+  {
+   "id": "atholl",
+   "name": "Atholl",
+   "native": "Athall",
+   "family": "Celtic",
+   "branch": "Goidelic",
+   "centre": {
+    "lat": 56.75,
+    "lon": -3.9
+   },
+   "years": [
+    900,
+    1950
+   ],
+   "file": "peoples/atholl.json",
+   "counts": {}
+  },
+  {
+   "id": "domnonee",
+   "name": "Domnonée",
+   "native": "Domnonia",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 48.55,
+    "lon": -2.9
+   },
+   "years": [
+    500,
+    900
+   ],
+   "file": "peoples/domnonee.json",
+   "counts": {
+    "lore": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "poher",
+   "name": "Poher",
+   "native": "Poc'her",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 48.28,
+    "lon": -3.57
+   },
+   "years": [
+    450,
+    1950
+   ],
+   "file": "peoples/poher.json",
+   "counts": {}
+  },
+  {
+   "id": "goelo",
+   "name": "Goëlo and Penthièvre",
+   "native": "Goueloù",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 48.62,
+    "lon": -2.85
+   },
+   "years": [
+    450,
+    1950
+   ],
+   "file": "peoples/goelo.json",
+   "counts": {}
+  },
+  {
+   "id": "nantes-land",
+   "name": "Country of Nantes",
+   "native": "Bro-Naoned",
+   "family": "Celtic",
+   "branch": "Brittonic",
+   "centre": {
+    "lat": 47.25,
+    "lon": -1.55
+   },
+   "years": [
+    850,
+    1950
+   ],
+   "file": "peoples/nantes-land.json",
+   "counts": {}
+  },
+  {
+   "id": "libici",
+   "name": "Libici",
+   "native": "Libici; Libui",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 45.33,
+    "lon": 8.42
+   },
+   "years": [
+    -400,
+    -50
+   ],
+   "file": "peoples/libici.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "orobii",
+   "name": "Orobii",
+   "native": "Orobii",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 45.75,
+    "lon": 9.35
+   },
+   "years": [
+    -400,
+    -50
+   ],
+   "file": "peoples/orobii.json",
+   "counts": {},
+   "earlier": true
+  },
+  {
+   "id": "vertamocori",
+   "name": "Vertamocori",
+   "native": "Vertamocori",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 45.45,
+    "lon": 8.62
+   },
+   "years": [
+    -400,
+    -50
+   ],
+   "file": "peoples/vertamocori.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "carni",
+   "name": "Carni",
+   "native": "Carni",
+   "family": "Celtic",
+   "branch": "Cisalpine Gaulish",
+   "centre": {
+    "lat": 46.3,
+    "lon": 13.1
+   },
+   "years": [
+    -400,
+    100
+   ],
+   "file": "peoples/carni.json",
+   "counts": {
+    "site": 2
+   },
+   "earlier": true
+  },
+  {
+   "id": "iapodes",
+   "name": "Iapodes",
+   "native": "Iapodes",
+   "family": "Celtic",
+   "branch": "Illyrian, with Celtic settlers",
+   "centre": {
+    "lat": 44.81,
+    "lon": 15.87
+   },
+   "years": [
+    -400,
+    200
+   ],
+   "file": "peoples/iapodes.json",
+   "counts": {
+    "site": 1
+   },
+   "earlier": true
+  },
+  {
+   "id": "autrigones",
+   "name": "Autrigones",
+   "native": "Autrigones",
+   "family": "Celtic",
+   "branch": "Hispano-Celtic",
+   "centre": {
+    "lat": 42.75,
+    "lon": -3.3
+   },
+   "years": [
+    -400,
+    400
+   ],
+   "file": "peoples/autrigones.json",
+   "counts": {
+    "god": 2,
+    "site": 1
+   }
+  }
+ ],
+ "labels": [
+  {
+   "kind": "sea",
+   "name": "Oceanus Britannicus",
+   "modern": "English Channel",
+   "lat": 49.9,
+   "lon": -2.2,
+   "years": [
+    -50,
+    500
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "sea",
+   "name": "Oceanus Hibernicus",
+   "modern": "Irish Sea",
+   "lat": 53.7,
+   "lon": -5.0,
+   "years": [
+    100,
+    500
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "sea",
+   "name": "Oceanus Vergivius",
+   "modern": "Celtic Sea",
+   "lat": 51.2,
+   "lon": -6.6,
+   "years": [
+    100,
+    500
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "sea",
+   "name": "Oceanus Duecaledonius",
+   "modern": "Atlantic off northern Scotland",
+   "lat": 58.9,
+   "lon": -6.6,
+   "years": [
+    100,
+    500
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "sea",
+   "name": "Oceanus Cantabricus",
+   "modern": "Bay of Biscay, southern part",
+   "lat": 44.3,
+   "lon": -4.6,
+   "years": [
+    -20,
+    500
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "sea",
+   "name": "Sinus Aquitanicus",
+   "modern": "Bay of Biscay",
+   "lat": 45.6,
+   "lon": -2.6,
+   "years": [
+    -20,
+    500
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "sea",
+   "name": "Mare Gallicum",
+   "modern": "Gulf of Lion",
+   "lat": 42.8,
+   "lon": 4.1,
+   "years": [
+    -100,
+    500
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "sea",
+   "name": "Muir nÍcht",
+   "modern": "English Channel",
+   "lat": 50.2,
+   "lon": -0.6,
+   "years": [
+    700,
+    1200
+   ]
+  },
+  {
+   "kind": "sea",
+   "name": "Muir Menn",
+   "modern": "Irish Sea",
+   "lat": 53.95,
+   "lon": -5.25,
+   "years": [
+    700,
+    1200
+   ]
+  },
+  {
+   "kind": "sea",
+   "name": "Sruth na Maoile",
+   "modern": "North Channel",
+   "lat": 55.25,
+   "lon": -5.85,
+   "years": [
+    900,
+    1950
+   ]
+  },
+  {
+   "kind": "sea",
+   "name": "Môr Hafren",
+   "modern": "Bristol Channel",
+   "lat": 51.33,
+   "lon": -3.9,
+   "years": [
+    900,
+    1950
+   ]
+  },
+  {
+   "kind": "sea",
+   "name": "Mor Breizh",
+   "modern": "English Channel",
+   "lat": 49.35,
+   "lon": -3.7,
+   "years": [
+    1600,
+    1950
+   ]
+  },
+  {
+   "kind": "sea",
+   "name": "An Cuan Sgìth",
+   "modern": "The Minch",
+   "lat": 57.95,
+   "lon": -6.0,
+   "years": [
+    1500,
+    1950
+   ]
+  },
+  {
+   "kind": "river",
+   "name": "Sequana",
+   "modern": "Seine",
+   "lat": 49.0,
+   "lon": 1.9,
+   "years": [
+    -60,
+    500
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "river",
+   "name": "Liger",
+   "modern": "Loire",
+   "lat": 47.35,
+   "lon": 0.5,
+   "years": [
+    -60,
+    500
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "river",
+   "name": "Garumna",
+   "modern": "Garonne",
+   "lat": 44.45,
+   "lon": 0.2,
+   "years": [
+    -60,
+    500
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "river",
+   "name": "Rhodanus",
+   "modern": "Rhône",
+   "lat": 44.7,
+   "lon": 4.8,
+   "years": [
+    -200,
+    500
+   ],
+   "source": "polybius"
+  },
+  {
+   "kind": "river",
+   "name": "Arar",
+   "modern": "Saône",
+   "lat": 46.6,
+   "lon": 4.9,
+   "years": [
+    -60,
+    500
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "river",
+   "name": "Matrona",
+   "modern": "Marne",
+   "lat": 48.95,
+   "lon": 3.6,
+   "years": [
+    -60,
+    500
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "river",
+   "name": "Mosella",
+   "modern": "Moselle",
+   "lat": 49.7,
+   "lon": 6.5,
+   "years": [
+    -60,
+    500
+   ],
+   "source": "ausonius"
+  },
+  {
+   "kind": "river",
+   "name": "Durius",
+   "modern": "Douro",
+   "lat": 41.4,
+   "lon": -5.5,
+   "years": [
+    -200,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "river",
+   "name": "Tagus",
+   "modern": "Tagus",
+   "lat": 39.7,
+   "lon": -6.5,
+   "years": [
+    -200,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "river",
+   "name": "Minius",
+   "modern": "Miño",
+   "lat": 42.3,
+   "lon": -8.0,
+   "years": [
+    -200,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "river",
+   "name": "Iberus",
+   "modern": "Ebro",
+   "lat": 41.9,
+   "lon": -1.3,
+   "years": [
+    -200,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "river",
+   "name": "Halys",
+   "modern": "Kızılırmak",
+   "lat": 39.9,
+   "lon": 33.45,
+   "years": [
+    -278,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "river",
+   "name": "Sangarius",
+   "modern": "Sakarya",
+   "lat": 39.9,
+   "lon": 31.3,
+   "years": [
+    -278,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "river",
+   "name": "Tamesis",
+   "modern": "Thames",
+   "lat": 51.5,
+   "lon": -0.6,
+   "years": [
+    -55,
+    500
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "river",
+   "name": "Sabrina",
+   "modern": "Severn",
+   "lat": 52.0,
+   "lon": -2.3,
+   "years": [
+    40,
+    500
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "river",
+   "name": "Abus",
+   "modern": "Humber",
+   "lat": 53.65,
+   "lon": -0.4,
+   "years": [
+    100,
+    500
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "river",
+   "name": "Clota",
+   "modern": "Clyde",
+   "lat": 55.8,
+   "lon": -4.3,
+   "years": [
+    80,
+    500
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "river",
+   "name": "Bodotria",
+   "modern": "Forth",
+   "lat": 56.05,
+   "lon": -3.3,
+   "years": [
+    80,
+    500
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "river",
+   "name": "Tava",
+   "modern": "Tay",
+   "lat": 56.4,
+   "lon": -3.1,
+   "years": [
+    80,
+    500
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "river",
+   "name": "Bouvinda",
+   "modern": "Boyne",
+   "lat": 53.7,
+   "lon": -6.5,
+   "years": [
+    100,
+    500
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "river",
+   "name": "Senos",
+   "modern": "Shannon",
+   "lat": 52.9,
+   "lon": -8.3,
+   "years": [
+    100,
+    500
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "river",
+   "name": "Bóand",
+   "modern": "Boyne",
+   "lat": 53.68,
+   "lon": -6.72,
+   "years": [
+    700,
+    1200
+   ],
+   "source": "dindshenchas"
+  },
+  {
+   "kind": "river",
+   "name": "Sinann",
+   "modern": "Shannon",
+   "lat": 53.3,
+   "lon": -8.0,
+   "years": [
+    700,
+    1200
+   ],
+   "source": "dindshenchas"
+  },
+  {
+   "kind": "river",
+   "name": "Hafren",
+   "modern": "Severn",
+   "lat": 52.5,
+   "lon": -3.05,
+   "years": [
+    800,
+    1950
+   ]
+  },
+  {
+   "kind": "island",
+   "name": "Mona",
+   "modern": "Anglesey",
+   "lat": 53.28,
+   "lon": -4.35,
+   "years": [
+    60,
+    500
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "island",
+   "name": "Ynys Môn",
+   "modern": "Anglesey",
+   "lat": 53.28,
+   "lon": -4.35,
+   "years": [
+    600,
+    1950
+   ]
+  },
+  {
+   "kind": "island",
+   "name": "Monapia",
+   "modern": "Isle of Man",
+   "lat": 54.25,
+   "lon": -4.5,
+   "years": [
+    70,
+    500
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "island",
+   "name": "Ellan Vannin",
+   "modern": "Isle of Man",
+   "lat": 54.25,
+   "lon": -4.5,
+   "years": [
+    1600,
+    1950
+   ]
+  },
+  {
+   "kind": "island",
+   "name": "Vectis",
+   "modern": "Isle of Wight",
+   "lat": 50.67,
+   "lon": -1.3,
+   "years": [
+    40,
+    500
+   ],
+   "source": "suetonius"
+  },
+  {
+   "kind": "island",
+   "name": "Orcades",
+   "modern": "Orkney",
+   "lat": 59.0,
+   "lon": -3.0,
+   "years": [
+    40,
+    800
+   ],
+   "source": "mela"
+  },
+  {
+   "kind": "island",
+   "name": "Ebudae",
+   "modern": "Hebrides",
+   "lat": 57.4,
+   "lon": -7.2,
+   "years": [
+    70,
+    500
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "island",
+   "name": "Ictis",
+   "modern": "St Michael's Mount",
+   "lat": 50.117,
+   "lon": -5.478,
+   "years": [
+    -300,
+    100
+   ],
+   "source": "diodorus"
+  },
+  {
+   "kind": "island",
+   "name": "Uxisama",
+   "modern": "Ushant",
+   "lat": 48.46,
+   "lon": -5.08,
+   "years": [
+    -300,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "island",
+   "name": "Sena",
+   "modern": "Île de Sein",
+   "lat": 48.04,
+   "lon": -4.85,
+   "years": [
+    40,
+    500
+   ],
+   "source": "mela"
+  },
+  {
+   "kind": "island",
+   "name": "Ì",
+   "modern": "Iona",
+   "lat": 56.33,
+   "lon": -6.4,
+   "years": [
+    563,
+    1950
+   ],
+   "source": "adomnan"
+  },
+  {
+   "kind": "island",
+   "name": "Ynys Enlli",
+   "modern": "Bardsey",
+   "lat": 52.76,
+   "lon": -4.79,
+   "years": [
+    600,
+    1950
+   ]
+  },
+  {
+   "kind": "island",
+   "name": "Albion",
+   "modern": "Great Britain",
+   "lat": 53.0,
+   "lon": -1.5,
+   "years": [
+    -300,
+    100
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "island",
+   "name": "Iouernia",
+   "modern": "Ireland",
+   "lat": 53.2,
+   "lon": -7.8,
+   "years": [
+    -300,
+    500
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "lake",
+   "name": "Lacus Lemannus",
+   "modern": "Lake Geneva",
+   "lat": 46.45,
+   "lon": 6.5,
+   "years": [
+    -60,
+    500
+   ],
+   "source": "caesar"
+  },
+  {
+   "kind": "lake",
+   "name": "Lacus Larius",
+   "modern": "Lake Como",
+   "lat": 46.0,
+   "lon": 9.25,
+   "years": [
+    -200,
+    500
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "lake",
+   "name": "Lacus Verbanus",
+   "modern": "Lake Maggiore",
+   "lat": 45.95,
+   "lon": 8.65,
+   "years": [
+    -200,
+    500
+   ],
+   "source": "pliny"
+  },
+  {
+   "kind": "lake",
+   "name": "Loch nEchach",
+   "modern": "Lough Neagh",
+   "lat": 54.6,
+   "lon": -6.4,
+   "years": [
+    700,
+    1200
+   ],
+   "source": "annals"
+  },
+  {
+   "kind": "lake",
+   "name": "Loch Rí",
+   "modern": "Lough Ree",
+   "lat": 53.5,
+   "lon": -8.0,
+   "years": [
+    700,
+    1200
+   ],
+   "source": "annals"
+  },
+  {
+   "kind": "coast",
+   "name": "Belerion",
+   "modern": "Land's End",
+   "lat": 50.07,
+   "lon": -5.71,
+   "years": [
+    -300,
+    200
+   ],
+   "source": "diodorus"
+  },
+  {
+   "kind": "coast",
+   "name": "Promontorium Sacrum",
+   "modern": "Cape St Vincent",
+   "lat": 37.02,
+   "lon": -9.0,
+   "years": [
+    -200,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "coast",
+   "name": "Promontorium Nerium",
+   "modern": "Cape Finisterre",
+   "lat": 42.88,
+   "lon": -9.27,
+   "years": [
+    -200,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "coast",
+   "name": "Epidion Akron",
+   "modern": "Mull of Kintyre",
+   "lat": 55.31,
+   "lon": -5.8,
+   "years": [
+    100,
+    500
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "coast",
+   "name": "Gobaion Akron",
+   "modern": "Pointe Saint-Mathieu",
+   "lat": 48.33,
+   "lon": -4.77,
+   "years": [
+    100,
+    500
+   ],
+   "source": "ptolemy"
+  },
+  {
+   "kind": "coast",
+   "name": "Penn ar Bed",
+   "modern": "Finistère",
+   "lat": 48.2,
+   "lon": -4.6,
+   "years": [
+    900,
+    1950
+   ]
+  },
+  {
+   "kind": "sea",
+   "name": "Mare Hadriaticum",
+   "modern": "Adriatic Sea",
+   "lat": 43.6,
+   "lon": 14.5,
+   "years": [
+    -400,
+    500
+   ],
+   "source": "polybius"
+  },
+  {
+   "kind": "sea",
+   "name": "Mare Tyrrhenum",
+   "modern": "Tyrrhenian Sea",
+   "lat": 42.0,
+   "lon": 11.0,
+   "years": [
+    -400,
+    500
+   ],
+   "source": "livy"
+  },
+  {
+   "kind": "sea",
+   "name": "Pontus Euxinus",
+   "modern": "Black Sea",
+   "lat": 42.8,
+   "lon": 31.0,
+   "years": [
+    -278,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "sea",
+   "name": "Propontis",
+   "modern": "Sea of Marmara",
+   "lat": 40.7,
+   "lon": 28.2,
+   "years": [
+    -278,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "river",
+   "name": "Limia",
+   "modern": "Lima",
+   "lat": 41.8,
+   "lon": -8.4,
+   "years": [
+    -140,
+    500
+   ],
+   "source": "strabo"
+  },
+  {
+   "kind": "river",
+   "name": "Anas",
+   "modern": "Guadiana",
+   "lat": 38.4,
+   "lon": -7.3,
+   "years": [
+    -140,
+    500
+   ],
+   "source": "strabo"
+  }
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "brega",
+  "order": 197,
+  "name": "Brega",
+  "native": "Brega",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 53.65,
+   "lon": -6.5
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "festival": "The fair of Tailtiu at Lugnasad and the Feast of Tara are told under Sacred Sites.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Irish."
+  },
+  "forms": [
+   "Brega; Mag Breg, 'the plain of Brega'",
+   "Síl nÁedo Sláine (its ruling line)"
+  ],
+  "span": "From the fifth century to the Norman grant of 1172",
+  "lands": "The rich plain between the Liffey and the hills of Louth, with the valley of the Boyne: Meath, north Dublin and south Louth.",
+  "summary": "Brega is the plain of the Boyne, the best land in Ireland, held from the sixth century by the Southern Uí Néill of the line of Áed Sláine. In it lie the three most famous holy places of the island: Tara, where the king wedded the land, the great mounds of the bend of the Boyne, the house of the Dagda and Óengus, and Tailtiu, where the harvest assembly of Lug was held.",
+  "witnesses": [
+   "The Dindshenchas of Tara, Brug na Bóinde and Tailtiu.",
+   "Muirchú's Life of Patrick.",
+   "Excavations at Tara, Newgrange and Knowth."
+  ],
+  "timeline": [
+   {
+    "when": "c. 560",
+    "year": 560,
+    "text": "The last Feast of Tara."
+   },
+   {
+    "when": "688",
+    "year": 688,
+    "text": "The line of Áed Sláine divides into Knowth and Lagore."
+   },
+   {
+    "when": "980",
+    "year": 980,
+    "text": "Battle of Tara."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -6.35,
+      53.85
+     ],
+     [
+      -6.29,
+      53.77
+     ],
+     [
+      -6.24,
+      53.76
+     ],
+     [
+      -6.23,
+      53.66
+     ],
+     [
+      -6.08,
+      53.55
+     ],
+     [
+      -6.13,
+      53.46
+     ],
+     [
+      -6.19,
+      53.46
+     ],
+     [
+      -6.05,
+      53.39
+     ],
+     [
+      -6.11,
+      53.38
+     ],
+     [
+      -6.22,
+      53.35
+     ],
+     [
+      -6.18,
+      53.33
+     ],
+     [
+      -6.18,
+      53.32
+     ],
+     [
+      -6.37,
+      53.41
+     ],
+     [
+      -6.43,
+      53.43
+     ],
+     [
+      -6.49,
+      53.43
+     ],
+     [
+      -6.54,
+      53.41
+     ],
+     [
+      -6.58,
+      53.38
+     ],
+     [
+      -6.64,
+      53.35
+     ],
+     [
+      -6.67,
+      53.35
+     ],
+     [
+      -6.7,
+      53.38
+     ],
+     [
+      -6.77,
+      53.41
+     ],
+     [
+      -6.79,
+      53.43
+     ],
+     [
+      -6.8,
+      53.46
+     ],
+     [
+      -6.81,
+      53.5
+     ],
+     [
+      -6.8,
+      53.58
+     ],
+     [
+      -6.81,
+      53.61
+     ],
+     [
+      -6.84,
+      53.69
+     ],
+     [
+      -6.82,
+      53.73
+     ],
+     [
+      -6.8,
+      53.74
+     ],
+     [
+      -6.75,
+      53.76
+     ],
+     [
+      -6.63,
+      53.76
+     ],
+     [
+      -6.63,
+      53.88
+     ],
+     [
+      -6.62,
+      53.91
+     ],
+     [
+      -6.59,
+      53.93
+     ],
+     [
+      -6.56,
+      53.93
+     ],
+     [
+      -6.44,
+      53.89
+     ]
+    ],
+    [
+     [
+      -7.03,
+      53.74
+     ],
+     [
+      -7.06,
+      53.58
+     ],
+     [
+      -7.11,
+      53.57
+     ],
+     [
+      -7.17,
+      53.59
+     ],
+     [
+      -7.24,
+      53.65
+     ],
+     [
+      -7.29,
+      53.7
+     ],
+     [
+      -7.31,
+      53.74
+     ],
+     [
+      -7.29,
+      53.8
+     ],
+     [
+      -7.24,
+      53.87
+     ],
+     [
+      -7.21,
+      53.9
+     ],
+     [
+      -7.17,
+      53.91
+     ],
+     [
+      -7.13,
+      53.9
+     ],
+     [
+      -7.08,
+      53.88
+     ],
+     [
+      -7.05,
+      53.84
+     ],
+     [
+      -7.03,
+      53.8
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "dindshenchas: Temair I-V",
+    "kingtales",
+    "archaeology: Tara"
+   ],
+   "scholarship": [
+    "Newman 1997",
+    "Bhreathnach 2005",
+    "Waddell 2014"
+   ],
+   "place": {
+    "name": "The Hill of Tara",
+    "lat": 53.579,
+    "lon": -6.612,
+    "exact": true
+   },
+   "id": "ry-tara",
+   "name": "Tara",
+   "forms": [
+    "Temair",
+    "Temair na Ríg",
+    "Teamhair"
+   ],
+   "line": "The hill of the kingship of Ireland, with the stone that cried out under the rightful king.",
+   "text": "Tara is a long low ridge with a view over the central plain. More than thirty monuments stand on it, from a passage tomb of about 3000 BCE, the Mound of the Hostages, to the great oval enclosure of the Iron Age, Ráith na Ríg, whose ditch, like that of Emain, lies inside its bank. Within it are two joined ring forts and the Lia Fáil, a pillar of white granite. 'It used to cry out under every king who would take Ireland.' Two stones, Blocc and Bluigne, stood so close that a hand could not pass between them, and opened for the true king's chariot. The long sunken avenue called the Banqueting Hall leads up to the summit. Tara was never a town or a palace. It was the place where the kingship of the island was conferred, and its king had to be without blemish and without falsehood.",
+   "links": [
+    "ry-feis",
+    "ir-four-treasures",
+    "ir-rulers-truth",
+    "ul-emain",
+    "ry-medb-lethderg"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -500,
+    560
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "annals: 467, 560",
+    "kingtales"
+   ],
+   "scholarship": [
+    "Binchy 1958",
+    "Byrne 1973",
+    "Bhreathnach 2005"
+   ],
+   "place": {
+    "name": "The Hill of Tara",
+    "lat": 53.579,
+    "lon": -6.612,
+    "exact": true
+   },
+   "id": "ry-feis",
+   "name": "The Feast of Tara",
+   "forms": [
+    "Feis Temro"
+   ],
+   "line": "The king's wedding to the goddess of the land, held once in a reign.",
+   "text": "Feis means both 'feast' and 'spending the night', and the Feast of Tara was the marriage of the king with the sovereignty. It was held once in each reign, when the king had proved himself. The annals record it for Ailill Molt in 467 and for the last time under Diarmait mac Cerbaill in 560, a Christian king who still kept druids. Before it the candidate was tested: the royal chariot had to accept him and its horses not rear, the royal cloak had to fit him, the two stones had to open, and the Lia Fáil had to screech against his axle.",
+   "links": [
+    "ry-tara",
+    "ir-sovereignty",
+    "ir-tarbfeis",
+    "ry-medb-lethderg"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "9th-12th century",
+   "sources": [
+    "kingtales",
+    "lebor: Leinster genealogies"
+   ],
+   "scholarship": [
+    "Ó Máille 1928",
+    "Mac Cana 1970",
+    "Byrne 1973"
+   ],
+   "id": "ry-medb-lethderg",
+   "name": "Medb Lethderg of Tara",
+   "line": "The sovereignty of Tara in person, who was wife to nine kings.",
+   "text": "Medb Lethderg, 'red-sided', was daughter of Conán of Cuala. 'Great indeed was the power of that Medb over the men of Ireland, for she would not allow a king in Tara unless he had her as wife.' She was wife of Cú Chorb, then of Feidlimid Rechtmar, of his grandson Art son of Conn, and of Art's son Cormac, who could not be king until she slept with him. A ring fort on the south of the hill of Tara is Ráith Medba. Her name means 'she who makes drunk', from the mead, and she is the same power as Medb of Cruachan. The cup of ale that the goddess hands to the king is her whole meaning.",
+   "links": [
+    "ok-medb",
+    "ir-sovereignty",
+    "ry-feis"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "mythtales: Taking of the Síd",
+    "dindshenchas: Brug na Bóinde",
+    "archaeology: Newgrange and Knowth"
+   ],
+   "scholarship": [
+    "O'Kelly 1982",
+    "Stout 2002",
+    "Carey 1990"
+   ],
+   "place": {
+    "name": "Newgrange",
+    "lat": 53.6947,
+    "lon": -6.4755,
+    "exact": true
+   },
+   "id": "ry-bru",
+   "name": "Brú na Bóinne, the house on the Boyne",
+   "forms": [
+    "Brug na Bóinde",
+    "Síd in Broga",
+    "Newgrange",
+    "Knowth",
+    "Dowth"
+   ],
+   "short": "Brú na Bóinne",
+   "line": "The great mounds in the bend of the Boyne, home of the Dagda and Óengus, where the midwinter sun enters the chamber.",
+   "text": "In the bend of the Boyne stand three huge mounds, Newgrange, Knowth and Dowth, built about 3200 BCE, with some forty smaller ones. Newgrange is eighty-five metres across, faced with white quartz, with a passage of nineteen metres to a cross-shaped chamber. Above its door is a stone box through which, for a few days at midwinter, the rising sun sends a beam the length of the passage to the back of the chamber. Three thousand years later the Irish knew it as the Brú, the mansion of the Dagda, which Óengus won by a trick of words from Elcmar, its first lord, 'a wonderful land, with three trees always in fruit, a pig always alive and a roasted one ready, and a vessel of drink that never fails'. Offerings of Roman gold coins and jewellery were laid before the entrance in the first four centuries CE. The kings of Tara were said to be buried there.",
+   "links": [
+    "ir-oengus",
+    "ir-dagda",
+    "ir-boand",
+    "ir-sid"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "dindshenchas: Tailtiu",
+    "annals: 811, 873, 1168"
+   ],
+   "scholarship": [
+    "MacNeill 1962",
+    "Binchy 1958"
+   ],
+   "place": {
+    "name": "Teltown on the Blackwater",
+    "lat": 53.698,
+    "lon": -6.77,
+    "exact": true
+   },
+   "id": "ry-tailtiu",
+   "name": "Tailtiu, the place of the fair",
+   "forms": [
+    "Tailtiu",
+    "Teltown"
+   ],
+   "short": "Tailtiu",
+   "line": "The burial mound of Lug's foster mother, where the king of Tara held the greatest assembly of Ireland.",
+   "text": "At Teltown on the Blackwater stand a great mound, Ráth Dubh, and long banks called the Knockans. Here Tailtiu was buried, and here the Óenach Tailten was held each Lugnasad under the king of Tara. The annals notice when it was not held: in 873 'the fair of Tailtiu was not celebrated, a thing unheard of from ancient times'. The last was called by Ruaidrí Ua Conchobair in 1168. Local memory kept 'Teltown marriages', in which a couple joined hands through a hole in a wooden gate and could part after a year and a day by walking away from each other, north and south, on the mound.",
+   "links": [
+    "ir-tailtiu",
+    "ir-lugnasad",
+    "ir-oenach"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "irishfolk",
+    "archaeology: Loughcrew"
+   ],
+   "scholarship": [
+    "Ó Crualaoich 2003",
+    "McMann 1993"
+   ],
+   "place": {
+    "name": "Carnbane East at Loughcrew",
+    "lat": 53.7446,
+    "lon": -7.1125,
+    "exact": true
+   },
+   "id": "ry-loughcrew",
+   "name": "Sliabh na Caillí, the Hag's Mountain",
+   "forms": [
+    "Loughcrew",
+    "Sliabh na Caillí"
+   ],
+   "short": "Loughcrew",
+   "line": "Three hilltops crowned with cairns that the Cailleach dropped from her apron.",
+   "text": "On the hills of Loughcrew, on the border of Brega and Mide, are some thirty passage tombs of about 3200 BCE with richly carved stones. The hills are Sliabh na Caillí, 'the hag's mountain'. The Cailleach came from the north with an apron full of stones and leaped from hill to hill, dropping a cairn on each. On the last leap she fell and broke her neck, and she is buried on the slope. A great kerbstone of the chief cairn, hollowed like a seat, is the Hag's Chair, from which she watched the stars. At the equinoxes the rising sun lights the carved suns on the back stone of the chamber.",
+   "links": [
+    "ir-cailleach",
+    "ry-bru"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -3000,
+    1200
+   ],
+   "recorded": "10th-12th century",
+   "sources": [
+    "dindshenchas: Cnogba"
+   ],
+   "scholarship": [
+    "Ó Crualaoich 2003",
+    "Stout 2002"
+   ],
+   "place": {
+    "name": "Knowth",
+    "lat": 53.701,
+    "lon": -6.491,
+    "exact": true
+   },
+   "id": "ry-knowth",
+   "name": "Knowth, the hill of Buí",
+   "forms": [
+    "Cnogba"
+   ],
+   "line": "The great mound beside Newgrange, grave of a wife of Lug.",
+   "text": "The lore of places says that Knowth, Cnogba, is 'the hill of Buí'. She was a wife of Lug and was buried there. Buí is also the name of the Old Woman of Beare, so that the hag of the south-west had her house on the Boyne too. The mound is as large as Newgrange and far older than any Celtic speech in Ireland. In the early Middle Ages it was the seat of the kings of northern Brega.",
+   "links": [
+    "ir-cailleach",
+    "ir-lug"
+   ]
+  }
+ ]
+}

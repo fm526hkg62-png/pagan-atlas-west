@@ -1,0 +1,253 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "gutones",
+  "order": 69,
+  "name": "Gutones",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 54.1,
+   "lon": 18.9
+  },
+  "years": [
+   1,
+   250
+  ],
+  "forms": [
+   "Gutones (Pliny), Gotones (Tacitus)",
+   "Gythones (Ptolemy)",
+   "Gothiscandza (their landing place in Jordanes)"
+  ],
+  "span": "From their settlement at the mouth of the Vistula about the turn of the era to their move south in the third century",
+  "lands": "The lower Vistula and the lake country of Pomerania and Kashubia.",
+  "summary": "The Gutones are the Goths in their first known home. Tacitus says they are ruled by kings a little more strictly than the other Germanic peoples, yet not beyond freedom. Their own tale told of a landing from the island of Scandza under King Berig at a place they named Gothiscandza. In the forests of Pomerania they left burial grounds unlike any others, where low mounds are joined by rings of standing stones. The rings have few graves in them or none and are taken for the places where the people met in assembly beside its dead.",
+  "witnesses": [
+   "Pliny, Natural History IV.99, XXXVII.35; Tacitus, Germania 44; Ptolemy, Geography III.5.",
+   "Jordanes, Getica 25-28.",
+   "The cemeteries of Odry, Węsiory and Grzybnica (1st-3rd century)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1-50 CE",
+    "year": 30,
+    "text": "The stone circles of Pomerania are laid out."
+   },
+   {
+    "when": "98",
+    "year": 98,
+    "text": "Tacitus names the Gotones."
+   },
+   {
+    "when": "c. 150-230",
+    "year": 200,
+    "text": "Most of the people moves south-east."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      17.57,
+      54.77
+     ],
+     [
+      18.34,
+      54.83
+     ],
+     [
+      18.75,
+      54.69
+     ],
+     [
+      18.83,
+      54.62
+     ],
+     [
+      18.44,
+      54.79
+     ],
+     [
+      18.59,
+      54.43
+     ],
+     [
+      19.41,
+      54.39
+     ],
+     [
+      18.74,
+      53.15
+     ],
+     [
+      18.89,
+      52.94
+     ],
+     [
+      19.48,
+      52.58
+     ],
+     [
+      19.11,
+      52.52
+     ],
+     [
+      18.53,
+      52.63
+     ],
+     [
+      17.65,
+      53.2
+     ],
+     [
+      17.41,
+      53.65
+     ],
+     [
+      17.4,
+      53.9
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Gutones is named in the sources. The gods of their kin are told on the page of the Goths.",
+   "festival": "No feast of the Gutones is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "rite": "No rite of the Gutones is described in the sources. The rites of their kin are told on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1,
+    250
+   ],
+   "recorded": "excavated 1874-2000s",
+   "sources": [
+    "archaeology: Odry, Węsiory and Grzybnica"
+   ],
+   "scholarship": [
+    "Wolfram 1988",
+    "Kmieciński 1962",
+    "Kokowski 1999"
+   ],
+   "id": "gu-odry",
+   "name": "The stone circles of Odry",
+   "forms": [
+    "Odry; Kamienne Kręgi"
+   ],
+   "line": "Ten rings of standing stones and some thirty mounds in a pine wood by the Wda, the largest such field on the continent.",
+   "text": "The circles of Odry measure from fifteen to thirty-three metres across. Each is made of sixteen to twenty-nine boulders set upright, with one or two stones at the centre. Between them lie low mounds and flat graves, about six hundred burials of the years from about 70 to 230 CE, cremations and whole bodies side by side. No weapons were put in the graves, which is the custom of the Goths. The circles hold few graves or none. They match the stone rings of Scandinavia that the sagas call places of judgment, and they are held to be the thing-steads of the kindreds that buried there.",
+   "place": {
+    "name": "Odry near Czersk",
+    "lat": 53.9,
+    "lon": 17.99,
+    "exact": true
+   },
+   "links": [
+    "gu-wesiory",
+    "gm-thing",
+    "gu-berig"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    250
+   ],
+   "recorded": "excavated 1874-2000s",
+   "sources": [
+    "archaeology: Odry, Węsiory and Grzybnica"
+   ],
+   "scholarship": [
+    "Wolfram 1988",
+    "Kmieciński 1962",
+    "Kokowski 1999"
+   ],
+   "id": "gu-wesiory",
+   "name": "The stone circles of Węsiory",
+   "forms": [
+    "Węsiory, Kashubia"
+   ],
+   "line": "Three rings and part of a fourth, with twenty mounds, on a slope above a lake.",
+   "text": "At Węsiory the rings stand among mounds that are themselves edged with stones. The largest circle is twenty-six metres across, with stones up to a metre and a half high. Excavation in the 1950s found 110 graves from the first to the third century. Under one mound a man lay in a hollowed log. As at Odry, the space inside the rings was kept clear.",
+   "place": {
+    "name": "Węsiory near Sulęczyno",
+    "lat": 54.24,
+    "lon": 17.83,
+    "exact": true
+   },
+   "links": [
+    "gu-odry",
+    "gm-thing"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1,
+    600
+   ],
+   "recorded": "c. 551",
+   "sources": [
+    "jordanes 25-28"
+   ],
+   "scholarship": [
+    "Wolfram 1988",
+    "Heather 1991"
+   ],
+   "id": "gu-berig",
+   "name": "Berig and the three ships",
+   "kind": "tale",
+   "forms": [
+    "Scandza insula; Berig rex; Gothiscandza"
+   ],
+   "line": "The Goths came from the island of Scandza in three ships under King Berig and named the shore where they landed.",
+   "text": "Jordanes begins, 'From this island of Scandza, as from a workshop of peoples or a womb of nations, the Goths are said to have come forth long ago under their king, Berig by name. As soon as they left their ships and set foot on land, they gave their name to the place, and it is called Gothiscandza to this day.' They drove off the island Rugii and beat the Vandals. Under the fifth king after Berig, Filimer, the grown host moved on to Scythia, and when half had crossed a river the bridge broke, so that those behind could be heard for ever after in the marsh by the lowing of their cattle. The tale was sung, Jordanes says, 'in their ancient songs, almost in the manner of history'. Gotland and the land of the Geats in Sweden bear the same name as the Goths.",
+   "links": [
+    "gi-slow-ship",
+    "gt-ansis",
+    "gt-haliurunnae"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    70,
+    230
+   ],
+   "recorded": "excavated 1974-1986",
+   "sources": [
+    "archaeology: Grzybnica"
+   ],
+   "scholarship": [
+    "Kokowski 1999"
+   ],
+   "place": {
+    "name": "Grzybnica near Koszalin",
+    "lat": 54.03,
+    "lon": 16.42,
+    "exact": true
+   },
+   "id": "gu-grzybnica",
+   "name": "The stone circles of Grzybnica",
+   "forms": [
+    "Grzybnica; Kamienne Kręgi"
+   ],
+   "line": "Five circles of standing stones in a forest of Pomerania, with the graves of the first and second centuries beside them.",
+   "text": "The largest ring is thirty-six metres across and has a tall stone in its middle. The stones are boulders left by the ice, set upright at even distances. Round and between the rings lie cremation and body graves of the time when the Gutones held the coast. As at Odry and Węsiory, the rings themselves were kept almost clear of burials. Stone circles of this kind are found in the south of Sweden and Norway, where they are called judges' rings, and their appearance on the Baltic shore in the first century agrees with the Goths' own tale that they came from over the sea. The place lies on the coast that Tacitus gives to the Rugii, the neighbours of the Gutones, and the circles show how far west the people of these graves reached.",
+   "links": [
+    "gu-odry",
+    "gu-wesiory",
+    "gu-berig"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "archaeology": {
+  "author": "Archaeology",
+  "title": "Excavation and finds",
+  "date": "",
+  "lang": "",
+  "kind": "archaeology",
+  "note": "Excavated shrines, offering places, graves and images, named with each entry."
+ },
+ "inscriptions": {
+  "author": "Roman-age dedicators",
+  "title": "Votive inscriptions (Corpus Inscriptionum Latinarum XIII and others)",
+  "date": "1st-3rd century",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Altars set up by soldiers, traders and townspeople to gods and mothers with Germanic names."
+ },
+ "runic": {
+  "author": "Rune carvers",
+  "title": "Runic inscriptions in the older futhark and the Anglo-Saxon futhorc",
+  "date": "2nd-9th century",
+  "lang": "Early Germanic languages",
+  "kind": "chronicle",
+  "note": "Short texts on brooches, weapons, bracteates and stones, some naming gods."
+ },
+ "caesar": {
+  "author": "Julius Caesar",
+  "title": "Commentaries on the Gallic War",
+  "date": "c. 51 BCE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The first account of the Germani: they honour Sun, Fire and Moon and have no druids."
+ },
+ "strabo": {
+  "author": "Strabo",
+  "title": "Geography",
+  "date": "c. 20 CE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The grey-haired priestesses of the Cimbri and the tribes between Rhine and Elbe."
+ },
+ "pliny": {
+  "author": "Pliny the Elder",
+  "title": "Natural History",
+  "date": "c. 77 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The five kindreds of the Germani and the peoples of the coast."
+ },
+ "tacitus": {
+  "author": "Tacitus",
+  "title": "Germania",
+  "date": "98 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The fullest ancient account of the gods, groves, lots and assemblies of the Germanic tribes."
+ },
+ "tacitusann": {
+  "author": "Tacitus",
+  "title": "Annals",
+  "date": "c. 115 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The wars of Germanicus, the temple of Tamfana, the grove of Baduhenna, the salt springs."
+ },
+ "tacitushist": {
+  "author": "Tacitus",
+  "title": "Histories",
+  "date": "c. 105 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Batavian revolt, the seeress Veleda and the oath in the sacred grove."
+ },
+ "ptolemy": {
+  "author": "Claudius Ptolemy",
+  "title": "Geography",
+  "date": "c. 150 CE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Names and places of the tribes of Greater Germania."
+ },
+ "dio": {
+  "author": "Cassius Dio",
+  "title": "Roman History",
+  "date": "c. 220 CE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The wars on the Rhine and Danube, the seeress Ganna, the rain miracle."
+ },
+ "ammianus": {
+  "author": "Ammianus Marcellinus",
+  "title": "Res gestae",
+  "date": "c. 390",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Alemanni, Burgundians and Goths of the fourth century, their kings, priests and omens."
+ },
+ "sabas": {
+  "author": "Anonymous",
+  "title": "Passion of Saint Sabas the Goth",
+  "date": "c. 373",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "A Gothic village under Athanaric, its sacrificial meals and its council."
+ },
+ "eunapius": {
+  "author": "Eunapius, Sozomen, Socrates and Orosius",
+  "title": "Late Roman histories of the Gothic crossing and the conversions",
+  "date": "c. 400-440",
+  "lang": "Greek and Latin",
+  "kind": "chronicle",
+  "note": "The holy things the Goths carried over the Danube, Athanaric's idol on a wagon, the Burgundians' baptism."
+ },
+ "jordanes": {
+  "author": "Jordanes",
+  "title": "Getica",
+  "date": "c. 551",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The origin tale of the Goths, their demigod kings and the witches driven into the wilderness."
+ },
+ "procopius": {
+  "author": "Procopius of Caesarea",
+  "title": "History of the Wars",
+  "date": "c. 550",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The Franks, Goths, Heruli, Varini and the island Brittia."
+ },
+ "agathias": {
+  "author": "Agathias",
+  "title": "Histories",
+  "date": "c. 580",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The Alemanni honour trees, rivers, hills and gorges and offer horses and cattle."
+ },
+ "gregory": {
+  "author": "Gregory of Tours",
+  "title": "Histories; Lives of the Fathers",
+  "date": "c. 575-594",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Franks before Clovis, the temple at Cologne, the heathen feasts of Gaul."
+ },
+ "vitae": {
+  "author": "Jonas of Bobbio, Wetti, Alcuin, Willibald, Altfrid and others",
+  "title": "Lives of the missionaries (Columbanus, Gallus, Amandus, Eligius, Willibrord, Boniface, Wulfram, Lebuin, Liudger)",
+  "date": "c. 640-850",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "What the missionaries found: the beer offering to Wodan, Fosite's island, the oak of Geismar, the assembly at Marklo."
+ },
+ "boniface": {
+  "author": "Boniface and his correspondents",
+  "title": "Letters",
+  "date": "716-754",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Reports and rulings on offerings, auguries and priests among Hessians, Thuringians and Saxons."
+ },
+ "indiculus": {
+  "author": "Anonymous",
+  "title": "Indiculus superstitionum et paganiarum, with the Old Saxon baptismal vow",
+  "date": "c. 743-800",
+  "lang": "Latin and Old Saxon",
+  "kind": "chronicle",
+  "note": "Thirty headings of forbidden usages and the vow that renounces Thunaer, Woden and Saxnot."
+ },
+ "capitularies": {
+  "author": "Charlemagne's court",
+  "title": "Capitulatio de partibus Saxoniae and other capitularies",
+  "date": "c. 782-803",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Death for cremation, for human sacrifice and for eating a witch; fines for vows at springs, trees and groves."
+ },
+ "annalsfranks": {
+  "author": "Anonymous",
+  "title": "Royal Frankish Annals and Einhard's Life of Charlemagne",
+  "date": "c. 790-830",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The felling of the Irminsul in 772 and the Saxon wars."
+ },
+ "rudolf": {
+  "author": "Rudolf of Fulda",
+  "title": "Translatio sancti Alexandri",
+  "date": "c. 865",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Saxons' origin, their worship of springs and leafy trees and the wooden pillar Irminsul."
+ },
+ "widukind": {
+  "author": "Widukind of Corvey",
+  "title": "Res gestae Saxonicae",
+  "date": "c. 968-973",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Saxon origin tale, the victory feast at the eastern gate and the name Hirmin."
+ },
+ "lawcodes": {
+  "author": "Lawgivers of the kingdoms",
+  "title": "Leges (Lex Salica, Lex Frisionum, Pactus Alamannorum, Edictus Rothari, Lex Baiuvariorum, the laws of the Kentish and West Saxon kings)",
+  "date": "c. 507-800",
+  "lang": "Latin and Old English",
+  "kind": "chronicle",
+  "note": "Rules on witches, grave robbing, temple breaking, oaths and offerings to devils."
+ },
+ "origo": {
+  "author": "Anonymous",
+  "title": "Origo gentis Langobardorum",
+  "date": "c. 670",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "How Frea tricked Godan into naming the Winnili the Long-beards."
+ },
+ "paul": {
+  "author": "Paul the Deacon",
+  "title": "History of the Lombards",
+  "date": "c. 790",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Lombard origin tale and the customs of the people in Italy."
+ },
+ "barbatus": {
+  "author": "Anonymous",
+  "title": "Life of Barbatus of Benevento",
+  "date": "9th century",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "The Lombards of Benevento honour a golden viper and ride at a hide hung on a sacred tree."
+ },
+ "gregorygreat": {
+  "author": "Pope Gregory the Great",
+  "title": "Dialogues and Letters",
+  "date": "c. 593-604",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Lombards who offer a goat's head with songs and dances; the letter to Mellitus on the temples of the English."
+ },
+ "bede": {
+  "author": "Bede",
+  "title": "Ecclesiastical History of the English People; The Reckoning of Time",
+  "date": "725-731",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The conversion of each English kingdom, the priest Coifi, Rædwald's two altars, and the heathen months."
+ },
+ "aldhelm": {
+  "author": "Aldhelm, Theodore, Ecgbert and the English councils",
+  "title": "Letters, penitentials and canons",
+  "date": "c. 680-800",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Shrines turned to churches, penances for offerings to devils, for burning grain for the dead and for setting a child on the roof."
+ },
+ "asc": {
+  "author": "Anonymous",
+  "title": "Anglo-Saxon Chronicle and the royal genealogies",
+  "date": "c. 800-1150",
+  "lang": "Old English",
+  "kind": "chronicle",
+  "note": "The kings' descent from Woden, the landings, the battles at Woden's barrow."
+ },
+ "charters": {
+  "author": "Anglo-Saxon and Frankish scribes",
+  "title": "Charters and their boundary clauses; place names",
+  "date": "7th-11th century",
+  "lang": "Latin and vernacular",
+  "kind": "chronicle",
+  "note": "Fields, groves and mounds named for Woden, Thunor and Tiw, and places called hearg and weoh."
+ },
+ "oepoetry": {
+  "author": "Anonymous poets",
+  "title": "Old English poetry (Beowulf, Maxims, the Rune Poem, Widsith, Deor)",
+  "date": "8th-10th century",
+  "lang": "Old English",
+  "kind": "chronicle",
+  "note": "Christian poets who remember Weland, wyrd, Ing, the funeral pyre and the tribes of the continent."
+ },
+ "oecharms": {
+  "author": "Anonymous",
+  "title": "Old English charms and leechbooks (Lacnunga, Bald's Leechbook, the Æcerbot)",
+  "date": "10th-11th century",
+  "lang": "Old English",
+  "kind": "chronicle",
+  "note": "Charms against elf-shot, the Nine Herbs charm that names Woden, and the blessing of the fields."
+ },
+ "merseburg": {
+  "author": "Anonymous",
+  "title": "Merseburg charms",
+  "date": "10th-century copy",
+  "lang": "Old High German",
+  "kind": "chronicle",
+  "note": "Two heathen charms: the idisi who loose a captive, and Phol, Wodan, Sinthgunt, Sunna, Friia and Volla healing a horse."
+ },
+ "ohg": {
+  "author": "Anonymous",
+  "title": "Old High German and Old Saxon texts (Hildebrandslied, Muspilli, Wessobrunn Prayer, Heliand, glosses and blessings)",
+  "date": "8th-10th century",
+  "lang": "Old High German and Old Saxon",
+  "kind": "chronicle",
+  "note": "Words and images of the old belief kept in Christian verse: wurd, middilgard, muspilli."
+ },
+ "burchard": {
+  "author": "Burchard of Worms and Regino of Prüm",
+  "title": "Decretum (the Corrector) and the Canon Episcopi",
+  "date": "c. 906-1023",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Questions for confession: the women who ride with Holda, the three sisters, the table laid at the New Year."
+ },
+ "martin": {
+  "author": "Martin of Braga",
+  "title": "On the Correction of Country People; canons of the councils of Braga",
+  "date": "c. 572-574",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Preaches in the Suebic kingdom against the days named for gods, the Kalends and offerings at stones, trees and springs."
+ },
+ "hydatius": {
+  "author": "Hydatius and Isidore of Seville",
+  "title": "Chronicle; History of the Goths, Vandals and Suebi",
+  "date": "c. 469-624",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Suebic kings of Gallaecia and the heathen Rechila."
+ },
+ "eugippius": {
+  "author": "Eugippius",
+  "title": "Life of Saint Severinus",
+  "date": "511",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Rugii and their kings on the Danube."
+ },
+ "adam": {
+  "author": "Adam of Bremen",
+  "title": "Gesta Hammaburgensis ecclesiae pontificum",
+  "date": "c. 1075",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Saxons, Frisians and Nordalbingians as the church of Hamburg saw them."
+ },
+ "busbecq": {
+  "author": "Ogier Ghiselin de Busbecq",
+  "title": "Fourth Turkish Letter",
+  "date": "1562",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "Words and a song of the Goths of the Crimea."
+ },
+ "saxo": {
+  "author": "Saxo Grammaticus and the saga writers",
+  "title": "Gesta Danorum; the Old Norse Eddas",
+  "date": "c. 1200-1270",
+  "lang": "Latin and Old Norse",
+  "kind": "later",
+  "note": "Northern tellings used here only to explain a southern name."
+ },
+ "grimm": {
+  "author": "Jacob and Wilhelm Grimm",
+  "title": "Deutsche Mythologie; Deutsche Sagen; Kinder- und Hausmärchen",
+  "date": "1812-1854",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "The founding collection of German legend, custom and belief."
+ },
+ "germanfolk": {
+  "author": "Collectors: Kuhn, Schwartz, Müllenhoff, Mannhardt, Wolf, Panzer, Zingerle, Schönwerth",
+  "title": "German folk belief and custom",
+  "date": "19th-20th century",
+  "lang": "German",
+  "kind": "ethnography",
+  "note": "Regional collections of legend and custom from the North Sea to the Alps."
+ },
+ "dutchfolk": {
+  "author": "Collectors: Wolf, Dykstra, Schrijnen, de Cock, Teirlinck",
+  "title": "Dutch, Flemish and Frisian folk belief and custom",
+  "date": "19th-20th century",
+  "lang": "Dutch and Frisian",
+  "kind": "ethnography",
+  "note": "White women, kabouters, the Wild Hunt and the feasts of the year in the Low Countries."
+ },
+ "englishfolk": {
+  "author": "Collectors: Aubrey, Brand, Hone, Henderson, Burne, Gomme and the Folklore Society",
+  "title": "English folk belief and custom",
+  "date": "17th-20th century",
+  "lang": "English",
+  "kind": "ethnography",
+  "note": "Wassail, Plough Monday, the Wild Hunt, well dressing, the harvest's last sheaf."
+ },
+ "medieval": {
+  "author": "Walter Map, Gervase of Tilbury, Orderic Vitalis, Caesarius of Heisterbach and others",
+  "title": "Medieval collections of marvels and sermons",
+  "date": "c. 1090-1250",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "The host of Herla, the household of Herlechin, changelings, night riders."
+ },
+ "fredegar": {
+  "author": "The chronicler called Fredegar",
+  "title": "Chronicle",
+  "date": "c. 660",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The birth of Merovech from the beast of the sea; the Varni."
+ },
+ "epics": {
+  "author": "Poets of the German courts",
+  "title": "Nibelungenlied and the epics of Dietrich of Bern",
+  "date": "c. 1200-1250",
+  "lang": "Middle High German",
+  "kind": "later",
+  "note": "Hero tales of the migration age in their medieval form."
+ },
+ "helmold": {
+  "author": "Helmold of Bosau",
+  "title": "Chronicle of the Slavs",
+  "date": "c. 1170",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Vicelin among the Holsati, who honoured groves and springs."
+ },
+ "sainttrond": {
+  "author": "Rodulf, abbot of Saint-Trond",
+  "title": "Deeds of the Abbots of Saint-Trond",
+  "date": "c. 1135",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The ship on wheels drawn through the country in 1133."
+ },
+ "sidonius": {
+  "author": "Sidonius Apollinaris",
+  "title": "Letters",
+  "date": "c. 470-480",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Saxon sea raiders who kill a tenth of their captives by lot."
+ },
+ "thorne": {
+  "author": "William Thorne of Canterbury",
+  "title": "Chronicle of Saint Augustine's Abbey",
+  "date": "late 14th century",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "The abbey's tradition that Saint Pancras had been King Æthelberht's shrine."
+ },
+ "kentlegend": {
+  "author": "Kentish clergy",
+  "title": "The legend of the Kentish royal saints (the Mildrith legend)",
+  "date": "11th century, from older matter",
+  "lang": "Old English and Latin",
+  "kind": "later",
+  "note": "The steward Thunor swallowed by the earth on Thanet."
+ },
+ "mildburg": {
+  "author": "Unknown, perhaps Goscelin",
+  "title": "Life of Saint Mildburg and the Leominster legend of Merewalh",
+  "date": "11th-12th century",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "The dream and baptism of King Merewalh."
+ },
+ "pedigrees": {
+  "author": "Anglo-Saxon scribes",
+  "title": "Royal pedigrees (the Anglian collection and the East Saxon pedigree)",
+  "date": "c. 800-900",
+  "lang": "Old English",
+  "kind": "chronicle",
+  "note": "The lines of the kings up to Woden, and of Essex to Seaxnet."
+ },
+ "sermons": {
+  "author": "German preachers and confessors",
+  "title": "Sermons, confession books and catalogues of superstitions",
+  "date": "13th-15th century",
+  "lang": "Latin and German",
+  "kind": "later",
+  "note": "Frau Percht's table, Frau Holda as queen of heaven, the night riders."
+ },
+ "frisianlaw": {
+  "author": "The Frisian lands",
+  "title": "Frisian law books and the Upstalsboom statutes",
+  "date": "13th century; 1323",
+  "lang": "Old Frisian and Latin",
+  "kind": "later",
+  "note": "The asega, the two kinds of assembly, the meeting at the Upstalsboom."
+ },
+ "penitentials": {
+  "author": "Theodore of Canterbury, Wulfstan of York and others",
+  "title": "English penitentials and church laws",
+  "date": "c. 700-1020",
+  "lang": "Latin and Old English",
+  "kind": "chronicle",
+  "note": "Penances for offerings, charms and healing rites; later bans on the worship of wells, stones and trees."
+ },
+ "evesham": {
+  "author": "Byrhtferth of Ramsey; Dominic of Evesham",
+  "title": "Lives of Saint Ecgwine",
+  "date": "c. 1020 and c. 1130",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "The later Life tells of the smiths of Alcester."
+ },
+ "cyril": {
+  "author": "Unknown Slavic writer",
+  "title": "Life of Constantine-Cyril",
+  "date": "c. 870",
+  "lang": "Old Church Slavonic",
+  "kind": "chronicle",
+  "note": "The oak honoured at Phoullai in the Crimea."
+ },
+ "ostracon": {
+  "author": "A clerk of the Roman army in Egypt",
+  "title": "The ostracon of Elephantine",
+  "date": "2nd century",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "A list that names Waluburg, sibyl of the Semnones."
+ },
+ "orosius": {
+  "author": "Orosius",
+  "title": "Histories against the Pagans",
+  "date": "c. 417",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Cimbri destroy all the booty of Arausio."
+ },
+ "livy": {
+  "author": "Livy",
+  "title": "History of Rome",
+  "date": "c. 20 BCE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The storm that broke over the Bastarnae."
+ },
+ "florus": {
+  "author": "Florus",
+  "title": "Epitome of Roman History",
+  "date": "c. 130",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The oath of Cherusci, Suebi and Sugambri."
+ },
+ "suetonius": {
+  "author": "Suetonius",
+  "title": "Lives of the Caesars",
+  "date": "c. 120",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The woman of the Chatti whom Vitellius trusted."
+ },
+ "gothicbible": {
+  "author": "Wulfila and his school; Philostorgius",
+  "title": "The Gothic Bible and calendar; Philostorgius, Church History",
+  "date": "c. 350-430",
+  "lang": "Gothic and Greek",
+  "kind": "chronicle",
+  "note": "The old holy words in Christian use; the martyrs burnt in their church."
+ },
+ "theophylact": {
+  "author": "Theophylact Simocatta",
+  "title": "History",
+  "date": "c. 630",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The feast of the Gepid villages in 599."
+ },
+ "notitia": {
+  "author": "Roman imperial offices",
+  "title": "Notitia Dignitatum and the Verona list",
+  "date": "c. 314-425",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Regiments named from small Germanic peoples."
+ },
+ "martyrology": {
+  "author": "Unknown Mercian writer",
+  "title": "Old English Martyrology",
+  "date": "9th century",
+  "lang": "Old English",
+  "kind": "chronicle",
+  "note": "The heathen sacrifices of November."
+ },
+ "chronicles": {
+  "author": "Gobelinus Persona, the Ursperg chronicler, Botho and others",
+  "title": "Later medieval chronicles",
+  "date": "12th-15th century",
+  "lang": "Latin and German",
+  "kind": "later",
+  "note": "Frau Hera, King Goldemar, the host of the dead at Worms, and idols invented by learned men."
+ },
+ "widsith": {
+  "author": "Unknown English poet",
+  "title": "Widsith and the Finnsburg Fragment",
+  "date": "written 10th century, older in matter",
+  "lang": "Old English",
+  "kind": "chronicle",
+  "note": "The peoples and kings of the heroic age."
+ }
+}

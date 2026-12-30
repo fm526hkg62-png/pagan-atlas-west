@@ -1,0 +1,286 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "atrebates-britain",
+  "order": 140,
+  "name": "Atrebates of Britain",
+  "native": "Atrebates",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 51.4,
+   "lon": -1.05
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "forms": [
+   "Atrebates (Ptolemy)",
+   "Calleva Atrebatum (Silchester)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "Berkshire, north Hampshire and the Berkshire Downs to the Thames.",
+  "summary": "The Atrebates of Britain bore the name of the people of Arras. Commius, whom Caesar had made king over the Gaulish Atrebates, fled to Britain about 50 BCE and founded a dynasty that ruled from Calleva, 'the place in the woods'. His descendants Tincomarus, Eppillus and Verica put horses and vine leaves on their coins, and the flight of Verica to Rome gave Claudius his reason to invade. On the crest of their downs a horse 110 metres long is cut into the chalk.",
+  "witnesses": [
+   "Caesar, Gallic War VIII.47-48.",
+   "Frontinus, Stratagems II.13.11.",
+   "Cassius Dio LX.19.",
+   "The Uffington White Horse; excavations at Silchester."
+  ],
+  "timeline": [
+   {
+    "when": "c. 50 BCE",
+    "year": -50,
+    "text": "Commius crosses to Britain."
+   },
+   {
+    "when": "c. 42 CE",
+    "year": 42,
+    "text": "Verica flees to Claudius."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.67,
+      51.06
+     ],
+     [
+      -0.77,
+      51.06
+     ],
+     [
+      -0.89,
+      51.09
+     ],
+     [
+      -0.92,
+      51.1
+     ],
+     [
+      -0.99,
+      51.09
+     ],
+     [
+      -1.03,
+      51.1
+     ],
+     [
+      -1.11,
+      51.15
+     ],
+     [
+      -1.31,
+      51.3
+     ],
+     [
+      -1.45,
+      51.35
+     ],
+     [
+      -1.55,
+      51.36
+     ],
+     [
+      -1.73,
+      51.35
+     ],
+     [
+      -1.77,
+      51.36
+     ],
+     [
+      -1.81,
+      51.39
+     ],
+     [
+      -1.82,
+      51.45
+     ],
+     [
+      -1.8,
+      51.53
+     ],
+     [
+      -1.76,
+      51.66
+     ],
+     [
+      -1.71,
+      51.82
+     ],
+     [
+      -1.66,
+      51.91
+     ],
+     [
+      -1.6,
+      51.95
+     ],
+     [
+      -1.55,
+      51.93
+     ],
+     [
+      -1.5,
+      51.85
+     ],
+     [
+      -1.44,
+      51.78
+     ],
+     [
+      -1.37,
+      51.73
+     ],
+     [
+      -1.29,
+      51.69
+     ],
+     [
+      -1.21,
+      51.66
+     ],
+     [
+      -1.14,
+      51.65
+     ],
+     [
+      -1.06,
+      51.65
+     ],
+     [
+      -1.0,
+      51.66
+     ],
+     [
+      -0.85,
+      51.71
+     ],
+     [
+      -0.82,
+      51.72
+     ],
+     [
+      -0.79,
+      51.71
+     ],
+     [
+      -0.68,
+      51.64
+     ],
+     [
+      -0.39,
+      51.42
+     ],
+     [
+      -0.32,
+      51.32
+     ],
+     [
+      -0.31,
+      51.29
+     ],
+     [
+      -0.31,
+      51.25
+     ],
+     [
+      -0.33,
+      51.21
+     ],
+     [
+      -0.35,
+      51.16
+     ],
+     [
+      -0.4,
+      51.13
+     ],
+     [
+      -0.45,
+      51.1
+     ],
+     [
+      -0.52,
+      51.08
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Atrebates of Britain has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Britons.",
+   "festival": "No feast of the Atrebates of Britain has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Atrebates of Britain has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -1380,
+    -550
+   ],
+   "recorded": "Late Bronze Age or early Iron Age",
+   "sources": [
+    "archaeology: Uffington White Horse"
+   ],
+   "scholarship": [
+    "Miles and others 2003",
+    "Pollard 2017"
+   ],
+   "place": {
+    "name": "White Horse Hill at Uffington",
+    "lat": 51.578,
+    "lon": -1.567,
+    "exact": true
+   },
+   "id": "rh-uffington",
+   "name": "The White Horse of Uffington",
+   "line": "A horse of flowing lines cut in the chalk, kept white by the people of the vale for three thousand years.",
+   "text": "Below the hill fort of Uffington Castle a horse 110 metres long is cut into the turf, a beaked head, a body of a single curving stroke and four detached legs. It can be seen whole only from across the vale or from the air. Soil dating in the 1990s showed it was made between about 1380 and 550 BCE. Its shape is that of the horses on the coins of the Britons, made centuries later. It survives because it has been scoured, the chalk cleaned and renewed, generation after generation, in later times at a festival with games and cheese rolling held every seven years. It faces up the slope as if drawing the sun across the sky. The horse is older by five centuries or more than the Atrebates, in whose country it lies.",
+   "links": [
+    "gl-epona",
+    "wh-rhiannon"
+   ],
+   "short": "Uffington"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "sources": [
+    "archaeology: Wanborough and Farley Heath"
+   ],
+   "scholarship": [
+    "Green 1986",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "Wanborough in Surrey",
+    "lat": 51.225,
+    "lon": -0.655,
+    "exact": false
+   },
+   "id": "rh-wanborough",
+   "name": "The priests' crowns of Wanborough",
+   "line": "Chain headdresses and sceptres under a temple, and a great gift of coins.",
+   "text": "At Wanborough in Surrey thousands of British coins had been laid in the ground about the time of the Roman conquest. A round temple and then a square one were built over the place. In the earth lay chain headdresses topped with small wheels, and wooden sceptres bound with bronze, the dress of priests. At Farley Heath near by another temple gave a bronze strip from a sceptre, stamped with a smith god, his tongs and hammer, animals, heads and wheels.",
+   "links": [
+    "ng-deal",
+    "gl-wheel"
+   ],
+   "short": "Wanborough"
+  }
+ ]
+}

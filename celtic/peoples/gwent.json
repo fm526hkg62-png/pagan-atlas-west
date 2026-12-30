@@ -1,0 +1,294 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "gwent",
+  "order": 182,
+  "name": "Gwent",
+  "native": "Gwent",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 51.7,
+   "lon": -2.95
+  },
+  "years": [
+   450,
+   1300
+  ],
+  "forms": [
+   "Gwent (Welsh, from Venta Silurum, Caerwent)",
+   "Gwent Is Coed; Gwent Uwch Coed, 'below' and 'above the wood'"
+  ],
+  "span": "From the fifth century to the Norman conquest of about 1070",
+  "lands": "The land between the Usk, the Wye and the Severn estuary.",
+  "summary": "Gwent took its name from the Roman market town of the Silures, Venta, and its kings ruled from Caerwent. In the First Branch its lord is Teyrnon, 'the best man in the world', who found the stolen son of Rhiannon. Its shore looks on the Severn, whose great tidal wave was counted among the wonders of Britain.",
+  "witnesses": [
+   "The First Branch of the Mabinogi.",
+   "Nennius, the Wonders of Britain.",
+   "The Book of Llandaf."
+  ],
+  "timeline": [
+   {
+    "when": "c. 550",
+    "year": 550,
+    "text": "King Caradog gives Caerwent to Saint Tathan in the legend."
+   },
+   {
+    "when": "c. 1070",
+    "year": 1070,
+    "text": "The Normans take Gwent."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.07,
+      51.55
+     ],
+     [
+      -3.17,
+      51.57
+     ],
+     [
+      -3.21,
+      51.59
+     ],
+     [
+      -3.25,
+      51.62
+     ],
+     [
+      -3.27,
+      51.65
+     ],
+     [
+      -3.28,
+      51.7
+     ],
+     [
+      -3.28,
+      51.73
+     ],
+     [
+      -3.26,
+      51.75
+     ],
+     [
+      -3.24,
+      51.77
+     ],
+     [
+      -3.19,
+      51.77
+     ],
+     [
+      -3.16,
+      51.79
+     ],
+     [
+      -3.12,
+      51.82
+     ],
+     [
+      -3.1,
+      51.86
+     ],
+     [
+      -3.07,
+      51.91
+     ],
+     [
+      -3.04,
+      51.93
+     ],
+     [
+      -3.01,
+      51.94
+     ],
+     [
+      -2.97,
+      51.93
+     ],
+     [
+      -2.86,
+      51.83
+     ],
+     [
+      -2.75,
+      51.83
+     ],
+     [
+      -2.68,
+      51.8
+     ],
+     [
+      -2.65,
+      51.78
+     ],
+     [
+      -2.6,
+      51.74
+     ],
+     [
+      -2.6,
+      51.72
+     ],
+     [
+      -2.63,
+      51.64
+     ],
+     [
+      -2.71,
+      51.59
+     ],
+     [
+      -2.86,
+      51.55
+     ],
+     [
+      -2.94,
+      51.54
+     ],
+     [
+      -2.97,
+      51.56
+     ],
+     [
+      -3.03,
+      51.53
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of Gwent has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Welsh.",
+   "rite": "No rite of Gwent has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Welsh."
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    1300
+   ],
+   "recorded": "9th-13th century",
+   "sources": [
+    "nennius: 67-69, the Wonders of Britain",
+    "mabinogi: Culhwch and Olwen"
+   ],
+   "scholarship": [
+    "Sims-Williams 2011",
+    "Bromwich and Evans 1992"
+   ],
+   "place": {
+    "name": "The Severn estuary below Caerwent",
+    "lat": 51.585,
+    "lon": -2.72,
+    "exact": false
+   },
+   "id": "gd-severn",
+   "name": "The two kings of the Severn",
+   "forms": [
+    "Dau Ri Hafren",
+    "Llyn Lliwan"
+   ],
+   "kind": "cosmos",
+   "line": "The tidal bore seen as two kings who fight like rams, and the whirlpool that swallows and spews the sea.",
+   "text": "Among the wonders of Britain Nennius counts the Two Kings of the Severn. 'When the sea floods into the mouth of the Severn in the bore, two heaped-up crests of foam are raised separately and fight each other like rams. One goes against the other and they clash, and draw apart, and come on again. This they have done from the beginning of the world to the present day.' Another wonder is Llyn Lliwan, a pool at the river's mouth that swallows the tide like a whirlpool and then 'vomits it out in one great wave like a mountain', which would drown an army facing it and spares one that turns its back. The river is Sabrina, a goddess, and the Salmon of Llyn Llyw, oldest of living things, swam in it.",
+   "links": [
+    "wh-mabon",
+    "ct-waters",
+    "dy-twrch"
+   ],
+   "short": "Severn estuary"
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1300
+   ],
+   "recorded": "11th-14th century",
+   "sources": [
+    "mabinogi: Pwyll Prince of Dyfed"
+   ],
+   "scholarship": [
+    "Mac Cana 1992",
+    "Gruffydd 1953"
+   ],
+   "id": "gd-teyrnon",
+   "name": "Teyrnon Twrf Liant",
+   "forms": [
+    "Teyrnon Twrf Liant"
+   ],
+   "line": "'The great lord of the roaring flood', lord of Gwent, who found the divine child with the foal.",
+   "text": "Teyrnon Twrf Liant was lord of Gwent Is Coed, 'and he was the best man in the world'. His name comes from an older Tigernonos, 'the great lord', the male counterpart of Rigantona, 'the great queen', who is Rhiannon. His epithet means 'the roar of the flood tide', and his country lies on the Severn of the great bore. On May eve he saved his mare's foal from the claw and found the lost son of Rhiannon at his door, reared him and gave him back. The lord of the tidal river, the great queen who is also a mare, and the child born with a foal are held by many to belong to one old story of which the First Branch is the last telling.",
+   "links": [
+    "wh-pryderi",
+    "wh-rhiannon",
+    "gd-severn"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "c. 829 and 19th century",
+   "sources": [
+    "nennius: 67-76",
+    "welshfolk: Wirt Sikes and John Rhŷs"
+   ],
+   "scholarship": [
+    "Jones 1954",
+    "Sikes 1880"
+   ],
+   "place": {
+    "name": "Trellech",
+    "lat": 51.745,
+    "lon": -2.725,
+    "exact": true
+   },
+   "id": "gd-wonders",
+   "name": "The wonders of Gwent",
+   "line": "An ash that bore apples, a pit of wind, three stones and a wishing well.",
+   "text": "The list of the wonders of Britain in the History of the Britons names, in and near Gwent, an ash tree at the mouth of the Wye that bore apples, and a pit from which the wind blew at all times. Trellech has three tall stones in a row and the Virtuous Well. Girls dropped pebbles into it and counted the bubbles to learn in how many years they would marry.",
+   "links": [
+    "wh-wells"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1700,
+    1900
+   ],
+   "recorded": "1780",
+   "sources": [
+    "welshfolk: Edmund Jones, 1780"
+   ],
+   "scholarship": [
+    "Sikes 1880"
+   ],
+   "place": {
+    "name": "Mynyddislwyn",
+    "lat": 51.65,
+    "lon": -3.17,
+    "exact": false
+   },
+   "id": "gd-pwca",
+   "name": "Pwca'r Trwyn",
+   "line": "A spirit that spoke, worked and teased for years at one farm.",
+   "text": "The Pwca'r Trwyn lived at the farm of the Trwyn in the parish of Mynyddislwyn. For years he spoke with the family from the wall or the oven, did work about the house, and teased the servants. He was never seen. He told a maid who asked to see him that he would show her only his hand. He left in the end with a man of the house who went to the wars.",
+   "links": [
+    "wh-bwbach"
+   ]
+  }
+ ]
+}

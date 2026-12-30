@@ -1,0 +1,746 @@
+{
+ "archaeology": {
+  "author": "Archaeology",
+  "title": "Excavation and finds",
+  "date": "various",
+  "lang": "",
+  "kind": "archaeology",
+  "note": "Excavated shrines, offering places, graves and images, named with each entry."
+ },
+ "inscriptions": {
+  "author": "Dedicators of the Roman age",
+  "title": "Votive inscriptions (Corpus Inscriptionum Latinarum, Roman Inscriptions of Britain and others)",
+  "date": "1st-4th century",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Altars and tablets set up to gods with Celtic names, often joined to a Roman one."
+ },
+ "gaulish": {
+  "author": "Writers of Gaulish",
+  "title": "Inscriptions in the Gaulish language (Recueil des inscriptions gauloises)",
+  "date": "3rd century BCE-4th century CE",
+  "lang": "Gaulish",
+  "kind": "chronicle",
+  "note": "Dedications in Greek and Latin letters, the calendar of Coligny, and the lead tablets of Chamalières and Larzac."
+ },
+ "lepontic": {
+  "author": "Writers of Lepontic",
+  "title": "Inscriptions in the alphabet of Lugano",
+  "date": "6th-1st century BCE",
+  "lang": "Lepontic",
+  "kind": "chronicle",
+  "note": "The oldest writing in any Celtic language, from the lakes of northern Italy."
+ },
+ "celtiberian": {
+  "author": "Writers of Celtiberian",
+  "title": "Celtiberian inscriptions (the bronzes of Botorrita, Peñalba de Villastar and others)",
+  "date": "2nd-1st century BCE",
+  "lang": "Celtiberian",
+  "kind": "chronicle",
+  "note": "Bronze tablets, rock inscriptions and tokens of guest friendship."
+ },
+ "lusitanian": {
+  "author": "Writers of Lusitanian",
+  "title": "Lusitanian inscriptions (Cabeço das Fráguas, Lamas de Moledo, Arroyo de la Luz)",
+  "date": "1st-2nd century",
+  "lang": "Lusitanian",
+  "kind": "chronicle",
+  "note": "Rock inscriptions listing animals offered to named gods."
+ },
+ "ogham": {
+  "author": "Carvers of ogham",
+  "title": "Ogham inscriptions",
+  "date": "4th-7th century",
+  "lang": "Primitive Irish",
+  "kind": "chronicle",
+  "note": "Memorial stones of Ireland and western Britain, some naming a divine ancestor."
+ },
+ "pictish": {
+  "author": "Pictish carvers",
+  "title": "Pictish symbol stones",
+  "date": "5th-9th century",
+  "lang": "",
+  "kind": "archaeology",
+  "note": "Stones cut with a fixed set of symbols and animals, and later with crosses and hunting scenes."
+ },
+ "coins": {
+  "author": "Moneyers of the tribes",
+  "title": "Celtic coinage",
+  "date": "3rd century BCE-1st century CE",
+  "lang": "",
+  "kind": "archaeology",
+  "note": "Coins of the tribes with horses, wheels, boars and the names of kings."
+ },
+ "hecataeus": {
+  "author": "Hecataeus and Herodotus",
+  "title": "First Greek notices of the Keltoi",
+  "date": "c. 500-430 BCE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The Celts beyond Marseille and at the source of the Danube."
+ },
+ "polybius": {
+  "author": "Polybius",
+  "title": "Histories",
+  "date": "c. 150 BCE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The Gauls of Italy, their wars with Rome and their golden torcs."
+ },
+ "posidonius": {
+  "author": "Posidonius",
+  "title": "Histories (lost; quoted by Athenaeus, Diodorus and Strabo)",
+  "date": "c. 80 BCE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "A Greek traveller in southern Gaul: feasts, bards, the hero's portion and the heads of enemies."
+ },
+ "caesar": {
+  "author": "Julius Caesar",
+  "title": "Commentaries on the Gallic War",
+  "date": "c. 51 BCE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The fullest account of the druids and of the gods of Gaul, and the first of Britain."
+ },
+ "cicero": {
+  "author": "Cicero",
+  "title": "On Divination; speeches",
+  "date": "c. 69-44 BCE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "His friend the druid Diviciacus, and King Deiotarus the augur."
+ },
+ "diodorus": {
+  "author": "Diodorus of Sicily",
+  "title": "Library of History",
+  "date": "c. 40 BCE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Book V on the Gauls and Celtiberians, drawing on Posidonius."
+ },
+ "strabo": {
+  "author": "Strabo",
+  "title": "Geography",
+  "date": "c. 20 CE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Druids, seers and bards, the gold of Toulouse, the Drunemeton of the Galatians, Spain and Britain."
+ },
+ "livy": {
+  "author": "Livy",
+  "title": "History of Rome",
+  "date": "c. 20 BCE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The coming of the Gauls into Italy and the wars of the Boii and Galatians."
+ },
+ "trogus": {
+  "author": "Pompeius Trogus (in Justin)",
+  "title": "Philippic Histories",
+  "date": "c. 10 BCE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A historian of Gaulish descent on the migrations, the raid on Delphi and the founding of Marseille."
+ },
+ "mela": {
+  "author": "Pomponius Mela",
+  "title": "Description of the World",
+  "date": "c. 43 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The druids teaching in caves and the priestesses of the island of Sena."
+ },
+ "lucan": {
+  "author": "Lucan",
+  "title": "Pharsalia (The Civil War)",
+  "date": "c. 62 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Teutates, Esus and Taranis, and the grove near Marseille that Caesar cut down."
+ },
+ "scholia": {
+  "author": "Commentators on Lucan",
+  "title": "Berne Scholia on Lucan",
+  "date": "4th-9th century",
+  "lang": "Latin",
+  "kind": "later_account",
+  "note": "Notes that tell how victims were given to Teutates, Esus and Taranis."
+ },
+ "pliny": {
+  "author": "Pliny the Elder",
+  "title": "Natural History",
+  "date": "c. 77 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The mistletoe and the oak, the druids' egg, sacred plants and the peoples of every province."
+ },
+ "tacitus": {
+  "author": "Tacitus",
+  "title": "Annals; Histories; Agricola",
+  "date": "c. 98-115 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The druids of Anglesey, Boudica, the Caledonians and the prophecy of the druids in 69."
+ },
+ "suetonius": {
+  "author": "Suetonius and the Historia Augusta",
+  "title": "Lives of the Caesars",
+  "date": "c. 120-390",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The ban on the druids and the druidesses who foretold the fate of emperors."
+ },
+ "plutarch": {
+  "author": "Plutarch",
+  "title": "Lives; Moralia",
+  "date": "c. 100 CE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The Galatian priestess Camma, the holy islands near Britain, and the wars with the Gauls."
+ },
+ "lucian": {
+  "author": "Lucian",
+  "title": "Heracles",
+  "date": "c. 170",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "A painting of Ogmios seen in Gaul and explained by a learned Celt."
+ },
+ "pausanias": {
+  "author": "Pausanias",
+  "title": "Description of Greece",
+  "date": "c. 170",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The Celtic attack on Delphi in 279 BCE."
+ },
+ "ptolemy": {
+  "author": "Ptolemy",
+  "title": "Geography",
+  "date": "c. 150",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Peoples and towns of Gaul, Spain, Britain and Ireland with their positions."
+ },
+ "dio": {
+  "author": "Cassius Dio",
+  "title": "Roman History",
+  "date": "c. 220",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Boudica and her goddess Andraste, the Caledonians and Maeatae."
+ },
+ "appian": {
+  "author": "Appian",
+  "title": "Roman History",
+  "date": "c. 160",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Numantia and the wars in Spain."
+ },
+ "silius": {
+  "author": "Silius Italicus and Aelian",
+  "title": "Punica; On Animals",
+  "date": "c. 90-220",
+  "lang": "Latin and Greek",
+  "kind": "chronicle",
+  "note": "The Celtiberian dead given to the vultures."
+ },
+ "ammianus": {
+  "author": "Ammianus Marcellinus",
+  "title": "History",
+  "date": "c. 390",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Timagenes on the druids, bards and euhages of Gaul."
+ },
+ "ausonius": {
+  "author": "Ausonius",
+  "title": "Poems on the professors of Bordeaux",
+  "date": "c. 385",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Teachers descended from the druids of Bayeux and the temple of Belenus."
+ },
+ "jerome": {
+  "author": "Jerome",
+  "title": "Commentary on Galatians",
+  "date": "c. 387",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Galatians still speak a tongue like that of the Treveri."
+ },
+ "sulpicius": {
+  "author": "Sulpicius Severus",
+  "title": "Life of Saint Martin; Dialogues",
+  "date": "c. 397-404",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Temples, sacred trees and processions of the gods in fourth-century Gaul."
+ },
+ "gregory": {
+  "author": "Gregory of Tours",
+  "title": "Histories; Glory of the Confessors",
+  "date": "c. 575-594",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The lake of the Gabali, the goddess Berecynthia at Autun and the shrine of the Arverni."
+ },
+ "gildas": {
+  "author": "Gildas",
+  "title": "The Ruin of Britain",
+  "date": "c. 540",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The old idols of Britain and the mountains and rivers once honoured."
+ },
+ "samson": {
+  "author": "Breton and Welsh hagiographers",
+  "title": "Life of Saint Samson and other Lives of the saints",
+  "date": "7th-12th century",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Saints who meet idols, standing stones and country rites in Cornwall, Wales and Brittany."
+ },
+ "patrick": {
+  "author": "Patrick and his biographers",
+  "title": "Patrick, Confession; Muirchú and Tírechán in the Book of Armagh (7th century); the Tripartite Life (9th-10th century)",
+  "date": "5th-10th century",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The druids of Tara, the well of Slán and the idol of Mag Slécht."
+ },
+ "adomnan": {
+  "author": "Adomnán",
+  "title": "Life of Columba",
+  "date": "c. 700",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The saint among the Picts: the druid Broichan and the well that was worshipped."
+ },
+ "bede": {
+  "author": "Bede",
+  "title": "Ecclesiastical History of the English People",
+  "date": "731",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Picts and their rule of succession, the Britons and the Irish."
+ },
+ "nennius": {
+  "author": "Compiler of Gwynedd",
+  "title": "Historia Brittonum; Annales Cambriae",
+  "date": "c. 829-950",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The wonders of Britain, the kings of the north and the first notice of Arthur."
+ },
+ "cormac": {
+  "author": "Cormac mac Cuilennáin",
+  "title": "Sanas Cormaic (Cormac's Glossary)",
+  "date": "c. 900",
+  "lang": "Old Irish",
+  "kind": "chronicle",
+  "note": "A king-bishop of Cashel explains the old gods, Beltaine and the rites of the poets."
+ },
+ "lebor": {
+  "author": "Irish scholars",
+  "title": "Lebor Gabála Érenn (The Book of the Taking of Ireland)",
+  "date": "11th century",
+  "lang": "Middle Irish",
+  "kind": "later_account",
+  "note": "The six invasions and the genealogies of the Túatha Dé Danann."
+ },
+ "moytura": {
+  "author": "Irish storytellers",
+  "title": "Cath Maige Tuired (The Second Battle of Moytura)",
+  "date": "9th-11th century",
+  "lang": "Old Irish",
+  "kind": "later_account",
+  "note": "The war of the Túatha Dé with the Fomoire and the crafts of each god."
+ },
+ "mythtales": {
+  "author": "Irish storytellers",
+  "title": "Tales of the Mythological Cycle (The Wooing of Étaín, The Dream of Óengus, The Fate of the Children of Lir and others)",
+  "date": "8th-15th century",
+  "lang": "Old and Middle Irish",
+  "kind": "later_account",
+  "note": "Tales of the gods in the mounds, written down by monks."
+ },
+ "tain": {
+  "author": "Irish storytellers",
+  "title": "Táin Bó Cúailnge and the tales of the Ulster Cycle",
+  "date": "8th-12th century",
+  "lang": "Old Irish",
+  "kind": "later_account",
+  "note": "Cú Chulainn, Medb and the heroes of Emain Macha."
+ },
+ "fenian": {
+  "author": "Irish storytellers",
+  "title": "Acallam na Senórach and the Fenian tales",
+  "date": "9th-13th century",
+  "lang": "Middle Irish",
+  "kind": "later_account",
+  "note": "Finn mac Cumaill and his warriors, and their dealings with the people of the mounds."
+ },
+ "dindshenchas": {
+  "author": "Irish poets",
+  "title": "Dindshenchas (The Lore of Places)",
+  "date": "10th-12th century",
+  "lang": "Middle Irish",
+  "kind": "later_account",
+  "note": "Verse and prose on how hills, rivers and assemblies got their names."
+ },
+ "kingtales": {
+  "author": "Irish storytellers",
+  "title": "Tales of the kings and other Old and Middle Irish tales and poems (The Destruction of Da Derga's Hostel, The Adventure of the Sons of Eochaid, Baile in Scáil and others)",
+  "date": "8th-12th century",
+  "lang": "Old and Middle Irish",
+  "kind": "later_account",
+  "note": "Kingship, its taboos and the lady of sovereignty."
+ },
+ "voyages": {
+  "author": "Irish storytellers",
+  "title": "Voyage of Bran; Adventure of Connla; Voyage of Máel Dúin",
+  "date": "8th-10th century",
+  "lang": "Old Irish",
+  "kind": "later_account",
+  "note": "Journeys to the islands of the Otherworld."
+ },
+ "laws": {
+  "author": "Irish jurists",
+  "title": "Early Irish law tracts and glosses",
+  "date": "7th-9th century",
+  "lang": "Old Irish",
+  "kind": "chronicle",
+  "note": "The rank of druid, poet and king, and customs the law still knew."
+ },
+ "annals": {
+  "author": "Irish annalists",
+  "title": "Annals of Ulster, Tigernach and the Four Masters",
+  "date": "6th-17th century",
+  "lang": "Irish and Latin",
+  "kind": "chronicle",
+  "note": "Year by year: assemblies of Tailtiu and Tara, sacred trees cut down, kings and battles."
+ },
+ "giraldus": {
+  "author": "Gerald of Wales",
+  "title": "Topography of Ireland; Journey through Wales; Description of Wales",
+  "date": "1188-1194",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The fire of Brigit at Kildare, the kingmaking of Tír Conaill, the soothsayers of Wales."
+ },
+ "mabinogi": {
+  "author": "Welsh storytellers",
+  "title": "The Four Branches of the Mabinogi and the other tales of the White Book and Red Book",
+  "date": "11th-14th century",
+  "lang": "Middle Welsh",
+  "kind": "later_account",
+  "note": "Pwyll, Rhiannon, Brân, Manawydan, Math, Lleu, and Culhwch and Olwen."
+ },
+ "welshpoetry": {
+  "author": "Welsh poets",
+  "title": "Book of Taliesin; Black Book of Carmarthen; Book of Aneirin",
+  "date": "9th-14th century",
+  "lang": "Old and Middle Welsh",
+  "kind": "later_account",
+  "note": "The Spoils of Annwfn, the Stanzas of the Graves, the Gododdin and the poems of Myrddin."
+ },
+ "triads": {
+  "author": "Welsh scholars",
+  "title": "Trioedd Ynys Prydein (The Triads of the Island of Britain)",
+  "date": "13th-14th century",
+  "lang": "Middle Welsh",
+  "kind": "later_account",
+  "note": "Heroes, horses and events of tradition listed in threes."
+ },
+ "geoffrey": {
+  "author": "Geoffrey of Monmouth",
+  "title": "History of the Kings of Britain; Life of Merlin",
+  "date": "c. 1136-1150",
+  "lang": "Latin",
+  "kind": "later_account",
+  "note": "A learned reworking of British tradition: Bladud, Lear, Merlin and Avalon."
+ },
+ "welshlaws": {
+  "author": "Welsh jurists",
+  "title": "Laws of Hywel Dda",
+  "date": "13th-century manuscripts",
+  "lang": "Middle Welsh and Latin",
+  "kind": "chronicle",
+  "note": "Customs of court and countryside."
+ },
+ "carew": {
+  "author": "Richard Carew and other early writers on Cornwall",
+  "title": "Survey of Cornwall",
+  "date": "1602",
+  "lang": "English",
+  "kind": "ethnography",
+  "note": "Holy wells, the Hurlers and Cornish customs seen by a Cornish gentleman."
+ },
+ "martin": {
+  "author": "Martin Martin",
+  "title": "A Description of the Western Islands of Scotland",
+  "date": "1703",
+  "lang": "English",
+  "kind": "ethnography",
+  "note": "A Skye man on the islands: Shony, the taghairm, second sight and the need-fire."
+ },
+ "pennant": {
+  "author": "Thomas Pennant and the Old Statistical Account",
+  "title": "Tours in Scotland and Wales; Statistical Account of Scotland",
+  "date": "1769-1799",
+  "lang": "English",
+  "kind": "ethnography",
+  "note": "Beltane feasts of the herdsmen, clootie wells and the cutting of the last sheaf."
+ },
+ "carmichael": {
+  "author": "Alexander Carmichael",
+  "title": "Carmina Gadelica",
+  "date": "1900",
+  "lang": "Scottish Gaelic",
+  "kind": "ethnography",
+  "note": "Charms, blessings and season customs collected in the Hebrides from 1860."
+ },
+ "jgcampbell": {
+  "author": "John Gregorson Campbell; John Francis Campbell",
+  "title": "Superstitions of the Highlands and Islands; Popular Tales of the West Highlands",
+  "date": "1860-1902",
+  "lang": "Scottish Gaelic and English",
+  "kind": "ethnography",
+  "note": "Fairies, water horses, the Cailleach and the tales of the storytellers."
+ },
+ "waldron": {
+  "author": "George Waldron; Joseph Train; A. W. Moore",
+  "title": "Description of the Isle of Man; Folklore of the Isle of Man",
+  "date": "1731-1891",
+  "lang": "English and Manx",
+  "kind": "ethnography",
+  "note": "Manannan, the buggane, the fynoderee and the customs of the Manx year."
+ },
+ "irishfolk": {
+  "author": "Irish collectors (Croker, Wilde, Lady Gregory, Hyde, the Irish Folklore Commission)",
+  "title": "Collections of Irish folk tradition",
+  "date": "1825-1945",
+  "lang": "Irish and English",
+  "kind": "ethnography",
+  "note": "The fairy faith, the banshee, holy wells, Lughnasa hills and the customs of the quarter days."
+ },
+ "welshfolk": {
+  "author": "Welsh collectors (Edmund Jones, Wirt Sikes, John Rhŷs, Elias Owen, Marie Trevelyan)",
+  "title": "Collections of Welsh folk tradition",
+  "date": "1780-1909",
+  "lang": "Welsh and English",
+  "kind": "ethnography",
+  "note": "The Tylwyth Teg, corpse candles, lake ladies, the Mari Lwyd and the spirit nights."
+ },
+ "hunt": {
+  "author": "Robert Hunt; William Bottrell; Margaret Courtney",
+  "title": "Popular Romances of the West of England; Traditions and Hearthside Stories of West Cornwall",
+  "date": "1865-1890",
+  "lang": "English",
+  "kind": "ethnography",
+  "note": "Piskies, knockers, giants, mermaids and the fires of midsummer."
+ },
+ "lebraz": {
+  "author": "Breton collectors (Cambry, Souvestre, Luzel, Sébillot, Le Braz)",
+  "title": "Collections of Breton folk tradition",
+  "date": "1799-1902",
+  "lang": "Breton and French",
+  "kind": "ethnography",
+  "note": "The Ankou, the washers of the night, the korrigans, pardons and sacred springs."
+ },
+ "tertullian": {
+  "author": "Tertullian",
+  "title": "Apology; To the Nations",
+  "date": "c. 197",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A Christian writer lists the gods of each province, with Belenus for the Norici."
+ },
+ "herodian": {
+  "author": "Herodian",
+  "title": "History of the Empire after Marcus",
+  "date": "c. 240",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The siege of Aquileia in 238 and its god Belenus."
+ },
+ "florus": {
+  "author": "Florus",
+  "title": "Epitome of Roman History",
+  "date": "c. 120",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Short accounts of the wars with the Gauls, the Scordisci and the peoples of Spain."
+ },
+ "athenaeus": {
+  "author": "Athenaeus",
+  "title": "The Learned Banqueters",
+  "date": "c. 200",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "A collector of older writers on feasts, who preserves Posidonius, Phylarchus and Aristotle on the Celts."
+ },
+ "valerius": {
+  "author": "Valerius Maximus",
+  "title": "Memorable Deeds and Sayings",
+  "date": "c. 30 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The Celtiberians who would not outlive their leader, and Gauls who lent money to be repaid in the next world."
+ },
+ "solinus": {
+  "author": "Solinus",
+  "title": "Collection of Memorable Things",
+  "date": "3rd century",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "The perpetual fire in the temple of Minerva at the hot springs of Britain."
+ },
+ "ravenna": {
+  "author": "The Ravenna Cosmographer",
+  "title": "Ravenna Cosmography",
+  "date": "c. 700, from Roman road lists",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A list of the places of Britain that names shrines and tribal meeting places of the north."
+ },
+ "kirk": {
+  "author": "Robert Kirk",
+  "title": "The Secret Commonwealth of Elves, Fauns and Fairies",
+  "date": "1691",
+  "lang": "English",
+  "kind": "ethnography",
+  "note": "The minister of Aberfoyle on the fairy people, second sight and the double of every person."
+ },
+ "wace": {
+  "author": "French poets of the twelfth century",
+  "title": "Wace, Roman de Rou; Marie de France, Lais; Chrétien de Troyes, Yvain; Béroul, Tristan",
+  "date": "c. 1160-1190",
+  "lang": "French",
+  "kind": "chronicle",
+  "note": "The fountain of Barenton, the fairy mistresses of the lays and the story of Tristan as the French poets heard them from Bretons and Cornishmen."
+ },
+ "lateauthors": {
+  "author": "Later Greek and Latin writers",
+  "title": "Scattered notices (Propertius, Martial, Phylarchus in Athenaeus, Arrian, On Rivers handed down under Plutarch's name, Maximus of Tyre, Diogenes Laertius, Julian, the Greek Anthology, Claudian, Isidore, the Suda)",
+  "date": "3rd century BCE-10th century CE",
+  "lang": "Greek and Latin",
+  "kind": "chronicle",
+  "note": "Single sentences on the Celts in writers who had another subject."
+ },
+ "saintslives": {
+  "author": "Writers of the Lives of the saints of Gaul",
+  "title": "Passion of Symphorian; Life of the Fathers of the Jura; Lives of Eligius, Samson's fellows and others",
+  "date": "5th-8th century",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Churchmen who name the shrines, images and feasts that the saints met in the country."
+ },
+ "itineraries": {
+  "author": "Roman road books and lists",
+  "title": "Antonine Itinerary; Peutinger map; Notitia Galliarum; the trophy of La Turbie",
+  "date": "7 BCE-5th century",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Lists of towns, roads and peoples that keep names the historians leave out."
+ },
+ "frenchfolk": {
+  "author": "Collectors of French custom",
+  "title": "Collections of the folk tradition of France",
+  "date": "1850-1910",
+  "lang": "French",
+  "kind": "ethnography",
+  "note": "Fires, torches and well customs of the French provinces written down in the nineteenth century."
+ },
+ "laterfolk": {
+  "author": "Writers of the twentieth century",
+  "title": "Retellings and late collections (Donald A. Mackenzie 1917, Robert Morton Nance, Otta Swire 1966)",
+  "date": "1917-1966",
+  "lang": "English",
+  "kind": "ethnography",
+  "note": "Books that printed stories for the first time, or gave old matter a new shape; named so that their date is plain."
+ },
+ "villemarque": {
+  "author": "Théodore Hersart de La Villemarqué",
+  "title": "Barzaz Breiz",
+  "date": "1839",
+  "lang": "Breton and French",
+  "kind": "ethnography",
+  "note": "Songs of Brittany, much reworked by their collector; cited only where a statement rests on him alone."
+ },
+ "welshstones": {
+  "author": "Carvers of memorial stones in Wales and Cornwall",
+  "title": "Inscribed stones of the early Middle Ages",
+  "date": "5th-9th century",
+  "lang": "Latin and ogham",
+  "kind": "chronicle",
+  "note": "Gravestones and pillars that name kings and their forefathers."
+ },
+ "procopius": {
+  "author": "Procopius",
+  "title": "Gothic War",
+  "date": "c. 553",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The ferrymen of the dead on the coast of Gaul opposite Britain."
+ },
+ "cogitosus": {
+  "author": "Cogitosus and other writers of Lives of the Irish saints",
+  "title": "Life of Brigit; Lives of Ciarán of Saigir, Declan, Senán and others",
+  "date": "c. 650-1200",
+  "lang": "Latin and Irish",
+  "kind": "chronicle",
+  "note": "The church of Kildare, undying fires, holy wells and the beasts the saints overcame."
+ },
+ "welshsaints": {
+  "author": "Welsh churchmen",
+  "title": "De Situ Brecheniauc; Lives of the Welsh saints (Cotton Vespasian A.xiv)",
+  "date": "11th-13th century",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Tracts on Brychan and his children and the Lives of Beuno, Cadog, David and others."
+ },
+ "greekinscr": {
+  "author": "Dedicators and kings of Asia Minor",
+  "title": "Greek inscriptions of Asia Minor (OGIS; Regional Epigraphic Catalogues of Asia Minor II)",
+  "date": "2nd century BCE-3rd century CE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The royal letters of Pessinus, the priest list of Ankara and the village dedications of Galatia."
+ },
+ "britchron": {
+  "author": "Chroniclers and officials of Britain and Man",
+  "title": "Chronicles, miracle books and reports",
+  "date": "12th-16th century",
+  "lang": "Latin and English",
+  "kind": "chronicle",
+  "note": "The Chronicle of the Kings of Man and the Isles, Reginald of Durham on the miracles of Saint Cuthbert, and reports to the Tudor government."
+ },
+ "iolo": {
+  "author": "Iolo Morganwg (Edward Williams)",
+  "title": "The third series of triads in the Myvyrian Archaiology",
+  "date": "1801-1807",
+  "lang": "Welsh",
+  "kind": "later_account",
+  "note": "Triads printed by Iolo Morganwg, many of them of his own making. Used only where a later belief rests on them, and named as his."
+ },
+ "keating": {
+  "author": "Geoffrey Keating",
+  "title": "Foras Feasa ar Éirinn, the History of Ireland",
+  "date": "c. 1634",
+  "lang": "Irish",
+  "kind": "later_account",
+  "note": "A learned history drawn from older books, some now lost. The first to tell of the fires of Tlachtga and Uisnech."
+ },
+ "ogamtract": {
+  "author": "Irish scholars",
+  "title": "The Ogam Tract (In Lebor Ogaim) and the Scholars' Primer (Auraicept na nÉces)",
+  "date": "7th-14th century",
+  "lang": "Old and Middle Irish",
+  "kind": "later_account",
+  "note": "The schoolbooks of the poets on the letters: their inventor Ogma, their names and their kinds."
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "celts",
+  "order": 1,
+  "name": "Celtic peoples",
+  "native": "",
+  "family": "Celtic",
+  "branch": "Common Celtic",
+  "centre": {
+   "lat": 47.0,
+   "lon": 4.0
+  },
+  "years": [
+   -800,
+   1950
+  ],
+  "forms": [
+   "Keltoi (Greek writers from Hecataeus)",
+   "Celtae; Galli (Latin writers)",
+   "Galatai (Greek writers from the third century BCE)"
+  ],
+  "span": "From the first princely graves of the eighth century BCE to the folk record of the nineteenth and twentieth centuries",
+  "lands": "From Ireland and the Atlantic coast of Spain across Gaul, Britain, the Alps and the Danube to the highlands of Anatolia. The Celts were never one nation. They were many peoples who spoke kindred tongues and shared gods, crafts and a learned priesthood.",
+  "summary": "Greek writers of the fifth century BCE knew a people called Keltoi beyond Marseille and at the source of the Danube. In the centuries that followed, peoples of Celtic speech sacked Rome, raided Delphi and founded a country in the heart of Anatolia, while others held Gaul, Spain, Britain and Ireland. Their religion is known from Greek and Roman observers, from thousands of altars set up under Roman rule, from the shrines and offering places that the spade has found, and from the tales that Irish and Welsh monks wrote down. In Ireland, the Highlands, Man, Wales, Cornwall and Brittany the old year and its spirits lived on in the customs of the countryside. This page tells what all the Celtic peoples held in common. Each people has a page of its own beneath it.",
+  "witnesses": [
+   "Herodotus II.33 and IV.49; Polybius II; Caesar, Gallic War VI.13-20; Strabo IV; Diodorus V.25-32.",
+   "The archaeological record from Hallstatt and La Tène.",
+   "Irish and Welsh tales of the eighth to fourteenth centuries.",
+   "The folk record of the Celtic countries, 1700-1950."
+  ],
+  "timeline": [
+   {
+    "when": "c. 800 BCE",
+    "year": -800,
+    "text": "The salt lords of Hallstatt are buried with wagons and bronze vessels."
+   },
+   {
+    "when": "c. 500 BCE",
+    "year": -500,
+    "text": "Hecataeus names the Keltoi beyond Marseille."
+   },
+   {
+    "when": "c. 387 BCE",
+    "year": -387,
+    "text": "Gauls under Brennus take Rome."
+   },
+   {
+    "when": "279 BCE",
+    "year": -279,
+    "text": "A Celtic army reaches Delphi; others cross into Anatolia a year later."
+   },
+   {
+    "when": "58-51 BCE",
+    "year": -58,
+    "text": "Caesar conquers Gaul and describes the druids."
+   },
+   {
+    "when": "43 CE",
+    "year": 43,
+    "text": "The Roman conquest of Britain begins."
+   },
+   {
+    "when": "c. 432",
+    "year": 432,
+    "text": "The mission of Patrick in Ireland."
+   },
+   {
+    "when": "c. 700-1100",
+    "year": 700,
+    "text": "Irish monks write down the tales of the gods."
+   },
+   {
+    "when": "1703",
+    "year": 1703,
+    "text": "Martin Martin describes the customs of the Hebrides."
+   }
+  ],
+  "territory": {
+   "around": -300,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "absences": {
+   "god": "The gods and spirits that are recorded stand on the pages of the peoples beneath this one, such as the Gauls, the Remi and the Viromandui.",
+   "festival": "The feasts that are recorded stand on the pages of the peoples beneath this one, such as the Gauls, the Viducasses and the Aedui.",
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Celts of the Hallstatt age, the Celts of the La Tène age and the Remi."
+  },
+  "covers": [
+   "hallstatt",
+   "la-tene",
+   "gauls",
+   "cisalpine-gauls",
+   "danube-celts",
+   "galatians",
+   "hispano-celts",
+   "britons",
+   "picts",
+   "welsh",
+   "north-britons",
+   "cornish",
+   "bretons",
+   "irish",
+   "scottish-gaels",
+   "manx"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    -400
+   ],
+   "recorded": "c. 500-430 BCE",
+   "sources": [
+    "hecataeus: Herodotus II.33, IV.49"
+   ],
+   "scholarship": [
+    "Cunliffe 1997",
+    "Collis 2003"
+   ],
+   "id": "ct-name",
+   "name": "The Keltoi at the source of the Danube",
+   "forms": [
+    "Keltoi",
+    "Celtae",
+    "Galatai",
+    "Galli"
+   ],
+   "kind": "tale",
+   "short": "The first notice of the Keltoi",
+   "line": "The first Greek notices of a people who called themselves Celts.",
+   "text": "Hecataeus of Miletus, about 500 BCE, named Narbonne as a Celtic town and placed the Keltoi inland from Marseille. Herodotus wrote that the Danube rises among the Celts, 'who live beyond the Pillars of Heracles and are neighbours of the Cynesians, the most westerly people of Europe'. Caesar says that the people of middle Gaul 'are called Celts in their own tongue and Gauls in ours'. Greek writers after the raid on Delphi used Galatai for the same peoples. The islanders of Britain and Ireland were never called Celts in antiquity. The name was given to them by scholars who saw, from 1707, that their languages were kin to Gaulish.",
+   "contested": "Scholars differ on where Celtic speech arose. The older view places it in the Hallstatt lands north of the Alps. Others place it on the Atlantic coasts, or in Gaul between the two.",
+   "links": []
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -800,
+    400
+   ],
+   "recorded": "2nd century BCE-1st century CE; finds from the 8th century BCE",
+   "sources": [
+    "posidonius: in Strabo IV.4.5 and Diodorus V.29",
+    "livy: XXIII.24",
+    "archaeology: Entremont, Roquepertuse, Ribemont-sur-Ancre"
+   ],
+   "scholarship": [
+    "Green 1992",
+    "Armit 2012"
+   ],
+   "place": {
+    "name": "Roquepertuse in Provence",
+    "lat": 43.527,
+    "lon": 5.287,
+    "exact": true
+   },
+   "id": "ct-heads",
+   "name": "The honoured head",
+   "line": "The head as the seat of the person, kept, displayed and carved in stone.",
+   "text": "Posidonius saw heads nailed over the doors of Gaulish houses and grew used to the sight. The heads of famous enemies were steeped in cedar oil and kept in a chest, and their owners boasted that they had refused its weight in gold. Livy tells that the Boii of Italy set the skull of a Roman consul in gold and used it as a cup in their temple. Stone pillars with niches for skulls stood at Roquepertuse and Entremont in Provence. Stone heads, often with three faces, are found from Ireland to Bohemia. In the Welsh tale the head of Brân goes on speaking to his companions for eighty-seven years.",
+   "links": [
+    "sx-roquepertuse",
+    "sx-entremont",
+    "wh-bran",
+    "by-postumius"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -800,
+    400
+   ],
+   "recorded": "2nd century BCE-1st century CE; finds from the 8th century BCE",
+   "sources": [
+    "strabo: IV.1.13",
+    "gregory: 2",
+    "archaeology: La Tène, Llyn Cerrig Bach, Duchcov, the Thames"
+   ],
+   "scholarship": [
+    "Green 1992",
+    "Armit 2012"
+   ],
+   "place": {
+    "name": "Lake Neuchâtel at La Tène",
+    "lat": 47.004,
+    "lon": 7.016,
+    "exact": true
+   },
+   "id": "ct-waters",
+   "name": "Gifts to the water",
+   "line": "Weapons, cauldrons and gold given to lakes, rivers, springs and bogs.",
+   "text": "Wherever Celtic peoples lived, treasure went into water. Swords, shields and spears by the hundred were cast from the bridges at La Tène. Two thousand brooches and rings filled a cauldron in the spring at Duchcov in Bohemia. Chariot fittings and slave chains were thrown into Llyn Cerrig Bach on Anglesey, and the finest shields of Britain come from the Thames. Strabo says that the Tectosages of Toulouse kept their gold in sacred lakes, where it was safest. Six centuries later Gregory of Tours describes country people throwing cloth, cheeses and wax into a mountain lake for three days each year. The holy wells of Ireland, Wales, Cornwall and Brittany continue the same act.",
+   "links": [
+    "le-la-tene",
+    "vt-gold",
+    "gb-helanus",
+    "bw-duchcov",
+    "or-llyn-cerrig"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -800,
+    400
+   ],
+   "recorded": "2nd century BCE-1st century CE; finds from the 8th century BCE",
+   "sources": [
+    "lucan: III.399-452",
+    "strabo: XII.5.1",
+    "inscriptions: RIG G-153 Vaison"
+   ],
+   "scholarship": [
+    "Green 1992",
+    "Armit 2012"
+   ],
+   "place": {
+    "name": "The grove near Marseille that Caesar cut down",
+    "lat": 43.35,
+    "lon": 5.45,
+    "exact": false
+   },
+   "id": "ct-nemeton",
+   "name": "The nemeton",
+   "line": "The sacred grove or enclosure, the Celtic word for a holy place.",
+   "text": "The word nemeton is found across the Celtic world. The Galatians met at Drunemeton, 'the oak sanctuary'. A Gaul of Vaison built a nemeton for the goddess Belesama and said so in Greek letters. Buxton in England was Aquae Arnemetiae, Nanterre near Paris was Nemetodurum, and in Ireland a nemed was a sacred place and a person of sacred rank. Lucan describes a grove near Marseille untouched by any axe, where the trees were sprinkled with blood, the images of the gods were rough trunks, and the priest himself feared to meet the lord of the place at noon or midnight. Excavation shows that many sanctuaries were squared enclosures of ditch and fence with a grove inside.",
+   "links": [
+    "gn-drunemeton",
+    "vc-belesama",
+    "bp-gournay"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    400
+   ],
+   "recorded": "5th century BCE-4th century CE",
+   "sources": [
+    "polybius: II.29-31",
+    "diodorus: V.27",
+    "archaeology: torcs of Snettisham, Waldalgesheim, Erstfeld, Tayac"
+   ],
+   "scholarship": [
+    "Megaw 2001",
+    "Green 1992"
+   ],
+   "id": "ct-torc",
+   "name": "The torc",
+   "kind": "object",
+   "line": "The neck ring of gold worn by gods, kings and warriors.",
+   "text": "The torc is the sign of the Celts in ancient eyes. Polybius describes the front rank of the Gauls at Telamon, naked but for gold neck rings and armlets. The Roman Manlius took his surname Torquatus from the ring he stripped from a Gaul he killed. The gods wear it too. Cernunnos holds one in his hand on the cauldron of Gundestrup and carries two on his antlers at Paris. Torcs were given to the gods, as in the hoards of Snettisham in Norfolk, and Diodorus says that gold lay openly in the temples of Gaul and no one touched it for fear of the gods. In the Irish tale the collar of the judge Morann tightened on his neck when he gave a false judgement.",
+   "links": [
+    "gl-cernunnos",
+    "ie-snettisham"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    400
+   ],
+   "recorded": "1st century BCE-4th century CE; the triads 13th-14th century",
+   "sources": [
+    "archaeology: three-faced heads of Reims and Corleck",
+    "inscriptions: to the Matres",
+    "triads",
+    "lateauthors: Lives of the Philosophers, Prologue 6"
+   ],
+   "scholarship": [
+    "Megaw 2001",
+    "Green 1992"
+   ],
+   "id": "ct-three",
+   "name": "The power of three",
+   "kind": "cosmos",
+   "line": "Gods with three faces, goddesses in threes, wisdom told in triads.",
+   "text": "Three was the number of fullness. Gods are carved with three faces at Reims and at Corleck in Ireland. The Mothers sit in threes on hundreds of stones, the bull of Paris carries three cranes, and a three-horned bull was cast in bronze across eastern Gaul. Irish goddesses come in threes: three sisters all named Brigit, three women named Macha, and the war goddesses Badb, Macha and the Morrígan. The druids, says Diogenes Laertius, taught in sayings of three parts, 'to honour the gods, to do no evil, and to practise courage'. Welsh and Irish learning kept its lore in triads until the end of the Middle Ages.",
+   "links": [
+    "gl-matres",
+    "re-tricephalus",
+    "ir-morrigan",
+    "gl-tarvos"
+   ]
+  }
+ ]
+}

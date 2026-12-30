@@ -1,0 +1,138 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "fir-maige",
+  "order": 258,
+  "name": "Fir Maige Féne",
+  "native": "Fir Maige",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 52.14,
+   "lon": -8.28
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "rite": "The magic of their ancestor, the druid Mug Ruith, is told with Mumu.",
+   "lore": "The tale of Mug Ruith is told on the page of Mumu.",
+   "god": "No god or spirit peculiar to the Fir Maige Féne is told here. The gods of their kin are told on the page of the Irish.",
+   "festival": "No feast peculiar to the Fir Maige Féne is told here. The year of their kin is told on the page of the Irish.",
+   "site": "No holy place in the land of the Fir Maige Féne is told here. Holy places of their kin are told on the page of the Irish."
+  },
+  "forms": [
+   "Fir Maige Féne"
+  ],
+  "span": "From the fifth century to the twelfth",
+  "lands": "The valley of the Blackwater round Fermoy in north Cork.",
+  "summary": "The Fir Maige Féne gave their name to Fermoy. They claimed as their ancestor the druid Mug Ruith, who won them their land by his magic when he drove the army of Cormac mac Airt out of Munster. He is told on the page of Mumu. A tract of the Middle Ages lists every family and church of their small kingdom.",
+  "witnesses": [
+   "The Siege of Knocklong.",
+   "Crichad an Chaoilli.",
+   "The genealogies."
+  ],
+  "timeline": [
+   {
+    "when": "c. 250",
+    "year": 250,
+    "text": "Mug Ruith wins the land for his descendants in the legend."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -8.45,
+      52.18
+     ],
+     [
+      -8.43,
+      52.24
+     ],
+     [
+      -8.42,
+      52.26
+     ],
+     [
+      -8.41,
+      52.27
+     ],
+     [
+      -8.33,
+      52.27
+     ],
+     [
+      -8.18,
+      52.3
+     ],
+     [
+      -8.14,
+      52.3
+     ],
+     [
+      -8.13,
+      52.27
+     ],
+     [
+      -8.07,
+      52.2
+     ],
+     [
+      -8.05,
+      52.16
+     ],
+     [
+      -8.04,
+      52.12
+     ],
+     [
+      -8.04,
+      52.06
+     ],
+     [
+      -8.06,
+      51.94
+     ],
+     [
+      -8.06,
+      51.82
+     ],
+     [
+      -8.25,
+      51.8
+     ],
+     [
+      -8.19,
+      51.89
+     ],
+     [
+      -8.32,
+      51.89
+     ],
+     [
+      -8.39,
+      51.99
+     ],
+     [
+      -8.46,
+      52.05
+     ],
+     [
+      -8.49,
+      52.08
+     ],
+     [
+      -8.48,
+      52.12
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

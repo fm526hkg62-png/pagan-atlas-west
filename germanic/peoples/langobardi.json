@@ -1,0 +1,168 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "langobardi",
+  "order": 40,
+  "name": "Langobardi on the Elbe",
+  "native": "Winnili",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 53.25,
+   "lon": 10.5
+  },
+  "years": [
+   -50,
+   400
+  ],
+  "forms": [
+   "Langobardi (Tacitus, Strabo, Velleius)",
+   "Winnili (their older name in their own tradition)",
+   "Bardengau (the district that keeps the name)"
+  ],
+  "span": "From the first reports in 5 CE to their march south in the fourth and fifth centuries",
+  "lands": "The lower Elbe, chiefly its left bank round Bardowick and Lüneburg.",
+  "summary": "Tacitus says the Langobardi are made famous by their small numbers. Ringed by many strong peoples, they are safe by fighting and not by yielding. Their own tradition, written down in Italy six centuries later, says they came from an island in the north called Scandinavia and were first named Winnili. On the shore of the mainland, in a land called Scoringa, they had to fight the Vandals, and there the goddess Frea won them a new name from her husband Godan. It is the only tale of Wodan and Frija as man and wife that a continental people has left in its own telling. Their later history in Pannonia and Italy is on the page of the Lombards.",
+  "witnesses": [
+   "Strabo VII.1.3; Velleius Paterculus II.106; Tacitus, Germania 40; Annals II.45, XI.17.",
+   "Origo gentis Langobardorum 1 (c. 670); Paul the Deacon, History of the Lombards I.1-13 (c. 790)."
+  ],
+  "timeline": [
+   {
+    "when": "5 CE",
+    "year": 5,
+    "text": "Tiberius defeats the Langobardi on the lower Elbe."
+   },
+   {
+    "when": "c. 166",
+    "year": 166,
+    "text": "Six thousand Langobardi and Obii cross the Danube."
+   },
+   {
+    "when": "c. 400-489",
+    "year": 450,
+    "text": "The people moves by stages toward the Danube."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      11.56,
+      52.84
+     ],
+     [
+      11.31,
+      52.0
+     ],
+     [
+      10.26,
+      52.97
+     ],
+     [
+      10.11,
+      53.23
+     ],
+     [
+      10.21,
+      53.42
+     ],
+     [
+      10.79,
+      53.7
+     ],
+     [
+      11.39,
+      53.17
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Langobardi on the Elbe is named in the sources. The gods of their kin are told on the page of the Suebi.",
+   "festival": "No feast of the Langobardi on the Elbe is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "rite": "No rite of the Langobardi on the Elbe is described in the sources. The rites of their kin are told on the page of the Suebi."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    -50,
+    800
+   ],
+   "recorded": "c. 670; c. 790",
+   "sources": [
+    "origo 1",
+    "paul I.7-8"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Pohl 2000",
+    "Gasparri 1983",
+    "Wolfram 1994"
+   ],
+   "id": "la-godan",
+   "name": "How Godan named the Long-beards",
+   "kind": "tale",
+   "forms": [
+    "Godan and Frea (Origo); Wotan, Guodan (Paul)",
+    "Gambara and her sons Ybor and Agio"
+   ],
+   "line": "Frea had the women of the Winnili stand at sunrise with their hair tied like beards, and Godan, asking who they were, gave them a name and with it the victory.",
+   "text": "The Winnili were led by two brothers, Ybor and Agio, and their mother Gambara, a wise woman. The Vandal leaders Ambri and Assi demanded tribute or war. Both sides prayed. The Vandals asked Godan for victory, and he answered that he would give it to those he saw first at sunrise. Gambara and her sons asked Frea, Godan's wife. She advised that the Winnili should come at dawn, and that their women should let down their hair and arrange it about their faces like beards. At first light Frea turned the bed on which her husband lay so that he faced east, and woke him. He looked out and said, 'Who are those long-beards?' Frea said, 'As you have given them a name, give them also the victory.' He did, and from that day the Winnili were the Langobardi. Paul the Deacon, a monk, repeats the story, calls it laughable and says that Godan is the one the Romans call Mercury.",
+   "quotes": [
+    {
+     "src": "origo",
+     "at": "1",
+     "lang": "Latin",
+     "orig": "Et ille aspiciens eos dixit: Qui sunt isti longibarbae? Et dixit Frea ad Godan: Sicut dedisti nomen, da illis et victoriam",
+     "en": "And he, looking at them, said: Who are those long-beards? And Frea said to Godan: As you have given a name, give them the victory also",
+     "checked": false
+    }
+   ],
+   "links": [
+    "gm-wodan",
+    "gm-frija",
+    "vd-ambri-assi",
+    "lb-origin"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    800
+   ],
+   "recorded": "5 CE; 8th century",
+   "sources": [
+    "strabo VII.1.3",
+    "archaeology: the urn fields of the lower Elbe"
+   ],
+   "scholarship": [
+    "Pohl 2000"
+   ],
+   "id": "la-bardowick",
+   "name": "Bardowick and the Bardengau",
+   "forms": [
+    "Bardenwih, Bardowick; Bardengau"
+   ],
+   "line": "The district on the lower Elbe that kept the name of the Bards after most of the people had gone.",
+   "text": "When the Langobardi went south, a part stayed. In the eighth century the land round Lüneburg was the Bardengau, and its market Bardowick, 'the place of the Bards', was the chief trading town of the Saxon border under Charlemagne. Great urn fields of the first centuries at Putensen, Darzau and Rebenstorf, where men were buried with weapons and women apart from them in fields of their own, are the cemeteries of the people Tacitus knew.",
+   "place": {
+    "name": "Bardowick",
+    "lat": 53.29,
+    "lon": 10.39,
+    "exact": false
+   },
+   "links": [
+    "la-godan",
+    "lb-origin"
+   ]
+  }
+ ]
+}

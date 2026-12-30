@@ -1,0 +1,234 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "flemings",
+  "order": 78,
+  "name": "Flemings",
+  "native": "Vlamingen",
+  "family": "Germanic",
+  "branch": "Low Franconian",
+  "centre": {
+   "lat": 51.0,
+   "lon": 3.9
+  },
+  "years": [
+   630,
+   1950
+  ],
+  "forms": [
+   "Flandrenses; Vlamingen",
+   "Suevi and Frisiones of the coast (in the Life of Eligius)"
+  ],
+  "span": "From the mission of Amandus and Eligius in the seventh century to the folk record of the nineteenth and twentieth centuries",
+  "lands": "The coast plain and the valleys of the Scheldt and the Lys, from the Zwin to the hills of Artois.",
+  "summary": "Flanders, 'the flooded land', was settled by Franks, Saxons and Frisians in the fifth to seventh centuries. About 640 Bishop Eligius of Noyon preached there to people his biographer calls Flemings, Antwerpers, Frisians and Suebi. The sermon that the Life puts in his mouth lists what they did: no work on Thursday in honour of Jupiter, dances and leaps at the solstice, lights at springs, trees and crossroads, the names of demons called on, and women who hang amber at the neck and name Minerva over the loom. Amandus was thrown into the Scheldt by the people of Ghent. The later villages told of the shape-shifter Kludde and of the little people of the dunes.",
+  "witnesses": [
+   "Life of Eligius II.3, 8, 16 (8th century, from a seventh-century base).",
+   "Life of Amandus 13 (8th century).",
+   "The Flemish collectors of the nineteenth century."
+  ],
+  "timeline": [
+   {
+    "when": "c. 630",
+    "year": 630,
+    "text": "Amandus preaches at Ghent and is thrown into the river."
+   },
+   {
+    "when": "c. 641-660",
+    "year": 650,
+    "text": "Eligius, bishop of Noyon and Tournai, preaches in Flanders."
+   }
+  ],
+  "absences": {
+   "lore": "No old account of how the Flemings pictured the world has come down. Their legends are told in the other parts of this page, and what they shared with their kin is on the page of the Germans.",
+   "site": "No holy place of the Flemings is named in the sources. The Life of Eligius speaks only of springs, trees and places where three roads meet."
+  },
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.4,
+      50.74
+     ],
+     [
+      2.6,
+      50.75
+     ],
+     [
+      2.32,
+      51.06
+     ],
+     [
+      3.4,
+      51.38
+     ],
+     [
+      3.63,
+      51.27
+     ],
+     [
+      4.01,
+      51.41
+     ],
+     [
+      4.3,
+      51.27
+     ],
+     [
+      4.24,
+      51.41
+     ],
+     [
+      4.03,
+      51.44
+     ],
+     [
+      4.28,
+      51.45
+     ],
+     [
+      4.08,
+      51.54
+     ],
+     [
+      4.23,
+      51.57
+     ],
+     [
+      4.79,
+      51.48
+     ],
+     [
+      5.53,
+      51.07
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    600,
+    800
+   ],
+   "recorded": "8th century",
+   "sources": [
+    "vitae Life of Eligius II.16"
+   ],
+   "scholarship": [
+    "Flint 1991",
+    "Hen 1995",
+    "Grimm 1835"
+   ],
+   "place": {
+    "name": "The diocese of Tournai and Noyon in Flanders",
+    "lat": 51.0,
+    "lon": 3.6,
+    "exact": false
+   },
+   "id": "fl-eligius",
+   "name": "The usages Eligius preached against",
+   "forms": [
+    "praedicatio sancti Eligii"
+   ],
+   "line": "Thursday kept holy for Jupiter, solstice dances, lights at trees and wells, and charms hung on people and cattle.",
+   "text": "The sermon is partly taken from older preachers of Gaul, and partly it speaks to the place. 'Let no Christian on the feast of Saint John or of any saint perform solstice rites or dances or leaping or devilish songs. Let no one presume to call on the names of demons, Neptune or Orcus or Diana or Minerva or the Genius. Let no one keep the day of Jupiter in idleness, neither in May nor at any time. Let no Christian make or render any devotion to the gods of the three ways, where three roads meet, to the fanes or the rocks or springs or groves or corners. Let none presume to hang amulets from the neck of man or beast. Let no woman hang amber from her neck or call upon Minerva or other ill-starred persons in weaving or dyeing. Let none shout at the eclipse of the moon.' Thursday as a day on which no spinning was done stayed a rule of German and Flemish houses for a thousand years.",
+   "links": [
+    "ui-country-rites",
+    "gm-donar",
+    "gm-sun-moon",
+    "ax-indiculus"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "folk record 19th century",
+   "sources": [
+    "dutchfolk"
+   ],
+   "scholarship": [
+    "Grimm 1835",
+    "de Cock 1921"
+   ],
+   "id": "fl-kludde",
+   "name": "Kludde",
+   "forms": [
+    "Kludde, Kleure; Osschaert (in the Waasland); Lodder"
+   ],
+   "line": "A night spirit of Brabant and Flanders that takes the shape of a black dog, a horse, a tree or a blue flame and leaps on the back of the late walker.",
+   "text": "Kludde waits at bridges and hollow ways. He comes as a great black dog with a chain, as a lean horse that offers its back and then runs into the river, as a tree that grows to the clouds, or as two blue flames dancing ahead, and he calls his own name, 'Kludde, Kludde!' He jumps on a man's shoulders and grows heavier at each step until the victim falls at his own door. In the Waasland the same being is Osschaert, who could be laid by a priest for ninety-nine years on the sea shore. He is the Flemish form of the being that rides men, the Alp and the mare of the wider Germanic world.",
+   "links": [
+    "gm-elves",
+    "ga-alp",
+    "dh-kabouter"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "from 1393",
+   "sources": [
+    "dutchfolk"
+   ],
+   "scholarship": [
+    "de Cock 1921"
+   ],
+   "id": "fl-tonnekensbrand",
+   "name": "The barrel fire of Geraardsbergen",
+   "forms": [
+    "Krakelingen en Tonnekensbrand; Walmke Brand"
+   ],
+   "line": "At the end of winter the town climbs its hill, drinks wine with a live fish in it, throws ring loaves to the crowd and lights a barrel of pitch at dusk.",
+   "when": "A Sunday at the end of February; until 1960 the first Sunday of Lent",
+   "text": "On the Oudenberg above Geraardsbergen the dean and the aldermen drink from a silver cup in which a small live fish swims, and then throw ten thousand ring-shaped rolls, the krakelingen, into the crowd. One holds a gold token. At nightfall a wooden barrel filled with pitch is burnt on the summit, and the villages around answer with fires of their own, called Walmke Brand. People carry burning torches down into the town. The town accounts name the cost of the barrel fire in 1393, and the fish in the wine is first described in 1599. The fire on the height at winter's end and the bread scattered for luck are of a kind with the Spark Sunday fires of the Eifel and the wheel fires of the Moselle.",
+   "place": {
+    "name": "The Oudenberg, Geraardsbergen",
+    "lat": 50.772,
+    "lon": 3.888,
+    "exact": true
+   },
+   "links": [
+    "ga-spark-sunday",
+    "dh-paasvuur"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "folk record 19th century",
+   "sources": [
+    "dutchfolk"
+   ],
+   "scholarship": [
+    "de Cock 1921"
+   ],
+   "id": "fl-lange-wapper",
+   "name": "Lange Wapper and the nekker",
+   "forms": [
+    "Lange Wapper ('long strider'; Antwerp)",
+    "nekker, nikker (the water spirit)"
+   ],
+   "line": "The water spirit of Antwerp who can grow as tall as the houses, and the nekker who sighs under the bridges.",
+   "text": "Lange Wapper lived in the canals and by the Scheldt. He could make himself so small that he hid in a child's cradle and so tall that he looked in at the upper windows and stepped from one bank to the other. He walked behind drunkards on stilts of his own legs, cheated at dice, took the shape of a baby to be picked up and then grew heavy, and feared only the image of the Virgin, so that the people of Antwerp set one on every corner. The nekker of the Flemish rivers is the older spirit of the same kind. He groans from the water before someone drowns and pulls down those who bathe after sunset.",
+   "links": [
+    "ga-nix",
+    "fl-kludde"
+   ]
+  }
+ ]
+}

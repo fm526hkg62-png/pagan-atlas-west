@@ -1,0 +1,288 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "iceni",
+  "order": 139,
+  "name": "Iceni",
+  "native": "Iceni",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 52.6,
+   "lon": 1.0
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "absences": {
+   "rite": "Dio describes the rites of Boudica's host: the omen of the running hare, the prayer with raised hand, and after the victories the sacrifices and feasting in the groves. They are told under Andraste.",
+   "festival": "No feast of the Iceni has an entry of its own. See the other headings of this page.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "forms": [
+   "Iceni (Tacitus)",
+   "Ecen (their coins)",
+   "Cenimagni (Caesar, as many hold)",
+   "Venta Icenorum (Caistor St Edmund)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "Norfolk, north Suffolk and the edge of the Fens.",
+  "summary": "The Iceni kept their kings as allies of Rome after the conquest. When King Prasutagus died in the year 60 the Romans seized his kingdom, flogged his widow Boudica and raped his daughters. She raised the Iceni and Trinovantes, destroyed Colchester, London and St Albans, and came close to driving Rome from Britain. Before battle she called on the goddess Andraste. In the generations before her the Iceni had buried in one field in Norfolk the greatest treasure of gold torcs ever found.",
+  "witnesses": [
+   "Tacitus, Annals XII.31, XIV.31-37 and Agricola 16.",
+   "Cassius Dio LXII.1-12.",
+   "The hoards of Snettisham; excavations at Thetford."
+  ],
+  "timeline": [
+   {
+    "when": "47 CE",
+    "year": 47,
+    "text": "The Iceni rise when ordered to disarm."
+   },
+   {
+    "when": "60-61",
+    "year": 60,
+    "text": "The rising of Boudica."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      0.29,
+      52.27
+     ],
+     [
+      0.23,
+      52.38
+     ],
+     [
+      0.16,
+      52.59
+     ],
+     [
+      0.11,
+      52.65
+     ],
+     [
+      0.1,
+      52.69
+     ],
+     [
+      0.09,
+      52.78
+     ],
+     [
+      0.09,
+      52.86
+     ],
+     [
+      0.38,
+      52.77
+     ],
+     [
+      0.52,
+      52.96
+     ],
+     [
+      1.01,
+      52.96
+     ],
+     [
+      0.97,
+      52.97
+     ],
+     [
+      1.4,
+      52.89
+     ],
+     [
+      1.7,
+      52.73
+     ],
+     [
+      1.77,
+      52.49
+     ],
+     [
+      1.67,
+      52.34
+     ],
+     [
+      1.33,
+      52.35
+     ],
+     [
+      1.15,
+      52.34
+     ],
+     [
+      1.11,
+      52.33
+     ],
+     [
+      1.04,
+      52.33
+     ],
+     [
+      0.92,
+      52.29
+     ],
+     [
+      0.81,
+      52.26
+     ],
+     [
+      0.61,
+      52.17
+     ],
+     [
+      0.43,
+      52.14
+     ],
+     [
+      0.41,
+      52.14
+     ],
+     [
+      0.37,
+      52.18
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    60,
+    61
+   ],
+   "recorded": "c. 220, of the year 60",
+   "sources": [
+    "dio: LXII.6-7"
+   ],
+   "scholarship": [
+    "Ross 1967",
+    "Aldhouse-Green 2006"
+   ],
+   "place": {
+    "name": "The grove of Andraste; the place is not known",
+    "lat": 52.45,
+    "lon": 0.8,
+    "exact": false
+   },
+   "id": "ie-andraste",
+   "name": "Andraste",
+   "forms": [
+    "Andraste",
+    "Andate"
+   ],
+   "line": "The goddess of victory to whom Boudica prayed.",
+   "text": "Cassius Dio tells that Boudica, tall, with a great mass of tawny hair to her hips and a gold torc, spoke to her army spear in hand. Then she let a hare run from the fold of her dress, and when it ran on the lucky side the host shouted for joy. She raised her hand to heaven and said, 'I thank you, Andraste, and call on you as woman speaking to woman. I pray you for victory and safety and freedom.' After the taking of the Roman towns the Britons held sacrifices and feasts 'in their holy places, and above all in the grove of Andate, for so they name Victory, and they honoured her most exceedingly'. Dio says that captives were put to death there with great cruelty. Her name is often read 'the unconquered', though Dio himself says that it is their word for Victory.",
+   "links": [
+    "bi-taboo",
+    "vc-andarta",
+    "bm-tutela"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -150,
+    60
+   ],
+   "recorded": "2nd century BCE-1st century CE",
+   "sources": [
+    "archaeology: Snettisham, Ken Hill"
+   ],
+   "scholarship": [
+    "Stead 1991",
+    "Joy and Farley 2024"
+   ],
+   "place": {
+    "name": "Ken Hill at Snettisham",
+    "lat": 52.868,
+    "lon": 0.497,
+    "exact": true
+   },
+   "id": "ie-snettisham",
+   "name": "The torcs of Snettisham",
+   "line": "A hilltop field where at least fourteen hoards of gold and silver neck rings were buried.",
+   "text": "On Ken Hill, looking over the Wash, ploughing in 1948 turned up the first of the Snettisham hoards. At least fourteen have followed, packed into small pits, some in two layers with the finer pieces below. They hold about 175 whole torcs and the pieces of many more, twenty kilos of silver and fifteen of gold. The Great Torc is of sixty-four gold wires twisted in eight ropes, with hollow ends chased in swirling relief. The pits lay inside a ditched enclosure of eight hectares with no houses. It was the treasury of a people, laid in the ground on holy land, and whether for the gods alone or for safe keeping under their eye cannot be told.",
+   "links": [
+    "ct-torc",
+    "vt-gold"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    40,
+    61
+   ],
+   "recorded": "Excavated 1980-1982",
+   "sources": [
+    "archaeology: Thetford, Fison Way"
+   ],
+   "scholarship": [
+    "Stead 1991",
+    "Joy and Farley 2024"
+   ],
+   "place": {
+    "name": "Fison Way at Thetford",
+    "lat": 52.428,
+    "lon": 0.745,
+    "exact": true
+   },
+   "id": "ie-thetford",
+   "name": "The enclosure of Fison Way at Thetford",
+   "line": "A great timber precinct of the time of Boudica, with a grove of posts.",
+   "text": "On Gallows Hill at Thetford a square enclosure of four and a half hectares was laid out about the time of the conquest. Between its inner and outer ditches stood nine rows of close-set posts, thousands of them, like an artificial forest. Inside were three round timber buildings, the middle one of two storeys, and almost no rubbish of daily life. It was taken down in good order about the year 61, after the defeat of Boudica. It is held to have been the ceremonial centre of the Iceni in her time, a grove built by hand. In the fourth century a treasure of gold rings and silver spoons for the god Faunus was buried on the same hill.",
+   "links": [
+    "ct-nemeton"
+   ],
+   "short": "Thetford"
+  },
+  {
+   "cat": "god",
+   "years": [
+    350,
+    400
+   ],
+   "recorded": "4th century",
+   "sources": [
+    "archaeology: the Thetford treasure"
+   ],
+   "scholarship": [
+    "Green 1986"
+   ],
+   "place": {
+    "name": "Thetford",
+    "lat": 52.428,
+    "lon": 0.745,
+    "exact": true
+   },
+   "id": "ie-faunus",
+   "name": "Faunus with British names",
+   "forms": [
+    "Faunus Medugenus",
+    "Faunus Ausecus",
+    "Faunus Narius",
+    "Faunus Blotugus"
+   ],
+   "short": "Faunus of Thetford",
+   "line": "Silver spoons that call the woodland god 'mead-born' and by other native names.",
+   "text": "The Thetford treasure, found in 1979, was hidden at the end of the fourth century. With its gold rings were thirty-three silver spoons, and many of them name the god Faunus with a native by-name: Medugenus, 'mead-born', Ausecus, 'long-eared', Narius, Andicrose, Blotugus and others. It seems that a company met to feast in honour of the old woodland god, when the empire was already Christian, and called him by names of the land.",
+   "links": [
+    "ie-andraste"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "arvii",
+  "order": 236,
+  "name": "Arvii",
+  "native": "Arvii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 48.05,
+   "lon": -0.35
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Arvii (Ptolemy)",
+   "Vagoritum (their town)"
+  ],
+  "span": "First to third century",
+  "lands": "The valley of the Erve in lower Maine.",
+  "summary": "The Arvii were a small people between the Diablintes and the Cenomani. Ptolemy names them and their town Vagoritum. The river Erve keeps their name.",
+  "witnesses": [
+   "Ptolemy, Geography II.8."
+  ],
+  "timeline": [
+   {
+    "when": "c. 150",
+    "year": 150,
+    "text": "Ptolemy names the Arvii and Vagoritum."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.35,
+      47.69
+     ],
+     [
+      -0.7,
+      47.77
+     ],
+     [
+      -0.8,
+      47.91
+     ],
+     [
+      -0.77,
+      47.95
+     ],
+     [
+      -0.62,
+      48.08
+     ],
+     [
+      -0.53,
+      48.13
+     ],
+     [
+      -0.42,
+      48.15
+     ],
+     [
+      -0.25,
+      48.26
+     ],
+     [
+      -0.22,
+      48.28
+     ],
+     [
+      -0.09,
+      48.22
+     ],
+     [
+      -0.06,
+      48.19
+     ],
+     [
+      -0.04,
+      48.15
+     ],
+     [
+      -0.04,
+      48.11
+     ],
+     [
+      -0.06,
+      47.99
+     ],
+     [
+      -0.08,
+      47.79
+     ],
+     [
+      -0.09,
+      47.73
+     ],
+     [
+      -0.11,
+      47.69
+     ],
+     [
+      -0.14,
+      47.66
+     ],
+     [
+      -0.17,
+      47.65
+     ],
+     [
+      -0.24,
+      47.65
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Arvii is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Arvii is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Arvii is told here. Holy places of their kin are told on the page of the Armorican peoples.",
+   "rite": "No rite peculiar to the Arvii is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Arvii is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

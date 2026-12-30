@@ -1,0 +1,377 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "boii",
+  "order": 108,
+  "name": "Boii",
+  "native": "Boii",
+  "family": "Celtic",
+  "branch": "Eastern Celtic",
+  "centre": {
+   "lat": 49.9,
+   "lon": 14.4
+  },
+  "years": [
+   -400,
+   -40
+  ],
+  "forms": [
+   "Boii (Caesar, Strabo, Tacitus)",
+   "Boiohaemum, 'the home of the Boii' (Bohemia)"
+  ],
+  "span": "From the fifth century BCE to their destruction about 40 BCE",
+  "lands": "Bohemia and Moravia, and in their last years the plain round Bratislava and Lake Neusiedl.",
+  "summary": "The Boii gave their name to Bohemia. 'The name Boihaemum still remains,' Tacitus writes, 'and marks the old memory of the place, though the inhabitants are changed.' They held the country for four centuries, built great towns at Závist and Stradonice, struck gold coins in the shape of a shell, and drove off the Cimbri. About 60 BCE they moved south to the Danube, where the Dacian king Burebista destroyed them, and their empty land was called the Boian desert. The Marcomanni, and later the Czechs, lived in their country.",
+  "witnesses": [
+   "Strabo VII.1.5, VII.2.2, VII.3.11.",
+   "Tacitus, Germania 28 and 42.",
+   "Caesar, Gallic War I.5.",
+   "Excavations at Duchcov, Závist, Mšecké Žehrovice and Stradonice."
+  ],
+  "timeline": [
+   {
+    "when": "c. 400 BCE",
+    "year": -400,
+    "text": "Celtic graves with swords appear across Bohemia."
+   },
+   {
+    "when": "c. 114 BCE",
+    "year": -114,
+    "text": "The Boii repel the Cimbri in the Hercynian forest."
+   },
+   {
+    "when": "c. 60 BCE",
+    "year": -60,
+    "text": "The Boii besiege Noreia; part join the Helvetii."
+   },
+   {
+    "when": "between about 60 and 40 BCE",
+    "year": -50,
+    "text": "Burebista defeats the Boii and Taurisci."
+   }
+  ],
+  "territory": {
+   "around": -100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      12.95,
+      50.55
+     ],
+     [
+      13.2,
+      50.64
+     ],
+     [
+      13.49,
+      50.73
+     ],
+     [
+      13.81,
+      50.82
+     ],
+     [
+      14.13,
+      50.88
+     ],
+     [
+      14.44,
+      50.9
+     ],
+     [
+      14.75,
+      50.89
+     ],
+     [
+      15.05,
+      50.86
+     ],
+     [
+      15.33,
+      50.8
+     ],
+     [
+      15.59,
+      50.72
+     ],
+     [
+      15.84,
+      50.61
+     ],
+     [
+      16.06,
+      50.49
+     ],
+     [
+      16.26,
+      50.36
+     ],
+     [
+      16.42,
+      50.22
+     ],
+     [
+      16.55,
+      50.08
+     ],
+     [
+      16.65,
+      49.92
+     ],
+     [
+      16.68,
+      49.77
+     ],
+     [
+      16.62,
+      49.61
+     ],
+     [
+      16.5,
+      49.44
+     ],
+     [
+      16.3,
+      49.26
+     ],
+     [
+      16.07,
+      49.11
+     ],
+     [
+      15.82,
+      48.99
+     ],
+     [
+      15.55,
+      48.89
+     ],
+     [
+      15.25,
+      48.81
+     ],
+     [
+      14.96,
+      48.76
+     ],
+     [
+      14.69,
+      48.73
+     ],
+     [
+      14.43,
+      48.72
+     ],
+     [
+      14.18,
+      48.73
+     ],
+     [
+      13.93,
+      48.77
+     ],
+     [
+      13.69,
+      48.85
+     ],
+     [
+      13.46,
+      48.96
+     ],
+     [
+      13.24,
+      49.09
+     ],
+     [
+      13.03,
+      49.25
+     ],
+     [
+      12.84,
+      49.43
+     ],
+     [
+      12.68,
+      49.64
+     ],
+     [
+      12.53,
+      49.86
+     ],
+     [
+      12.46,
+      50.06
+     ],
+     [
+      12.47,
+      50.22
+     ],
+     [
+      12.56,
+      50.35
+     ],
+     [
+      12.74,
+      50.45
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Boii has an entry of its own. What is known of their gods stands under the other headings of this page.",
+   "festival": "No feast of the Boii has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Boii has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Celtic peoples.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Celtic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -350,
+    -250
+   ],
+   "recorded": "Found 1882",
+   "scholarship": [
+    "Venclová 1998",
+    "Megaw 2001",
+    "Kruta 2000"
+   ],
+   "id": "bw-duchcov",
+   "name": "The Giant's Spring at Duchcov",
+   "place": {
+    "name": "The Giant's Spring at Lahošť near Duchcov",
+    "lat": 50.616,
+    "lon": 13.762,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Duchcov"
+   ],
+   "line": "A bronze cauldron filled with two thousand brooches and rings, sunk in a hot spring.",
+   "text": "In 1882 workmen deepening a thermal spring under the Ore Mountains found a bronze cauldron packed with small ornaments. There were some 850 brooches, 650 bracelets and a hundred finger rings, perhaps 2,500 pieces when it was complete, nearly all of bronze and nearly all the jewellery of women. The brooches are of the kind now named after the place and date the gift to the late fourth century BCE. It is held to be an offering to the goddess of the healing water, made by many women together, or the dedication of a whole community before a journey.",
+   "links": [
+    "ct-waters"
+   ],
+   "short": "Duchcov"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -250,
+    -150
+   ],
+   "recorded": "Found 1943",
+   "scholarship": [
+    "Venclová 1998",
+    "Megaw 2001",
+    "Kruta 2000"
+   ],
+   "id": "bw-msecke",
+   "name": "The stone head of Mšecké Žehrovice",
+   "place": {
+    "name": "Mšecké Žehrovice",
+    "lat": 50.18,
+    "lon": 13.925,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Mšecké Žehrovice"
+   ],
+   "line": "The head of a hero or god with torc and curled moustache, from a squared enclosure in Bohemia.",
+   "text": "A head of soft local stone, twenty-three centimetres high, was found broken in a pit beside a ditched enclosure of two hectares. The face has staring eyes, brows and moustache that end in tight curls, and hair brushed back in ridges, shaved high over the forehead as the druids of Ireland were later said to wear it. A thick torc with buffer ends is at the neck. It had been smashed on purpose. Inside the enclosure stood a timber building with a porch. The head is the best-known face of the La Tène world and shows a great man of the Boii, a god or a priest.",
+   "links": [
+    "ct-heads",
+    "ct-torc",
+    "vh-schanzen"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -550,
+    -380
+   ],
+   "recorded": "Excavated 1963-1989",
+   "scholarship": [
+    "Venclová 1998",
+    "Megaw 2001",
+    "Kruta 2000"
+   ],
+   "id": "bw-zavist",
+   "name": "The acropolis of Závist",
+   "place": {
+    "name": "Závist above the Vltava",
+    "lat": 49.962,
+    "lon": 14.401,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Závist"
+   ],
+   "line": "A summit crowned with stone platforms and altars, the oldest monumental sanctuary of the Celts.",
+   "text": "On the highest point of Závist, south of Prague, the summit was cut off by a ditch four metres deep in the sixth century BCE. Within it rose stone platforms faced with dry walling, the largest twenty-seven metres long and four high, with a triangular altar and a sunken court, all rebuilt several times and burned about 380 BCE. Nothing like it is known north of the Alps at that time, and its builders had seen the temples of the south. Three centuries later the hill became the greatest fortified town of the Boii, 170 hectares within nine kilometres of rampart.",
+   "links": []
+  },
+  {
+   "cat": "site",
+   "years": [
+    -300,
+    -200
+   ],
+   "recorded": "3rd century BCE",
+   "sources": [
+    "archaeology: Libenice"
+   ],
+   "scholarship": [
+    "Venclová 1998"
+   ],
+   "place": {
+    "name": "Libenice near Kolín",
+    "lat": 49.99,
+    "lon": 15.24,
+    "exact": false
+   },
+   "id": "bw-libenice",
+   "name": "Libenice",
+   "line": "A long ditched enclosure with a standing stone and a woman's grave.",
+   "text": "At Libenice near Kolín a ditched enclosure some eighty metres long had at one end a sunken holy place with a standing stone, post holes in which two bronze torcs lay, and pits. In the middle was the grave of a woman with her rich ornaments. The first excavators read her as a priestess buried in her sanctuary. Others see a burial enclosure of a noble family.",
+   "contested": "Whether the enclosure was a sanctuary served by the woman buried in it, or a grave precinct, is not agreed.",
+   "links": [
+    "bw-zavist"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -300,
+    -100
+   ],
+   "recorded": "3rd-2nd century BCE",
+   "sources": [
+    "archaeology: Roseldorf"
+   ],
+   "scholarship": [
+    "Holzer 2009"
+   ],
+   "place": {
+    "name": "The Sandberg at Roseldorf",
+    "lat": 48.64,
+    "lon": 15.92,
+    "exact": false
+   },
+   "id": "bw-roseldorf",
+   "name": "The sanctuaries of Roseldorf",
+   "line": "A great Celtic town with several ditched holy places.",
+   "text": "On the Sandberg at Roseldorf in Lower Austria lay the largest Celtic settlement of the country, a town of the third and second centuries BCE with a mint. Within it stood several square sanctuaries, each ringed by a ditch. The ditches held the bones of beasts and of people, broken and bent weapons, pieces of chariots and horse gear, and antlers. They are of the same kind as the sanctuary of Gournay in the land of the Bellovaci, far to the west. The town lay south of the Boian heartland, in country the Boii held on the Danube.",
+   "links": [
+    "bw-zavist",
+    "bp-gournay"
+   ],
+   "short": "Roseldorf"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "arosaete",
+  "order": 125,
+  "name": "Arosæte",
+  "native": "Arosæte",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 52.22,
+   "lon": -1.87
+  },
+  "years": [
+   550,
+   800
+  ],
+  "forms": [
+   "Arosætna (Tribal Hidage)",
+   "Arosæte ('dwellers on the Arrow')"
+  ],
+  "span": "Named in the Tribal Hidage of the seventh or eighth century",
+  "lands": "The valley of the Warwickshire Arrow round Alcester.",
+  "summary": "The Arrow dwellers, six hundred hides, were a small people on the river Arrow between the Hwicce and the Mercians. Alcester, an old Roman town, was their centre. The later Life of Saint Ecgwine, written at Evesham in the twelfth century, tells that he preached to the hard-hearted people of Alcester, a town of smiths, who drowned his words by hammering on their anvils, and that the town was overthrown. Arrowfield Top, a few miles north, bears the name of a hearg.",
+  "witnesses": [
+   "The Tribal Hidage; Dominic of Evesham's Life of Ecgwine (c. 1130)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 700",
+    "year": 700,
+    "text": "Ecgwine preaches at Alcester."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.81,
+      52.15
+     ],
+     [
+      -1.88,
+      52.13
+     ],
+     [
+      -2.05,
+      52.22
+     ],
+     [
+      -2.12,
+      52.4
+     ],
+     [
+      -1.77,
+      52.36
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Arrow dwellers is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Arrow dwellers is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "site": "No holy place of the Arrow dwellers is named in the sources. Holy places of their kin are told on the page of the Anglo-Saxons and English.",
+   "rite": "No rite of the Arrow dwellers is described in the sources. The rites of their kin are told on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    600,
+    720
+   ],
+   "recorded": "c. 1130",
+   "sources": [
+    "evesham"
+   ],
+   "scholarship": [
+    "Sims-Williams 1990"
+   ],
+   "id": "as-smiths",
+   "name": "The smiths of Alcester",
+   "kind": "tale",
+   "forms": [
+    "Alencestre"
+   ],
+   "line": "The smiths of the town beat their anvils to drown the bishop's preaching, and their craft never prospered there again.",
+   "text": "The later form of Ecgwine's legend says that Alcester was a royal town, rich and wooded, and that its people were 'given to luxury and greed' and most of them were smiths. When the bishop preached, they struck their anvils with their hammers so that he could not be heard. He called down a judgement. The town was overthrown, and afterwards no smith could ply his trade there without failing. Smiths stand close to the old powers in Germanic belief, as Weland does, and the tale sets the makers of iron against the bringer of the new word.",
+   "place": {
+    "name": "Alcester",
+    "lat": 52.215,
+    "lon": -1.87,
+    "exact": false
+   },
+   "links": [
+    "ao-weland"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "pictones",
+  "order": 36,
+  "name": "Pictones",
+  "native": "Pictones",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 46.6,
+   "lon": -0.2
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Pictones; Pictavi (Caesar, Ptolemy)",
+   "Lemonum (Poitiers)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "Poitou, from the Loire to the marshes of the Sèvre and inland to the Vienne.",
+  "summary": "The Pictones built ships for Caesar and their chief Duratius stayed loyal to him. Their country has left a standing stone with a Gaulish inscription, a great sanctuary of healing in the woods at Sanxay, and a Mercury with a native name at Poitiers.",
+  "witnesses": [
+   "Caesar, Gallic War III.11, VIII.26.",
+   "The inscription of Vieux-Poitiers.",
+   "Excavations at Sanxay."
+  ],
+  "timeline": [
+   {
+    "when": "56 BCE",
+    "year": -56,
+    "text": "The Pictones supply ships against the Veneti."
+   },
+   {
+    "when": "51 BCE",
+    "year": -51,
+    "text": "Duratius is besieged in Lemonum."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.14,
+      45.97
+     ],
+     [
+      -0.2,
+      45.98
+     ],
+     [
+      -0.25,
+      46.02
+     ],
+     [
+      -0.33,
+      46.11
+     ],
+     [
+      -0.37,
+      46.15
+     ],
+     [
+      -0.53,
+      46.24
+     ],
+     [
+      -0.57,
+      46.27
+     ],
+     [
+      -0.66,
+      46.37
+     ],
+     [
+      -0.76,
+      46.43
+     ],
+     [
+      -0.82,
+      46.46
+     ],
+     [
+      -0.89,
+      46.46
+     ],
+     [
+      -0.96,
+      46.44
+     ],
+     [
+      -1.05,
+      46.4
+     ],
+     [
+      -1.16,
+      46.33
+     ],
+     [
+      -1.24,
+      46.3
+     ],
+     [
+      -1.29,
+      46.3
+     ],
+     [
+      -1.39,
+      46.35
+     ],
+     [
+      -1.52,
+      46.57
+     ],
+     [
+      -1.5,
+      46.59
+     ],
+     [
+      -1.46,
+      46.62
+     ],
+     [
+      -1.41,
+      46.64
+     ],
+     [
+      -1.34,
+      46.64
+     ],
+     [
+      -1.13,
+      46.64
+     ],
+     [
+      -1.05,
+      46.64
+     ],
+     [
+      -0.99,
+      46.66
+     ],
+     [
+      -0.97,
+      46.7
+     ],
+     [
+      -1.01,
+      46.83
+     ],
+     [
+      -1.27,
+      46.9
+     ],
+     [
+      -1.42,
+      46.95
+     ],
+     [
+      -1.43,
+      46.98
+     ],
+     [
+      -1.44,
+      47.01
+     ],
+     [
+      -1.43,
+      47.06
+     ],
+     [
+      -1.42,
+      47.17
+     ],
+     [
+      -1.4,
+      47.23
+     ],
+     [
+      -1.39,
+      47.26
+     ],
+     [
+      -1.37,
+      47.27
+     ],
+     [
+      -1.33,
+      47.28
+     ],
+     [
+      -1.23,
+      47.28
+     ],
+     [
+      -1.15,
+      47.27
+     ],
+     [
+      -1.12,
+      47.25
+     ],
+     [
+      -1.11,
+      47.23
+     ],
+     [
+      -1.07,
+      47.22
+     ],
+     [
+      -1.02,
+      47.23
+     ],
+     [
+      -0.88,
+      47.3
+     ],
+     [
+      -0.81,
+      47.32
+     ],
+     [
+      -0.75,
+      47.32
+     ],
+     [
+      -0.69,
+      47.29
+     ],
+     [
+      -0.6,
+      47.21
+     ],
+     [
+      -0.56,
+      47.19
+     ],
+     [
+      -0.53,
+      47.17
+     ],
+     [
+      -0.43,
+      47.17
+     ],
+     [
+      -0.38,
+      47.13
+     ],
+     [
+      -0.3,
+      47.04
+     ],
+     [
+      -0.25,
+      47.0
+     ],
+     [
+      -0.19,
+      46.97
+     ],
+     [
+      -0.12,
+      46.95
+     ],
+     [
+      -0.03,
+      46.93
+     ],
+     [
+      0.04,
+      46.94
+     ],
+     [
+      0.11,
+      46.97
+     ],
+     [
+      0.17,
+      47.01
+     ],
+     [
+      0.28,
+      47.12
+     ],
+     [
+      0.32,
+      47.15
+     ],
+     [
+      0.35,
+      47.16
+     ],
+     [
+      0.41,
+      47.14
+     ],
+     [
+      0.54,
+      47.08
+     ],
+     [
+      0.6,
+      47.03
+     ],
+     [
+      0.67,
+      46.96
+     ],
+     [
+      0.85,
+      46.75
+     ],
+     [
+      0.96,
+      46.6
+     ],
+     [
+      0.98,
+      46.56
+     ],
+     [
+      0.96,
+      46.51
+     ],
+     [
+      0.9,
+      46.43
+     ],
+     [
+      0.88,
+      46.38
+     ],
+     [
+      0.87,
+      46.36
+     ],
+     [
+      0.79,
+      46.25
+     ],
+     [
+      0.61,
+      46.05
+     ],
+     [
+      0.52,
+      45.98
+     ],
+     [
+      0.43,
+      45.94
+     ],
+     [
+      0.35,
+      45.93
+     ],
+     [
+      0.28,
+      45.96
+     ],
+     [
+      0.2,
+      45.98
+     ],
+     [
+      0.12,
+      45.98
+     ],
+     [
+      0.04,
+      45.98
+     ],
+     [
+      -0.06,
+      45.97
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Pictones has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "scholarship": [
+    "Duval 1976",
+    "Lambert 1994"
+   ],
+   "id": "pt-sanxay",
+   "name": "The sanctuary of Sanxay",
+   "place": {
+    "name": "Sanxay",
+    "lat": 46.495,
+    "lon": -0.006,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Sanxay"
+   ],
+   "line": "A country sanctuary with an eight-sided temple, baths and a theatre for six thousand.",
+   "text": "In a wooded valley of the Vonne, far from any town, stood a temple in the form of a Greek cross with an eight-sided inner room, where water rose in the middle of the floor. A long avenue joined it to a bath house, and a theatre on the opposite slope held some 6,500 people. Hostels stood round about. The sick and the devout of the Pictones gathered here in the first to fourth centuries. Fragments of inscriptions name Apollo and Mercury, and the Gaulish names under which they were known here are lost.",
+   "links": []
+  },
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "scholarship": [
+    "Duval 1976",
+    "Lambert 1994"
+   ],
+   "id": "pt-menhir",
+   "name": "The standing stone of Vieux-Poitiers",
+   "place": {
+    "name": "Vieux-Poitiers at Naintré",
+    "lat": 46.776,
+    "lon": 0.497,
+    "exact": true
+   },
+   "sources": [
+    "gaulish: RIG L-3"
+   ],
+   "line": "A menhir with a dedication cut in Gaulish.",
+   "text": "Near the meeting of the Clain and the Vienne a rough standing stone nearly three metres high bears three lines in Latin letters: Ratin brivatiom Frontu Tarbetisonios ieuru. It is read 'Frontu son of Tarbetisonos dedicated the rampart of the people of Briva', or 'the mound of the bridge-dwellers'. The verb ieuru, 'dedicated', is the same that Gauls used on altars to their gods. A stone of the old kind was chosen to carry a gift made to the community and its protectors.",
+   "short": "Vieux-Poitiers",
+   "links": []
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: CIL XIII 1125 Poitiers"
+   ],
+   "scholarship": [
+    "Duval 1976"
+   ],
+   "id": "pt-adsmerius",
+   "name": "Mercury Adsmerius",
+   "forms": [
+    "Adsmerius",
+    "Atesmerius"
+   ],
+   "line": "Mercury 'the provider', honoured at Poitiers.",
+   "text": "An altar from Poitiers is dedicated 'to the god Mercury Adsmerius'. The name holds the root smer-, 'to provide', which is also in Rosmerta and Smertrios. At Meaux the same god is Atesmerius, and a goddess Atesmerta is known from the Haute-Marne. He is the giver of shares, the god who sees that each has his portion.",
+   "links": [
+    "gl-rosmerta",
+    "gl-smertrios"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    200,
+    400
+   ],
+   "recorded": "3rd-4th century",
+   "sources": [
+    "gaulish: RIG L-103 Rom"
+   ],
+   "scholarship": [
+    "Lambert 1994"
+   ],
+   "place": {
+    "name": "Rom",
+    "lat": 46.293,
+    "lon": 0.117,
+    "exact": true
+   },
+   "id": "pt-rom",
+   "name": "The lead tablet of Rom",
+   "line": "A prayer or spell in Latin and Gaulish, dropped into a well.",
+   "text": "From a well at Rom, the Roman Rauranum, came a lead tablet written on both sides in a hard mixture of Latin and Gaulish. It was found in 1887. It is read as a prayer or a spell and names powers of the well. Like the tablets of Chamalières and the Larzac, it was given to the water to carry below.",
+   "links": [
+    "av-tablet",
+    "rt-larzac"
+   ]
+  }
+ ]
+}

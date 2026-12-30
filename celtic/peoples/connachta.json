@@ -1,0 +1,675 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "connachta",
+  "order": 205,
+  "name": "Connachta",
+  "native": "Connachta",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 53.75,
+   "lon": -8.7
+  },
+  "years": [
+   -100,
+   1200
+  ],
+  "absences": {
+   "festival": "The climb of Croagh Patrick at the harvest feast and the Samain of Cruachan are told under Sacred Sites.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Irish."
+  },
+  "forms": [
+   "Connachta (Old Irish, 'the descendants of Conn')",
+   "Connacht",
+   "Cóiced Ól nÉcmacht (the old name of the province)",
+   "Uí Briúin; Uí Fiachrach (ruling kindreds)"
+  ],
+  "span": "From the Iron Age to the Norman conquest of Connacht in 1235",
+  "lands": "Ireland west of the Shannon: Roscommon, Mayo, Sligo and Galway.",
+  "summary": "The Connachta are the kindred of Conn of the Hundred Battles, from whom the kings of the west and the Uí Néill both descend. Their royal place is Cruachan on the plain of Roscommon, the seat of Queen Medb in the sagas and the site of a cave that was called the gate of hell. On their western shore stands the holy mountain of Croagh Patrick, and in Sligo the plain of the gods' great battle and the cairn of Medb on Knocknarea.",
+  "witnesses": [
+   "The Táin and the Connacht tales.",
+   "The Dindshenchas.",
+   "Tírechán, about 690.",
+   "Survey and excavation at Rathcroghan."
+  ],
+  "timeline": [
+   {
+    "when": "c. 100 BCE-100 CE",
+    "year": -100,
+    "text": "The age of Medb and Ailill in the sagas."
+   },
+   {
+    "when": "c. 441",
+    "year": 441,
+    "text": "Patrick fasts on the mountain according to Tírechán."
+   },
+   {
+    "when": "1235",
+    "year": 1235,
+    "text": "The Normans conquer Connacht."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -8.48,
+      53.87
+     ],
+     [
+      -8.38,
+      53.93
+     ],
+     [
+      -8.38,
+      53.94
+     ],
+     [
+      -8.38,
+      54.08
+     ],
+     [
+      -8.38,
+      54.12
+     ],
+     [
+      -8.4,
+      54.14
+     ],
+     [
+      -8.43,
+      54.15
+     ],
+     [
+      -8.5,
+      54.12
+     ],
+     [
+      -8.54,
+      54.13
+     ],
+     [
+      -8.75,
+      54.27
+     ],
+     [
+      -8.68,
+      54.27
+     ],
+     [
+      -8.51,
+      54.21
+     ],
+     [
+      -8.62,
+      54.26
+     ],
+     [
+      -8.47,
+      54.28
+     ],
+     [
+      -8.57,
+      54.31
+     ],
+     [
+      -8.52,
+      54.33
+     ],
+     [
+      -8.66,
+      54.36
+     ],
+     [
+      -8.47,
+      54.43
+     ],
+     [
+      -8.47,
+      54.48
+     ],
+     [
+      -8.45,
+      54.48
+     ],
+     [
+      -8.44,
+      54.46
+     ],
+     [
+      -8.38,
+      54.39
+     ],
+     [
+      -8.31,
+      54.3
+     ],
+     [
+      -8.29,
+      54.26
+     ],
+     [
+      -8.14,
+      54.04
+     ],
+     [
+      -8.11,
+      53.97
+     ],
+     [
+      -8.11,
+      53.95
+     ],
+     [
+      -8.11,
+      53.93
+     ],
+     [
+      -8.09,
+      53.9
+     ],
+     [
+      -7.98,
+      53.72
+     ],
+     [
+      -8.18,
+      53.61
+     ],
+     [
+      -8.25,
+      53.58
+     ],
+     [
+      -8.3,
+      53.56
+     ],
+     [
+      -8.35,
+      53.56
+     ],
+     [
+      -8.46,
+      53.59
+     ],
+     [
+      -8.5,
+      53.58
+     ],
+     [
+      -8.62,
+      53.51
+     ],
+     [
+      -8.68,
+      53.48
+     ],
+     [
+      -8.72,
+      53.43
+     ],
+     [
+      -8.76,
+      53.36
+     ],
+     [
+      -8.78,
+      53.26
+     ],
+     [
+      -8.8,
+      53.13
+     ],
+     [
+      -8.81,
+      53.11
+     ],
+     [
+      -8.83,
+      53.1
+     ],
+     [
+      -9.32,
+      53.1
+     ],
+     [
+      -9.27,
+      53.15
+     ],
+     [
+      -9.07,
+      53.12
+     ],
+     [
+      -9.13,
+      53.16
+     ],
+     [
+      -8.94,
+      53.15
+     ],
+     [
+      -8.89,
+      53.22
+     ],
+     [
+      -9.05,
+      53.22
+     ],
+     [
+      -8.94,
+      53.26
+     ],
+     [
+      -9.02,
+      53.28
+     ],
+     [
+      -9.48,
+      53.23
+     ],
+     [
+      -9.49,
+      53.34
+     ],
+     [
+      -9.49,
+      53.45
+     ],
+     [
+      -9.48,
+      53.47
+     ],
+     [
+      -9.44,
+      53.52
+     ],
+     [
+      -9.35,
+      53.58
+     ],
+     [
+      -9.18,
+      53.44
+     ],
+     [
+      -9.14,
+      53.41
+     ],
+     [
+      -9.12,
+      53.45
+     ],
+     [
+      -9.11,
+      53.53
+     ],
+     [
+      -9.09,
+      53.56
+     ],
+     [
+      -9.05,
+      53.59
+     ],
+     [
+      -9.01,
+      53.6
+     ],
+     [
+      -8.9,
+      53.6
+     ],
+     [
+      -8.82,
+      53.59
+     ],
+     [
+      -8.8,
+      53.6
+     ],
+     [
+      -8.79,
+      53.66
+     ],
+     [
+      -8.78,
+      53.81
+     ],
+     [
+      -8.77,
+      53.85
+     ],
+     [
+      -8.76,
+      53.88
+     ],
+     [
+      -8.56,
+      53.85
+     ],
+     [
+      -8.51,
+      53.85
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    -400,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "tain: Death of Medb"
+   ],
+   "scholarship": [
+    "Ó Máille 1928",
+    "Mac Cana 1970",
+    "Waddell 2014"
+   ],
+   "id": "ok-medb",
+   "name": "Medb of Cruachan",
+   "forms": [
+    "Medb",
+    "Maeve"
+   ],
+   "line": "'She who makes drunk', queen of Connacht, who is the kingship itself in the form of a woman.",
+   "text": "Medb, daughter of the king of Tara, held Connacht in her own right and chose her husbands. 'I asked a harder wedding gift than any woman ever asked of a man of Ireland: a husband without meanness, without jealousy, without fear.' She was 'never without one man in the shadow of another'. Her name means 'the intoxicating one', and is the word for mead. She could outrun horses, and the sight of her took two thirds of a warrior's strength. She led the armies of four provinces for the bull of Cooley. Before the hosts she stood tall, 'a long pale face, a head of yellow hair, a crimson cloak with a gold brooch over her breast, a straight ridged spear blazing in her hand'. A king of Connacht was a king because he was her husband. She died bathing in Lough Ree, struck by a piece of hard cheese from the sling of her nephew.",
+   "links": [
+    "ir-sovereignty",
+    "ry-medb-lethderg",
+    "ul-tain",
+    "ok-cruachan",
+    "ok-knocknarea"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "tain",
+    "dindshenchas: Ráth Crúachan",
+    "archaeology: Rathcroghan"
+   ],
+   "scholarship": [
+    "Waddell 2014",
+    "Waddell and others 2009"
+   ],
+   "id": "ok-cruachan",
+   "name": "Cruachan",
+   "forms": [
+    "Crúachu",
+    "Ráth Crúachan",
+    "Rathcroghan"
+   ],
+   "place": {
+    "name": "Rathcroghan mound",
+    "lat": 53.802,
+    "lon": -8.304,
+    "exact": true
+   },
+   "line": "The royal place of Connacht, a plain of some two hundred and forty monuments round a great flat mound.",
+   "text": "Rathcroghan is a limestone plain with burial mounds, ring forts, avenues and standing stones spread over ten square kilometres. At the centre is a flat-topped mound eighty-nine metres across. Surveys through the soil show that it lies within a vast ring ditch 360 metres wide and covers great timber circles, with an avenue entering from the east: a sanctuary of the same kind as Emain and Dún Ailinne. Here stood the hall of Medb and Ailill, 'of pine, with seven circles of compartments from fire to wall, with fronts of bronze'. Here the Táin begins and ends. A pillar of red sandstone in a ring fort is the grave of Dathí, the last pagan king. Cruachan was one of the three great burial grounds of Ireland, and the kings of Connacht were made nearby at Carnfree.",
+   "links": [
+    "ok-medb",
+    "ok-oweynagat",
+    "ul-emain",
+    "ly-ailinne",
+    "ok-carnfree"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "kingtales: Nera",
+    "tain: Bricriu's Feast",
+    "dindshenchas"
+   ],
+   "scholarship": [
+    "Waddell 2014",
+    "Waddell and others 2009"
+   ],
+   "id": "ok-oweynagat",
+   "name": "The cave of Cruachan",
+   "forms": [
+    "Úaim Chrúachan",
+    "Oweynagat, 'the cave of the cats'"
+   ],
+   "place": {
+    "name": "Oweynagat at Rathcroghan",
+    "lat": 53.797,
+    "lon": -8.311,
+    "exact": true
+   },
+   "line": "A narrow cleft in the rock that was the gate of the other world, from which its hosts came out at Samain.",
+   "text": "Under a field road at Rathcroghan a low passage roofed with stones, two of them carved with ogham, one naming 'Fráech son of Medb', leads down into a natural fissure thirty-seven metres long. This is 'the cave of Cruachan, Ireland's gate of hell'. Out of it each Samain came flocks of white birds that withered whatever they breathed on, pigs that could not be counted, and a three-headed creature that laid Ireland waste. The Morrígan drove out of it in her chariot with one red horse. On Samain night Nera followed a host of the dead into it and found a king and a wife in the síd, who warned him that the court of Cruachan would be burned the next Samain unless the síd was destroyed first. He came back with fruits of summer in his hand as proof.",
+   "links": [
+    "ir-samain",
+    "ir-sid",
+    "ir-morrigan"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1400
+   ],
+   "recorded": "1310",
+   "sources": [
+    "annals: Connacht 1310"
+   ],
+   "scholarship": [
+    "FitzPatrick 2004"
+   ],
+   "id": "ok-carnfree",
+   "name": "Carnfree, the making of the kings of Connacht",
+   "forms": [
+    "Carn Fraích"
+   ],
+   "place": {
+    "name": "Carnfree near Tulsk",
+    "lat": 53.762,
+    "lon": -8.265,
+    "exact": true
+   },
+   "line": "The king stands on the cairn of the hero Fráech and is given the white rod.",
+   "text": "South of Cruachan a small cairn on a ridge is Carn Fraích, the grave of Fráech, the most beautiful warrior of Connacht, whose mother was of the síd. On it the Ó Conchobair kings of Connacht were inaugurated. The Annals record of Feidlimid in 1310 that his foster father 'married him to the province of Connacht and carried out his inauguration in the manner remembered by the old men and recorded in the old books, and this was the most splendid kingship marriage ever celebrated in Connacht down to that day'. The king laid aside his weapons, stood on the mound, received a straight white rod from the hereditary officer and turned three times, looking over his land.",
+   "links": [
+    "ir-sovereignty",
+    "ok-cruachan",
+    "ry-feis"
+   ],
+   "short": "Carnfree"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    1950
+   ],
+   "recorded": "c. 690 to the present",
+   "sources": [
+    "patrick: ch. 38 of the memoir of Tírechán",
+    "irishfolk: Mayo"
+   ],
+   "scholarship": [
+    "MacNeill 1962",
+    "Morahan 2001"
+   ],
+   "id": "ok-cruach",
+   "name": "Croagh Patrick",
+   "forms": [
+    "Cruachán Aigle",
+    "the Reek"
+   ],
+   "place": {
+    "name": "Croagh Patrick",
+    "lat": 53.76,
+    "lon": -9.659,
+    "exact": true
+   },
+   "line": "The cone above Clew Bay, climbed at the harvest feast, where the saint fasted and fought the dark powers.",
+   "text": "Croagh Patrick is a cone of quartzite 764 metres high over Clew Bay. Its old name is Cruachán Aigle. Tírechán says that Patrick fasted forty days and nights on its summit, 'and the birds were troublesome to him'. Later lives say the birds were demons, black and so thick they hid sky and sea, that he rang his bell and threw it at them, and that he drove the snakes of Ireland into the hollow of Lugnademon. Every year on the last Sunday of July, the Sunday of Crom Dubh, thousands climb it, formerly at night and barefoot, and make rounds of the stations. An old rampart rings the summit, and an oratory dated between 430 and 890 has been excavated inside it. A rock at its foot carved with cups and circles, the stone of Boheh, sees the setting sun roll down the mountain's side twice a year. Máire MacNeill held that the harvest assembly of Lug has lived on here to the present day. The mountain stands in Umall, the small kingdom on Clew Bay that belonged to the province of Connacht.",
+   "links": [
+    "ir-lugnasad",
+    "ir-crom-dubh",
+    "oj-brandon"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "moytura",
+    "archaeology: Moytirra and Carrowkeel"
+   ],
+   "scholarship": [
+    "Waddell 2014",
+    "Waddell and others 2009"
+   ],
+   "id": "ok-mag-tuired",
+   "name": "Mag Tuired, the plain of pillars",
+   "forms": [
+    "Mag Tuired",
+    "Moytirra"
+   ],
+   "place": {
+    "name": "Moytirra above Lough Arrow",
+    "lat": 54.06,
+    "lon": -8.3,
+    "exact": false
+   },
+   "line": "The upland of standing stones and tombs in Sligo where the gods fought the Fomoire.",
+   "text": "Above the eastern shore of Lough Arrow lies a plateau strewn with great stones, megalithic tombs and cairns, facing the cairn-topped hills of Carrowkeel across the water. This is Mag Tuired, 'the plain of the pillars', the field of the second battle. The people saw in its tombs and boulders the graves and missiles of the fighters. Here Lug killed Balor, the Dagda's harp was won back from the hall of the Fomoire, and the well of Sláine, in which the physician of the gods revived the slain, was filled with stones by the enemy and became the cairn of Heapstown beside the lake. The river Unshin, where the Dagda met the Morrígan before the fight, flows out of the lough.",
+   "links": [
+    "ir-mag-tuired",
+    "ir-lug",
+    "ir-balor",
+    "ir-dian-cecht"
+   ],
+   "short": "Mag Tuired"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "irishfolk: Sligo",
+    "archaeology: Knocknarea"
+   ],
+   "scholarship": [
+    "Waddell 2014",
+    "Waddell and others 2009"
+   ],
+   "id": "ok-knocknarea",
+   "name": "Knocknarea and the cairn of Medb",
+   "forms": [
+    "Miosgán Meadhbha"
+   ],
+   "place": {
+    "name": "Knocknarea",
+    "lat": 54.2585,
+    "lon": -8.5745,
+    "exact": true
+   },
+   "line": "A flat-topped mountain over the Atlantic, crowned with a huge cairn in which Medb stands armed.",
+   "text": "Knocknarea is a limestone hill 327 metres high on the peninsula west of Sligo. On its summit is an unopened cairn fifty-five metres across and ten high, built about 3200 BCE, visible from most of the county. It is Miosgán Meadhbha, 'Medb's heap'. The people say that Queen Medb is buried in it standing upright in her armour with her spear in her hand, facing her enemies in Ulster. It is the custom to carry a stone up the hill and add it to the cairn, and bad luck to take one away.",
+   "links": [
+    "ok-medb"
+   ],
+   "short": "Knocknarea"
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1825-1902",
+   "sources": [
+    "irishfolk: Lady Wilde, 1887"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006"
+   ],
+   "place": {
+    "name": "Knockma",
+    "lat": 53.483,
+    "lon": -8.96,
+    "exact": true
+   },
+   "id": "ok-finnbheara",
+   "name": "Finnbheara of Knockma",
+   "forms": [
+    "Finnbheara",
+    "Finvarra",
+    "Cnoc Meadha"
+   ],
+   "line": "The king of the fairies of Connacht.",
+   "text": "Finnbheara is king of the fairies of Connacht, with Úna or Nuala his queen, in the hill of Knockma near Tuam. When his host beat the fairies of Ulster in their yearly fight, the potato and corn crops of Connacht were good. He carried off the bride of a lord, who dug into the hill and got her back by strewing salt on the turned earth. The cairns on the hilltop are his house.",
+   "links": [
+    "ir-sid",
+    "ir-fairy-forts"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1900
+   ],
+   "recorded": "1893",
+   "sources": [
+    "irishfolk: W. F. Wakeman, 1893",
+    "archaeology: Inishmurray"
+   ],
+   "scholarship": [
+    "Harrington 2002"
+   ],
+   "place": {
+    "name": "Inishmurray",
+    "lat": 54.431,
+    "lon": -8.658,
+    "exact": true
+   },
+   "id": "ok-cursing-stones",
+   "name": "The cursing stones of Inishmurray",
+   "forms": [
+    "Clocha Breaca"
+   ],
+   "short": "The cursing stones",
+   "line": "Round stones turned against the sun to lay a curse.",
+   "text": "On an altar in the old monastery of Inishmurray, an island off the coast of Sligo in the north of the province, lie many round stones, some of them carved with crosses. One who had been wronged fasted, went round the altar against the sun and turned each stone while speaking the curse. If the curse was unjust it came back on the one who made it.",
+   "links": [
+    "so-deiseil"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "celtiberians",
+  "order": 13,
+  "name": "Celtiberians",
+  "native": "Celtiberi",
+  "family": "Celtic",
+  "branch": "Celtiberian",
+  "centre": {
+   "lat": 41.35,
+   "lon": -2.2
+  },
+  "years": [
+   -500,
+   300
+  ],
+  "forms": [
+   "Celtiberi (Livy, Pliny)",
+   "Keltiberes (Polybius, Strabo)"
+  ],
+  "span": "From the fifth century BCE to the third century",
+  "lands": "The eastern Meseta, on the upper Duero, the Jalón and the upper Tagus.",
+  "summary": "The Celtiberians were held to be Celts who had mingled with Iberians. They lived in walled hill towns, forged the short sword that the Roman army adopted, and wrote their own Celtic tongue in Iberian signs and later in Latin letters. Their war with Rome lasted twenty years and ended at Numantia. They gave their dead warriors to the vultures, honoured Lugus on mountain rocks, danced for a nameless god at the full moon, and bound themselves to their leaders by a vow not to outlive them. Strabo counts four peoples among them, and others five: the Arevaci, Pelendones, Belli, Titti and Lusones, each of whom has a page. On their edges lived the Olcades, the Turboletae and the Lobetani, of whom only wars are told.",
+  "witnesses": [
+   "Polybius XXXV.",
+   "Strabo III.4.12-16.",
+   "Appian, Spanish Wars 44-98.",
+   "Silius Italicus III.340-343.",
+   "The bronzes of Botorrita and the rock of Peñalba de Villastar."
+  ],
+  "timeline": [
+   {
+    "when": "195 BCE",
+    "year": -195,
+    "text": "Cato first fights the Celtiberians."
+   },
+   {
+    "when": "179 BCE",
+    "year": -179,
+    "text": "Gracchus makes treaties with them."
+   },
+   {
+    "when": "153 BCE",
+    "year": -153,
+    "text": "The war of Segeda begins."
+   },
+   {
+    "when": "133 BCE",
+    "year": -133,
+    "text": "Numantia falls to Scipio."
+   },
+   {
+    "when": "72 BCE",
+    "year": -72,
+    "text": "The last Celtiberian towns fall after the war of Sertorius."
+   }
+  ],
+  "territory": {
+   "around": -150,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "absences": {
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Arevaci, the Belli and the Lusones."
+  },
+  "covers": [
+   "arevaci",
+   "pelendones",
+   "belli",
+   "titti",
+   "lusones"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "festival",
+   "years": [
+    -200,
+    100
+   ],
+   "recorded": "c. 20 CE",
+   "sources": [
+    "strabo: III.4.16"
+   ],
+   "scholarship": [
+    "Marco Simón 2005",
+    "Sopeña 2005"
+   ],
+   "place": {
+    "name": "The Celtiberian highlands",
+    "lat": 41.45,
+    "lon": -2.35,
+    "exact": false
+   },
+   "id": "cd-fullmoon",
+   "name": "The dance of the full moon",
+   "when": "On the nights of the full moon",
+   "line": "A whole household dancing through the night before its doors for a god without a name.",
+   "text": "'Some say the Callaeci have no god. But the Celtiberians and their neighbours to the north sacrifice to a nameless god at the season of the full moon, by night, in front of the doors of their houses, and whole households dance in chorus and keep it up through the night.' So Strabo. The god has no name that a stranger was told. The feast returns every month, and needs neither temple nor priest: each house stands before its own door under the full moon.",
+   "links": [
+    "gl-nights"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -300,
+    100
+   ],
+   "recorded": "c. 90-220 CE",
+   "scholarship": [
+    "Sopeña 2005",
+    "Marco Simón 2005",
+    "Lorrio 1997"
+   ],
+   "id": "cd-vultures",
+   "name": "The warriors given to the vultures",
+   "place": {
+    "name": "Numantia",
+    "lat": 41.81,
+    "lon": -2.444,
+    "exact": true
+   },
+   "sources": [
+    "silius: III.340-343, and Aelian, On Animals X.22",
+    "archaeology: painted vases of Numantia, stelae of Zurita and El Palao"
+   ],
+   "line": "Those who fell in battle were laid out for the sacred birds to carry to the sky.",
+   "text": "'The Celtiberians hold it an honour to fall in battle and a crime to burn such a body. They believe they are borne to heaven and the gods if the hungry vulture tears the fallen limbs.' So Silius Italicus. Aelian tells the same of the Vaccaei, their western neighbours. Two painted vases from Numantia show a dead warrior on the ground with a great bird stooping on him. The bird of the high air was the proper grave of the brave.",
+   "links": [
+    "vj-vultures",
+    "nf-stelae"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -300,
+    100
+   ],
+   "recorded": "c. 50 BCE-100 CE",
+   "scholarship": [
+    "Sopeña 2005",
+    "Marco Simón 2005",
+    "Lorrio 1997"
+   ],
+   "id": "cd-devotio",
+   "name": "The vow not to outlive one's leader",
+   "forms": [
+    "devotio"
+   ],
+   "place": {
+    "name": "The Celtiberian highlands",
+    "lat": 41.45,
+    "lon": -2.35,
+    "exact": false
+   },
+   "sources": [
+    "valerius: II.6.11",
+    "strabo: III.4.18",
+    "plutarch: Sertorius 14",
+    "caesar: III.22"
+   ],
+   "line": "Sworn companions who pledged their lives to a chief and died with him.",
+   "text": "'The Celtiberians thought it wicked to survive a battle when the man to whose safety they had vowed their own life had fallen,' Valerius Maximus writes. Strabo says of the Iberians at large that they 'devote themselves to those to whom they attach themselves, so as to die for them', and Plutarch tells that thousands so bound themselves to the Roman Sertorius, and that his guards carried him on their shoulders to safety at their own cost. Caesar met the same bond among the Aquitani, where six hundred 'soldurii' shared the fortune of their chief in life and death. The vow was made before the gods and they were its keepers.",
+   "links": []
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -100,
+    -70
+   ],
+   "recorded": "c. 100 BCE; found 1970",
+   "scholarship": [
+    "Sopeña 2005",
+    "Marco Simón 2005",
+    "Lorrio 1997"
+   ],
+   "id": "cd-botorrita",
+   "name": "The sacred law of Botorrita",
+   "place": {
+    "name": "Contrebia Belaisca at Botorrita",
+    "lat": 41.509,
+    "lon": -1.033,
+    "exact": true
+   },
+   "sources": [
+    "celtiberian: I (MLH K.1.1)"
+   ],
+   "kind": "object",
+   "line": "A bronze tablet in Celtiberian that sets out the rules of a holy precinct.",
+   "text": "The first bronze of Botorrita, found in the ruins of Contrebia Belaisca south of Zaragoza, has eleven lines on one face and a list of fourteen men with their kindreds on the other. It is the longest connected text in Celtiberian. It opens with a place 'of Tokoitos and of Sarnikios', taken to be two gods, and lays down a row of prohibitions: it is not permitted to do this or that there, and whoever does must pay. Tithes and cattle pens are mentioned. It appears to be the law of a sacred field, sworn by the magistrates of the town. A third bronze from the same place lists some 250 people, women among them.",
+   "contested": "The sense of most clauses is disputed, and some scholars read the tablet as a contract over land with no sacred content.",
+   "links": [
+    "cd-lugus"
+   ],
+   "short": "Botorrita"
+  },
+  {
+   "cat": "god",
+   "years": [
+    -100,
+    200
+   ],
+   "recorded": "1st century BCE-2nd century",
+   "scholarship": [
+    "Marco Simón 1986",
+    "Jordán 2004",
+    "Olivares 2002"
+   ],
+   "id": "cd-lugus",
+   "name": "Lugus on the mountain of Peñalba",
+   "forms": [
+    "Luguei (dative)",
+    "Lugoves"
+   ],
+   "contested": "Most scholars take Luguei as the god Lugus. Some read the word otherwise, and think the cliff belonged to a god of its own.",
+   "place": {
+    "name": "The rock of Peñalba de Villastar",
+    "lat": 40.26,
+    "lon": -1.155,
+    "exact": true
+   },
+   "sources": [
+    "celtiberian: (MLH K.3.3)",
+    "inscriptions: CIL II 2818 Osma"
+   ],
+   "line": "A cliff covered with writing, where pilgrims honoured Lugus in their own tongue.",
+   "text": "A limestone cliff 1.5 kilometres long near Villastar, south of Teruel, is cut with basins, channels and more than twenty inscriptions in Latin letters and the Celtiberian language. The longest twice names Luguei, 'to Lugus', and speaks of a gathering and of a covered place made for him. Lines of Virgil are scratched near by. At Uxama, the modern Osma, a man named Lucius Licinius Urcico dedicated a gift to the Lugoves, the god in plural form, for the guild of shoemakers. The patron of crafts whom the Irish called Lug had his high place in Celtiberia, visited through the first centuries of Roman rule.",
+   "links": [
+    "gl-lugus",
+    "ir-lug",
+    "lq-lucus"
+   ],
+   "short": "Peñalba"
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -200,
+    -50
+   ],
+   "recorded": "2nd-1st century BCE",
+   "scholarship": [
+    "Jordán 2004",
+    "Lorrio 1997"
+   ],
+   "id": "cd-tesserae",
+   "name": "The tokens of guest friendship",
+   "forms": [
+    "tesserae hospitales",
+    "kar"
+   ],
+   "kind": "object",
+   "sources": [
+    "celtiberian: tesserae hospitales (MLH K.0.2, K.15.1 and others)"
+   ],
+   "line": "Small bronzes in the shape of a boar, a bull or clasped hands that sealed a bond between houses.",
+   "text": "Some fifty small bronze tokens carry short Celtiberian texts with the word kar, 'friendship'. They are cast in the form of a boar, a bull, a horse, a dove, a fish or two clasped hands, and were made in pairs, one half kept by each party to a pact of hospitality between a man and a town or between two families. The token let a traveller claim shelter and protection in a strange place. The bond was hereditary and was held under the eye of the gods, and this may be why so many tokens take the shape of beasts.",
+   "links": []
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -170,
+    -170
+   ],
+   "recorded": "c. 120 CE",
+   "scholarship": [
+    "Jordán 2004",
+    "Lorrio 1997"
+   ],
+   "id": "cd-olyndicus",
+   "name": "Olyndicus and the silver spear",
+   "forms": [
+    "Olyndicus",
+    "Olonicus"
+   ],
+   "kind": "tale",
+   "sources": [
+    "florus: I.33.13-14",
+    "livy: Periochae 43"
+   ],
+   "line": "A leader who roused the Celtiberians as a prophet, shaking a spear sent from the sky.",
+   "text": "'The Celtiberians would have set all Spain on fire,' Florus writes, 'had not the leader of that rising been cut off at its very start: Olyndicus, a man of great cunning and daring, who brandished a silver spear as though it had been sent from heaven and, behaving like a prophet, had drawn the minds of all to himself.' He entered the Roman camp at nightfall and was struck down by a sentry's javelin beside the consul's tent. The gift of a weapon from heaven marked him as chosen by a god, as Lug's spear and Nuada's sword mark the gods of the Irish.",
+   "links": [
+    "ir-four-treasures"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: Sigüenza and Monte Bernorio"
+   ],
+   "scholarship": [
+    "Olivares 2002",
+    "Marco Simón 2005"
+   ],
+   "id": "cd-epona",
+   "name": "Epona in Spain",
+   "forms": [
+    "Epona",
+    "Epane"
+   ],
+   "line": "The horse goddess on a few stones of the northern plateau.",
+   "text": "Epona, the goddess of horses, has a handful of stones in Spain, all in the north of the plateau. One comes from Sigüenza in Celtiberia, and one from the foot of Monte Bernorio on the edge of the Cantabrian mountains. The horsemen of Celtiberia were famous, and their coins carry a rider with a lance.",
+   "links": [
+    "gl-epona"
+   ]
+  }
+ ]
+}

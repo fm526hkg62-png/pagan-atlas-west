@@ -1,0 +1,319 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "swiss-germans",
+  "order": 97,
+  "name": "Swiss Alemanni",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Alemannic",
+  "centre": {
+   "lat": 47.0,
+   "lon": 8.3
+  },
+  "years": [
+   500,
+   1950
+  ],
+  "forms": [
+   "Schwyzer, Schweizer; Eidgenossen ('oath fellows')",
+   "Alemanni of the land between Rhine, Aare and the Alps"
+  ],
+  "span": "From the Alemannic settlement south of the Rhine in the sixth century to the folk record of the nineteenth and twentieth centuries",
+  "lands": "The Swiss plateau and the northern Alpine valleys, from Lake Constance to the Bernese Oberland and the upper Valais.",
+  "summary": "The Alemanni crossed the upper Rhine in the sixth century and in time settled the valleys up to the snow line. At Tuggen on the lake of Zurich the monk Gallus burnt their shrines in 610 and threw the offerings into the water. The mountain farmers kept customs that were noticed early. In the Lötschental the Tschäggättä, men in goat skins and huge wooden masks, run from Candlemas to Lent. In Appenzell the Silvesterchläuse go from farm to farm at the old and new New Year. The alpine herdsman sings a call of blessing through a wooden funnel at dusk. In the storm nights the host of the dead, the Wüetisheer, passes through houses that stand in its way.",
+  "witnesses": [
+   "Walahfrid Strabo and Wetti, Lives of Gallus (9th century).",
+   "Renward Cysat of Lucerne (c. 1600); the Swiss collectors of the nineteenth and twentieth centuries."
+  ],
+  "timeline": [
+   {
+    "when": "610",
+    "year": 610,
+    "text": "Gallus burns the shrines at Tuggen."
+   },
+   {
+    "when": "612",
+    "year": 612,
+    "text": "Gallus settles in the forest by the Steinach."
+   }
+  ],
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.59,
+      46.28
+     ],
+     [
+      7.15,
+      46.59
+     ],
+     [
+      7.0,
+      47.19
+     ],
+     [
+      7.67,
+      47.76
+     ],
+     [
+      8.1,
+      47.63
+     ],
+     [
+      8.58,
+      47.77
+     ],
+     [
+      9.0,
+      47.37
+     ],
+     [
+      9.5,
+      47.61
+     ],
+     [
+      9.62,
+      47.28
+     ],
+     [
+      10.1,
+      46.82
+     ],
+     [
+      9.93,
+      46.62
+     ],
+     [
+      9.54,
+      46.5
+     ],
+     [
+      8.11,
+      46.24
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the German-speaking Swiss is named in the sources. The gods of their kin are told on the page of the Germans."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    500,
+    700
+   ],
+   "recorded": "9th century",
+   "sources": [
+    "vitae Gallus"
+   ],
+   "scholarship": [
+    "Simek 1993"
+   ],
+   "id": "ww-tuggen",
+   "name": "The shrines of Tuggen",
+   "forms": [
+    "Tucconia (the Lives)"
+   ],
+   "line": "At the head of the lake of Zurich Gallus set fire to the shrines of the people and sank their offerings in the lake.",
+   "text": "Columbanus and his monks came up the Limmat and the lake to Tuggen and liked the place. The people, the Life says, were cruel and impious, served images, worshipped idols with sacrifices and gave heed to auguries and divinations. Gallus, zealous beyond the rest, burnt the shrines in which they sacrificed and threw into the lake whatever offerings he found. The people rose in anger, meant to kill Gallus and to drive out Columbanus with blows, and the monks went on to Arbon and Bregenz.",
+   "place": {
+    "name": "Tuggen",
+    "lat": 47.203,
+    "lon": 8.946,
+    "exact": false
+   },
+   "links": [
+    "al-bregenz",
+    "al-woden-beer"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "from c. 1860",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Hoffmann-Krayer 1913",
+    "Mezger 1991"
+   ],
+   "id": "ww-tschaeggaettae",
+   "name": "The Tschäggättä of the Lötschental",
+   "forms": [
+    "Tschäggättä ('the piebald ones'); Roitschäggättä"
+   ],
+   "line": "Young men in sheep and goat skins, with a cow bell at the belt and a huge carved mask, run through the valley villages in the weeks before Lent.",
+   "when": "From the day after Candlemas to the Tuesday before Ash Wednesday",
+   "text": "The valley was shut in by avalanches for months of the winter. From the third of February the unmarried men went out after the midday meal, each alone or in small bands, dressed in old clothes turned inside out and two skins over shoulders and back, with a mask of stone pine wood blackened with soot, set with cows' teeth and hung with hair. They carried a stick and wore gloves dipped in soot, with which they rubbed the faces of those they caught, above all the women. No one must know who was under the mask. The prior of Kippel preached against it in the nineteenth century without success.",
+   "place": {
+    "name": "Lötschental, Kippel and Wiler",
+    "lat": 46.4,
+    "lon": 7.77,
+    "exact": false
+   },
+   "links": [
+    "al-fasnet",
+    "bd-perchten-run"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "from 1663",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Hoffmann-Krayer 1913",
+    "Mezger 1991"
+   ],
+   "id": "ww-silvesterklausen",
+   "name": "The Silvesterchläuse of Urnäsch",
+   "forms": [
+    "Silvesterchläuse; Schöni, Wüeschti, Schö-Wüeschti (the beautiful, the ugly and the beautiful-ugly ones)"
+   ],
+   "line": "On the last day of the year by both calendars, groups of bell-carriers in great headdresses or in fir, moss and straw go from farm to farm, ring their bells and sing a wordless yodel.",
+   "when": "The thirty-first of December and the thirteenth of January, the old New Year",
+   "text": "The people of Appenzell Outer Rhodes refused the new calendar for more than two centuries and kept both New Years. Before dawn the groups set out, six men to a group. Two wear women's dress and carry round bells on harness, and the others carry two great cow bells each on breast and back. The beautiful ones bear headdresses a metre wide with carved scenes of farm life lit by glass beads. The ugly ones are covered in fir branches, moss, bark and straw with masks of horn and teeth. In front of each house they ring, stand in a ring and sing a slow natural yodel three times, and are given a drink and a coin. They bring the house luck for the year.",
+   "place": {
+    "name": "Urnäsch",
+    "lat": 47.317,
+    "lon": 9.283,
+    "exact": false
+   },
+   "links": [
+    "ga-twelve-nights",
+    "ww-tschaeggaettae"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "from 1565",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Hoffmann-Krayer 1913"
+   ],
+   "place": {
+    "name": "The alps of Uri, Schwyz and Unterwalden",
+    "lat": 46.85,
+    "lon": 8.6,
+    "exact": false
+   },
+   "id": "ww-betruf",
+   "name": "The alpine blessing",
+   "forms": [
+    "Betruf, Alpsegen; Bättruef"
+   ],
+   "line": "Each evening on the high pasture the herdsman calls a sung blessing through a wooden milk funnel as far as his voice carries.",
+   "text": "When the cattle have been milked the herdsman steps onto a rise, sets the wooden funnel to his mouth and chants on a few long notes. As far as the call is heard, the beasts and people are safe that night from lightning, falling rock, the wolf and 'the ghost'. The call names God, Mary and the saints of the herd, and begins and ends with a cry of 'Lobe', a word the herdsmen also use to call the cows. The council of Lucerne tried in 1609 to stop a call on Pilatus that was thought heathen, and a Jesuit gave it its Christian words. ",
+   "links": [
+    "ww-wuetisheer"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "c. 1600; folk record 19th century",
+   "sources": [
+    "germanfolk Cysat c. 1600"
+   ],
+   "scholarship": [
+    "Hoffmann-Krayer 1913",
+    "Lecouteux 1999"
+   ],
+   "id": "ww-wuetisheer",
+   "name": "The Wüetisheer and the night folk",
+   "kind": "otherworld",
+   "forms": [
+    "Wüetisheer, Muotiseel, Guetisee ('Wuotan's host' or 'the raging host'); Nachtvolk, Totenvolk; Türst and Sträggele (Lucerne)"
+   ],
+   "line": "The procession of the dead that passes along fixed paths in the winter nights, through any house whose doors stand in its way.",
+   "text": "The town clerk Renward Cysat of Lucerne wrote about 1600 of the 'blessed people' or Guottisheer, the souls of those who died before their time, who wander until the hour they should have died. They are friendly to those who think well of them, come into houses by night, cook and eat and leave the larder full. People boasted of walking with them. In the valleys the night folk go in a long file with music sweeter than any on earth, and a house built across their way must leave front and back door open on those nights. Whoever meets them must step to the right and keep silent. In the Lucerne country the hunter Türst with his three-legged dogs and the hag Sträggele ride in the storm before Christmas. The name Wüetisheer has been taken since Jacob Grimm to keep the old god's name, and others derive it from wüten, 'to rage'.",
+   "links": [
+    "ga-wild-hunt",
+    "gm-wodan",
+    "ha-night-army",
+    "ww-betruf"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "1797; folk record 19th century",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Hoffmann-Krayer 1913"
+   ],
+   "place": {
+    "name": "The Entlebuch",
+    "lat": 46.99,
+    "lon": 8.06,
+    "exact": false
+   },
+   "id": "ww-posterli",
+   "name": "The Posterli hunt",
+   "forms": [
+    "Posterlijagd; Posterli (the spirit hunted)"
+   ],
+   "when": "The Thursday before Christmas",
+   "line": "In the Entlebuch the young men of one village carried a spirit called the Posterli with a deafening noise to the next village and left it there.",
+   "text": "The pastor Franz Josef Stalder described it in 1797. On the Thursday before Christmas the young men gathered with cow bells, horns, whips, pot lids and rattles. One of them was the Posterli, in the shape of an old witch, a goat or a donkey, or a figure was drawn on a sled. With a noise that could be heard for miles they went over the hill to the neighbouring village, whose men came out to meet them, and there they left the Posterli in a corner and went home. The spirit was held to be a woman who went about in the long nights, and the hunt drove her from one parish to the next.",
+   "links": [
+    "ww-wuetisheer",
+    "bd-perchten-run"
+   ]
+  },
+  {
+   "cat": "lore",
+   "kind": "tale",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "folk record 19th century",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Hoffmann-Krayer 1913"
+   ],
+   "id": "ww-sennentuntschi",
+   "name": "The herdsmen's doll",
+   "forms": [
+    "Sennentuntschi, Sennenpuppe, Hausäli"
+   ],
+   "line": "Herdsmen on a lonely alp make a doll of rags and wood, feed it and mock it, until it comes alive and takes its revenge.",
+   "text": "Three herdsmen spend the summer on the high pasture. For company they make a woman of straw, rags and a carved head, set her at the table, spoon porridge into her mouth, take her to bed and at last baptise her in jest. She begins to eat and to speak. When the cattle are driven down in autumn, she says that one of them must stay. The others look back from the path and see her spreading his skin on the roof of the hut. The tale is told in Uri, the Grisons, Vorarlberg and Tyrol, and a doll of this kind from the Calanca valley is kept in the museum at Chur. It warns against mocking the sacrament and against making a human likeness.",
+   "links": []
+  }
+ ]
+}

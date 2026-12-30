@@ -1,0 +1,244 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "volcae-tectosages",
+  "order": 54,
+  "name": "Volcae Tectosages",
+  "native": "Volcae Tectosages",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 43.6,
+   "lon": 1.6
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Volcae Tectosages (Caesar, Strabo)",
+   "Tolosates"
+  ],
+  "span": "From the third century BCE to the fourth century",
+  "lands": "The upper Garonne and the plain of Toulouse, as far as the Pyrenees.",
+  "summary": "The Tectosages, 'those who seek a home', were said to have sent part of their people east to Delphi and Anatolia, where the Tectosages of Galatia bore the same name. Those of Toulouse were famous for their gold, which lay untouched in temple enclosures and sacred lakes until a Roman consul took it. The curse that followed him became a proverb.",
+  "witnesses": [
+   "Posidonius, in Strabo IV.1.13.",
+   "Trogus, in Justin XXXII.3.",
+   "Caesar, Gallic War VI.24.",
+   "The shafts of Vieille-Toulouse."
+  ],
+  "timeline": [
+   {
+    "when": "279 BCE",
+    "year": -279,
+    "text": "Tectosages are said to take part in the march on Delphi."
+   },
+   {
+    "when": "106 BCE",
+    "year": -106,
+    "text": "The consul Caepio takes the gold of Toulouse."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      2.18,
+      42.75
+     ],
+     [
+      1.63,
+      42.87
+     ],
+     [
+      1.41,
+      42.95
+     ],
+     [
+      1.12,
+      43.09
+     ],
+     [
+      0.94,
+      43.19
+     ],
+     [
+      0.9,
+      43.22
+     ],
+     [
+      0.9,
+      43.59
+     ],
+     [
+      0.85,
+      43.63
+     ],
+     [
+      0.85,
+      43.65
+     ],
+     [
+      0.99,
+      44.0
+     ],
+     [
+      1.07,
+      44.09
+     ],
+     [
+      1.18,
+      44.15
+     ],
+     [
+      1.31,
+      44.18
+     ],
+     [
+      1.76,
+      44.15
+     ],
+     [
+      1.77,
+      44.11
+     ],
+     [
+      1.77,
+      44.01
+     ],
+     [
+      1.78,
+      43.95
+     ],
+     [
+      1.81,
+      43.88
+     ],
+     [
+      1.9,
+      43.72
+     ],
+     [
+      1.97,
+      43.66
+     ],
+     [
+      2.06,
+      43.63
+     ],
+     [
+      2.18,
+      43.62
+     ],
+     [
+      2.31,
+      43.63
+     ],
+     [
+      2.41,
+      43.62
+     ],
+     [
+      2.47,
+      43.6
+     ],
+     [
+      2.5,
+      43.55
+     ],
+     [
+      2.46,
+      43.29
+     ],
+     [
+      2.39,
+      42.97
+     ],
+     [
+      2.34,
+      42.85
+     ],
+     [
+      2.27,
+      42.77
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Volcae Tectosages has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast of the Volcae Tectosages has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Volcae Tectosages has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -300,
+    -100
+   ],
+   "recorded": "c. 80 BCE, of 106 BCE",
+   "sources": [
+    "posidonius: in Strabo IV.1.13",
+    "trogus: in Justin XXXII.3"
+   ],
+   "scholarship": [
+    "Brunaux 2000",
+    "Boudet 1996"
+   ],
+   "place": {
+    "name": "Toulouse",
+    "lat": 43.604,
+    "lon": 1.444,
+    "exact": false
+   },
+   "id": "vt-gold",
+   "name": "The gold of Toulouse",
+   "forms": [
+    "aurum Tolosanum"
+   ],
+   "line": "Treasure given to the gods in sacred lakes and enclosures, and the curse on the man who took it.",
+   "text": "When the consul Caepio took Toulouse in 106 BCE he found, Posidonius says, some fifteen thousand talents of unworked gold and silver, part stored in temple enclosures and part sunk in sacred lakes. 'The country being rich in gold and the people god-fearing and not extravagant, there were treasures in many places, and the lakes above all gave them safety.' The Romans afterwards sold the lakes at auction and the buyers found hammered millstones of silver. Some held that this was the plunder of Delphi, brought home and given to the god to end a plague. The treasure vanished on the road to Marseille, Caepio lost his army at Orange and died in exile, and 'he has the gold of Toulouse' was said of any man whose gain brought ruin.",
+   "links": [
+    "ct-waters",
+    "gn-delphi"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -175,
+    -10
+   ],
+   "recorded": "Excavated from 1950",
+   "sources": [
+    "archaeology: Vieille-Toulouse and Toulouse Saint-Roch"
+   ],
+   "scholarship": [
+    "Brunaux 2000",
+    "Boudet 1996"
+   ],
+   "place": {
+    "name": "Vieille-Toulouse",
+    "lat": 43.523,
+    "lon": 1.441,
+    "exact": true
+   },
+   "id": "vt-shafts",
+   "name": "The offering shafts of Vieille-Toulouse",
+   "line": "Deep pits filled in order with wine jars, vessels, helmets and animals.",
+   "text": "On the plateau of Vieille-Toulouse and in the Saint-Roch quarter of the city scores of shafts go down as much as seventeen metres. They were filled in layers: at the bottom bronze jugs and buckets, wooden vessels, a helmet, the bones of a toad or a dog, and above them hundreds of wine jars from Italy. Similar shafts are known at Agen among the Nitiobroges. They are read as gifts lowered to the powers under the earth, though some see in them rich burials or wells put out of use with ceremony.",
+   "contested": "Whether the shafts were made for offerings or were wells and graves closed with a rite is not settled.",
+   "links": [
+    "ni-wells"
+   ],
+   "short": "Vieille-Toulouse"
+  }
+ ]
+}

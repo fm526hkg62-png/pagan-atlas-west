@@ -1,0 +1,321 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "silura",
+  "order": 250,
+  "name": "Islanders of Silura (Scilly)",
+  "native": "",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 49.93,
+   "lon": -6.3
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "absences": {
+   "god": "Solinus says that the islanders honour the gods. He names none.",
+   "festival": "No feast of the islanders of Silura has an entry of its own. See the other headings of this page.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "forms": [
+   "Silura (Solinus); Sillina"
+  ],
+  "span": "From the Iron Age to the end of Roman rule",
+  "lands": "The Isles of Scilly, then one larger island.",
+  "summary": "Solinus says that a rough strait divides the island Silura from the coast held by the Dumnonii. Its people keep the old ways: they refuse coin and give and take in kind, they honour the gods, and men and women alike claim knowledge of the future. It is a rare ancient word on the seers of Britain.",
+  "witnesses": [
+   "Solinus, Collection of Memorable Things XXII.7."
+  ],
+  "timeline": [
+   {
+    "when": "c. 230",
+    "year": 230,
+    "text": "Solinus describes the islanders."
+   },
+   {
+    "when": "c. 385",
+    "year": 385,
+    "text": "Two bishops are exiled to the island Sylina."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -6.16,
+      50.01
+     ],
+     [
+      -6.18,
+      50.02
+     ],
+     [
+      -6.2,
+      50.03
+     ],
+     [
+      -6.22,
+      50.03
+     ],
+     [
+      -6.24,
+      50.03
+     ],
+     [
+      -6.26,
+      50.03
+     ],
+     [
+      -6.29,
+      50.03
+     ],
+     [
+      -6.3,
+      50.02
+     ],
+     [
+      -6.32,
+      50.02
+     ],
+     [
+      -6.34,
+      50.01
+     ],
+     [
+      -6.35,
+      50.01
+     ],
+     [
+      -6.37,
+      50.0
+     ],
+     [
+      -6.38,
+      49.99
+     ],
+     [
+      -6.4,
+      49.99
+     ],
+     [
+      -6.41,
+      49.98
+     ],
+     [
+      -6.42,
+      49.98
+     ],
+     [
+      -6.43,
+      49.97
+     ],
+     [
+      -6.44,
+      49.96
+     ],
+     [
+      -6.44,
+      49.95
+     ],
+     [
+      -6.45,
+      49.94
+     ],
+     [
+      -6.45,
+      49.92
+     ],
+     [
+      -6.45,
+      49.91
+     ],
+     [
+      -6.44,
+      49.9
+     ],
+     [
+      -6.44,
+      49.89
+     ],
+     [
+      -6.43,
+      49.88
+     ],
+     [
+      -6.42,
+      49.87
+     ],
+     [
+      -6.41,
+      49.86
+     ],
+     [
+      -6.4,
+      49.85
+     ],
+     [
+      -6.38,
+      49.85
+     ],
+     [
+      -6.37,
+      49.84
+     ],
+     [
+      -6.35,
+      49.84
+     ],
+     [
+      -6.33,
+      49.83
+     ],
+     [
+      -6.31,
+      49.83
+     ],
+     [
+      -6.29,
+      49.83
+     ],
+     [
+      -6.27,
+      49.82
+     ],
+     [
+      -6.25,
+      49.82
+     ],
+     [
+      -6.22,
+      49.83
+     ],
+     [
+      -6.2,
+      49.83
+     ],
+     [
+      -6.18,
+      49.83
+     ],
+     [
+      -6.16,
+      49.84
+     ],
+     [
+      -6.15,
+      49.85
+     ],
+     [
+      -6.13,
+      49.87
+     ],
+     [
+      -6.13,
+      49.88
+     ],
+     [
+      -6.12,
+      49.89
+     ],
+     [
+      -6.12,
+      49.91
+     ],
+     [
+      -6.12,
+      49.92
+     ],
+     [
+      -6.12,
+      49.94
+     ],
+     [
+      -6.12,
+      49.95
+     ],
+     [
+      -6.13,
+      49.96
+     ],
+     [
+      -6.13,
+      49.98
+     ],
+     [
+      -6.14,
+      49.99
+     ],
+     [
+      -6.15,
+      50.0
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "c. 230",
+   "sources": [
+    "solinus: XXII.7"
+   ],
+   "scholarship": [
+    "Rivet and Smith 1979",
+    "Thomas 1993"
+   ],
+   "place": {
+    "name": "The Isles of Scilly",
+    "lat": 49.93,
+    "lon": -6.3,
+    "exact": false
+   },
+   "id": "ix-seers",
+   "name": "The seers of Silura",
+   "line": "Men and women alike claimed knowledge of what was to come.",
+   "text": "'They honour the gods, and men and women alike make a show of knowing the future.' So Solinus ends his account of the islanders of Silura, after saying that they will have no money and trade by exchange. He says the same of no other people of Britain. The islands at the edge of the world were the home of prophecy, as the women's island of Sena was off the coast of Gaul.",
+   "links": [
+    "os-sena",
+    "bi-sleeping-god"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    50,
+    400
+   ],
+   "recorded": "1st-4th century",
+   "sources": [
+    "archaeology: Nornour"
+   ],
+   "scholarship": [
+    "Thomas 1993"
+   ],
+   "place": {
+    "name": "Nornour",
+    "lat": 49.944,
+    "lon": -6.267,
+    "exact": false
+   },
+   "id": "ix-nornour",
+   "name": "The shrine of Nornour",
+   "line": "Hundreds of brooches and clay goddesses left on a rocky islet.",
+   "text": "On Nornour, an islet of the eastern isles of Scilly, old stone houses of the Bronze Age were used again in Roman times. In them lay some three hundred brooches from all over Britain and Gaul, with coins, rings, glass beads and small clay figures of Venus and of a mother nursing a child. Ships passing between Gaul, Ireland and the Severn put in there, and the sailors left gifts to a goddess of the place. Some hold her to be the Sillina whose name the islands bear.",
+   "links": [
+    "dc-sulis"
+   ]
+  }
+ ]
+}

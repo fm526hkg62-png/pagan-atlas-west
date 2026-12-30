@@ -1,0 +1,188 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "aulerci-eburovices",
+  "order": 90,
+  "name": "Aulerci Eburovices",
+  "native": "Eburovices",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 49.0,
+   "lon": 1.1
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "god": "Gisacus, the god of the holy town, is told under Sacred Sites.",
+   "festival": "No feast of the Aulerci Eburovices has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Aulerci Eburovices has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Aulerci Eburovices (Caesar)",
+   "Mediolanum (Évreux); Gisacum (Le Vieil-Évreux)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "The plateau south of the Seine round Évreux.",
+  "summary": "The Eburovices, 'those who conquer by the yew', gave their name to Évreux. Six kilometres from their capital they built a second town that was nothing but a place of religion, laid out in a six-sided ring five and a half kilometres round, about the temples of their god.",
+  "witnesses": [
+   "Caesar, Gallic War III.17, VII.75.",
+   "Inscriptions and excavations of Le Vieil-Évreux."
+  ],
+  "timeline": [
+   {
+    "when": "56 BCE",
+    "year": -56,
+    "text": "The Eburovices kill their senate and join Viridovix."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      1.28,
+      48.66
+     ],
+     [
+      1.11,
+      48.5
+     ],
+     [
+      1.05,
+      48.47
+     ],
+     [
+      0.99,
+      48.45
+     ],
+     [
+      0.93,
+      48.47
+     ],
+     [
+      0.88,
+      48.5
+     ],
+     [
+      0.8,
+      48.58
+     ],
+     [
+      0.78,
+      48.61
+     ],
+     [
+      0.73,
+      48.71
+     ],
+     [
+      0.64,
+      48.85
+     ],
+     [
+      0.79,
+      49.1
+     ],
+     [
+      0.83,
+      49.22
+     ],
+     [
+      0.85,
+      49.3
+     ],
+     [
+      0.87,
+      49.34
+     ],
+     [
+      0.91,
+      49.34
+     ],
+     [
+      0.98,
+      49.32
+     ],
+     [
+      1.07,
+      49.27
+     ],
+     [
+      1.12,
+      49.23
+     ],
+     [
+      1.13,
+      49.22
+     ],
+     [
+      1.19,
+      49.19
+     ],
+     [
+      1.37,
+      49.15
+     ],
+     [
+      1.45,
+      49.09
+     ],
+     [
+      1.47,
+      49.06
+     ],
+     [
+      1.51,
+      48.97
+     ],
+     [
+      1.55,
+      48.82
+     ],
+     [
+      1.32,
+      48.69
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    300
+   ],
+   "recorded": "1st century BCE-3rd century",
+   "sources": [
+    "inscriptions: CIL XIII 3197, 3204",
+    "archaeology: Le Vieil-Évreux"
+   ],
+   "scholarship": [
+    "Guyard and Bertaudière 2006"
+   ],
+   "place": {
+    "name": "Gisacum at Le Vieil-Évreux",
+    "lat": 48.998,
+    "lon": 1.229,
+    "exact": true
+   },
+   "id": "aw-gisacum",
+   "name": "Gisacum",
+   "forms": [
+    "Gisacus",
+    "Gisacum"
+   ],
+   "line": "A holy town of the Eburovices, built round the temple of the god Gisacus.",
+   "text": "Gisacum covered 250 hectares, more than the capital itself. At its heart stood three temples side by side on a common platform, with a forum, a theatre and one of the largest bath houses of northern Gaul. The houses were set in a ring far out from this centre, leaving a broad empty space about the gods. A bronze plate names 'the god Gisacus', who gave the place its name, and bronze statues of Jupiter and Apollo of fine work were found in the temples. The whole people came here for its festivals.",
+   "links": []
+  }
+ ]
+}

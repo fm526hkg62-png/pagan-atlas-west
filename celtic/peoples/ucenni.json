@@ -1,0 +1,148 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "ucenni",
+  "order": 239,
+  "name": "Ucenni",
+  "native": "Ucenni",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 45.05,
+   "lon": 6.03
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Ucenni"
+  ],
+  "span": "First century BCE to the Roman age",
+  "lands": "The Oisans, the valley of the Romanche.",
+  "summary": "The Ucenni stand on the trophy that Augustus raised at La Turbie in 7-6 BCE to record the Alpine peoples he had brought under Rome. The district of Oisans keeps their name.",
+  "witnesses": [
+   "Pliny, Natural History III.137 (the inscription of the trophy)."
+  ],
+  "timeline": [
+   {
+    "when": "7-6 BCE",
+    "year": -7,
+    "text": "The Ucenni are listed on the trophy of the Alps."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.31,
+      44.86
+     ],
+     [
+      6.24,
+      44.87
+     ],
+     [
+      6.13,
+      44.91
+     ],
+     [
+      6.09,
+      44.92
+     ],
+     [
+      6.01,
+      44.92
+     ],
+     [
+      5.99,
+      44.93
+     ],
+     [
+      5.95,
+      44.97
+     ],
+     [
+      5.93,
+      44.98
+     ],
+     [
+      5.88,
+      44.98
+     ],
+     [
+      5.83,
+      44.98
+     ],
+     [
+      5.78,
+      45.02
+     ],
+     [
+      5.77,
+      45.04
+     ],
+     [
+      5.77,
+      45.06
+     ],
+     [
+      5.83,
+      45.16
+     ],
+     [
+      5.92,
+      45.35
+     ],
+     [
+      5.94,
+      45.38
+     ],
+     [
+      5.97,
+      45.4
+     ],
+     [
+      6.01,
+      45.41
+     ],
+     [
+      6.05,
+      45.4
+     ],
+     [
+      6.07,
+      45.4
+     ],
+     [
+      6.17,
+      45.25
+     ],
+     [
+      6.32,
+      44.95
+     ],
+     [
+      6.33,
+      44.89
+     ],
+     [
+      6.32,
+      44.86
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Ucenni is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Ucenni is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Ucenni is told here.",
+   "rite": "No rite peculiar to the Ucenni is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Ucenni is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

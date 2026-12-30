@@ -1,0 +1,347 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "leuci",
+  "order": 63,
+  "name": "Leuci",
+  "native": "Leuci",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 48.5,
+   "lon": 5.8
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "festival": "No feast of the Leuci has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Leuci has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Leuci (Caesar, Pliny)",
+   "Tullum (Toul); Nasium (Naix)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "Southern Lorraine, on the upper Moselle and Meuse, with the western slope of the Vosges.",
+  "summary": "The Leuci, 'the bright ones', are praised by Lucan as the best javelin throwers of Gaul. In their country lay Grand, the greatest house of Apollo Grannus, where the sick slept to be told their cure in a dream, and a spring at Deneuvre where a Gaulish Hercules stood in a hundred images.",
+  "witnesses": [
+   "Caesar, Gallic War I.40.",
+   "Lucan I.424.",
+   "Inscriptions and excavations of Grand, Deneuvre and Naix."
+  ],
+  "timeline": [
+   {
+    "when": "58 BCE",
+    "year": -58,
+    "text": "The Leuci supply Caesar with grain."
+   },
+   {
+    "when": "309",
+    "year": 309,
+    "text": "Constantine visits 'the most beautiful temple in the world', held to be Grand."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.91,
+      48.19
+     ],
+     [
+      5.83,
+      48.22
+     ],
+     [
+      5.72,
+      48.24
+     ],
+     [
+      5.48,
+      48.17
+     ],
+     [
+      5.4,
+      48.16
+     ],
+     [
+      5.32,
+      48.16
+     ],
+     [
+      5.24,
+      48.17
+     ],
+     [
+      5.16,
+      48.2
+     ],
+     [
+      5.09,
+      48.23
+     ],
+     [
+      5.03,
+      48.27
+     ],
+     [
+      4.98,
+      48.33
+     ],
+     [
+      4.92,
+      48.44
+     ],
+     [
+      4.91,
+      48.48
+     ],
+     [
+      4.91,
+      48.51
+     ],
+     [
+      4.96,
+      48.6
+     ],
+     [
+      5.13,
+      48.8
+     ],
+     [
+      5.17,
+      48.82
+     ],
+     [
+      5.23,
+      48.83
+     ],
+     [
+      5.3,
+      48.83
+     ],
+     [
+      5.39,
+      48.82
+     ],
+     [
+      5.47,
+      48.83
+     ],
+     [
+      5.56,
+      48.84
+     ],
+     [
+      5.64,
+      48.88
+     ],
+     [
+      5.73,
+      48.93
+     ],
+     [
+      5.82,
+      48.95
+     ],
+     [
+      5.91,
+      48.94
+     ],
+     [
+      6.01,
+      48.91
+     ],
+     [
+      6.24,
+      48.76
+     ],
+     [
+      6.36,
+      48.71
+     ],
+     [
+      6.4,
+      48.7
+     ],
+     [
+      6.44,
+      48.71
+     ],
+     [
+      6.6,
+      48.78
+     ],
+     [
+      6.64,
+      48.78
+     ],
+     [
+      6.68,
+      48.78
+     ],
+     [
+      6.75,
+      48.73
+     ],
+     [
+      6.83,
+      48.66
+     ],
+     [
+      6.87,
+      48.61
+     ],
+     [
+      6.91,
+      48.54
+     ],
+     [
+      6.95,
+      48.44
+     ],
+     [
+      6.98,
+      48.32
+     ],
+     [
+      7.03,
+      47.96
+     ],
+     [
+      6.81,
+      47.99
+     ],
+     [
+      6.64,
+      48.0
+     ],
+     [
+      6.35,
+      48.01
+     ],
+     [
+      6.13,
+      48.03
+     ],
+     [
+      6.09,
+      48.04
+     ],
+     [
+      6.07,
+      48.08
+     ],
+     [
+      6.04,
+      48.1
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "1st-4th century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Bertaux 1991"
+   ],
+   "id": "lu-grand",
+   "name": "Grand",
+   "forms": [
+    "Grannus",
+    "Andesina"
+   ],
+   "place": {
+    "name": "Grand in the Vosges",
+    "lat": 48.385,
+    "lon": 5.488,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: CIL XIII 5942-5943",
+    "archaeology: Grand"
+   ],
+   "line": "The great sanctuary of Apollo Grannus on a waterless plateau.",
+   "text": "Grand lies on a dry limestone plateau. Under it the Gauls and Romans cut kilometres of galleries to bring water to a single pool at the centre, and round that pool grew a walled town with a basilica floored by one of the largest mosaics of Gaul and an amphitheatre for seventeen thousand. Stones record cures granted 'by command in a dream'. Ivory tablets with the signs of the zodiac, used by astrologers, were found in a well. An orator of 310 tells that the emperor Constantine turned aside to 'the most beautiful temple in the whole world' and saw Apollo himself offering him laurel wreaths, and most scholars place that vision here.",
+   "links": [
+    "gl-grannus",
+    "gl-sirona"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    150,
+    375
+   ],
+   "recorded": "Excavated 1974-1981",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Bertaux 1991"
+   ],
+   "id": "lu-deneuvre",
+   "name": "The spring of Hercules at Deneuvre",
+   "place": {
+    "name": "Deneuvre",
+    "lat": 48.44,
+    "lon": 6.735,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Deneuvre"
+   ],
+   "line": "A spring sanctuary crowded with a hundred standing images of one god.",
+   "text": "At the foot of the hill of Deneuvre three stone basins caught a spring, each under a wooden roof. Round them stood about a hundred stone slabs, nearly all showing the same figure, a naked bearded man with a club and a lion skin. Pilgrims drank and washed and set up his image in thanks. The place was wrecked about 375 and its statues thrown down. Under the Roman Hercules stands a native protector and healer of the Leuci, perhaps the strong god whom the Gauls called Ogmios or Smertrios.",
+   "links": [
+    "gl-ogmios",
+    "gl-smertrios"
+   ],
+   "short": "Deneuvre"
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: Sion and Soulosse"
+   ],
+   "scholarship": [
+    "Duval 1976"
+   ],
+   "place": {
+    "name": "The hill of Sion",
+    "lat": 48.427,
+    "lon": 6.085,
+    "exact": true
+   },
+   "id": "lu-sion",
+   "name": "Mercury and Rosmerta of Sion",
+   "line": "The pair of gain and plenty on a lone hill of Lorraine.",
+   "text": "On the lone hill of Sion-Vaudémont a stone to Mercury and Rosmerta was found, and others come from Soulosse on the road to the south. The hill stands by itself above the plain and can be seen from far off. It later became the great pilgrimage of Our Lady of Sion.",
+   "links": [
+    "gl-rosmerta",
+    "gl-lugus"
+   ],
+   "short": "Sion"
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "helvetii",
+  "order": 28,
+  "name": "Helvetii",
+  "native": "Helvetii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 46.95,
+   "lon": 7.4
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Helvetii (Caesar)",
+   "Elouetioi (Strabo, Ptolemy)"
+  ],
+  "span": "From the third century BCE to the fifth century",
+  "lands": "The Swiss plateau between Lake Geneva, the Jura, the Rhine and Lake Constance. Caesar says the people were divided into four districts.",
+  "summary": "The Helvetii were held the bravest of the Gauls because they fought the Germans daily. In 58 BCE they burned their twelve towns and four hundred villages and set out for the west, and Caesar turned them back at Bibracte. Under Rome their capital was Aventicum, named for the goddess of its spring. Their altars name a bear goddess, a mountain Mars and the powers of the Alps.",
+  "witnesses": [
+   "Caesar, Gallic War I.1-29.",
+   "Strabo IV.3.3 and VII.2.2.",
+   "Inscriptions of Avenches, Muri, Bern and Thun-Allmendingen."
+  ],
+  "timeline": [
+   {
+    "when": "107 BCE",
+    "year": -107,
+    "text": "The Tigurini defeat a Roman consul."
+   },
+   {
+    "when": "61 BCE",
+    "year": -61,
+    "text": "Orgetorix binds the nobles by oath to migrate."
+   },
+   {
+    "when": "58 BCE",
+    "year": -58,
+    "text": "Caesar defeats the Helvetii near Bibracte and sends them home."
+   },
+   {
+    "when": "c. 72 CE",
+    "year": 72,
+    "text": "Aventicum becomes a Roman colony."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.22,
+      46.59
+     ],
+     [
+      6.26,
+      46.87
+     ],
+     [
+      6.44,
+      47.16
+     ],
+     [
+      6.54,
+      47.16
+     ],
+     [
+      6.71,
+      47.07
+     ],
+     [
+      6.73,
+      47.13
+     ],
+     [
+      7.05,
+      47.23
+     ],
+     [
+      7.18,
+      47.39
+     ],
+     [
+      7.35,
+      47.32
+     ],
+     [
+      7.73,
+      47.31
+     ],
+     [
+      8.1,
+      47.46
+     ],
+     [
+      8.16,
+      47.6
+     ],
+     [
+      8.97,
+      47.67
+     ],
+     [
+      9.28,
+      47.61
+     ],
+     [
+      9.39,
+      47.55
+     ],
+     [
+      9.52,
+      47.38
+     ],
+     [
+      9.51,
+      47.17
+     ],
+     [
+      9.44,
+      47.07
+     ],
+     [
+      8.78,
+      46.69
+     ],
+     [
+      8.63,
+      46.69
+     ],
+     [
+      8.39,
+      46.9
+     ],
+     [
+      8.26,
+      46.95
+     ],
+     [
+      7.99,
+      46.86
+     ],
+     [
+      7.71,
+      46.53
+     ],
+     [
+      7.51,
+      46.52
+     ],
+     [
+      7.33,
+      46.42
+     ],
+     [
+      7.19,
+      46.41
+     ],
+     [
+      6.93,
+      46.49
+     ],
+     [
+      6.68,
+      46.48
+     ],
+     [
+      6.44,
+      46.4
+     ],
+     [
+      6.27,
+      46.49
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Helvetii has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Helvetii has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Green 1992",
+    "Maier 1997",
+    "Drack and Fellmann 1988"
+   ],
+   "id": "hb-artio",
+   "name": "Artio",
+   "forms": [
+    "Dea Artio"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 5160 Muri"
+   ],
+   "place": {
+    "name": "Muri near Bern",
+    "lat": 46.931,
+    "lon": 7.487,
+    "exact": true
+   },
+   "line": "The bear goddess of the Aare.",
+   "text": "A bronze group found at Muri in 1832 shows a woman seated with fruit in her lap. A great she-bear comes toward her from under a tree, head lowered and mouth open. The base reads, 'To the goddess Artio, Licinia Sabinilla'. Her name is the Gaulish word for bear. The woman was added to the group after it was first cast, so that at the beginning the goddess was the bear herself. The city of Bern, a few kilometres away, has kept the bear as its emblem.",
+   "links": [
+    "gl-artio-gods"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Green 1992",
+    "Maier 1997",
+    "Drack and Fellmann 1988"
+   ],
+   "id": "hb-aventia",
+   "name": "Aventia",
+   "forms": [
+    "Dea Aventia"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 5071-5073 Avenches"
+   ],
+   "place": {
+    "name": "Avenches",
+    "lat": 46.881,
+    "lon": 7.042,
+    "exact": true
+   },
+   "line": "The goddess who gave her name to the capital, held from her name to be the spirit of its spring.",
+   "text": "Aventicum, the chief town of the Helvetii, was named after Aventia. Three inscriptions honour her, set up by officials of her cult and by men who had held the town's offices. Her name belongs to a family of river and spring names across Gaul. Her name points to a spring, and it is held that in her the town honoured the water where it began. Avenches lay in the district of the Tigurini, the western fourth of the Helvetii.",
+   "links": []
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Green 1992",
+    "Maier 1997",
+    "Drack and Fellmann 1988"
+   ],
+   "id": "hb-caturix",
+   "name": "Mars Caturix",
+   "forms": [
+    "Caturix"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 5035, 5046, 5054 Yverdon and Avenches"
+   ],
+   "place": {
+    "name": "Yverdon",
+    "lat": 46.779,
+    "lon": 6.641,
+    "exact": true
+   },
+   "line": "'King of battle', the Mars of the Helvetii.",
+   "text": "Caturix means 'battle king'. Altars to Mars Caturix come from Avenches, from Yverdon at the head of Lake Neuchâtel and from villages between them, and only one, at Böckingen on the Neckar, outside the land of the Helvetii. He was the war god of this people, as Segomo was of the Sequani and Camulus of the Remi. A people of the Alps, the Caturiges, carried the same word as their name.",
+   "links": []
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Green 1992",
+    "Maier 1997",
+    "Drack and Fellmann 1988"
+   ],
+   "id": "hb-naria",
+   "name": "Naria",
+   "forms": [
+    "Dea Naria",
+    "Naria Nousantia"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 5151 Cressier, 5161 Muri"
+   ],
+   "place": {
+    "name": "Muri near Bern",
+    "lat": 46.931,
+    "lon": 7.487,
+    "exact": true
+   },
+   "line": "A goddess of good fortune among the Helvetii.",
+   "text": "A small bronze of a standing woman, found with the bear goddess at Muri, was given 'to the goddess Naria' by the people of the district. She has the look of Fortuna. A second stone, from Cressier by Lake Neuchâtel, calls her Naria Nousantia. Nothing else is known of her, and she is not named beyond these two places.",
+   "links": []
+  },
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    300
+   ],
+   "recorded": "1st century BCE-3rd century",
+   "scholarship": [
+    "Drack and Fellmann 1988"
+   ],
+   "id": "hb-allmendingen",
+   "name": "The sanctuary of the Alps at Thun",
+   "forms": [
+    "Alpes"
+   ],
+   "place": {
+    "name": "Thun-Allmendingen",
+    "lat": 46.752,
+    "lon": 7.597,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: AE 1926, 3 Allmendingen",
+    "archaeology: Thun-Allmendingen"
+   ],
+   "line": "Seven small temples in sight of the high peaks, with an altar to the Alps themselves.",
+   "text": "At Allmendingen, where the valley of the Aare opens toward the Eiger, the Mönch and the Jungfrau, seven little temples stood inside a wall. An altar was set up there 'to the Alps' by the people of the district of the lake. A gold leaf names Jupiter, and there were figures of Diana with her hounds and of a mountain god. The mountains were honoured as divine in their own name, beside the gods who ruled weather and game.",
+   "links": [
+    "vg-poeninus"
+   ],
+   "short": "Thun"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    300
+   ],
+   "recorded": "1st century BCE-3rd century",
+   "scholarship": [
+    "Drack and Fellmann 1988"
+   ],
+   "id": "hb-brenodurum",
+   "name": "The oppidum of Bern and its tablet",
+   "forms": [
+    "Brenodurum"
+   ],
+   "place": {
+    "name": "The Enge peninsula at Bern",
+    "lat": 46.975,
+    "lon": 7.443,
+    "exact": true
+   },
+   "sources": [
+    "gaulish: RIG L-106 Bern zinc tablet",
+    "archaeology: Bern-Engehalbinsel"
+   ],
+   "line": "A town in a loop of the Aare with temples, and a tablet to the smith god.",
+   "text": "A Helvetian town filled the Enge peninsula, a long loop of the Aare north of Bern. In the Roman age three temples and a small arena stood there. A zinc tablet found in the forest in 1984 carries four words in Greek letters: Dobnoredo Gobano Brenodor Nantaror. It is read 'To Gobannos, who goes through the world, at Brenodurum in the valley of the Aare'. Gobannos is the divine smith, the Goibniu of the Irish and Gofannon of the Welsh.",
+   "links": [
+    "ir-goibniu",
+    "wh-gofannon"
+   ],
+   "short": "Bern"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -120,
+    -80
+   ],
+   "recorded": "c. 100 BCE",
+   "sources": [
+    "archaeology: Le Mormont"
+   ],
+   "scholarship": [
+    "Müller 2009"
+   ],
+   "place": {
+    "name": "Le Mormont at Éclépens and La Sarraz",
+    "lat": 46.66,
+    "lon": 6.54,
+    "exact": false
+   },
+   "id": "hb-mormont",
+   "name": "The Mormont",
+   "line": "A hill of two hundred and fifty offering pits.",
+   "text": "On a hill between Lake Geneva and Lake Neuchâtel some two hundred and fifty pits, up to five metres deep, were dug about 100 BCE. They were filled with bronze cauldrons, millstones, tools, whole horses, cattle, pigs and sheep, and also with human bodies and heads. The place was found in 2006 in front of a quarry. It is one of the greatest places of offering known in the Celtic lands, used for a short time, perhaps by a great gathering of people in a time of need.",
+   "links": [
+    "ct-waters",
+    "ah-ribemont"
+   ]
+  }
+ ]
+}

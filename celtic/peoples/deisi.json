@@ -1,0 +1,327 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "deisi",
+  "order": 201,
+  "name": "Déisi",
+  "native": "Déisi Muman",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 52.15,
+   "lon": -7.6
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "forms": [
+   "Déisi Muman (Old Irish, 'the vassal peoples of Munster')",
+   "Decies"
+  ],
+  "span": "From the fifth century to the Norman conquest",
+  "lands": "County Waterford and the south of Tipperary, between the Suir, the Blackwater and the sea.",
+  "summary": "Déisi means 'vassals', peoples who paid rent to a king not of their own blood. The Déisi of Munster had a famous origin tale: driven from Tara after one of them put out the eye of King Cormac, they wandered until they won land in the south, and a branch crossed the sea and founded the royal house of Dyfed in Wales. Their country is thick with ogham stones, several of which name an ancestor as the devotee of a god.",
+  "witnesses": [
+   "The tale of the Expulsion of the Déisi.",
+   "Ogham stones of Waterford.",
+   "The Life of Saint Declan."
+  ],
+  "timeline": [
+   {
+    "when": "c. 270 CE",
+    "year": 270,
+    "text": "The Déisi are driven from Tara in the legend."
+   },
+   {
+    "when": "c. 400",
+    "year": 400,
+    "text": "A branch settles in Dyfed."
+   },
+   {
+    "when": "c. 450",
+    "year": 450,
+    "text": "Declan's church at Ardmore."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -8.06,
+      51.89
+     ],
+     [
+      -8.04,
+      52.06
+     ],
+     [
+      -8.02,
+      52.12
+     ],
+     [
+      -7.99,
+      52.17
+     ],
+     [
+      -7.94,
+      52.21
+     ],
+     [
+      -7.77,
+      52.3
+     ],
+     [
+      -7.73,
+      52.48
+     ],
+     [
+      -7.71,
+      52.53
+     ],
+     [
+      -7.68,
+      52.57
+     ],
+     [
+      -7.66,
+      52.61
+     ],
+     [
+      -7.62,
+      52.63
+     ],
+     [
+      -7.59,
+      52.63
+     ],
+     [
+      -7.55,
+      52.63
+     ],
+     [
+      -7.51,
+      52.6
+     ],
+     [
+      -7.42,
+      52.53
+     ],
+     [
+      -7.4,
+      52.51
+     ],
+     [
+      -7.38,
+      52.48
+     ],
+     [
+      -7.35,
+      52.45
+     ],
+     [
+      -7.06,
+      52.25
+     ],
+     [
+      -6.97,
+      52.17
+     ],
+     [
+      -7.02,
+      52.14
+     ],
+     [
+      -7.11,
+      52.13
+     ],
+     [
+      -7.07,
+      52.17
+     ],
+     [
+      -7.11,
+      52.17
+     ],
+     [
+      -7.6,
+      52.1
+     ],
+     [
+      -7.63,
+      52.06
+     ],
+     [
+      -7.55,
+      52.05
+     ],
+     [
+      -7.59,
+      51.99
+     ],
+     [
+      -7.72,
+      51.94
+     ],
+     [
+      -7.85,
+      51.98
+     ],
+     [
+      -7.92,
+      51.91
+     ],
+     [
+      -7.89,
+      51.88
+     ],
+     [
+      -8.02,
+      51.82
+     ],
+     [
+      -8.06,
+      51.82
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "site": "No holy place of the Déisi has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page. Holy places of their kin are told on the page of the Irish.",
+   "rite": "No rite of the Déisi has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish."
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    350,
+    600
+   ],
+   "recorded": "4th-6th century",
+   "sources": [
+    "ogham: Ardmore, Island and Seskinan stones",
+    "inscriptions"
+   ],
+   "scholarship": [
+    "McManus 1991",
+    "Macalister 1945"
+   ],
+   "place": {
+    "name": "The ogham stones at Ardmore",
+    "lat": 51.949,
+    "lon": -7.726,
+    "exact": true
+   },
+   "id": "ds-segomo",
+   "name": "Segomo of the ogham stones",
+   "forms": [
+    "Neta Segamonas",
+    "Nia Segamain"
+   ],
+   "line": "'Champion of Segomo', an ancestor's name on three stones, keeps a god of victory known from Gaul.",
+   "text": "Three ogham stones in the country of the Déisi, at Ardmore, Island and Seskinan, commemorate men 'of the descendants of Neta Segamonas'. The name means 'champion of Segomo'. In the lists of kings he is Nia Segamain, of whom it was said that deer gave milk like cows in his time, because his mother Flidais was of the síd. Segomo, 'the victorious', was a god of the Gauls, addressed as Mars Segomo in inscriptions from Lyon and the country of the Sequani. The Irish stones show that the same god was honoured in the south of Ireland, strongly enough for a royal ancestor to be called his warrior.",
+   "links": [
+    "ir-ogam",
+    "ir-flidais",
+    "sq-segomo"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    1200
+   ],
+   "recorded": "8th century",
+   "sources": [
+    "kingtales: Expulsion of the Déisi"
+   ],
+   "scholarship": [
+    "Ó Cathasaigh 1984",
+    "Charles-Edwards 2000"
+   ],
+   "id": "ds-expulsion",
+   "name": "The wandering of the Déisi",
+   "kind": "tale",
+   "line": "A people driven from Tara who won their land with a druid's cow and sent a branch to Wales.",
+   "text": "Óengus of the Dread Spear, of the Déisi of Tara, drove his chained lance through the son of King Cormac to avenge his niece, and the butt put out the king's eye. A blemished king could not rule, and the Déisi were hunted from Tara. After long wandering they came to Munster. The druids told both sides that whichever army first drew blood would lose. So the Déisi druids turned one of their own men into a red hornless cow, and the men of Ossory killed it. 'Then the Déisi routed them.' One of their leaders, Eochaid, 'went over the sea with his descendants into the land of Dyfed', and the tale gives the line of the kings of Dyfed down to its own day.",
+   "links": [
+    "dy-irish",
+    "ir-druids"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "12th-20th century",
+   "sources": [
+    "cogitosus",
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Harrington 2002",
+    "Danaher 1972"
+   ],
+   "place": {
+    "name": "Ardmore strand",
+    "lat": 51.95,
+    "lon": -7.717,
+    "exact": true
+   },
+   "id": "ds-declan",
+   "name": "Saint Declan's stone, well and pattern",
+   "short": "Saint Declan's stone",
+   "when": "The twenty-fourth of July",
+   "line": "A boulder that floated from Wales, crept under for a cure.",
+   "text": "On the strand of Ardmore lies a boulder propped on two rocks. It was said to have floated from Wales with the saint's bell upon it. At the pattern on 24 July people crept under it to cure a bad back, and one who bore guilt or wore stolen clothes would stick fast. They made the rounds of the well on the cliff. The Life of Declan makes him a bishop of the Déisi before Patrick came.",
+   "links": [
+    "ir-wells",
+    "ir-lugnasad"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "mythtales",
+    "fenian"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Ó hÓgáin 2006"
+   ],
+   "place": {
+    "name": "Slievenamon",
+    "lat": 52.43,
+    "lon": -7.563,
+    "exact": true
+   },
+   "id": "ds-bodb",
+   "name": "Bodb Derg and Slievenamon",
+   "forms": [
+    "Bodb Derg",
+    "Síd ar Femen",
+    "Sliabh na mBan"
+   ],
+   "line": "The king of the síd of Munster, and the mountain of the women.",
+   "text": "Bodb Derg, son of the Dagda, was lord of the síd of Munster, with houses at Síd ar Femen on Slievenamon and by Lough Derg on the Shannon. When the Gaels took Ireland the gods chose him as their king, which is why Lir turned from them in anger. He found the girl of Óengus's dream for him. Slievenamon is 'the mountain of the women', where Finn sat on the top while the women of Ireland raced up to win him.",
+   "links": [
+    "ir-dagda",
+    "ir-lir",
+    "ir-oengus",
+    "ir-finn"
+   ]
+  }
+ ]
+}

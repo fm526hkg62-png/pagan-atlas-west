@@ -1,0 +1,260 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "scordisci",
+  "order": 113,
+  "name": "Scordisci",
+  "native": "Scordisci",
+  "family": "Celtic",
+  "branch": "Eastern Celtic",
+  "centre": {
+   "lat": 44.8,
+   "lon": 20.3
+  },
+  "years": [
+   -279,
+   100
+  ],
+  "absences": {
+   "god": "Their gods of war, to whom captives were given, are told under Mysteries and Rites. No name is recorded.",
+   "festival": "No feast of the Scordisci has an entry of its own. See the other headings of this page.",
+   "site": "No holy place of the Scordisci has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page."
+  },
+  "forms": [
+   "Scordisci (Strabo, Livy)",
+   "Skordiskoi"
+  ],
+  "span": "From their settlement after the retreat from Delphi in 279 BCE to the first century",
+  "lands": "The meeting of the Sava and the Danube, round Singidunum (Belgrade), and down the Morava.",
+  "summary": "The Scordisci were the Celts who turned back from Delphi and settled where the Sava joins the Danube, among Illyrians and Thracians. Singidunum, now Belgrade, was their fort. For two centuries they raided Macedonia and were Rome's fiercest enemies in the Balkans. Greek and Roman writers tell that they would not bring gold into their country, and that they gave prisoners to their gods of war.",
+  "witnesses": [
+   "Trogus, in Justin XXXII.3.",
+   "Posidonius, in Athenaeus VI.234.",
+   "Strabo VII.5.12.",
+   "Ammianus Marcellinus XXVII.4.4; Florus I.39."
+  ],
+  "timeline": [
+   {
+    "when": "279 BCE",
+    "year": -279,
+    "text": "The survivors of Delphi settle on the Danube and take the name Scordisci."
+   },
+   {
+    "when": "114 BCE",
+    "year": -114,
+    "text": "The Scordisci destroy the army of Porcius Cato."
+   },
+   {
+    "when": "88 BCE",
+    "year": -88,
+    "text": "Scipio Asiagenus breaks their power."
+   },
+   {
+    "when": "12 BCE",
+    "year": -12,
+    "text": "The Scordisci serve Tiberius as allies."
+   }
+  ],
+  "territory": {
+   "around": -150,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      19.44,
+      45.52
+     ],
+     [
+      19.66,
+      45.52
+     ],
+     [
+      19.91,
+      45.49
+     ],
+     [
+      20.19,
+      45.41
+     ],
+     [
+      20.45,
+      45.33
+     ],
+     [
+      20.7,
+      45.23
+     ],
+     [
+      20.94,
+      45.11
+     ],
+     [
+      21.16,
+      44.99
+     ],
+     [
+      21.34,
+      44.86
+     ],
+     [
+      21.46,
+      44.72
+     ],
+     [
+      21.54,
+      44.58
+     ],
+     [
+      21.56,
+      44.42
+     ],
+     [
+      21.54,
+      44.27
+     ],
+     [
+      21.48,
+      44.12
+     ],
+     [
+      21.38,
+      43.98
+     ],
+     [
+      21.23,
+      43.83
+     ],
+     [
+      21.06,
+      43.73
+     ],
+     [
+      20.89,
+      43.69
+     ],
+     [
+      20.7,
+      43.71
+     ],
+     [
+      20.5,
+      43.79
+     ],
+     [
+      20.3,
+      43.88
+     ],
+     [
+      20.1,
+      43.98
+     ],
+     [
+      19.9,
+      44.09
+     ],
+     [
+      19.52,
+      44.33
+     ],
+     [
+      19.21,
+      44.55
+     ],
+     [
+      19.09,
+      44.65
+     ],
+     [
+      18.99,
+      44.76
+     ],
+     [
+      18.91,
+      44.87
+     ],
+     [
+      18.86,
+      44.99
+     ],
+     [
+      18.84,
+      45.11
+     ],
+     [
+      18.86,
+      45.23
+     ],
+     [
+      18.94,
+      45.33
+     ],
+     [
+      19.06,
+      45.41
+     ],
+     [
+      19.24,
+      45.49
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    -279,
+    -80
+   ],
+   "recorded": "c. 80 BCE",
+   "sources": [
+    "posidonius: in Athenaeus VI.234",
+    "trogus: in Justin XXXII.3"
+   ],
+   "scholarship": [
+    "Papazoglu 1978"
+   ],
+   "id": "oa-gold",
+   "name": "The people who shunned gold",
+   "kind": "tale",
+   "line": "After the sacrilege at Delphi the Scordisci would not bring gold into their land.",
+   "text": "'The Scordisci,' Posidonius says, 'are a remnant of the Gauls who marched on the oracle of Delphi under Brennus. A leader named Bathanattus settled them in the country by the Danube. They do not bring gold into their own land, though they do not pass over silver when they plunder and ravage the lands of others, and they do this because of the sacrilege.' The gold of Apollo had brought ruin on the army, as the same gold was said to have brought plague on the Tectosages at Toulouse. Bathanattus was remembered as the founder, and his descendants and the road by which he had led the people home both bore his name.",
+   "links": [
+    "gn-delphi",
+    "vt-gold"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -150,
+    -50
+   ],
+   "recorded": "c. 120 and c. 390 CE",
+   "sources": [
+    "ammianus: XXVII.4.4",
+    "florus: I.39"
+   ],
+   "scholarship": [
+    "Papazoglu 1978"
+   ],
+   "place": {
+    "name": "Singidunum at Belgrade",
+    "lat": 44.823,
+    "lon": 20.45,
+    "exact": false
+   },
+   "id": "oa-captives",
+   "name": "The captives given to the gods of war",
+   "line": "Prisoners offered to the war gods, and blood drunk from skulls.",
+   "text": "Ammianus writes that the Scordisci, 'once harsh and savage, as antiquity teaches, offered their captives as victims to Bellona and Mars and greedily drank human blood from hollowed skulls'. Florus says the same of the war of 114 BCE. The Roman names cover a goddess and a god of battle. The skull cup is the same rite that the Boii of Italy carried out on a Roman consul, here remembered by enemies as mere cruelty.",
+   "links": [
+    "by-postumius",
+    "ct-heads"
+   ]
+  }
+ ]
+}

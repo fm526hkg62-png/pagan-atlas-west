@@ -1,0 +1,233 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "belli",
+  "order": 122,
+  "name": "Belli",
+  "native": "Belli",
+  "family": "Celtic",
+  "branch": "Celtiberian",
+  "centre": {
+   "lat": 41.3,
+   "lon": -1.55
+  },
+  "years": [
+   -400,
+   300
+  ],
+  "forms": [
+   "Belli (Polybius, Appian)",
+   "Belaiskom (their own coins)"
+  ],
+  "span": "From the third century BCE to the first century",
+  "lands": "The middle Jalón and the Huerva, in the province of Zaragoza, with the towns of Segeda and Contrebia Belaisca.",
+  "summary": "The Belli were the Celtiberians nearest the Ebro. In 154 BCE their town of Segeda began to enlarge its wall and to gather in its neighbours the Titti, and Rome made it a cause of war. To reach Spain in time the consuls of 153 took office on the first of January instead of the fifteenth of March, and the Roman year has begun on that day ever since. In their town of Contrebia the bronze law of Botorrita was written.",
+  "witnesses": [
+   "Appian, Spanish Wars 44-50.",
+   "Polybius XXXV.2.",
+   "Excavations at Segeda and Botorrita."
+  ],
+  "timeline": [
+   {
+    "when": "179 BCE",
+    "year": -179,
+    "text": "The Belli are party to the treaty of Gracchus."
+   },
+   {
+    "when": "154 BCE",
+    "year": -154,
+    "text": "Segeda extends its wall."
+   },
+   {
+    "when": "153 BCE",
+    "year": -153,
+    "text": "The Roman year is moved to begin on the first of January."
+   }
+  ],
+  "territory": {
+   "around": -150,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.0,
+      41.53
+     ],
+     [
+      -0.93,
+      41.48
+     ],
+     [
+      -0.9,
+      41.42
+     ],
+     [
+      -0.9,
+      41.33
+     ],
+     [
+      -0.92,
+      41.16
+     ],
+     [
+      -0.95,
+      40.98
+     ],
+     [
+      -0.99,
+      40.93
+     ],
+     [
+      -1.04,
+      40.92
+     ],
+     [
+      -1.1,
+      40.94
+     ],
+     [
+      -1.26,
+      41.05
+     ],
+     [
+      -1.33,
+      41.08
+     ],
+     [
+      -1.39,
+      41.11
+     ],
+     [
+      -1.59,
+      41.15
+     ],
+     [
+      -1.63,
+      41.15
+     ],
+     [
+      -1.67,
+      41.14
+     ],
+     [
+      -1.73,
+      41.16
+     ],
+     [
+      -1.82,
+      41.23
+     ],
+     [
+      -1.86,
+      41.28
+     ],
+     [
+      -1.93,
+      41.39
+     ],
+     [
+      -1.95,
+      41.47
+     ],
+     [
+      -1.96,
+      41.52
+     ],
+     [
+      -1.95,
+      41.55
+     ],
+     [
+      -1.93,
+      41.55
+     ],
+     [
+      -1.88,
+      41.54
+     ],
+     [
+      -1.79,
+      41.49
+     ],
+     [
+      -1.66,
+      41.35
+     ],
+     [
+      -1.62,
+      41.33
+     ],
+     [
+      -1.59,
+      41.33
+     ],
+     [
+      -1.53,
+      41.38
+     ],
+     [
+      -1.47,
+      41.44
+     ],
+     [
+      -1.46,
+      41.47
+     ],
+     [
+      -1.46,
+      41.51
+     ],
+     [
+      -1.44,
+      41.53
+     ],
+     [
+      -1.33,
+      41.55
+     ],
+     [
+      -1.1,
+      41.55
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Belli has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Celtiberians.",
+   "festival": "No feast of the Belli has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Celtiberians.",
+   "rite": "No rite of the Belli has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Celtiberians.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Celtiberians."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -180,
+    -153
+   ],
+   "recorded": "2nd century BCE",
+   "sources": [
+    "archaeology: Segeda, Poyo de Mara"
+   ],
+   "scholarship": [
+    "Burillo 2006"
+   ],
+   "place": {
+    "name": "Segeda at Mara",
+    "lat": 41.3,
+    "lon": -1.53,
+    "exact": true
+   },
+   "id": "bx-segeda",
+   "name": "The platform of Segeda",
+   "line": "A great stone platform outside the town, set to the sun and moon.",
+   "text": "Below the hill of Segeda excavators found a platform of large stones in the shape of a wedge, with a long ramp of adobe, built shortly before the town was abandoned in 153 BCE. Its sides point to the place where the sun sets at midsummer over the highest peak on the horizon and to the farthest setting of the moon. It is read as a place of assembly and worship where the calendar of the Belli was kept.",
+   "contested": "The astronomical reading rests on alignments that some archaeologists think may be accidental.",
+   "links": [
+    "cd-fullmoon"
+   ]
+  }
+ ]
+}

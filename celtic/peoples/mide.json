@@ -1,0 +1,332 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "mide",
+  "order": 196,
+  "name": "Mide",
+  "native": "Mide",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 53.5,
+   "lon": -7.3
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "festival": "The Samain fire of Tlachtga and the Beltaine assembly of Uisnech are told under Sacred Sites and on the page of the Irish.",
+   "god": "No god or spirit of Mide has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Irish.",
+   "rite": "No rite of Mide has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish."
+  },
+  "forms": [
+   "Mide (Old Irish, 'the middle')",
+   "Meath",
+   "Clann Cholmáin (its ruling line)"
+  ],
+  "span": "From the fifth century to the Norman grant of Meath in 1172",
+  "lands": "The midlands, in Westmeath and parts of Offaly and Longford, round Uisnech and Lough Ennell.",
+  "summary": "Mide is 'the middle', the fifth province, made in the stories by cutting a piece from each of the other four where they meet at Uisnech. In historical times it was the kingdom of the Southern Uí Néill of Clann Cholmáin, whose kings were often kings of Tara. The hill of Uisnech, told on the page of the Irish as the centre of the whole island, lies at its heart, and Tlachtga, the hill of the Samain fire, on its eastern edge.",
+  "witnesses": [
+   "The Dindshenchas of Mide and Tlachtga.",
+   "The annals.",
+   "Keating's History of Ireland."
+  ],
+  "timeline": [
+   {
+    "when": "c. 550",
+    "year": 550,
+    "text": "Diarmait mac Cerbaill rules from the midlands."
+   },
+   {
+    "when": "1022",
+    "year": 1022,
+    "text": "Death of Máel Sechnaill, the last great king of Mide."
+   },
+   {
+    "when": "1172",
+    "year": 1172,
+    "text": "Meath is granted to Hugh de Lacy."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -7.89,
+      53.55
+     ],
+     [
+      -7.98,
+      53.72
+     ],
+     [
+      -7.8,
+      53.83
+     ],
+     [
+      -7.73,
+      53.86
+     ],
+     [
+      -7.62,
+      53.88
+     ],
+     [
+      -7.61,
+      53.89
+     ],
+     [
+      -7.42,
+      53.81
+     ],
+     [
+      -7.33,
+      53.76
+     ],
+     [
+      -7.31,
+      53.74
+     ],
+     [
+      -7.29,
+      53.7
+     ],
+     [
+      -7.24,
+      53.65
+     ],
+     [
+      -7.17,
+      53.59
+     ],
+     [
+      -7.11,
+      53.57
+     ],
+     [
+      -7.06,
+      53.58
+     ],
+     [
+      -6.94,
+      53.66
+     ],
+     [
+      -6.88,
+      53.69
+     ],
+     [
+      -6.86,
+      53.7
+     ],
+     [
+      -6.83,
+      53.66
+     ],
+     [
+      -6.81,
+      53.61
+     ],
+     [
+      -6.8,
+      53.58
+     ],
+     [
+      -6.81,
+      53.5
+     ],
+     [
+      -6.83,
+      53.44
+     ],
+     [
+      -6.85,
+      53.43
+     ],
+     [
+      -6.87,
+      53.43
+     ],
+     [
+      -6.89,
+      53.42
+     ],
+     [
+      -6.92,
+      53.4
+     ],
+     [
+      -7.01,
+      53.29
+     ],
+     [
+      -7.14,
+      53.37
+     ],
+     [
+      -7.21,
+      53.44
+     ],
+     [
+      -7.4,
+      53.41
+     ],
+     [
+      -7.45,
+      53.4
+     ],
+     [
+      -7.48,
+      53.38
+     ],
+     [
+      -7.49,
+      53.36
+     ],
+     [
+      -7.49,
+      53.31
+     ],
+     [
+      -7.51,
+      53.22
+     ],
+     [
+      -7.53,
+      53.17
+     ],
+     [
+      -7.57,
+      53.12
+     ],
+     [
+      -7.69,
+      53.16
+     ],
+     [
+      -7.76,
+      53.2
+     ],
+     [
+      -7.78,
+      53.22
+     ],
+     [
+      -7.79,
+      53.26
+     ],
+     [
+      -7.81,
+      53.4
+     ],
+     [
+      -7.83,
+      53.48
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    400,
+    1200
+   ],
+   "recorded": "10th-17th century",
+   "sources": [
+    "dindshenchas: Tlachtga",
+    "archaeology: Tlachtga"
+   ],
+   "scholarship": [
+    "Davis 2014",
+    "Rees and Rees 1961"
+   ],
+   "place": {
+    "name": "Tlachtga, the Hill of Ward",
+    "lat": 53.624,
+    "lon": -6.886,
+    "exact": true
+   },
+   "id": "mq-tlachtga",
+   "name": "Tlachtga, the hill of the Samain fire",
+   "forms": [
+    "Tlachtga",
+    "the Hill of Ward"
+   ],
+   "short": "Tlachtga",
+   "line": "Four rings of earth on a hilltop, where the druids lit the fire from which every hearth was kindled.",
+   "text": "Tlachtga was the daughter of the great druid Mug Ruith, who learned the world's magic with her father in the east. She bore three sons at one birth on this hill and died there, and the fort was raised over her. Keating writes that on the eve of Samain the druids of Ireland gathered at Tlachtga to offer sacrifice and light a fire, and that all fires in the country were put out and relit from it, on pain of a fine. The hill has four close-set banks and ditches. Excavation since 2014 has shown three phases of enclosure from the late Bronze Age to the early Middle Ages, with much burning and the burial of an infant.",
+   "links": [
+    "ir-samain",
+    "ms-mug-ruith",
+    "ir-uisnech"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    1200
+   ],
+   "recorded": "10th-12th century",
+   "sources": [
+    "dindshenchas: Mide"
+   ],
+   "scholarship": [
+    "Rees and Rees 1961"
+   ],
+   "id": "mq-name",
+   "name": "The making of the middle province",
+   "kind": "cosmos",
+   "line": "Mide took its name from the druid of the first fire, and its land from the neck of each province.",
+   "text": "The lore of places gives two accounts of the name. Mide son of Brath lit the first fire on Uisnech for the children of Nemed, and the province is called after him. The other tells that King Tuathal Techtmar cut off the 'neck' of each of the four provinces where they met at the stone of Uisnech and made of them the mensal land of the king of Ireland. In each portion he built a fortress and founded an assembly: Tlachtga from Munster for Samain, Uisnech from Connacht for Beltaine, Tailtiu from Ulster for Lugnasad, and Tara from Leinster. The four feasts of the year were set at the four parts of the centre.",
+   "links": [
+    "ir-uisnech",
+    "ir-five-fifths",
+    "mq-tlachtga",
+    "ry-tara"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -150,
+    1200
+   ],
+   "recorded": "8th-12th century; excavated 1985-1991",
+   "sources": [
+    "mythtales",
+    "archaeology: Corlea"
+   ],
+   "scholarship": [
+    "Raftery 1994",
+    "Waddell 2014"
+   ],
+   "place": {
+    "name": "Ardagh Hill",
+    "lat": 53.665,
+    "lon": -7.69,
+    "exact": true
+   },
+   "id": "mq-bri-leith",
+   "name": "Brí Léith and the road of Étaín",
+   "forms": [
+    "Brí Léith"
+   ],
+   "line": "The hill of Midir, and an oak road across the bog.",
+   "text": "The síd of Midir was Brí Léith, now Ardagh Hill in Longford. In the tale of the wooing of Étaín the king of Tara set Midir's people to build a causeway over the bog of Lamrach, and they laid it in one night, with tree trunks and earth. At Corlea, not far off, a great road of oak planks was found in the bog. Its timbers were felled in 148 BCE. It was wide enough for a cart and was used for a few years only.",
+   "links": [
+    "ir-midir",
+    "ir-sid"
+   ],
+   "short": "Étaín"
+  }
+ ]
+}

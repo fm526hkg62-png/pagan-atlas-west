@@ -1,0 +1,143 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "middle-saxons",
+  "order": 109,
+  "name": "Middle Saxons",
+  "native": "Middelseaxe",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 51.58,
+   "lon": -0.25
+  },
+  "years": [
+   500,
+   800
+  ],
+  "forms": [
+   "Middelseaxe (Old English)",
+   "Middlesex"
+  ],
+  "span": "From the settlement in the fifth century to the seventh century",
+  "lands": "The land north of the Thames between the Colne and the Lea, with London.",
+  "summary": "The Middle Saxons had no king of their own that any record names, and were ruled by the East Saxons and then by Mercia. London was their city. Small kindreds made up the province, and several are known by name, the Gillingas of Ealing, the Geddingas of Yeading, the Mimmas, the Wixan of Uxbridge. One of them, the Gumeningas, owned the shrine on the hill at Harrow, the best recorded heathen sanctuary by name in England. Bishop Mellitus built Saint Paul's in London in 604, and the Londoners, Bede says, preferred to serve their own priests of the idols and would not have him back in 617.",
+  "witnesses": [
+   "Bede, Ecclesiastical History II.3, II.6.",
+   "Charters of 704 and 767; place names."
+  ],
+  "timeline": [
+   {
+    "when": "604",
+    "year": 604,
+    "text": "Saint Paul's is founded in London."
+   },
+   {
+    "when": "617",
+    "year": 617,
+    "text": "The Londoners refuse to take back Bishop Mellitus."
+   },
+   {
+    "when": "767",
+    "year": 767,
+    "text": "A charter names the shrine of the Gumeningas at Harrow."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.49,
+      51.33
+     ],
+     [
+      -0.65,
+      51.37
+     ],
+     [
+      -0.69,
+      51.44
+     ],
+     [
+      -0.53,
+      51.71
+     ],
+     [
+      -0.3,
+      51.84
+     ],
+     [
+      -0.17,
+      51.79
+     ],
+     [
+      -0.12,
+      51.65
+     ],
+     [
+      0.17,
+      51.46
+     ],
+     [
+      -0.13,
+      51.44
+     ],
+     [
+      -0.36,
+      51.51
+     ],
+     [
+      -0.42,
+      51.37
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Middle Saxons is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Middle Saxons is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "rite": "No rite of the Middle Saxons is described in the sources. The rites of their kin are told on the page of the Anglo-Saxons and English.",
+   "lore": "No old account of how the Middle Saxons pictured the world has come down. What their kin told is on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    450,
+    670
+   ],
+   "recorded": "767",
+   "sources": [
+    "charters S 106"
+   ],
+   "scholarship": [
+    "Gelling 1978",
+    "Wilson 1992",
+    "Stenton 1971"
+   ],
+   "id": "md-harrow",
+   "name": "Harrow on the Hill",
+   "forms": [
+    "Gumeninga hergae ('the shrine of the Gumeningas'; charter of 767)",
+    "æt Hearge (825)"
+   ],
+   "line": "The shrine of a named kindred on a steep hill that stands alone above the Middlesex plain.",
+   "text": "In 767 King Offa of Mercia granted land 'between Gumeninga hergae and the Lidding brook'. The hearg of the Gumeningas, the people of Guma, stood on the hill that rises some seventy metres from the clay plain and is seen from every side. The church of Saint Mary, consecrated in 1094, has the summit now. The Old English word hearg is used of a holy place on high ground that served a whole people, and its name is at Harrow Hill in Sussex, Peper Harow in Surrey, Harrowden in Bedfordshire and Northamptonshire and Arrowfield Top in Worcestershire. Here and in the Farnham charter of Surrey, which has 'the shrine of the Besingas', the owners are named.",
+   "place": {
+    "name": "Harrow on the Hill, St Mary's",
+    "lat": 51.573,
+    "lon": -0.337,
+    "exact": true
+   },
+   "links": [
+    "oo-harrow-hill",
+    "ut-peper-harow",
+    "ao-gregory"
+   ]
+  }
+ ]
+}

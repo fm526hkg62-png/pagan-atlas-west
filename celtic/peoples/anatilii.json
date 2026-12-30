@@ -1,0 +1,145 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "anatilii",
+  "order": 228,
+  "name": "Anatilii",
+  "native": "Anatilii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 43.55,
+   "lon": 4.75
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Anatilii (Pliny)"
+  ],
+  "span": "First century BCE to the Roman age",
+  "lands": "The mouths of the Rhône, the Camargue and the stony plain of the Crau.",
+  "summary": "The Anatilii held the delta of the Rhône. Pliny names them and their country. On the Crau, the plain of stones in their land, the Greeks set the fight of Heracles with the Ligurians, when Zeus rained stones from the sky to arm his son.",
+  "witnesses": [
+   "Pliny, Natural History III.34, 36.",
+   "Strabo, Geography IV.1.7."
+  ],
+  "timeline": [
+   {
+    "when": "c. 77 CE",
+    "year": 77,
+    "text": "Pliny names the Anatilii."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      4.43,
+      43.46
+     ],
+     [
+      4.6,
+      43.64
+     ],
+     [
+      4.64,
+      43.7
+     ],
+     [
+      4.67,
+      43.73
+     ],
+     [
+      4.69,
+      43.73
+     ],
+     [
+      4.73,
+      43.71
+     ],
+     [
+      4.92,
+      43.67
+     ],
+     [
+      4.94,
+      43.65
+     ],
+     [
+      4.95,
+      43.63
+     ],
+     [
+      4.92,
+      43.59
+     ],
+     [
+      4.84,
+      43.37
+     ],
+     [
+      4.83,
+      43.38
+     ],
+     [
+      4.76,
+      43.42
+     ],
+     [
+      4.74,
+      43.52
+     ],
+     [
+      4.69,
+      43.58
+     ],
+     [
+      4.73,
+      43.53
+     ],
+     [
+      4.74,
+      43.42
+     ],
+     [
+      4.82,
+      43.37
+     ],
+     [
+      4.82,
+      43.35
+     ],
+     [
+      4.59,
+      43.36
+     ],
+     [
+      4.57,
+      43.37
+     ],
+     [
+      4.58,
+      43.43
+     ],
+     [
+      4.51,
+      43.46
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Anatilii is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Anatilii is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Anatilii is told here.",
+   "rite": "No rite peculiar to the Anatilii is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Anatilii is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

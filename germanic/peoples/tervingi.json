@@ -1,0 +1,384 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "tervingi",
+  "order": 70,
+  "name": "Tervingi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 45.7,
+   "lon": 26.8
+  },
+  "years": [
+   250,
+   400
+  ],
+  "forms": [
+   "Tervingi, Thervingi (Latin writers from 291)",
+   "Vesi ('the good'); later Visigoths"
+  ],
+  "span": "From the division of the Goths in the third century to the crossing of the Danube in 376",
+  "lands": "The old Roman Dacia and the plains north of the lower Danube, between the Olt and the Dniester.",
+  "summary": "The Tervingi, 'the forest people', were the western Goths. They were ruled by a confederacy of chiefs under a judge, the kindins, and the judge Athanaric had sworn to his father never to set foot on Roman soil. Among them Christian captives from Asia Minor made converts, and when Athanaric moved against these in 369 to 372, the acts of the martyrs recorded what the old religion required. A wooden image was carried on a wagon to each tent, and those who would not bow and offer were burnt. The villagers of Sabas ate the meat of sacrifice together. When the people crossed the Danube in 376, each tribe brought the holy things of its fathers with their priests and priestesses.",
+  "witnesses": [
+   "Ammianus Marcellinus XXVII.5, XXXI.3-4; the Passion of Saint Sabas (c. 373).",
+   "Sozomen VI.37; Socrates IV.33; Eunapius, fragment 48.",
+   "The treasure of Pietroasele (found 1837)."
+  ],
+  "timeline": [
+   {
+    "when": "332",
+    "year": 332,
+    "text": "Treaty with Constantine."
+   },
+   {
+    "when": "369",
+    "year": 369,
+    "text": "Athanaric and Valens make peace on boats in the middle of the Danube."
+   },
+   {
+    "when": "369-372",
+    "year": 370,
+    "text": "The persecution of the Christians."
+   },
+   {
+    "when": "376",
+    "year": 376,
+    "text": "The Tervingi cross the Danube."
+   },
+   {
+    "when": "381",
+    "year": 381,
+    "text": "Athanaric dies at Constantinople."
+   }
+  ],
+  "territory": {
+   "around": 350,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      24.8,
+      43.79
+     ],
+     [
+      24.36,
+      44.69
+     ],
+     [
+      24.41,
+      45.4
+     ],
+     [
+      24.59,
+      45.48
+     ],
+     [
+      25.88,
+      45.46
+     ],
+     [
+      26.23,
+      45.75
+     ],
+     [
+      26.15,
+      46.09
+     ],
+     [
+      25.24,
+      47.46
+     ],
+     [
+      25.32,
+      47.83
+     ],
+     [
+      25.83,
+      48.24
+     ],
+     [
+      26.9,
+      48.48
+     ],
+     [
+      27.5,
+      48.41
+     ],
+     [
+      28.28,
+      48.14
+     ],
+     [
+      28.79,
+      47.83
+     ],
+     [
+      29.39,
+      47.05
+     ],
+     [
+      30.15,
+      46.29
+     ],
+     [
+      30.04,
+      45.82
+     ],
+     [
+      29.73,
+      45.61
+     ],
+     [
+      29.64,
+      45.83
+     ],
+     [
+      29.59,
+      45.56
+     ],
+     [
+      29.71,
+      45.57
+     ],
+     [
+      29.49,
+      45.39
+     ],
+     [
+      28.14,
+      45.3
+     ],
+     [
+      27.96,
+      44.49
+     ],
+     [
+      27.74,
+      44.26
+     ],
+     [
+      26.15,
+      43.96
+     ],
+     [
+      25.32,
+      43.68
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Tervingi is named in the sources. The gods of their kin are told on the page of the Goths.",
+   "festival": "No feast of the Tervingi is described in the sources. The year of their kin is told on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    250,
+    400
+   ],
+   "recorded": "c. 373-440",
+   "sources": [
+    "sabas",
+    "eunapius Sozomen VI.37"
+   ],
+   "scholarship": [
+    "Thompson 1966",
+    "Heather 1991",
+    "Wolfram 1988"
+   ],
+   "place": {
+    "name": "Gothia north of the lower Danube",
+    "lat": 45.7,
+    "lon": 26.8,
+    "exact": false
+   },
+   "id": "tg-wagon-idol",
+   "name": "The image on the wagon",
+   "forms": [
+    "xoanon eph' harmamaxēs ('a wooden image on a covered wagon'; Sozomen)"
+   ],
+   "line": "Athanaric had a wooden image set on a wagon and taken to the tents of those said to be Christians, who were ordered to bow to it and sacrifice.",
+   "text": "Sozomen writes that Athanaric 'set a statue on a wagon and ordered it to be led round to the tent of each of those who were denounced as Christians, and commanded them to worship it and to sacrifice. The tents of those who refused were burnt with the people inside.' The god who goes from house to house on a wagon is the same form of worship that Tacitus describes for Nerthus. What was demanded was not belief but a share in the common offering, by which every household showed that it stood with the people and its gods.",
+   "links": [
+    "nt-procession",
+    "tg-sacrifice-meal",
+    "tg-judge"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    250,
+    400
+   ],
+   "recorded": "c. 373-440",
+   "sources": [
+    "sabas",
+    "eunapius Sozomen VI.37"
+   ],
+   "scholarship": [
+    "Thompson 1966",
+    "Heather 1991",
+    "Wolfram 1988"
+   ],
+   "place": {
+    "name": "Gothia north of the lower Danube",
+    "lat": 45.7,
+    "lon": 26.8,
+    "exact": false
+   },
+   "id": "tg-sacrifice-meal",
+   "name": "The village meal of sacrificed meat",
+   "forms": [
+    "thuein, eidōlothyta (Passion of Sabas)"
+   ],
+   "line": "A village proved its loyalty by eating together the meat of the offering, and tried to shield its Christians by a trick.",
+   "text": "The Passion of Sabas is a letter from the church in Gothia, written within a year or two of his death. When the chiefs first ordered that the Christians eat sacrificial meat, the heathen of the village, who did not want to lose their kinsmen, gave them meat that had not been offered and pretended it had. Sabas refused the deceit and was driven out for a time. At a second testing the villagers were ready to swear that there was no Christian among them, and he stepped forward. They then swore that there was one. Asked what he owned, they answered, 'Nothing but what he wears', and the chief let him go as harmless. In the third persecution Atharid, son of a king, had him drowned in the river Musaios on the twelfth of April 372. The letter shows the village council, the common meal that bound it, and the oath by which it spoke.",
+   "links": [
+    "tg-wagon-idol",
+    "gm-thing"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    250,
+    400
+   ],
+   "recorded": "c. 373-440",
+   "sources": [
+    "eunapius fragment 48"
+   ],
+   "scholarship": [
+    "Thompson 1966",
+    "Heather 1991",
+    "Wolfram 1988"
+   ],
+   "place": {
+    "name": "Gothia north of the lower Danube",
+    "lat": 45.7,
+    "lon": 26.8,
+    "exact": false
+   },
+   "id": "tg-holy-things",
+   "name": "The ancestral holy things carried over the Danube",
+   "forms": [
+    "patria hiera (Eunapius)"
+   ],
+   "line": "Each tribe brought its own holy objects from home, with priests and priestesses, and kept unbroken silence about them.",
+   "text": "Eunapius, a pagan Greek who lived at the time, says of the crossing in 376, 'Each tribe had brought along from home its ancestral holy things, together with their priests and priestesses, but their silence about these things was deep and adamantine, and they guarded their mysteries.' He adds with scorn that some dressed up as bishops and monks to deceive the Romans. The Goths were thus a league of kindreds, each with its own sacred objects and its own servants of the gods, women among them. Nothing more is known of what the objects were.",
+   "links": [
+    "tg-wagon-idol",
+    "gm-seeresses",
+    "tg-ring"
+   ],
+   "short": "The ancestral holy things"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    250,
+    400
+   ],
+   "recorded": "c. 390",
+   "sources": [
+    "ammianus XXVII.5.9",
+    "ammianus XXXI.4.13"
+   ],
+   "scholarship": [
+    "Thompson 1966",
+    "Heather 1991",
+    "Wolfram 1988"
+   ],
+   "place": {
+    "name": "Gothia north of the lower Danube",
+    "lat": 45.7,
+    "lon": 26.8,
+    "exact": false
+   },
+   "id": "tg-judge",
+   "name": "The judge and his oath",
+   "forms": [
+    "kindins (Gothic, 'ruler'); iudex (Latin); Athanaricus iudex gentis"
+   ],
+   "line": "The Tervingi were led in time of danger by a judge, who was bound not to leave the tribal land.",
+   "text": "Athanaric refused the title of king and preferred that of judge, 'for the one is a mark of authority, the other of wisdom', as the orator Themistius reports. When Valens proposed a meeting in 369, he answered that he was bound by a most dreadful oath and by his father's command never to tread Roman ground. The emperor and the judge met on boats anchored in the middle of the Danube. A leader who may not cross the border of his people's land was the keeper of its holy ground, as the Burgundian king answered for the harvest. He led the defence of the old worship because that was his office.",
+   "links": [
+    "bn-hendinos",
+    "tg-wagon-idol"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    350,
+    450
+   ],
+   "recorded": "found 1837",
+   "sources": [
+    "archaeology: the treasure of Pietroasele",
+    "runic"
+   ],
+   "scholarship": [
+    "Düwel 2008",
+    "Wolfram 1988",
+    "Harhoiu 1977"
+   ],
+   "id": "tg-pietroasele",
+   "name": "The treasure of Pietroasele",
+   "forms": [
+    "Pietroasa, Pietroasele; Cloșca cu puii de aur ('the hen with the golden chicks')"
+   ],
+   "line": "A hoard of gold vessels, eagle brooches and neck rings buried on a hillside in Wallachia, one ring inscribed in runes.",
+   "text": "In 1837 two peasants quarrying stone on the hill of Istrița found twenty-two objects of gold. Twelve survive, with a weight of nearly nineteen kilograms. There is a great dish, a twelve-sided cup with panther handles, a bowl with a seated goddess in the centre and a ring of gods round her, four brooches in the shape of birds set with garnets, and neck rings. The hoard is of the late fourth or the fifth century. The bowl with its circle of gods and the inscribed ring suggest that this was the plate of a sanctuary or of a ruler who was also its keeper. The treasure is in the National Museum in Bucharest.",
+   "place": {
+    "name": "Pietroasele, Buzău county",
+    "lat": 45.09,
+    "lon": 26.57,
+    "exact": true
+   },
+   "links": [
+    "tg-ring",
+    "tg-holy-things"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    350,
+    450
+   ],
+   "recorded": "found 1837",
+   "sources": [
+    "runic ring of Pietroasele"
+   ],
+   "scholarship": [
+    "Düwel 2008",
+    "Simek 1993"
+   ],
+   "id": "tg-ring",
+   "name": "The ring of Pietroasele",
+   "kind": "object",
+   "forms": [
+    "gutaniowihailag (the runes)"
+   ],
+   "line": "A gold neck ring with fifteen runes that call something of the Goths holy and inviolable.",
+   "text": "One of the neck rings bore a line of runes. Thieves cut the ring in two in 1875, through one of the letters. The text is read gutani o wi hailag. The last two words are the two Germanic words for holy, wih, what is set apart for the gods, and hailag, what is whole and may not be harmed. The first word is 'of the Goths'. The single rune between is taken as a sign for its own name, othal, inherited property. So the ring says, 'Heirloom of the Goths, sacred and inviolable', or with another division, 'Sacred to the Jupiter of the Goths'. Rings on which oaths were sworn lay in the temples of the north, and a ring of this kind may have been one of the ancestral holy things that the tribes carried with them.",
+   "contested": "The middle of the text was damaged when the ring was cut, and several readings exist. All agree on 'of the Goths' and on the two words for holy.",
+   "links": [
+    "tg-pietroasele",
+    "gt-words",
+    "gm-runes",
+    "tg-holy-things"
+   ]
+  }
+ ]
+}

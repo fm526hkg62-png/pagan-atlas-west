@@ -1,0 +1,252 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "carpetani",
+  "order": 129,
+  "name": "Carpetani",
+  "native": "Carpetani",
+  "family": "Celtic",
+  "branch": "Hispano-Celtic",
+  "centre": {
+   "lat": 39.9,
+   "lon": -3.7
+  },
+  "years": [
+   -400,
+   400
+  ],
+  "forms": [
+   "Carpetani (Livy, Pliny)",
+   "Karpesioi (Polybius)",
+   "Toletum (Toledo)"
+  ],
+  "span": "From the fourth century BCE to the Roman age",
+  "lands": "The middle Tagus and the plains of New Castile, round Toledo and Madrid.",
+  "summary": "The Carpetani held the basin of the Tagus and were, Polybius says, the strongest people of those parts when Hannibal defeated a hundred thousand of them and their allies at the river in 220 BCE. Their towns included Toletum, Complutum and Consabura. Their names and those of their kindreds are Celtic. Roman-age altars of their country honour local Nymphs and Mothers, but no god peculiar to the people is recorded by name. Their shrine of El Cerrón is told on this page.",
+  "witnesses": [
+   "Polybius III.14.",
+   "Livy XXI.5, XXXIX.30.",
+   "Strabo III.1.6, III.3.1-3."
+  ],
+  "timeline": [
+   {
+    "when": "220 BCE",
+    "year": -220,
+    "text": "Hannibal defeats the Carpetani at the Tagus."
+   },
+   {
+    "when": "185 BCE",
+    "year": -185,
+    "text": "Roman armies fight the Carpetani near Toletum."
+   }
+  ],
+  "territory": {
+   "around": -150,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -4.58,
+      39.7
+     ],
+     [
+      -4.53,
+      39.81
+     ],
+     [
+      -4.45,
+      39.91
+     ],
+     [
+      -4.34,
+      40.0
+     ],
+     [
+      -4.26,
+      40.09
+     ],
+     [
+      -4.18,
+      40.18
+     ],
+     [
+      -4.13,
+      40.28
+     ],
+     [
+      -4.06,
+      40.47
+     ],
+     [
+      -4.04,
+      40.53
+     ],
+     [
+      -4.03,
+      40.58
+     ],
+     [
+      -4.03,
+      40.62
+     ],
+     [
+      -3.99,
+      40.66
+     ],
+     [
+      -3.91,
+      40.7
+     ],
+     [
+      -3.78,
+      40.74
+     ],
+     [
+      -3.62,
+      40.79
+     ],
+     [
+      -3.47,
+      40.81
+     ],
+     [
+      -3.34,
+      40.81
+     ],
+     [
+      -3.22,
+      40.79
+     ],
+     [
+      -3.05,
+      40.71
+     ],
+     [
+      -2.94,
+      40.68
+     ],
+     [
+      -2.92,
+      40.69
+     ],
+     [
+      -2.85,
+      40.64
+     ],
+     [
+      -2.73,
+      40.55
+     ],
+     [
+      -2.37,
+      40.24
+     ],
+     [
+      -2.24,
+      40.08
+     ],
+     [
+      -2.21,
+      39.94
+     ],
+     [
+      -2.26,
+      39.83
+     ],
+     [
+      -2.54,
+      39.65
+     ],
+     [
+      -2.83,
+      39.49
+     ],
+     [
+      -2.98,
+      39.41
+     ],
+     [
+      -3.15,
+      39.35
+     ],
+     [
+      -3.35,
+      39.3
+     ],
+     [
+      -3.58,
+      39.26
+     ],
+     [
+      -4.04,
+      39.22
+     ],
+     [
+      -4.22,
+      39.22
+     ],
+     [
+      -4.36,
+      39.22
+     ],
+     [
+      -4.47,
+      39.23
+     ],
+     [
+      -4.54,
+      39.28
+     ],
+     [
+      -4.59,
+      39.35
+     ],
+     [
+      -4.62,
+      39.45
+     ],
+     [
+      -4.61,
+      39.58
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Carpetani has an entry of its own. What is known of their gods stands under the other headings of this page.",
+   "festival": "No feast of the Carpetani has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Carpetani has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Celts of Spain and Portugal.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Celtic peoples."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    -300
+   ],
+   "recorded": "4th century BCE",
+   "sources": [
+    "archaeology: El Cerrón at Illescas"
+   ],
+   "scholarship": [
+    "Marco Simón 2005"
+   ],
+   "place": {
+    "name": "El Cerrón at Illescas",
+    "lat": 40.12,
+    "lon": -3.85,
+    "exact": false
+   },
+   "id": "rf-cerron",
+   "name": "The shrine of El Cerrón",
+   "line": "A clay relief of chariots behind a griffin.",
+   "text": "At El Cerrón near Illescas a small mud-brick shrine of the fourth century BCE had a long bench against its wall. On it stood a clay relief of two men driving chariots behind a griffin. It is read as the journey of the honoured dead to the other world, with the winged beast as guide.",
+   "links": [
+    "cd-vultures"
+   ]
+  }
+ ]
+}

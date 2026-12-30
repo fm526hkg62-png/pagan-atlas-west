@@ -1,0 +1,3180 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "irish",
+  "order": 22,
+  "name": "Irish",
+  "native": "Goídil; Éireannaigh",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 53.4,
+   "lon": -7.9
+  },
+  "years": [
+   -500,
+   1950
+  ],
+  "forms": [
+   "Goídil (Old Irish, 'Gaels')",
+   "Féni",
+   "Scotti; Hiberni (Latin)",
+   "Iouernoi (Greek)",
+   "Éire; Ériu; Hibernia; Ierne (the island)"
+  ],
+  "span": "From the Iron Age, about 500 BCE, through the conversion in the fifth century, to the country beliefs recorded up to 1950",
+  "lands": "The whole island of Ireland, divided into five provinces and some hundred and fifty small kingdoms.",
+  "summary": "Ireland was never conquered by Rome, and its old learning passed straight from the druids and poets to the monasteries. From the seventh century Irish monks wrote down, in their own language, the tales of the gods, the kings and the heroes, the laws, the lore of famous places and the calendar of the four quarter days. No other Celtic people left anything like it. The gods are the Túatha Dé Danann, who took the island from the Fomoire and withdrew into the hollow hills when the sons of Míl, the ancestors of the Irish, arrived. This page holds what was common to the whole island, with the beliefs of the countryside as they were recorded down to the twentieth century. The provinces and kingdoms have pages of their own, with their holy places and their own tales.",
+  "witnesses": [
+   "The saga texts and the Book of Invasions, written from the seventh to the twelfth century.",
+   "The law tracts of the seventh and eighth centuries.",
+   "The Dindshenchas, the lore of places.",
+   "Patrick's own writings and the lives of the saints.",
+   "Ogham stones and excavated royal sites.",
+   "The folklore collections of the nineteenth and twentieth centuries."
+  ],
+  "timeline": [
+   {
+    "when": "c. 3200 BCE",
+    "year": -3200,
+    "text": "The great mounds of the Boyne are built, later the homes of the gods."
+   },
+   {
+    "when": "c. 95 BCE",
+    "year": -95,
+    "text": "The great round temple is built and burned at Emain Macha."
+   },
+   {
+    "when": "c. 150 CE",
+    "year": 150,
+    "text": "Ptolemy maps the peoples of Ireland."
+   },
+   {
+    "when": "431-432",
+    "year": 432,
+    "text": "Palladius and then Patrick come as bishops."
+   },
+   {
+    "when": "c. 560",
+    "year": 560,
+    "text": "The last Feast of Tara is held by Diarmait mac Cerbaill."
+   },
+   {
+    "when": "c. 700",
+    "year": 700,
+    "text": "The sagas and laws are being written down."
+   },
+   {
+    "when": "c. 1100-1160",
+    "year": 1100,
+    "text": "The great manuscripts, the Book of the Dun Cow and the Book of Leinster, are compiled."
+   },
+   {
+    "when": "1169",
+    "year": 1169,
+    "text": "The Anglo-Normans arrive."
+   },
+   {
+    "when": "1935",
+    "year": 1935,
+    "text": "The Irish Folklore Commission begins its collection."
+   }
+  ],
+  "territory": {
+   "around": 1700,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -10.45,
+      52.19
+     ],
+     [
+      -10.39,
+      52.18
+     ],
+     [
+      -10.37,
+      52.23
+     ],
+     [
+      -10.17,
+      52.29
+     ],
+     [
+      -10.16,
+      52.24
+     ],
+     [
+      -10.11,
+      52.24
+     ],
+     [
+      -10.06,
+      52.31
+     ],
+     [
+      -9.88,
+      52.25
+     ],
+     [
+      -9.84,
+      52.37
+     ],
+     [
+      -9.95,
+      52.41
+     ],
+     [
+      -9.69,
+      52.46
+     ],
+     [
+      -9.65,
+      52.58
+     ],
+     [
+      -9.94,
+      52.56
+     ],
+     [
+      -9.5,
+      52.75
+     ],
+     [
+      -9.37,
+      52.91
+     ],
+     [
+      -9.48,
+      52.94
+     ],
+     [
+      -9.27,
+      53.15
+     ],
+     [
+      -8.95,
+      53.15
+     ],
+     [
+      -8.91,
+      53.2
+     ],
+     [
+      -9.05,
+      53.22
+     ],
+     [
+      -8.99,
+      53.25
+     ],
+     [
+      -9.02,
+      53.28
+     ],
+     [
+      -9.51,
+      53.23
+     ],
+     [
+      -9.56,
+      53.28
+     ],
+     [
+      -9.61,
+      53.24
+     ],
+     [
+      -9.66,
+      53.38
+     ],
+     [
+      -9.81,
+      53.3
+     ],
+     [
+      -9.9,
+      53.32
+     ],
+     [
+      -9.86,
+      53.4
+     ],
+     [
+      -10.18,
+      53.41
+     ],
+     [
+      -10.04,
+      53.48
+     ],
+     [
+      -10.18,
+      53.56
+     ],
+     [
+      -9.82,
+      53.59
+     ],
+     [
+      -9.82,
+      53.63
+     ],
+     [
+      -9.91,
+      53.65
+     ],
+     [
+      -9.91,
+      53.76
+     ],
+     [
+      -9.63,
+      53.79
+     ],
+     [
+      -9.59,
+      53.85
+     ],
+     [
+      -9.94,
+      53.88
+     ],
+     [
+      -9.92,
+      53.95
+     ],
+     [
+      -9.83,
+      53.95
+     ],
+     [
+      -9.9,
+      54.03
+     ],
+     [
+      -9.87,
+      54.09
+     ],
+     [
+      -9.97,
+      54.08
+     ],
+     [
+      -9.92,
+      54.13
+     ],
+     [
+      -10.01,
+      54.21
+     ],
+     [
+      -10.09,
+      54.16
+     ],
+     [
+      -10.07,
+      54.09
+     ],
+     [
+      -10.12,
+      54.1
+     ],
+     [
+      -10.07,
+      54.21
+     ],
+     [
+      -10.12,
+      54.24
+     ],
+     [
+      -10.0,
+      54.3
+     ],
+     [
+      -9.86,
+      54.26
+     ],
+     [
+      -9.85,
+      54.32
+     ],
+     [
+      -9.79,
+      54.34
+     ],
+     [
+      -9.61,
+      54.33
+     ],
+     [
+      -9.27,
+      54.3
+     ],
+     [
+      -9.14,
+      54.16
+     ],
+     [
+      -9.05,
+      54.29
+     ],
+     [
+      -8.56,
+      54.27
+     ],
+     [
+      -8.57,
+      54.34
+     ],
+     [
+      -8.66,
+      54.36
+     ],
+     [
+      -8.48,
+      54.43
+     ],
+     [
+      -8.47,
+      54.48
+     ],
+     [
+      -8.28,
+      54.5
+     ],
+     [
+      -8.16,
+      54.64
+     ],
+     [
+      -8.3,
+      54.64
+     ],
+     [
+      -8.46,
+      54.56
+     ],
+     [
+      -8.44,
+      54.62
+     ],
+     [
+      -8.67,
+      54.62
+     ],
+     [
+      -8.8,
+      54.69
+     ],
+     [
+      -8.64,
+      54.77
+     ],
+     [
+      -8.54,
+      54.77
+     ],
+     [
+      -8.56,
+      54.82
+     ],
+     [
+      -8.49,
+      54.85
+     ],
+     [
+      -8.39,
+      54.84
+     ],
+     [
+      -8.36,
+      54.89
+     ],
+     [
+      -8.45,
+      54.92
+     ],
+     [
+      -8.4,
+      54.96
+     ],
+     [
+      -8.46,
+      55.0
+     ],
+     [
+      -8.32,
+      55.05
+     ],
+     [
+      -8.28,
+      55.16
+     ],
+     [
+      -8.12,
+      55.15
+     ],
+     [
+      -7.98,
+      55.22
+     ],
+     [
+      -7.97,
+      55.18
+     ],
+     [
+      -7.88,
+      55.18
+     ],
+     [
+      -7.8,
+      55.26
+     ],
+     [
+      -7.78,
+      55.22
+     ],
+     [
+      -7.64,
+      55.27
+     ],
+     [
+      -7.53,
+      55.12
+     ],
+     [
+      -7.6,
+      55.06
+     ],
+     [
+      -7.53,
+      55.02
+     ],
+     [
+      -7.46,
+      55.07
+     ],
+     [
+      -7.46,
+      55.14
+     ],
+     [
+      -7.55,
+      55.22
+     ],
+     [
+      -7.52,
+      55.29
+     ],
+     [
+      -7.3,
+      55.29
+     ],
+     [
+      -7.38,
+      55.39
+     ],
+     [
+      -6.94,
+      55.24
+     ],
+     [
+      -7.17,
+      55.14
+     ],
+     [
+      -7.22,
+      55.05
+     ],
+     [
+      -7.05,
+      55.05
+     ],
+     [
+      -6.96,
+      55.19
+     ],
+     [
+      -6.75,
+      55.18
+     ],
+     [
+      -6.5,
+      55.25
+     ],
+     [
+      -6.05,
+      55.18
+     ],
+     [
+      -6.06,
+      55.08
+     ],
+     [
+      -5.98,
+      55.05
+     ],
+     [
+      -5.98,
+      54.97
+     ],
+     [
+      -5.69,
+      54.79
+     ],
+     [
+      -5.89,
+      54.63
+     ],
+     [
+      -5.57,
+      54.68
+     ],
+     [
+      -5.43,
+      54.49
+     ],
+     [
+      -5.58,
+      54.28
+     ],
+     [
+      -5.86,
+      54.23
+     ],
+     [
+      -5.89,
+      54.1
+     ],
+     [
+      -6.04,
+      54.04
+     ],
+     [
+      -6.12,
+      54.06
+     ],
+     [
+      -6.14,
+      53.98
+     ],
+     [
+      -6.36,
+      54.0
+     ],
+     [
+      -6.36,
+      53.9
+     ],
+     [
+      -6.24,
+      53.87
+     ],
+     [
+      -6.23,
+      53.66
+     ],
+     [
+      -6.08,
+      53.55
+     ],
+     [
+      -6.14,
+      53.44
+     ],
+     [
+      -6.05,
+      53.39
+     ],
+     [
+      -6.18,
+      53.34
+     ],
+     [
+      -6.1,
+      53.29
+     ],
+     [
+      -6.03,
+      53.11
+     ],
+     [
+      -6.05,
+      53.01
+     ],
+     [
+      -5.99,
+      52.96
+     ],
+     [
+      -6.22,
+      52.67
+     ],
+     [
+      -6.21,
+      52.55
+     ],
+     [
+      -6.37,
+      52.34
+     ],
+     [
+      -6.32,
+      52.24
+     ],
+     [
+      -6.37,
+      52.18
+     ],
+     [
+      -6.81,
+      52.21
+     ],
+     [
+      -6.93,
+      52.12
+     ],
+     [
+      -6.91,
+      52.17
+     ],
+     [
+      -6.94,
+      52.21
+     ],
+     [
+      -7.02,
+      52.14
+     ],
+     [
+      -7.11,
+      52.13
+     ],
+     [
+      -7.12,
+      52.17
+     ],
+     [
+      -7.59,
+      52.1
+     ],
+     [
+      -7.61,
+      52.06
+     ],
+     [
+      -7.55,
+      52.05
+     ],
+     [
+      -7.59,
+      51.99
+     ],
+     [
+      -7.72,
+      51.94
+     ],
+     [
+      -7.85,
+      51.98
+     ],
+     [
+      -7.91,
+      51.92
+     ],
+     [
+      -7.89,
+      51.88
+     ],
+     [
+      -8.02,
+      51.82
+     ],
+     [
+      -8.25,
+      51.8
+     ],
+     [
+      -8.21,
+      51.88
+     ],
+     [
+      -8.32,
+      51.88
+     ],
+     [
+      -8.3,
+      51.77
+     ],
+     [
+      -8.5,
+      51.68
+     ],
+     [
+      -8.53,
+      51.61
+     ],
+     [
+      -8.68,
+      51.63
+     ],
+     [
+      -8.7,
+      51.58
+     ],
+     [
+      -9.12,
+      51.56
+     ],
+     [
+      -9.35,
+      51.47
+     ],
+     [
+      -9.35,
+      51.51
+     ],
+     [
+      -9.4,
+      51.5
+     ],
+     [
+      -9.45,
+      51.56
+     ],
+     [
+      -9.82,
+      51.45
+     ],
+     [
+      -9.83,
+      51.49
+     ],
+     [
+      -9.72,
+      51.56
+     ],
+     [
+      -9.85,
+      51.55
+     ],
+     [
+      -9.47,
+      51.68
+     ],
+     [
+      -9.45,
+      51.72
+     ],
+     [
+      -9.54,
+      51.75
+     ],
+     [
+      -9.63,
+      51.69
+     ],
+     [
+      -10.16,
+      51.59
+     ],
+     [
+      -9.92,
+      51.78
+     ],
+     [
+      -10.14,
+      51.74
+     ],
+     [
+      -10.22,
+      51.83
+     ],
+     [
+      -10.34,
+      51.79
+     ],
+     [
+      -10.4,
+      51.88
+     ],
+     [
+      -10.29,
+      51.9
+     ],
+     [
+      -10.31,
+      51.95
+     ],
+     [
+      -10.27,
+      51.99
+     ],
+     [
+      -9.92,
+      52.13
+     ],
+     [
+      -10.44,
+      52.1
+     ]
+    ]
+   ]
+  },
+  "covers": [
+   "ulaid",
+   "cruthin",
+   "airgialla",
+   "northern-ui-neill",
+   "mide",
+   "brega",
+   "laigin",
+   "osraige",
+   "mumu",
+   "deisi",
+   "corcu-loigde",
+   "ciarraige",
+   "corcu-duibne",
+   "connachta",
+   "ui-maine",
+   "breifne",
+   "ptolemy-ireland",
+   "dal-cais",
+   "eoganachta",
+   "muscraige",
+   "fir-maige",
+   "corcu-baiscinn",
+   "eile",
+   "uaithni",
+   "ui-fidgenti",
+   "conaille-muirthemne",
+   "fir-manach",
+   "mugdorna",
+   "ui-meic-uais",
+   "ui-failge",
+   "loigis",
+   "fothairt",
+   "ui-fiachrach",
+   "conmaicne",
+   "partraige",
+   "umall",
+   "ciarraige-ai",
+   "luigne",
+   "gailenga",
+   "delbna",
+   "ciannachta",
+   "erainn",
+   "fir-domnann",
+   "gailioin"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "lebor",
+    "moytura"
+   ],
+   "scholarship": [
+    "Carey 1994",
+    "Williams 2016",
+    "Mac Cana 1970"
+   ],
+   "id": "ir-tuatha-de",
+   "name": "The Túatha Dé Danann",
+   "forms": [
+    "Túatha Dé",
+    "Túatha Dé Danann",
+    "áes dána"
+   ],
+   "kind": "tale",
+   "line": "The peoples of the goddess: the gods of Ireland, masters of every art.",
+   "text": "The Túatha Dé are 'the peoples of the gods', later called Túatha Dé Danann, 'the peoples of the goddess Danu'. They came to Ireland out of the north of the world, where they had learned druidry, knowledge and prophecy in four cities, and they came 'in dark clouds' and landed on a mountain in Connacht, so that there was darkness over the sun for three days. They took the island from the Fir Bolg and held it against the Fomoire. Each of them is master of a craft: king, champion, physician, smith, wright, harper, poet. When the sons of Míl came they yielded the upper earth and went into the hills and under the lakes, where they live still as the people of the síd. The monks who wrote of them could not decide whether they were demons, fallen angels or simply people of great learning.",
+   "links": [
+    "ir-sid",
+    "ir-four-treasures",
+    "ir-mag-tuired",
+    "ir-invasions"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "lebor",
+    "moytura"
+   ],
+   "scholarship": [
+    "Carey 1994",
+    "Williams 2016",
+    "Mac Cana 1970"
+   ],
+   "id": "ir-four-treasures",
+   "name": "The four treasures of the Túatha Dé",
+   "kind": "object",
+   "line": "The stone, the spear, the sword and the cauldron, brought from the four cities of the north.",
+   "text": "'From Falias was brought the Stone of Fál, which was in Tara. It used to cry out under every king who would take Ireland. From Gorias was brought the spear that Lug had. No battle was ever won against it or against him who held it in his hand. From Findias was brought the sword of Núadu. When it was drawn from its deadly sheath no one ever escaped from it. From Murias was brought the Dagda's cauldron. No company ever went away from it unsatisfied.' Four wizards taught in the four cities: Morfesa, Esras, Uiscias and Semias.",
+   "links": [
+    "ry-tara",
+    "ir-lug",
+    "ir-nuadu",
+    "ir-dagda"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "lebor",
+    "moytura"
+   ],
+   "scholarship": [
+    "Carey 1994",
+    "Williams 2016",
+    "Mac Cana 1970"
+   ],
+   "id": "ir-invasions",
+   "name": "The takings of Ireland",
+   "forms": [
+    "Lebor Gabála Érenn"
+   ],
+   "kind": "tale",
+   "line": "Six peoples took the island in turn, and the last were the ancestors of the Irish.",
+   "text": "The Book of the Taking of Ireland tells that the island was settled six times. Cessair, granddaughter of Noah, came before the Flood, and all her people drowned but Fintan, who lived on as a salmon, an eagle and a hawk and remembered everything. Partholón's people cleared four plains and died of plague in a week. Nemed's people were crushed by the tribute of the Fomoire, two thirds of their children, corn and milk every Samain. The Fir Bolg divided the island into five provinces. The Túatha Dé took it from them, and the sons of Míl came from Spain and took it from the gods. The scheme is the work of Christian scholars who fitted Irish memory to the Bible, and the old gods and their wars stand inside it.",
+   "links": [
+    "ir-fir-bolg",
+    "ir-fomoire",
+    "ir-tuatha-de",
+    "ir-amairgen"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "lebor",
+    "mythtales: First Battle of Mag Tuired"
+   ],
+   "scholarship": [
+    "Carey 1994",
+    "Williams 2016",
+    "Mac Cana 1970"
+   ],
+   "id": "ir-fir-bolg",
+   "name": "The Fir Bolg",
+   "forms": [
+    "Fir Bolg",
+    "Fir Domnann",
+    "Gailióin"
+   ],
+   "kind": "tale",
+   "line": "The people who held Ireland before the gods and gave it its five provinces and its first sacred kingship.",
+   "text": "The Fir Bolg came back to Ireland from servitude in Greece, where they had carried earth in leather bags. With them came the Fir Domnann and the Gailióin, names that belong to real peoples of early Ireland and Britain. Their five chiefs divided the island into its five fifths. Their last king, Eochaid mac Eirc, was the model of the just ruler: 'no rain fell in his time but only dew, and there was no year without harvest'. The Túatha Dé defeated them in the first battle of Mag Tuired and left them Connacht. Later peoples of low standing in the west were counted their descendants.",
+   "links": [
+    "ir-five-fifths",
+    "ir-rulers-truth"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "lebor",
+    "moytura"
+   ],
+   "scholarship": [
+    "Carey 1994",
+    "Williams 2016",
+    "Mac Cana 1970"
+   ],
+   "id": "ir-fomoire",
+   "name": "The Fomoire",
+   "forms": [
+    "Fomoire",
+    "Fomorians"
+   ],
+   "kind": "tale",
+   "line": "The dark powers from under the sea, who oppress each people of Ireland in turn.",
+   "text": "The Fomoire are older than any of the takings. Their name means 'the under-sea ones' or 'the under-world phantoms', and they come from the islands of the north and from beneath the water. Some have one eye, one arm and one leg. They take tribute of corn, milk and children. Yet the gods marry them: Bres, king of the Túatha Dé, has a Fomorian father, Elatha, and Lug's mother is the daughter of Balor. Their kings in the battle are Balor, Indech and Tethra. The gods defeat them in the second battle of Mag Tuired but spare Bres in return for the knowledge of ploughing, sowing and reaping. They are the powers of blight and wild nature, who must be fought and also bargained with.",
+   "links": [
+    "ir-balor",
+    "ir-bres",
+    "ir-mag-tuired"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "lebor",
+    "moytura"
+   ],
+   "scholarship": [
+    "Carey 1994",
+    "Williams 2016",
+    "Mac Cana 1970"
+   ],
+   "id": "ir-mag-tuired",
+   "name": "The battle of Mag Tuired",
+   "forms": [
+    "Cath Maige Tuired"
+   ],
+   "kind": "tale",
+   "line": "The war of the gods against the Fomoire, the central story of the Irish gods.",
+   "text": "Núadu lost his arm in the first battle and could no longer be king, so the gods chose Bres the Beautiful, whose father was of the Fomoire. Bres was a mean king. 'Their knives were not greased by him, and however often they visited him their breath did not smell of ale.' The Dagda dug ditches and Ogma carried firewood. A poet's satire raised blisters on Bres's face and he was put out, and he fetched the Fomoire. Then Lug came to Tara, master of all arts, and Núadu gave him command. Each god promised his skill: the smith spearheads that never missed, the physician a well that healed the dead, the druids fire and the cupbearers thirst. On Samain they fought. Balor killed Núadu, and Lug put out Balor's eye with a sling stone. The Morrígan proclaimed the victory to the hills and rivers of Ireland.",
+   "links": [
+    "ok-mag-tuired",
+    "ir-lug",
+    "ir-nuadu",
+    "ir-balor",
+    "ir-morrigan"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "lebor",
+    "mythtales: Taking of the Síd"
+   ],
+   "scholarship": [
+    "Carey 1994",
+    "Williams 2016",
+    "Mac Cana 1970"
+   ],
+   "id": "ir-amairgen",
+   "name": "The coming of the sons of Míl and the song of Amairgen",
+   "kind": "tale",
+   "line": "The poet of the Gaels sets his foot on Ireland and declares himself one with the world.",
+   "text": "The sons of Míl sailed from Spain to avenge their kinsman Íth. As Amairgen the poet set his right foot on the shore he sang: 'I am a wind on the sea, I am a wave of the ocean, I am the roar of the sea, I am a stag of seven fights, I am a hawk on a cliff, I am a tear of the sun, I am a boar for valour, I am a salmon in a pool, I am a lake on a plain, I am a word of skill. Who but I knows the secrets of the stone door?' Three goddesses met them, Banba, Fótla and Ériu, and each asked that the island bear her name. At Tara the three kings of the Túatha Dé asked for a truce, and Amairgen judged that the invaders should go back over nine waves. The druids of the gods raised a wind against them, and Amairgen calmed it with a verse. The land was then divided: the Gaels took the half above the ground and the gods the half below.",
+   "links": [
+    "ir-eriu",
+    "ir-sid",
+    "ir-donn"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "lebor",
+    "kingtales: Settling of the Manor of Tara"
+   ],
+   "scholarship": [
+    "Rees and Rees 1961",
+    "Byrne 1973"
+   ],
+   "id": "ir-five-fifths",
+   "name": "The five fifths and the centre",
+   "kind": "cosmos",
+   "line": "Ireland is four quarters and a middle, each with its own virtue.",
+   "text": "The Irish word for a province is cóiced, 'a fifth': Ulster in the north, Connacht in the west, Leinster in the east, Munster in the south, and Mide, 'the middle', round the hill of Uisnech. In the tale of the Settling of the Manor of Tara the ancient Fintan is asked how Ireland has been divided, and answers: 'Knowledge in the west, battle in the north, prosperity in the east, music in the south, kingship in the centre.' He then set up a pillar of five ridges on Uisnech. The island was thought of as an ordered whole long before one king ruled it, with a sacred centre where the provinces met.",
+   "links": [
+    "ir-uisnech"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "8th-20th century",
+   "sources": [
+    "mythtales: Taking of the Síd and The Wooing of Étaín",
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Carey 1987",
+    "Ó hÓgáin 2006",
+    "Williams 2016"
+   ],
+   "id": "ir-sid",
+   "name": "The síd and the people of the hills",
+   "forms": [
+    "síd",
+    "áes síde",
+    "daoine sídhe",
+    "the fairies",
+    "the good people"
+   ],
+   "kind": "otherworld",
+   "line": "The hollow hills where the gods live on, and the fairy people of later belief.",
+   "text": "A síd is a mound or hill that holds a dwelling of the other world: the great tombs of the Boyne, Cruachan, Knockainey, Slievenamon and hundreds of smaller ones. When the Gaels took Ireland the Dagda gave each of the gods a síd. Inside there is no age or sickness. There are trees always in fruit, a pig that is eaten and alive again next day, and ale that never runs out. Time runs differently there. The same word means 'peace'. The people of the síd need the goodwill of mortals and mortals theirs, for 'the Túatha Dé destroyed the corn and milk of the sons of Míl until they made a friendship with the Dagda'. In the countryside they became the fairies, 'the good people', who must not be named aloud, whose paths must not be built on and whose thorn trees must not be cut. Milk was poured for them and the first drops of the still.",
+   "links": [
+    "ry-bru",
+    "ok-cruachan",
+    "ir-fairy-forts",
+    "ir-tir-na-nog"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "7th-18th century",
+   "sources": [
+    "voyages: The Voyage of Bran",
+    "mythtales: Adventure of Connla",
+    "fenian: Lay of Oisín"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Carey 1982"
+   ],
+   "id": "ir-tir-na-nog",
+   "name": "The otherworld beyond the sea",
+   "forms": [
+    "Tír na nÓg",
+    "Tír Tairngire",
+    "Mag Mell",
+    "Emain Ablach",
+    "Tír na mBan"
+   ],
+   "kind": "otherworld",
+   "line": "The Land of Youth, the Plain of Delight and the Isle of Apples, reached by ship or under the waves.",
+   "text": "The other world is also an island in the western sea. A woman in strange clothes carried a silver branch with white blossom to Bran son of Febal and sang of it: 'There is a distant isle, around which sea horses glisten. Unknown is wailing or treachery in the familiar cultivated land. There is nothing rough or harsh, but sweet music striking on the ear.' Bran sailed and met Manannán driving his chariot over the sea, to whom the waves were a flowery plain. He stayed in the Land of Women for what seemed a year. When his ship came home no one knew him, though the voyage of Bran was among their old stories, and the man who leapt ashore turned to ashes. Oisín lived three hundred years with Niam in the Land of Youth and aged in a moment when his foot touched Irish ground.",
+   "links": [
+    "ir-manannan",
+    "ir-sid",
+    "mx-manannan"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "dindshenchas: Boand and Sinann",
+    "fenian: Boyhood Deeds of Finn"
+   ],
+   "scholarship": [
+    "Nagy 1985",
+    "Carey 1991"
+   ],
+   "id": "ir-salmon",
+   "name": "The well of wisdom and the salmon of knowledge",
+   "forms": [
+    "Segais",
+    "Connla's Well",
+    "eó fis"
+   ],
+   "kind": "cosmos",
+   "line": "The spring under the sea from which the rivers and all knowledge flow.",
+   "text": "'A well with flowing waters stands by the edge of the chill river. Nine hazels of Crimall the sage drop their fruit into it.' The nuts of wisdom fall into the well of Segais, the salmon eat them and each nut makes a red spot on the fish. Seven streams of knowledge run out of it and back, and from it rise the Boyne and the Shannon. Whoever eats the salmon or drinks the bubbles of the nuts becomes a seer and a poet. The boy Finn cooked the salmon of Linn Féic for his master, burned his thumb on it and put it in his mouth. Ever after, when he set his thumb to his tooth of knowledge, what he needed to know was shown to him.",
+   "links": [
+    "ir-boand",
+    "ir-finn",
+    "ir-imbas"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "dindshenchas: Eó Rossa, Eó Mugna",
+    "laws: Bretha Comaithchesa",
+    "annals: 982, 1111"
+   ],
+   "scholarship": [
+    "Watson 1981",
+    "Lucas 1963"
+   ],
+   "id": "ir-trees",
+   "name": "The five sacred trees",
+   "forms": [
+    "bile",
+    "Eó Mugna",
+    "Eó Rossa",
+    "Bile Tortan",
+    "Craeb Daithi",
+    "Bile Uisnig"
+   ],
+   "kind": "cosmos",
+   "line": "Five great trees sheltered the provinces of Ireland, and every kingdom had a tree of its own.",
+   "text": "A bile is a sacred tree. Five were famous: the oak of Mugna, which bore acorns, apples and nuts together, the yew of Ross, the ash of Tortu, the ash of Daithe and the ash of Uisnech. A stranger of great height named Trefuilngid had given the berries from which they grew to Fintan, who planted them. They fell in the seventh century, in the time of the sons of Áed Sláine. Each kingdom also had its own tree at the place where its king was made, and to cut down an enemy's inauguration tree was the worst insult in war: the annals record it of Mag Adair in 982 and of the trees of Tullaghoge in 1111. Lone thorns and the trees over holy wells kept the same respect.",
+   "links": [
+    "ct-nemeton",
+    "ir-wells",
+    "ir-uisnech"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    350,
+    700
+   ],
+   "recorded": "4th-7th century (the stones); 7th-14th century (the lore)",
+   "sources": [
+    "ogham: some 400 stones",
+    "ogamtract"
+   ],
+   "scholarship": [
+    "McManus 1991",
+    "Macalister 1945"
+   ],
+   "id": "ir-ogam",
+   "name": "Ogam, the writing of Ogma",
+   "forms": [
+    "ogam",
+    "ogham"
+   ],
+   "kind": "object",
+   "line": "An alphabet of strokes along the edge of a stone, said to be the gift of Ogma.",
+   "text": "Ogam is a script of one to five strokes cut on either side of, or across, the corner of a standing stone. Some four hundred stones survive, most in Kerry, Cork and Waterford, with others where the Irish settled in Wales, Man and Scotland. They give a name and a descent: 'of so-and-so, son of so-and-so, descendant of' an ancestor, who is sometimes a deity. Tradition says that Ogma, 'a man well skilled in speech and poetry', invented it, and that the first thing written was a warning to Lug cut on a birch rod. Several letters bear the names of trees: beith the birch, fern the alder, dair the oak. The medieval teachers found a tree for every letter. In the tales druids cut ogam on yew rods for divination and heroes leave it on pillars as a challenge.",
+   "links": [
+    "ir-ogma",
+    "oj-dovinia",
+    "ds-segomo"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "moytura",
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-dagda",
+   "name": "The Dagda",
+   "forms": [
+    "In Dagda",
+    "Eochaid Ollathair",
+    "Ruad Rofessa"
+   ],
+   "line": "'The good god', father of all and lord of great knowledge, with club, cauldron and harp.",
+   "text": "He is called the Dagda, 'the good god', because he promised at the council of war to do alone everything the others had promised, and they said, 'You are the good god.' His other names are Eochaid the Father of All and the Red One of Great Knowledge. His club is so heavy that it is drawn on wheels and leaves a track like a boundary ditch. One end kills nine men at a blow and the other restores them to life. His cauldron leaves no one unfed. His harp, when he calls it, flies to his hand and plays the three strains of sorrow, laughter and sleep. He wears a short tunic and rough horsehide boots and eats a porridge of eighty gallons from a hole in the ground. He mates with the Morrígan at the river Unshin at Samain and with Boand at the Boyne. He divided the hollow hills among the gods.",
+   "links": [
+    "gl-sucellus",
+    "ir-boand",
+    "ir-morrigan",
+    "ir-oengus",
+    "ry-bru"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "moytura",
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-lug",
+   "name": "Lug",
+   "forms": [
+    "Lug Lámfada",
+    "Lug Samildánach",
+    "Lugh"
+   ],
+   "line": "The many-skilled god of the long arm, who killed Balor and gave his name to the harvest feast.",
+   "text": "Lug came to the gate of Tara while the gods feasted. The doorkeeper asked his art, for no one entered without one. 'I am a wright.' They had a wright. A smith, a champion, a harper, a warrior, a poet, a sorcerer, a physician, a cupbearer, a brazier: they had each. 'Ask the king whether he has one man who possesses all these arts.' So he was called Samildánach, 'skilled in all arts together', and Núadu rose before him. His mother Eithne was the daughter of Balor of the Fomoire, his father Cian of the Túatha Dé, and his foster mother Tailtiu. He went round the host on one foot with one eye closed, chanting, and cast the stone that killed his grandfather. He is father of Cú Chulainn and fights in his place for three days while the hero sleeps. He is the Lugus of the continent, and Lugnasad is his feast.",
+   "links": [
+    "gl-lugus",
+    "ir-lugnasad",
+    "ir-balor",
+    "ul-cu-chulainn",
+    "wh-lleu",
+    "ry-tailtiu"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "moytura",
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-nuadu",
+   "name": "Núadu of the Silver Arm",
+   "forms": [
+    "Núadu Argatlám"
+   ],
+   "line": "The king of the gods, who lost his arm and his kingship and received both again.",
+   "text": "Núadu led the Túatha Dé to Ireland. In the first battle of Mag Tuired the champion Sreng cut off his right arm at the shoulder. A king must be without blemish, so he stepped down. Dían Cécht the physician and Credne the brazier made him an arm of silver that moved in every joint like a living one, and later Míach, Dían Cécht's son, set the old arm back, 'joint to joint and sinew to sinew', and it healed in nine days. Núadu ruled again for twenty years, then gave his seat to Lug for thirteen days and fell to Balor in the battle. The same god was honoured in Britain as Nodens at the healing temple of Lydney, and in Welsh story he is Nudd or Lludd of the Silver Hand.",
+   "links": [
+    "dc-nodens",
+    "wh-lludd",
+    "ir-dian-cecht"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "moytura",
+    "lebor",
+    "tain: Death of Cú Chulainn",
+    "dindshenchas"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-morrigan",
+   "name": "The Morrígan",
+   "forms": [
+    "Morrígan",
+    "Mórrígu",
+    "Anand"
+   ],
+   "line": "'The phantom queen', goddess of battle, fate and the fertile land, who comes as a crow.",
+   "text": "The Morrígan stands astride the river Unshin washing, with nine loosened tresses, when the Dagda meets her at Samain, and she promises to destroy the Fomorian king and bring two handfuls of his blood to the host. After the battle she proclaims the victory and foretells the end of the world. To Cú Chulainn she comes as a king's daughter offering love, and when he refuses she attacks him in the ford as an eel, a grey she-wolf and a red hornless heifer. He wounds her three times, and heals her unknowing when she appears as an old woman milking a cow with three teats. On the day of his death she breaks his chariot, and as a crow she settles on his shoulder. With Badb and Macha she is one of three sisters. Two hills near the Boyne are 'the Paps of the Morrígan', and a great cooking place bears her name.",
+   "links": [
+    "ir-badb",
+    "ul-macha",
+    "ir-dagda",
+    "ul-cu-chulainn",
+    "gl-matres"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "tain",
+    "kingtales: Choca's Hostel"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-badb",
+   "name": "Badb and Nemain",
+   "forms": [
+    "Badb Catha",
+    "Nemain",
+    "Fea",
+    "Bé Néit"
+   ],
+   "line": "The battle crow and Frenzy, who shriek over armies and wash the gear of the doomed.",
+   "text": "Badb is the hooded crow, 'the red-mouthed Badb', who hovers over the fighting and feeds on the slain. Nemain is 'frenzy': on the Táin she and the Badb and Bé Néit cried out over the four provinces of Ireland in the night, 'so that a hundred warriors died of terror'. Before a king's death Badb appears at a ford as a woman washing a bloodstained chariot harness, and to King Conaire she comes as a black, one-eyed, one-legged hag who asks for lodging and curses him standing on one foot. In Gaul a stone from the Alps is dedicated to a goddess whose name is read as Cathubodua, 'battle crow'. Its first letter is broken away. Her wail lived on in the bean sí, who in parts of Leinster and Munster is still called the badhbh.",
+   "links": [
+    "ir-morrigan",
+    "ir-banshee",
+    "ir-neit"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "cormac: Néit",
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-neit",
+   "name": "Néit",
+   "line": "The god of battle, husband of Nemain and Badb.",
+   "text": "'Néit, that is, the god of battle among the pagan Gaels. Nemain was his wife,' says Cormac's Glossary. The Book of Invasions makes him a forefather or kinsman of the Dagda and the grandfather of Balor, killed at Mag Tuired, and gives him Ailech in the north, which is called Ailech Néit. His name means 'passion' or 'combat', and it is set beside that of Neto, whom the people of Acci in ancient Spain honoured, Macrobius says, as a Mars adorned with rays.",
+   "links": [
+    "nl-ailech",
+    "ir-badb"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "cormac: Brigit",
+    "moytura"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-brigit",
+   "name": "Brigit",
+   "forms": [
+    "Bríg",
+    "Brigit"
+   ],
+   "line": "Daughter of the Dagda, goddess of poets, with her sisters of healing and of smithcraft.",
+   "text": "'Brigit, that is, a poetess, daughter of the Dagda. This is Brigit the woman of learning, a goddess whom poets used to worship, for her protection was very great and very famous. Therefore they call her goddess of poets. Her sisters were Brigit the woman of healing and Brigit the woman of smithcraft, daughters of the Dagda, from whose names almost all the Irish used to call a goddess Brigit.' So writes Bishop Cormac about 900. In the battle tale Bríg mourns her son Rúadán, and 'then for the first time weeping and shrieking were heard in Ireland', and she invented a whistle for signalling at night. Her name, 'the exalted one', is that of Brigantia in Britain. Imbolc is the feast of the saint of Kildare who bears her name, and many hold that the saint inherited the fire, the cows and the day of the goddess.",
+   "links": [
+    "rj-brigantia",
+    "ir-imbolc",
+    "ly-kildare",
+    "ir-keening"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "moytura",
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-ogma",
+   "name": "Ogma",
+   "forms": [
+    "Ogma Grianainech",
+    "Ogma mac Elathan"
+   ],
+   "line": "The champion of the gods, 'sun-faced', strong man and father of writing.",
+   "text": "Ogma is the strong man of the Túatha Dé. Under Bres he was made to carry firewood from the islands of Clew Bay, and the sea took two thirds of each load because he was weak with hunger. At Tara he hurled a flagstone that eighty yoke of oxen could not move through the wall of the hall, and Lug threw it back. In the battle he found Orna, the sword of the Fomorian king, which told its deeds when it was unsheathed. He is called Grianainech, 'of the sunny face', and Trénfer, 'the strong man', and he devised the ogam letters. Many see in him the Ogmios whom Lucian saw painted in Gaul as an old Hercules, leading people by chains of gold from his tongue to their ears, though the likeness of the names is still argued over.",
+   "links": [
+    "gl-ogmios",
+    "ir-ogam"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "moytura",
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-goibniu",
+   "name": "Goibniu, Luchta and Credne",
+   "forms": [
+    "Goibniu",
+    "Luchta",
+    "Credne",
+    "Gobán Saor"
+   ],
+   "line": "The three gods of craft: the smith, the wright and the worker in bronze.",
+   "text": "Before the battle Lug asked each what he could do. Goibniu said, 'Though the men of Ireland fight for seven years, for every spear that falls from its shaft and every sword that breaks I will put a new one in its place. No point that my hand forges will miss its mark, and no skin it pierces will taste life afterwards.' He made the spearheads in three strokes, Luchta the shafts in three chippings, and Credne the rivets, which flew from his tongs into place. Goibniu also keeps the feast of the other world, whose ale preserves the gods from age and death. A charm of the eighth century calls on 'the science of Goibniu' against a thorn. In folklore he is the Gobán Saor, the master builder of every round tower, and his Welsh counterpart is Gofannon.",
+   "links": [
+    "wh-gofannon",
+    "ir-sid"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "moytura",
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-dian-cecht",
+   "name": "Dían Cécht, Míach and Airmed",
+   "forms": [
+    "Dían Cécht",
+    "Míach",
+    "Airmed"
+   ],
+   "line": "The physician of the gods, his son who surpassed him and his daughter of the herbs.",
+   "text": "Dían Cécht made Núadu's silver arm. His son Míach did better and grew the flesh again, and the father struck him four times on the head with a sword. The fourth blow reached the brain and Míach died. 'Three hundred and sixty-five herbs grew through his grave, corresponding to the number of his joints and sinews. Airmed spread her cloak and laid out the herbs in their proper order. Dían Cécht came and mixed them, so that no one knows their proper healing qualities.' In the battle Dían Cécht, his sons Octriuil and Míach and his daughter Airmed chanted over the well of Sláine, though the same tale has already told of Míach's death. The slain were cast into it and came out alive. A law tract on the fees of physicians bears his name, and the St Gall charm says, 'I put my trust in the salve that Dían Cécht left with his people.'",
+   "links": [
+    "ir-nuadu"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "dindshenchas: Boand I and II",
+    "mythtales"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-boand",
+   "name": "Boand and Nechtan",
+   "forms": [
+    "Boand",
+    "Bóinn",
+    "Nechtan"
+   ],
+   "line": "The goddess of the river Boyne, 'the white cow', and the keeper of the well from which it broke.",
+   "text": "Nechtan had a secret well in his síd at the source of the Boyne, and no one might look into it but himself and his three cupbearers, or their eyes would burst. Boand his wife went to it in pride and walked round it three times against the sun. Three waves rose out of it and took from her a thigh, a hand and an eye. She fled to the sea to hide her blemish, and the water followed her and became the river. Her name means 'white cow', and Ptolemy writes the river Bouvinda. She lay with the Dagda, who made the sun stand still for nine months so that their son Óengus was begotten and born on a single day. Some scholars set Nechtan's name beside that of Neptune.",
+   "links": [
+    "ir-salmon",
+    "ir-oengus",
+    "ry-bru",
+    "pg-buvinda",
+    "ct-waters"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "mythtales: Taking of the Síd"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-oengus",
+   "name": "Óengus, the Mac Óc",
+   "forms": [
+    "Óengus",
+    "Mac ind Óc",
+    "Aonghus"
+   ],
+   "line": "The young son, god of youth and love, lord of the Brú on the Boyne.",
+   "text": "Óengus is the Mac Óc, 'the young son', because his mother said, 'Young is the son who was begotten at the break of day and born before evening.' He won the Brú by asking its owner for the loan of it for a day and a night, and then held that all time is day and night. Four birds that were his kisses flew about his head. A girl came to him in dreams for a year and he wasted with love. She was Cáer, who spent every other year as a swan, and he found her at Samain on a lake among a hundred and fifty swans with silver chains. He went to her as a swan, and they flew three times round the lake and to the Brú, singing so that all who heard slept three days. He fostered Diarmait and carried his body home. His Welsh counterpart is Mabon, the divine son.",
+   "links": [
+    "ry-bru",
+    "wh-mabon",
+    "gl-maponos",
+    "ir-midir"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "mythtales"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-midir",
+   "name": "Midir and Étaín",
+   "forms": [
+    "Midir",
+    "Étaín Echraide"
+   ],
+   "line": "The lord of the síd of Brí Léith and the woman he loved through three lifetimes.",
+   "text": "Midir of Brí Léith won Étaín, the most beautiful woman in Ireland. His first wife Fuamnach struck her with a rod of rowan and turned her into a pool, a worm and then a scarlet fly as big as a man's head, whose humming was sweeter than pipes, and blew her over the sea for seven years. She fell into a cup, was swallowed and born again a thousand and twelve years after her first birth, and married Eochaid, king of Tara. Midir came for her and won at the board game a kiss. In the middle of the hall he put his arm round her and they rose through the roof hole as two swans. The king dug up the fairy mounds of Ireland to get her back. 'A wonderful land is the land of which I speak,' Midir sang to her. 'Youth does not give way to age there.'",
+   "links": [
+    "ir-sid",
+    "ir-oengus",
+    "ir-sovereignty"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "cormac: Manannán",
+    "voyages: The Voyage of Bran",
+    "mythtales: Nurture of the Houses of the Two Milk Vessels"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-manannan",
+   "name": "Manannán mac Lir",
+   "forms": [
+    "Manannán",
+    "Oirbsen"
+   ],
+   "line": "The son of the Sea, lord of the land beyond the wave and protector of the gods.",
+   "text": "'Manannán mac Lir, a famous merchant who lived in the Isle of Man. He was the best pilot in the west of Europe. He knew by studying the sky how long fair or foul weather would last. Hence the Irish and the Britons called him god of the sea, and said he was son of the sea.' To the gods he gave the mist of concealment that hides them from mortals, the feast of Goibniu that keeps them young, and his pigs that are killed and live again. He rides the horse Enbarr over the water, wears a cloak of every colour and carries a bag of crane skin that holds his treasures at high tide. He gave Cormac the silver branch and the cup of truth. He fathered the king Mongán. In Welsh he is Manawydan, and the Manx called him their first king.",
+   "links": [
+    "mx-manannan",
+    "ir-tir-na-nog",
+    "wh-manawydan"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-eriu",
+   "name": "Ériu, Banba and Fótla",
+   "line": "The three goddesses whose names are the names of Ireland.",
+   "text": "When the sons of Míl marched on Tara they met three queens in turn, each on her mountain: Banba on Slieve Mish, Fótla on Slieve Felim and Ériu on the hill of Uisnech. Each asked that her name be on the island. To Ériu Amairgen said, 'It shall be its chief name for ever.' She told them, 'Warriors, you are welcome. Long ago your coming was foretold. This island will be yours for ever, and there is none better as far as the east of the world.' Her name gives Éire. Banba and Fótla remain names of Ireland in poetry. Their husbands were the three last kings of the Túatha Dé, Mac Cuill, Mac Cécht and Mac Gréine: sons of the hazel, the plough and the sun.",
+   "links": [
+    "ir-uisnech",
+    "ir-amairgen",
+    "ir-sovereignty",
+    "fd-schiehallion"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "cormac: Ana",
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-danu",
+   "name": "Danu and Anu",
+   "forms": [
+    "Danu",
+    "Danann",
+    "Anu",
+    "Ana"
+   ],
+   "line": "The mother of the gods, from whom they are named and whose breasts are two hills of Munster.",
+   "text": "'Ana, that is, the mother of the gods of Ireland. Well did she nurse the gods. From her name is said ana, plenty, and from her are named the Two Paps of Ana west of Luachair.' So Cormac's Glossary. The Book of Invasions knows Danann as mother of the three gods of skill, Brian, Iuchar and Iucharba, and from her the gods are the Túatha Dé Danann. In Wales the family of gods are the children of Dôn. The two round hills in Kerry, each with a cairn for a nipple, still show the land as the body of the goddess.",
+   "links": [
+    "ms-paps",
+    "wh-don",
+    "ir-tuatha-de"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "9th-20th century",
+   "sources": [
+    "lebor",
+    "dindshenchas: Tech Duinn",
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Müller-Lisowski 1948",
+    "Mac Cana 1970"
+   ],
+   "id": "ir-donn",
+   "name": "Donn, lord of the dead",
+   "line": "'The dark one', to whose house in the south-western sea the dead go.",
+   "text": "Donn was the eldest of the sons of Míl. He insulted the goddess Ériu and drowned off the south-west coast, and was buried on a high rock in the sea. 'A stone cairn was raised across the broad sea, an ancient stormy dwelling, and Tech Duinn, the House of Donn, it is called. This was his mighty testament to his hundredfold offspring: You shall all come to me, to my house, after your death.' The lore of places says that the heathens believed 'the souls of sinners visit Tech Duinn before they go to hell, and give their blessing to the soul of Donn'. Caesar reports that the Gauls claimed descent from the god of the dead. In Munster folk belief Donn Fírinne rides out from his hill of Knockfierna with the fairy host, and thunder was his galloping.",
+   "links": [
+    "oh-tech-duinn",
+    "gl-dis-pater"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "9th-20th century",
+   "sources": [
+    "moytura",
+    "irishfolk: Tory Island"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-balor",
+   "name": "Balor of the piercing eye",
+   "forms": [
+    "Balor Birugderc",
+    "Balor Béimnech"
+   ],
+   "line": "The Fomorian king whose single eye destroyed armies, killed by his grandson Lug.",
+   "text": "'He had a destructive eye. It was opened only on a battlefield. Four men would raise the lid by a polished ring. The host that looked at that eye, even if they were many thousands, would offer no resistance.' It had its power because, as a boy, he looked through a window while his father's druids brewed a spell, and the fumes settled on it. A prophecy said his grandson would kill him. On Tory Island they tell that he shut his daughter Eithne in a tower of glass, that Cian reached her with a druidess's help, and that Balor had the three babies drowned, but one fell from the cloth and lived. Lug's sling stone drove the eye through his head so that it looked on his own army.",
+   "links": [
+    "ir-lug",
+    "ir-fomoire"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "moytura",
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-bres",
+   "name": "Bres the Beautiful",
+   "forms": [
+    "Eochu Bres"
+   ],
+   "line": "The half-Fomorian king whose meanness lost him the throne and who bought his life with the secret of farming.",
+   "text": "Bres was fathered on Ériu by a Fomorian king who came to her in a silver boat. Every beautiful thing in Ireland was compared to him. As king he gave no hospitality, and the poet Coirpre, put in a dark hut with three dry cakes, made the first satire in Ireland: 'Without food quickly on a dish, without cow's milk on which a calf grows, without a man's dwelling in the dark of night, let that be the prosperity of Bres.' After the battle Bres begged for his life. He offered that the cows of Ireland should always be in milk, and then a harvest every quarter, and was refused. He was spared for this: 'Tell us how the men of Ireland shall plough, how they shall sow and how they shall reap.'",
+   "links": [
+    "ir-mag-tuired",
+    "ir-rulers-truth",
+    "ir-filid"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "tain: Cattle Raid of Flidais",
+    "lebor"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-flidais",
+   "name": "Flidais",
+   "forms": [
+    "Flidais Foltchaín"
+   ],
+   "line": "The lady of the soft hair, mistress of the wild deer, whose one cow fed an army.",
+   "text": "Flidais of the Beautiful Hair is counted among the Túatha Dé, and the deer are her cattle: 'the herds of Flidais'. She had a hornless cow, the Máel, which gave milk for three hundred men and their households at one milking, and on the great cattle raid she supplied the army of Connacht with milk every seventh day. She loved Fergus mac Róich, and only she could satisfy him. Her daughters Bé Chuille and Dinand are the two witches of the gods. Her country is Erris in the west of Mayo.",
+   "links": [
+    "hb-artio"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-12th century",
+   "sources": [
+    "lebor",
+    "dindshenchas: Tailtiu"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-tailtiu",
+   "name": "Tailtiu",
+   "line": "The foster mother of Lug, who cleared the plain of Brega and died of the labour.",
+   "text": "Tailtiu was daughter of the king of Spain and wife of the last king of the Fir Bolg. She took an axe to the wood of Cúan and cleared it in a year, so that it became a plain blossoming with clover, and her heart broke under the toil. Dying, she asked that funeral games be held for her each year. 'White-sided Tailtiu uttered in her land a true prophecy: that so long as every prince should accept her, Ireland should not be without perfect song.' Lug, her foster son, held the first games a fortnight before and a fortnight after the first of August. She is the worked earth that feeds people and is honoured at harvest.",
+   "links": [
+    "ry-tailtiu",
+    "ir-lugnasad",
+    "ir-lug"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "15th century and later",
+   "sources": [
+    "mythtales"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Williams 2016",
+    "Ó hÓgáin 2006",
+    "Gray 1982"
+   ],
+   "id": "ir-lir",
+   "name": "The children of Lir",
+   "forms": [
+    "Lir",
+    "Fionnuala",
+    "Áed",
+    "Fiachra",
+    "Conn"
+   ],
+   "kind": "tale",
+   "line": "Four children of the sea god's house turned into swans for nine hundred years.",
+   "text": "Lir of Síd Finnachaid had four children, a girl, Fionnuala, and three boys. Their stepmother Aífe, jealous of them, drove them into Lough Derravaragh to swim and struck them with a druid's wand, and they became four white swans. They kept their human speech and sang so sweetly that the people of Ireland camped by the lake to listen. They spent three hundred years on Derravaragh, three hundred on the cold Sea of Moyle between Ireland and Scotland, and three hundred off Erris in the west. When they came home the fort of their father was grass and nettles. A bell of the new faith brought them out of the water, and as the feathers fell away they were four withered old people, who were baptised and buried in one grave. It is one of the 'three sorrows of storytelling'.",
+   "links": [
+    "ir-manannan",
+    "ir-oengus"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Ó Súilleabháin 1967",
+    "Lysaght 1986"
+   ],
+   "id": "ir-banshee",
+   "name": "The bean sí",
+   "forms": [
+    "bean sí",
+    "banshee",
+    "badhbh",
+    "bean chaointe"
+   ],
+   "line": "The woman of the síd who keens before a death in the old families.",
+   "text": "The bean sí is a woman of the other world attached to a family. She is heard, seldom seen, crying outside the house or at a ford or a rock near it in the nights before one of the blood dies, even when the person is far away overseas. Where she is seen she is small and old, or tall and pale, with long white hair that she combs. She follows the families whose names begin with Ó and Mac. In the south-east she is the badhbh, the name of the war goddess, and in older tales the same figure washes bloody linen at a ford. Great houses had their own: Aíbell for the Dál Cais, Clíodhna for the south of Munster, Áine for the Geraldines. She is the goddess of the land mourning her own people.",
+   "links": [
+    "ir-badb",
+    "ms-aibell",
+    "oh-clidna",
+    "ms-aine",
+    "ir-keening"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "8th-20th century",
+   "sources": [
+    "kingtales: Death of Fergus mac Léti",
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Ó Súilleabháin 1967",
+    "Lysaght 1986"
+   ],
+   "id": "ir-leprechaun",
+   "name": "The leprechaun",
+   "forms": [
+    "luchorpán",
+    "lupracán",
+    "leipreachán"
+   ],
+   "line": "The small people of the water, who became the solitary fairy shoemaker with his hidden gold.",
+   "text": "The oldest story, of the eighth century, tells that King Fergus mac Léti fell asleep by the sea, and little people, the luchorpáin, 'small bodies', carried him towards the water. He woke at the touch of the cold and seized three of them. For their lives they granted him three wishes, and he chose the power to travel under seas and pools and lakes. In later belief the leprechaun is a lone old man in a cocked hat, heard tapping at a single shoe under a hedge. If you catch him and keep your eye on him he must tell where his crock of gold is buried, but he always makes you look away.",
+   "links": [
+    "ir-sid"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Ó Súilleabháin 1967",
+    "Lysaght 1986"
+   ],
+   "id": "ir-puca",
+   "name": "The púca",
+   "forms": [
+    "púca",
+    "pooka"
+   ],
+   "line": "The shape-changer who comes as a black horse and carries the night traveller on a wild ride.",
+   "text": "The púca appears after dark as a sleek black horse with burning eyes, or a goat, a bull or a great dog. He slips between the legs of a person walking home late and gallops with them over bog and cliff until cockcrow, then throws them in a ditch. He spoils the blackberries after Samain, so they must not be eaten then. In some places a share of the harvest, 'the púca's share', was left standing for him, and on November Day he would speak from a hill and foretell the year to those who asked civilly. Pools and waterfalls named Poll an Phúca are his haunts.",
+   "links": [
+    "ir-samain",
+    "so-each-uisge"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "c. 900 to the 20th century",
+   "sources": [
+    "kingtales: Lament of the Old Woman of Beare (c. 900)",
+    "irishfolk",
+    "dindshenchas"
+   ],
+   "scholarship": [
+    "Ó Crualaoich 2003"
+   ],
+   "id": "ir-cailleach",
+   "name": "The Cailleach",
+   "forms": [
+    "Cailleach Bhéarra",
+    "the Hag"
+   ],
+   "line": "The old woman who shaped the hills, lived through seven ages of youth and owns the last sheaf.",
+   "text": "The Cailleach is the old woman older than anyone. She dropped the cairns on the hilltops out of her apron as she strode across Ireland, and the Hag's Chair at Loughcrew is her seat. She had seven periods of youth, so that every husband died of old age, and her grandchildren were peoples and races. She reaps faster than any man and never tires. At harvest the last sheaf of the field is 'the cailleach', cut with ceremony, carried home and hung in the house, and no one wants to be the last farmer of the district to finish and so have to keep the hag for the winter. On the Beara peninsula she sits turned to stone, looking out to sea.",
+   "links": [
+    "oh-cailleach",
+    "so-cailleach",
+    "ir-harvest"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "MacNeill 1962"
+   ],
+   "id": "ir-crom-dubh",
+   "name": "Crom Dubh",
+   "line": "The dark stooped one, lord of the harvest, whom the saint overcame at the end of July.",
+   "text": "On the last Sunday of July or the first of August people climbed the hills and went to the lakes, and they called the day Domhnach Chrom Dubh, 'Crom Dubh's Sunday'. Crom Dubh, 'the black bent one', is in the stories a pagan chieftain or a god who owned a bull and the corn of the country. Saint Patrick or another saint meets him, kills and restores his bull, or weighs his gift against a prayer, and converts him. At Cloghane under Mount Brandon his stone head was kept in the old church. He is the old owner of the harvest from whom the new corn had to be won, and he is close to Crom Cróich, the idol of Mag Slécht.",
+   "links": [
+    "rz-crom",
+    "ir-lugnasad",
+    "oj-brandon",
+    "ok-cruach"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Ó Súilleabháin 1967"
+   ],
+   "id": "ir-changeling",
+   "name": "The changeling and the fairy stroke",
+   "line": "Children and young women taken into the hills, and a sickly thing left in their place.",
+   "text": "The people of the hills were believed to carry off healthy babies, young mothers and fine young men, and to leave a withered, crying substitute. A child that did not thrive might be 'one of them'. To guard against it tongs were laid across the cradle, a coal was not given out of the house while a child was unbaptised, and boys were dressed as girls. A sudden wasting or a seizure was 'the stroke', and a small whirlwind on the road was the host passing, to be saluted. A wise woman or fairy doctor knew the herbs and words that would bring the person back. The belief gave a shape to grief, and at its worst it caused real harm.",
+   "links": [
+    "ir-sid",
+    "ir-fairy-forts"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "7th-20th century",
+   "sources": [
+    "dindshenchas: Mide",
+    "kingtales: Settling of the Manor of Tara",
+    "giraldus: III.4",
+    "archaeology: Uisneach",
+    "keating"
+   ],
+   "scholarship": [
+    "Schot 2011",
+    "Ó Súilleabháin 1967",
+    "Logan 1980"
+   ],
+   "id": "ir-uisnech",
+   "name": "Uisnech, the navel of Ireland",
+   "forms": [
+    "Uisnech",
+    "Uisneach",
+    "Umbilicus Hiberniae",
+    "Ail na Mírenn"
+   ],
+   "short": "Uisnech",
+   "place": {
+    "name": "The Hill of Uisnech",
+    "lat": 53.489,
+    "lon": -7.561,
+    "exact": true
+   },
+   "line": "The hill at the centre of the island, where the provinces meet at a great stone and the first fire was lit.",
+   "text": "Uisnech is a broad hill in Westmeath from which twenty counties can be seen. On its slope lies a huge cracked boulder, Ail na Mírenn, 'the stone of the divisions', where the five provinces touch. 'The navel of Ireland', Gerald of Wales calls it. Here Mide, chief druid of the people of Nemed, lit the first fire in Ireland, which burned seven years, 'and he shed the fierceness of the fire over the four quarters of Ireland'. The other druids objected, and he had their tongues cut out and buried them in the hill and sat upon them. The goddess Ériu met the sons of Míl here, Lug was said to be drowned in its lake, and the great assembly of Beltaine was held on it. Excavation found a sanctuary enclosure with thick beds of ash and burned animal bone.",
+   "links": [
+    "ir-beltaine",
+    "ir-five-fifths",
+    "ir-eriu",
+    "mq-name"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "7th-20th century",
+   "sources": [
+    "patrick: 39",
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Schot 2011",
+    "Ó Súilleabháin 1967",
+    "Logan 1980"
+   ],
+   "id": "ir-wells",
+   "name": "Holy wells and their patterns",
+   "forms": [
+    "tobar beannaithe",
+    "pátrún"
+   ],
+   "place": {
+    "name": "Ireland; some 3,000 wells are known",
+    "lat": 53.2,
+    "lon": -8.2,
+    "exact": false
+   },
+   "line": "Springs visited on a set day, circled sunwise, with a rag left on the thorn and sometimes a sacred fish.",
+   "text": "Tírechán writes that Patrick came to the well of Slán, 'which the druids honoured, and they made offerings to it as to a god', and that 'the unbelievers said a certain prophet had made himself a casket in the water under the stone'. Some three thousand holy wells are known in Ireland. Each has its saint and its day, the pattern, often at the start of August. People walk round it a set number of times, always sunwise, saying prayers, drink, and tie a strip of cloth to the tree or leave a pin or a coin. Many wells cure one ailment: eyes, teeth, madness. In some a trout or an eel lives, and to see it means the cure is granted. The bishops tried to end them, for the fairs, dancing and faction fights that followed and for the old customs themselves.",
+   "links": [
+    "ct-waters",
+    "pi-well",
+    "ir-trees"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "12th-20th century",
+   "sources": [
+    "irishfolk",
+    "archaeology"
+   ],
+   "scholarship": [
+    "Schot 2011",
+    "Ó Súilleabháin 1967",
+    "Logan 1980"
+   ],
+   "id": "ir-fairy-forts",
+   "name": "Fairy forts and lone thorns",
+   "forms": [
+    "lios",
+    "ráth",
+    "sceach"
+   ],
+   "place": {
+    "name": "Ireland; some 45,000 ringforts survive",
+    "lat": 53.0,
+    "lon": -8.0,
+    "exact": false
+   },
+   "line": "The old ring enclosures and solitary hawthorns left untouched as the property of the good people.",
+   "text": "Some forty-five thousand earthen ring enclosures survive in the Irish countryside, the farmsteads of the early Middle Ages. They survive because they were believed to belong to the people of the síd. No farmer would plough a lios or cut a bush on it. Music was heard there at night and lights seen. The lone hawthorn in the middle of a field was theirs as well, and roads have been turned aside for one within living memory. Stories in every parish tell of the man who levelled a fort or cut a thorn and lost his cattle, the use of his arm or his life.",
+   "links": [
+    "ir-sid",
+    "ir-trees"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "8th-20th century",
+   "sources": [
+    "kingtales: Nera",
+    "fenian: burning of Tara and the Boyhood Deeds of Finn",
+    "dindshenchas: Tlachtga",
+    "keating",
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Danaher 1972",
+    "MacNeill 1962",
+    "Rees and Rees 1961"
+   ],
+   "id": "ir-samain",
+   "name": "Samain",
+   "forms": [
+    "Samain",
+    "Samhain",
+    "Oíche Shamhna"
+   ],
+   "when": "The eve and day of 1 November, the beginning of winter and, as many scholars hold, of the year",
+   "place": {
+    "name": "Tlachtga, the Hill of Ward",
+    "lat": 53.624,
+    "lon": -6.886,
+    "exact": true
+   },
+   "line": "The night when the hollow hills stand open, the end of summer.",
+   "text": "The old writers explain Samain as 'summer's end'. The herds were brought down from the hill pastures, the beasts for slaughter were killed and the kings held their feasts. In the tales nearly everything fateful happens then. 'The fairy mounds of Ireland were always open at Samain.' Nera went out with a withy round the foot of a hanged man and followed the host into the cave of Cruachan. Each Samain a fire-breathing being named Aillén burned Tara until Finn killed him, the gods fought the Fomoire, and kings died. Keating writes in the seventeenth century that all the fires of Ireland were to be lit from the fire kindled on Tlachtga that night. In the countryside it was the night of the dead and the fairies: a place was set at the hearth for the family's dead, no one threw out water, and children went from house to house in masks. Nuts, apples and rings in the cake told the future.",
+   "links": [
+    "mq-tlachtga",
+    "ir-sid",
+    "ok-oweynagat",
+    "gl-samonios",
+    "ir-puca"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "8th-20th century",
+   "sources": [
+    "irishfolk",
+    "cormac"
+   ],
+   "scholarship": [
+    "Danaher 1972",
+    "MacNeill 1962",
+    "Rees and Rees 1961"
+   ],
+   "id": "ir-imbolc",
+   "name": "Imbolc",
+   "forms": [
+    "Imbolc",
+    "Óimelc",
+    "Lá Fhéile Bríde"
+   ],
+   "when": "1 February, the beginning of spring",
+   "place": {
+    "name": "Kildare",
+    "lat": 53.158,
+    "lon": -6.911,
+    "exact": true
+   },
+   "line": "The feast of Brigit at the start of spring, when the ewes come into milk.",
+   "text": "Cormac explains the name as 'ewe's milk', the time the sheep's milk comes. A verse on the four seasons says, 'Tasting every food in order, this is what is proper at Imbolc: washing of hand and foot and head.' It is the day of Brigit. On its eve she was believed to travel the country, and a cloth or ribbon, the brat Bríde, was left outside for her blessing and kept to cure headaches. Crosses of rushes or straw were woven and hung under the thatch against fire and lightning. Girls carried a figure of her, the Brídeog, from house to house, and a bed was made for her by the fire. Many scholars hold that the saint took over the day of the goddess.",
+   "links": [
+    "ir-brigit",
+    "ly-kildare",
+    "so-bride"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "8th-20th century",
+   "sources": [
+    "cormac: Belltaine",
+    "dindshenchas: Mide",
+    "keating",
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Danaher 1972",
+    "MacNeill 1962",
+    "Rees and Rees 1961"
+   ],
+   "id": "ir-beltaine",
+   "name": "Beltaine",
+   "forms": [
+    "Beltaine",
+    "Beltane",
+    "Bealtaine",
+    "Lá Bealtaine"
+   ],
+   "when": "The eve and day of 1 May, the beginning of summer",
+   "place": {
+    "name": "The Hill of Uisnech",
+    "lat": 53.489,
+    "lon": -7.561,
+    "exact": true
+   },
+   "line": "The bright fire at the start of summer, between whose two flames the cattle were driven.",
+   "text": "'Beltaine, that is, lucky fire: two fires which the druids used to make with great incantations, and they used to drive the cattle between them against the plagues of each year.' So Cormac. Keating writes that the great assembly of Uisnech was held on this day, and that two fires were lit in every district and the cattle driven between them. It was the day the herds went up to the summer grazing. In the countryside May morning was the most dangerous of the year for milk and butter, when a neighbour could steal the 'profit' of the cows by skimming a well or dragging a rope through the dew. No fire, salt or milk was given out of the house. Yellow flowers were strewn on the threshold and a May bush was decked before the door. The gods and the sons of Míl both landed in Ireland on this day.",
+   "links": [
+    "ir-uisnech",
+    "gl-belenus",
+    "so-beltane"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "8th-20th century",
+   "sources": [
+    "cormac: Lugnasad",
+    "dindshenchas: Tailtiu and Carman",
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Danaher 1972",
+    "MacNeill 1962",
+    "Rees and Rees 1961"
+   ],
+   "id": "ir-lugnasad",
+   "name": "Lugnasad",
+   "forms": [
+    "Lugnasad",
+    "Lúnasa",
+    "Domhnach Chrom Dubh",
+    "Garland Sunday"
+   ],
+   "when": "1 August and the Sundays nearest it, the beginning of harvest",
+   "place": {
+    "name": "Tailtiu, now Teltown",
+    "lat": 53.698,
+    "lon": -6.77,
+    "exact": true
+   },
+   "line": "The assembly of Lug at the first fruits of the harvest, kept on hilltops and at lakes until the twentieth century.",
+   "text": "'Lugnasad, that is, the assembly of Lug son of Eithne: a festival held by him at the beginning of harvest each year.' He founded it in honour of his foster mother Tailtiu, and the king of Tara presided over the fair of Tailtiu, with horse racing, games, law giving and the making of marriages. The people about Teltown told in the nineteenth century of trial marriages that lasted a year and a day. Máire MacNeill traced nearly two hundred places in Ireland where the feast survived as an outing on the last Sunday of July or the first of August: the climbing of a hill or a visit to a lake or well, the picking of bilberries, the first meal of new potatoes or corn, wrestling, dancing and courting. The greatest is the climb of Croagh Patrick. The stories told there are of a saint who overcame Crom Dubh and won the harvest.",
+   "links": [
+    "ry-tailtiu",
+    "ir-lug",
+    "ir-crom-dubh",
+    "ok-cruach",
+    "ly-carman",
+    "gl-lugdunum-feast"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    400,
+    1170
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "laws: Críth Gablach",
+    "dindshenchas: Carman"
+   ],
+   "scholarship": [
+    "Binchy 1958",
+    "Byrne 1973"
+   ],
+   "id": "ir-oenach",
+   "name": "The óenach, the assembly of the kingdom",
+   "when": "At the quarter days, above all Lugnasad, in each kingdom",
+   "place": {
+    "name": "Tailtiu, now Teltown",
+    "lat": 53.698,
+    "lon": -6.77,
+    "exact": true
+   },
+   "line": "Games, law and trade at the burial ground of the ancestors.",
+   "text": "Every king was bound to hold an óenach for his people. It met at an ancient burial ground, for the horse races and games were held in honour of the dead who lay there. Kings proclaimed laws, judgments were given, genealogies and tales recited, goods sold and marriages arranged. A truce held throughout, and to break it was death. The poem on the fair of Carman promises 'corn and milk, freedom from conquest, plenty in every house, fruit and fish' if it is duly held, and 'early greyness and young kings failing' if it is neglected. A people's gathering kept the bond between the living, their dead and the land.",
+   "links": [
+    "ly-carman",
+    "ry-tailtiu"
+   ],
+   "short": "The óenach"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1100,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Danaher 1972",
+    "MacNeill 1962",
+    "Rees and Rees 1961"
+   ],
+   "id": "ir-midsummer",
+   "name": "St John's Eve, bonfire night",
+   "forms": [
+    "Oíche Fhéile Eoin",
+    "Tine Chnámh"
+   ],
+   "when": "23 June, the eve of St John",
+   "place": {
+    "name": "Knockainey",
+    "lat": 52.471,
+    "lon": -8.468,
+    "exact": true
+   },
+   "line": "The midsummer fires, through which cattle and people passed for health and the fields were blessed with brands.",
+   "text": "On the eve of St John a fire was lit in every townland at sunset. The oldest person present lit it and the people walked round it sunwise. Young men leaped through the flames, and when it sank the cattle were driven through the embers. Burning brands were carried through the fields and thrown among the corn and potatoes for the crop, and a charred stick was brought home to the hearth. At Knockainey in Limerick men carried bunches of burning hay and straw on poles to the top of the hill of Áine and then down through the fields and cattle.",
+   "links": [
+    "ms-aine",
+    "ir-beltaine"
+   ],
+   "short": "Knockainey"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1600,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "irishfolk",
+    "cormac"
+   ],
+   "scholarship": [
+    "Danaher 1972",
+    "MacNeill 1962",
+    "Rees and Rees 1961"
+   ],
+   "id": "ir-wren",
+   "name": "The wren hunt",
+   "forms": [
+    "Lá an Dreoilín"
+   ],
+   "when": "26 December, St Stephen's Day",
+   "place": {
+    "name": "Dingle",
+    "lat": 52.141,
+    "lon": -10.268,
+    "exact": true
+   },
+   "line": "The smallest bird, 'the king of all birds', hunted and carried in procession by masked boys.",
+   "text": "On St Stephen's Day boys and young men hunted a wren through the hedges, tied it in a bush of holly decked with ribbons and carried it from house to house in masks and suits of straw, with music. 'The wren, the wren, the king of all birds, on St Stephen's Day was caught in the furze.' Each house gave money or food, and a feather was given for luck. In the evening the wren was buried. Cormac's Glossary explains the bird's name as 'druid bird', a bird that gives omens, and a medieval text lists the meanings of its cries. The custom was kept also in Man, Wales and Brittany.",
+   "links": [
+    "mx-wren"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "patrick: I.10-20, Tírechán",
+    "laws: Bretha Crólige",
+    "tain"
+   ],
+   "scholarship": [
+    "Kelly 1988",
+    "McCone 1990",
+    "Mac Cana 1970"
+   ],
+   "place": {
+    "name": "Tara",
+    "lat": 53.579,
+    "lon": -6.612,
+    "exact": true
+   },
+   "id": "ir-druids",
+   "name": "The druids of Ireland",
+   "forms": [
+    "druí",
+    "druíd"
+   ],
+   "line": "Prophets, counsellors and makers of spells at the side of every king.",
+   "text": "In the sagas a druid stands beside each king. Cathbad of Ulster teaches a hundred pupils and tells which days are lucky, and no one in Ulster may speak before the king, nor the king before his druid. Druids foretell from clouds and from the wheel, interpret dreams, raise mists and storms, and blow the 'druid's wisp' that drives a man mad. They baptise children in streams and give them names. Muirchú tells that the druids of King Lóegaire foretold Patrick's coming: 'Adze-head will come, with his crook-headed staff and his house with a hole in its head.' They contended with him at Tara in wonders of snow, darkness and fire. A hymn asks protection 'against the spells of women and smiths and druids'. By the eighth century the laws rank the druid low, as a sorcerer, and his learning had passed to the poets.",
+   "links": [
+    "gl-druids",
+    "bi-druids",
+    "ir-filid",
+    "pi-broichan"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "laws: Uraicecht na Ríar and Bretha Nemed",
+    "cormac"
+   ],
+   "scholarship": [
+    "Kelly 1988",
+    "McCone 1990",
+    "Mac Cana 1970"
+   ],
+   "place": {
+    "name": "Tara",
+    "lat": 53.579,
+    "lon": -6.612,
+    "exact": true
+   },
+   "id": "ir-filid",
+   "name": "The filid, poets and seers",
+   "forms": [
+    "fili",
+    "filid",
+    "ollam"
+   ],
+   "line": "The learned poets, heirs of the druids, whose praise made a king and whose satire could kill.",
+   "text": "A fili is 'a seer'. The filid were a hereditary order in seven grades, from the beginner to the ollam, who studied for twelve years and knew three hundred and fifty tales. They kept the genealogies, the law in verse, the lore of places and the praise of kings. A king without a poet had no fame. Their weapon was satire, which raised blisters on the face of the unjust and could bring death. 'A poet's fee' was fixed by law. When a king of the sixth century wished to banish them for their demands, Columba pleaded for them at the meeting of Druim Cett, and they were kept. Their schools lasted, teaching in darkened rooms, until the seventeenth century.",
+   "links": [
+    "gl-bards",
+    "ir-imbas",
+    "ir-druids",
+    "ir-bres"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "cormac: Imbas forosnai"
+   ],
+   "scholarship": [
+    "Kelly 1988",
+    "McCone 1990",
+    "Mac Cana 1970"
+   ],
+   "place": {
+    "name": "Tara",
+    "lat": 53.579,
+    "lon": -6.612,
+    "exact": true
+   },
+   "id": "ir-imbas",
+   "name": "Imbas forosnai, the knowledge that lights up",
+   "forms": [
+    "imbas forosnai",
+    "teinm laída",
+    "díchetal di chennaib"
+   ],
+   "line": "The poet's rite of prophecy: chewing raw flesh, chanting over it and sleeping with palms on the cheeks.",
+   "text": "'The poet chews a piece of the red flesh of a pig, a dog or a cat, and puts it on a flagstone behind the door. He chants an incantation over it and offers it to idol gods, and calls his idols to him, and does not leave them on the morrow. Then he chants over his two palms and calls again his idol gods to him, that his sleep may not be disturbed. He lays his two palms on his two cheeks and sleeps, and people watch over him so that no one may turn him over or disturb him. Then what he needs is revealed to him, at the end of three days and nights or twice or thrice that.' Cormac adds that Patrick forbade this and the 'breaking of the marrow of song', because they involved offering to demons, and left the poets the 'chanting from heads', which needs none.",
+   "links": [
+    "ir-filid",
+    "ir-salmon",
+    "ir-tarbfeis"
+   ],
+   "short": "Imbas forosnai"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "kingtales",
+    "tain: Wasting Sickness of Cú Chulainn"
+   ],
+   "scholarship": [
+    "Kelly 1988",
+    "McCone 1990",
+    "Mac Cana 1970"
+   ],
+   "place": {
+    "name": "Tara",
+    "lat": 53.579,
+    "lon": -6.612,
+    "exact": true
+   },
+   "id": "ir-tarbfeis",
+   "name": "The bull sleep",
+   "forms": [
+    "tarbfeis"
+   ],
+   "line": "A man gorged on the flesh and broth of a white bull dreams the true king.",
+   "text": "When a king of Tara was to be chosen, 'a bull feast was held by the men of Ireland: a bull was killed, and one man ate his fill of it and drank its broth, and a spell of truth was chanted over him as he lay. Whoever he saw in his sleep would be king, and the sleeper would die if he spoke a lie.' Four druids chanted over him. So the sleeper saw a naked man coming along the road to Tara at dawn with a stone in his sling, and it was Conaire, whose father was a bird man of the síd. The Gaelic Highlands kept a like rite, the seer wrapped in a fresh bull's hide beside a waterfall.",
+   "links": [
+    "ry-feis",
+    "ir-imbas",
+    "so-taghairm"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "kingtales: Mugmedón and The Phantom's Frenzy"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Byrne 1973",
+    "Herbert 1992"
+   ],
+   "place": {
+    "name": "Tara",
+    "lat": 53.579,
+    "lon": -6.612,
+    "exact": true
+   },
+   "id": "ir-sovereignty",
+   "name": "The sovereignty and the king's marriage to the land",
+   "forms": [
+    "flaith",
+    "banais ríghe",
+    "Flaith Érenn"
+   ],
+   "kind": "tale",
+   "line": "The land is a woman who gives herself, with a cup of red ale, to the man who is to be king.",
+   "text": "Niall, forefather of the Uí Néill, and his four brothers, hunting, were parched with thirst and found a well guarded by a hideous black hag. 'Her teeth were a green fence from ear to ear.' She asked a kiss for the water. Each brother refused or gave a peck, but Niall lay down with her, and when he looked she was the loveliest woman in the world. 'Who are you?' 'I am the Sovereignty,' she said, 'and as you saw me at first, ugly and brutish, and at last beautiful, so is the kingship: it is won with battles, and in the end it is comely.' In another tale Conn is carried into a house where a girl on a crystal chair, the Sovereignty of Ireland, pours red ale, and Lug beside her names each future king as she asks, 'To whom shall this cup be given?' The inauguration of a king was called his wedding feast.",
+   "links": [
+    "ok-medb",
+    "ry-feis",
+    "nl-mare",
+    "ir-eriu"
+   ],
+   "short": "Tara"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "laws: The Testament of Morann",
+    "kingtales"
+   ],
+   "scholarship": [
+    "Kelly 1988",
+    "McCone 1990",
+    "Mac Cana 1970"
+   ],
+   "place": {
+    "name": "Tara",
+    "lat": 53.579,
+    "lon": -6.612,
+    "exact": true
+   },
+   "id": "ir-rulers-truth",
+   "name": "The ruler's truth",
+   "forms": [
+    "fír flathemon"
+   ],
+   "line": "A just king makes the land fruitful, and a false judgment brings blight.",
+   "text": "'It is through the truth of the ruler that plagues, a great host and lightning are kept from the people. It is through the truth of the ruler that he judges great peoples and great wealth. It is through the truth of the ruler that the mouth may taste abundance of fruit from the great tall wood, that the milk yields of great cattle are secured, that there is abundance of every high tall corn, that the river mouths are full of fish.' So the Testament of Morann, of about 700. Under the good King Conaire there were 'seven ships in every June at Inber Colptha, acorns up to the knees every autumn, and no wolf took more than one bull calf a year'. When Lugaid mac Con gave a false judgment at Tara the side of the house slid down the hill, and no grass grew for a year.",
+   "links": [
+    "ir-sovereignty",
+    "ir-geis",
+    "ry-tara"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "7th-12th century",
+   "sources": [
+    "kingtales",
+    "tain: Death of Cú Chulainn"
+   ],
+   "scholarship": [
+    "Kelly 1988",
+    "McCone 1990",
+    "Mac Cana 1970"
+   ],
+   "place": {
+    "name": "Tara",
+    "lat": 53.579,
+    "lon": -6.612,
+    "exact": true
+   },
+   "id": "ir-geis",
+   "name": "The geis, the binding prohibition",
+   "forms": [
+    "geis",
+    "gessa"
+   ],
+   "line": "Each king and hero lives under taboos, and their breaking brings his death.",
+   "text": "A geis is something a particular person must never do, or must always do. Conaire, king of Tara, was told by the bird man who was his father's kin: you shall not go sunwise round Tara nor against the sun round Brega, you shall not hunt the crooked beasts of Cerna, you shall not stay a night in a house from which firelight shows, three red men shall not go before you to the house of a red man. One by one, on a single journey, he broke them all and died in Da Derga's hostel. Cú Chulainn might not eat the flesh of a dog, his namesake, nor refuse food from a hearth, and three hags roasting a dog by the road used the one against the other. The kings of the five provinces each had a list of lucky and unlucky acts. The taboos tie a person to the hidden order on which his luck depends.",
+   "links": [
+    "ir-rulers-truth",
+    "ul-cu-chulainn"
+   ],
+   "short": "The geis"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "8th-20th century",
+   "sources": [
+    "irishfolk",
+    "kingtales"
+   ],
+   "scholarship": [
+    "Ó Súilleabháin 1967"
+   ],
+   "place": {
+    "name": "Ireland",
+    "lat": 53.3,
+    "lon": -8.0,
+    "exact": false
+   },
+   "id": "ir-keening",
+   "name": "The wake and the keen",
+   "forms": [
+    "caoineadh",
+    "tórramh"
+   ],
+   "line": "The dead watched through the night with games, and lamented in verse by the keening women.",
+   "text": "A corpse was never left alone. Neighbours sat up with it through one or two nights with tobacco, drink, storytelling and rough games, mock marriages and mimes that the bishops condemned in vain from the seventeenth century. Clocks were stopped, mirrors covered and a window opened for the soul. Over the body women raised the caoineadh, a lament in a fixed chanting metre, addressing the dead by name, praising them, asking why they had gone, with a wailing chorus from all the women present. Skilled keeners were sent for and paid. The tales say that Brigit made the first keen in Ireland for her son.",
+   "links": [
+    "ir-brigit",
+    "ir-banshee"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1100,
+    1950
+   ],
+   "recorded": "18th-20th century",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Danaher 1972"
+   ],
+   "place": {
+    "name": "Ireland",
+    "lat": 53.5,
+    "lon": -7.6,
+    "exact": false
+   },
+   "id": "ir-harvest",
+   "name": "The last sheaf",
+   "forms": [
+    "an chailleach",
+    "the hare"
+   ],
+   "line": "The last stalks of the harvest plaited, cut by a thrown sickle and brought home as 'the hag'.",
+   "text": "The last handful of standing corn was left on the field, plaited where it stood. The reapers stood back and threw their sickles at it in turn until it fell, or a girl cut it at a stroke. It was 'the cailleach', the old woman, or 'the hare' that had been driven out of the corn. It was carried home in triumph, hung round the neck of the woman of the house, who then owed the reapers their feast, and kept over the table or in the byre until the next harvest. Its grain was mixed with the seed in spring or given to the first cow that calved.",
+   "links": [
+    "ir-cailleach",
+    "so-cailleach"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1950
+   ],
+   "recorded": "8th-20th century",
+   "sources": [
+    "fenian: Boyhood Deeds of Finn and The Colloquy of the Ancients"
+   ],
+   "scholarship": [
+    "Nagy 1985",
+    "Ó hÓgáin 1988"
+   ],
+   "id": "ir-finn",
+   "name": "Finn and the fían",
+   "forms": [
+    "Finn mac Cumaill",
+    "Fionn",
+    "fíana"
+   ],
+   "kind": "tale",
+   "line": "The seer and hunter who leads a band of warriors in the wilderness between this world and the other.",
+   "text": "A fían was a band of young men living by hunting and fighting outside the settled kingdoms, and Finn mac Cumaill is their greatest leader. He was reared in secret in the forest by two women, gained knowledge from the salmon, and at Samain killed Aillén mac Midna, who came out of the síd each year and burned Tara. His men are Oisín his son, Oscar, Caílte the runner, Diarmait of the love spot and Conán the mocker. His hounds Bran and Sceolang are his own cousins in dog shape. He hunts through every wood and mountain of Ireland and Scotland, and deer, boars and strangers lead him into the síd. He is poet and seer as well as warrior, and his name, 'the fair one', is that of the Welsh Gwyn and the Gaulish Vindonnus. The ballads were sung by the fireside until the twentieth century, and people said he sleeps in a cave until Ireland needs him.",
+   "links": [
+    "ir-salmon",
+    "ir-tir-na-nog",
+    "wh-gwyn",
+    "so-fingal"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "9th-12th century",
+   "sources": [
+    "dindshenchas: Sinann I and II"
+   ],
+   "scholarship": [
+    "Carey 1991",
+    "Ó hÓgáin 2006"
+   ],
+   "place": {
+    "name": "The Shannon Pot",
+    "lat": 54.234,
+    "lon": -7.92,
+    "exact": true
+   },
+   "id": "ir-sinann",
+   "name": "Sinann",
+   "forms": [
+    "Sinann",
+    "Sionna"
+   ],
+   "line": "The woman who sought wisdom at the well and became the Shannon.",
+   "text": "Sinann, granddaughter of Ler, went to Connla's well under the sea, where nine hazels of wisdom dropped their nuts into the water. She had every gift but wisdom and went to win it. The water rose against her, drowned her and bore her away, and became the river Shannon. She is the match of Boand, who made the Boyne in the same way. The river rises in a round pool in Cavan, Log na Sionna.",
+   "links": [
+    "ir-boand",
+    "ir-salmon"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1825-1945",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Danaher 1972",
+    "Ó Súilleabháin 1967"
+   ],
+   "id": "ir-merrow",
+   "name": "The merrow",
+   "forms": [
+    "murúch",
+    "merrow"
+   ],
+   "line": "The sea woman with the red cap.",
+   "text": "The merrow lives under the sea and comes ashore by the power of a red cap of feathers. A man who hides the cap can keep her as his wife, and she is a good one, until she finds it and goes back to the water. Families of the west coast were said to descend from such a marriage. The merrow men are ugly, with green teeth.",
+   "links": [
+    "hd-seals",
+    "ch-mermaid"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1825-1945",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Danaher 1972",
+    "Ó Súilleabháin 1967"
+   ],
+   "id": "ir-dullahan",
+   "name": "The headless rider",
+   "forms": [
+    "dúlachán",
+    "dullahan",
+    "cóiste bodhar"
+   ],
+   "line": "A rider or coachman without a head, who calls the dying by name.",
+   "text": "The dúlachán rides a black horse by night with his head under his arm, or drives the cóiste bodhar, the deaf coach, drawn by headless horses. Where he stops, someone dies. He throws a basin of blood at those who open the door to watch him. He fears gold, and a gold pin dropped in the road will turn him.",
+   "links": [
+    "ir-banshee",
+    "bb-ankou"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1825-1945",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Danaher 1972",
+    "Ó Súilleabháin 1967"
+   ],
+   "id": "ir-hungry-grass",
+   "name": "The hungry grass",
+   "forms": [
+    "féar gortach"
+   ],
+   "line": "A patch of ground that strikes the walker with sudden hunger.",
+   "text": "The féar gortach is a patch of mountain grass on which a person is seized by a sudden weakness and hunger, and may die if he has no food with him. Walkers carried a crust or a few grains of oatmeal in the pocket against it. Some say it grows where a corpse was laid down on its way to the grave, and some that the fairies plant it.",
+   "links": [
+    "ir-fairy-forts"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    400,
+    1950
+   ],
+   "recorded": "1825-1945",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Danaher 1972",
+    "Ó Súilleabháin 1967"
+   ],
+   "id": "ir-glas",
+   "name": "The cow Glas Ghaibhneann",
+   "forms": [
+    "Glas Ghaibhneann",
+    "Glas Gaibhnenn"
+   ],
+   "line": "The grey cow of the smith, whose milk never failed.",
+   "text": "The Glas Ghaibhneann was the grey cow of the smith Goibniu, or of a smith named Gaibhlen. She filled every vessel brought to her and went through the country giving milk to all. A greedy woman milked her into a sieve, and when the cow saw that she could not fill it she left Ireland, or died. In Donegal it was to steal her that Balor came to the mainland, and from that came the birth of Lug.",
+   "links": [
+    "ir-goibniu",
+    "ir-balor",
+    "ir-lug"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "1825-1945",
+   "sources": [
+    "irishfolk"
+   ],
+   "scholarship": [
+    "Danaher 1972",
+    "Ó Súilleabháin 1967"
+   ],
+   "place": {
+    "name": "Ireland and above all the west",
+    "lat": 53.3,
+    "lon": -8.75,
+    "exact": false
+   },
+   "id": "ir-martin",
+   "name": "The blood of St Martin's Eve",
+   "when": "The eve of the eleventh of November",
+   "line": "An animal was killed and its blood sprinkled on the door.",
+   "text": "On the eve of St Martin, the tenth of November, each house killed an animal 'for Saint Martin', a fowl or a sheep or a pig. The blood was sprinkled on the threshold and the four corners of the house, and a cross of it was made on the foreheads of the family. No wheel might turn on the day itself, neither mill nor spinning wheel nor cart, because the saint was killed in a mill. The custom was kept over most of Ireland into the twentieth century.",
+   "links": [
+    "ir-samain"
+   ],
+   "short": "St Martin's Eve"
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-14th century",
+   "sources": [
+    "mythtales: Tuireann"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Ó hÓgáin 2006"
+   ],
+   "id": "ir-tuireann",
+   "name": "The sons of Tuireann",
+   "forms": [
+    "Oidheadh Chloinne Tuireann"
+   ],
+   "kind": "tale",
+   "line": "Three brothers who killed Lug's father and died of the tasks he set.",
+   "text": "Brian, Iuchar and Iucharba, the sons of Tuireann, met Cian, the father of Lug, who turned himself into a pig to escape them. They killed him, and the earth cast up his body six times. Lug asked as his blood price things that seemed small: three apples, a pigskin, a spear, a chariot, seven pigs, a hound, a spit and three shouts on a hill. They were the treasures of the world, to be won from kings across the sea. The brothers won them all and came home dying, and Lug would not lend the healing skin. It is one of 'the three sorrows of storytelling'.",
+   "links": [
+    "ir-lug",
+    "ir-four-treasures"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-14th century",
+   "sources": [
+    "voyages: The Voyage of Máel Dúin's Boat"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Ó hÓgáin 2006"
+   ],
+   "id": "ir-mael-duin",
+   "name": "The voyage of Máel Dúin",
+   "forms": [
+    "Immram Curaig Máele Dúin"
+   ],
+   "kind": "otherworld",
+   "line": "A boat driven past thirty-one islands of wonders.",
+   "text": "Máel Dúin set out to avenge his father and was driven out of his course into the ocean. He passed islands of giant ants and of shouting birds, an island where a beast turned in its own skin, an island of laughter and one of weeping, a silver pillar rising from the sea, and an island of women where no one grew old. At the end he found his father's killer and forgave him. The tale is the fullest of the Irish voyages and the pattern of the voyage of Saint Brendan.",
+   "links": [
+    "ir-tir-na-nog",
+    "ir-manannan"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "8th-14th century",
+   "sources": [
+    "voyages: The Conception of Mongán",
+    "annals: 625"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Ó hÓgáin 2006"
+   ],
+   "id": "ir-mongan",
+   "name": "Mongán",
+   "forms": [
+    "Mongán mac Fiachnai"
+   ],
+   "kind": "tale",
+   "line": "A king's son begotten by Manannán, who remembered having been Finn.",
+   "text": "Mongán was a prince of the Cruthin who died about 625. The tales say that Manannán begot him on the queen while her husband was at war in Scotland, and took the child to the Land of Promise to learn his arts. A poet once disputed with him about the death of a hero of old, and a dead warrior came from the south to bear Mongán out: 'We were with you, with Finn.' Mongán bade him be silent. He had been Finn mac Cumaill in another life.",
+   "links": [
+    "ir-manannan",
+    "ir-finn"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    400,
+    1100
+   ],
+   "recorded": "11th century",
+   "sources": [
+    "kingtales: Death of Crimthann son of Fidach"
+   ],
+   "scholarship": [
+    "Ó hÓgáin 2006",
+    "Mac Cana 1970"
+   ],
+   "place": {
+    "name": "Ireland; the tale is set in Munster and Connacht",
+    "lat": 53.0,
+    "lon": -8.6,
+    "exact": false
+   },
+   "id": "ir-mongfind",
+   "name": "The petitions to Mongfind at Samain",
+   "forms": [
+    "Mongfind",
+    "Féile Moingfhinne"
+   ],
+   "short": "Mongfind at Samain",
+   "line": "Women and the common people prayed to a dead queen on Samain night.",
+   "text": "Mongfind was the wife of King Eochaid and stepmother of Niall. To win the kingship for her own son she poisoned her brother Crimthann, and she drank of the cup first to deceive him, and died of it on the eve of Samain. 'So Samain is called by the common people the Feast of Mongfind, for she was a woman of great power and a sorceress while she lived, and that is why women and the common people address petitions to her on Samain night.' It is one of the very few plain reports of prayer to a woman of power at an Irish feast.",
+   "links": [
+    "ir-samain",
+    "ir-sovereignty"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -500,
+    1200
+   ],
+   "recorded": "9th-11th century",
+   "sources": [
+    "tain: Wasting Sickness of Cú Chulainn"
+   ],
+   "scholarship": [
+    "Mac Cana 1970",
+    "Ó hÓgáin 2006"
+   ],
+   "id": "ir-fand",
+   "name": "Fand, Lí Ban and Labraid Swift Hand on the Sword",
+   "forms": [
+    "Fand",
+    "Lí Ban",
+    "Labraid Lúathlám ar Claideb"
+   ],
+   "short": "Fand and Lí Ban",
+   "line": "The women of the síd who struck Cú Chulainn with sickness and called him to their land.",
+   "text": "At Samain two birds joined by a chain of red gold flew over the lake, and Cú Chulainn wounded one. He fell asleep against a pillar stone and saw two women, one in green and one in crimson, who laughed and beat him with horsewhips until he was nearly dead. He lay a year without speaking. They were Lí Ban and Fand, daughters of Áed Abrat. Lí Ban came to ask his help for her husband Labraid Swift Hand on the Sword, king in Mag Mell, and promised him the love of Fand, whom Manannán had left. He went, fought for Labraid and stayed a month with Fand. When his wife Emer came against her with fifty women and their knives, Fand gave him up. Manannán shook his cloak between the two, so that they should never meet again.",
+   "links": [
+    "ul-cu-chulainn",
+    "ir-manannan",
+    "ir-sid"
+   ]
+  }
+ ]
+}

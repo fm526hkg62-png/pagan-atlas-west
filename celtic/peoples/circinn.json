@@ -1,0 +1,204 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "circinn",
+  "order": 169,
+  "name": "Circinn",
+  "native": "Circinn",
+  "family": "Celtic",
+  "branch": "Pictish",
+  "centre": {
+   "lat": 56.8,
+   "lon": -2.75
+  },
+  "years": [
+   300,
+   900
+  ],
+  "forms": [
+   "Circinn; Círig (the king list and annals)",
+   "Mag Gerginn, 'the plain of Circinn' (the Mearns)"
+  ],
+  "span": "From the fifth century to about 900",
+  "lands": "Angus and the Mearns, between the Tay and the Dee.",
+  "summary": "Circinn is one of the seven provinces named for the sons of Cruithne. It lay in Angus and the Mearns, whose Gaelic name, Mag Gerginn, keeps it. The annals record a battle of Circinn about 598 in which King Áedán of Dál Riata lost sons. The cross slabs of Aberlemno, Meigle and St Vigeans, the finest carving of the Christian Picts, stand in this country, and the symbols go on beside the cross.",
+  "witnesses": [
+   "The Pictish king list.",
+   "Annals of Tigernach, about 598.",
+   "The stones of Aberlemno, Meigle and St Vigeans."
+  ],
+  "timeline": [
+   {
+    "when": "c. 598",
+    "year": 598,
+    "text": "Battle of Circinn."
+   },
+   {
+    "when": "685",
+    "year": 685,
+    "text": "The battle of Nechtansmere is fought in or near this province."
+   }
+  ],
+  "territory": {
+   "around": 700,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.25,
+      56.85
+     ],
+     [
+      -3.22,
+      56.9
+     ],
+     [
+      -3.17,
+      56.92
+     ],
+     [
+      -3.1,
+      56.92
+     ],
+     [
+      -3.03,
+      56.93
+     ],
+     [
+      -2.97,
+      56.95
+     ],
+     [
+      -2.91,
+      56.98
+     ],
+     [
+      -2.76,
+      57.07
+     ],
+     [
+      -2.69,
+      57.05
+     ],
+     [
+      -2.66,
+      57.05
+     ],
+     [
+      -2.59,
+      57.07
+     ],
+     [
+      -2.56,
+      57.09
+     ],
+     [
+      -2.46,
+      57.08
+     ],
+     [
+      -2.32,
+      57.03
+     ],
+     [
+      -2.17,
+      56.96
+     ],
+     [
+      -2.19,
+      56.91
+     ],
+     [
+      -2.43,
+      56.75
+     ],
+     [
+      -2.51,
+      56.59
+     ],
+     [
+      -2.73,
+      56.47
+     ],
+     [
+      -2.78,
+      56.47
+     ],
+     [
+      -2.8,
+      56.48
+     ],
+     [
+      -2.9,
+      56.5
+     ],
+     [
+      -2.94,
+      56.49
+     ],
+     [
+      -2.97,
+      56.47
+     ],
+     [
+      -3.01,
+      56.45
+     ],
+     [
+      -3.06,
+      56.45
+     ],
+     [
+      -3.19,
+      56.49
+     ],
+     [
+      -3.23,
+      56.51
+     ],
+     [
+      -3.27,
+      56.77
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of Circinn has an entry of its own. What is known of their gods stands under the other headings of this page.",
+   "festival": "No feast of Circinn has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of Circinn has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Picts.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Picts."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    450,
+    850
+   ],
+   "recorded": "5th-9th century",
+   "sources": [
+    "pictish: Aberlemno 1, 2 and 3"
+   ],
+   "scholarship": [
+    "Henderson and Henderson 2004"
+   ],
+   "place": {
+    "name": "The roadside stones of Aberlemno",
+    "lat": 56.69,
+    "lon": -2.781,
+    "exact": true
+   },
+   "id": "if-aberlemno",
+   "name": "The stones of Aberlemno",
+   "line": "A serpent, a double disc and a mirror on a rough pillar, and beside it the cross with the same signs.",
+   "text": "By the road at Aberlemno a tall unshaped stone is cut with a serpent, a double disc and Z-rod, and a mirror and comb. It is one of the oldest and best of the symbol stones, and prehistoric cup marks on its back show that it was an ancient standing stone reused. A few steps away and in the churchyard stand two slabs of the eighth century with great interlaced crosses on the front. On the back of one, under the notched rectangle and the triple disc, a battle is shown in three rows: riders with long hair driving helmeted horsemen from the field, and a raven at the face of a fallen man. The old signs kept their place when the people became Christian.",
+   "links": [
+    "pi-symbols"
+   ]
+  }
+ ]
+}

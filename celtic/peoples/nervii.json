@@ -1,0 +1,288 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "nervii",
+  "order": 73,
+  "name": "Nervii",
+  "native": "Nervii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 50.4,
+   "lon": 4.0
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Nervii (Caesar, Tacitus)",
+   "Bagacum (Bavay)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "Between the Scheldt and the Sambre, in Hainaut and Brabant.",
+  "summary": "The Nervii let no traders in and drank no wine, holding that it made men soft. At the Sambre in 57 BCE they came nearer than anyone to destroying Caesar's army and were all but wiped out. Tacitus says they were eager to claim German descent. Their town was Bavay, and a sanctuary of theirs at Blicquy carried on from the time of independence into the Roman age.",
+  "witnesses": [
+   "Caesar, Gallic War II.15-28, V.38-51.",
+   "Tacitus, Germania 28.",
+   "Excavations at Blicquy."
+  ],
+  "timeline": [
+   {
+    "when": "57 BCE",
+    "year": -57,
+    "text": "Battle of the Sambre."
+   },
+   {
+    "when": "54 BCE",
+    "year": -54,
+    "text": "The Nervii besiege the camp of Quintus Cicero."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      3.93,
+      49.81
+     ],
+     [
+      3.85,
+      49.77
+     ],
+     [
+      3.81,
+      49.79
+     ],
+     [
+      3.76,
+      49.84
+     ],
+     [
+      3.61,
+      50.01
+     ],
+     [
+      3.53,
+      50.08
+     ],
+     [
+      3.46,
+      50.13
+     ],
+     [
+      3.4,
+      50.17
+     ],
+     [
+      3.3,
+      50.18
+     ],
+     [
+      3.2,
+      50.22
+     ],
+     [
+      3.17,
+      50.24
+     ],
+     [
+      3.12,
+      50.33
+     ],
+     [
+      3.1,
+      50.4
+     ],
+     [
+      3.11,
+      50.46
+     ],
+     [
+      3.15,
+      50.53
+     ],
+     [
+      3.21,
+      50.59
+     ],
+     [
+      3.43,
+      50.73
+     ],
+     [
+      3.52,
+      50.78
+     ],
+     [
+      3.62,
+      50.84
+     ],
+     [
+      3.68,
+      50.87
+     ],
+     [
+      3.74,
+      50.88
+     ],
+     [
+      3.81,
+      50.88
+     ],
+     [
+      3.88,
+      50.87
+     ],
+     [
+      3.97,
+      50.88
+     ],
+     [
+      4.07,
+      50.93
+     ],
+     [
+      4.18,
+      51.01
+     ],
+     [
+      4.31,
+      51.12
+     ],
+     [
+      4.49,
+      51.24
+     ],
+     [
+      4.54,
+      51.27
+     ],
+     [
+      4.56,
+      51.26
+     ],
+     [
+      4.65,
+      51.2
+     ],
+     [
+      4.79,
+      51.09
+     ],
+     [
+      4.84,
+      51.03
+     ],
+     [
+      4.88,
+      50.96
+     ],
+     [
+      4.9,
+      50.89
+     ],
+     [
+      4.89,
+      50.74
+     ],
+     [
+      4.88,
+      50.66
+     ],
+     [
+      4.84,
+      50.51
+     ],
+     [
+      4.83,
+      50.45
+     ],
+     [
+      4.83,
+      50.39
+     ],
+     [
+      4.85,
+      50.34
+     ],
+     [
+      4.91,
+      50.26
+     ],
+     [
+      4.91,
+      50.23
+     ],
+     [
+      4.91,
+      50.22
+     ],
+     [
+      4.85,
+      50.19
+     ],
+     [
+      4.58,
+      50.14
+     ],
+     [
+      4.4,
+      50.08
+     ],
+     [
+      4.33,
+      50.05
+     ],
+     [
+      4.22,
+      49.98
+     ],
+     [
+      4.11,
+      49.92
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Nervii has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast of the Nervii has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Nervii has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -150,
+    300
+   ],
+   "recorded": "2nd century BCE-3rd century",
+   "sources": [
+    "archaeology: Blicquy, Ville d'Anderlecht"
+   ],
+   "scholarship": [
+    "Gillet, Demarez and Henton 2009"
+   ],
+   "place": {
+    "name": "Blicquy in Hainaut",
+    "lat": 50.587,
+    "lon": 3.687,
+    "exact": true
+   },
+   "id": "nv-blicquy",
+   "name": "The sanctuary of Blicquy",
+   "line": "An enclosure with weapons and human bones, rebuilt as a great Roman precinct.",
+   "text": "At Blicquy a ditched enclosure of the second century BCE received swords and spearheads that had been bent, with the bones of cattle and parts of human bodies. Under Rome the place became a sanctuary of nine hectares with a temple, porticoes, a theatre and baths, and potters and bronze workers settled about it. Small bronze letters from its dedications have been found. It shows the war sanctuary of a Belgic people turning into a country shrine of peace without a break.",
+   "links": [
+    "bp-gournay"
+   ]
+  }
+ ]
+}

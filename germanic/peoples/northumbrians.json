@@ -1,0 +1,287 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "northumbrians",
+  "order": 127,
+  "name": "Northumbrians",
+  "native": "Norþhymbre",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 54.6,
+   "lon": -1.6
+  },
+  "years": [
+   500,
+   900
+  ],
+  "forms": [
+   "Norþanhymbre ('those north of the Humber')",
+   "Nordanhymbri (Bede)"
+  ],
+  "span": "From the union of Deira and Bernicia under Æthelfrith about 604 to the folk record of the nineteenth century",
+  "lands": "From the Humber to the Firth of Forth, east of the Pennines, and at times beyond them to the Irish Sea.",
+  "summary": "Northumbria was made of two kingdoms, Deira in the south and Bernicia in the north, each with its page. King Æthelfrith of Bernicia, a heathen whom Bede likens to a ravening wolf, joined them about 604. Edwin of Deira took the whole in 616 and was baptised at York in 627 after a council whose debate Bede reports. The story of that council, with the sparrow that flies through the hall and the priest who rides out to destroy his own shrine, is the best account there is of how an English people left its gods. Bede himself was a Northumbrian. The whalebone casket carved about 700 with Weland beside the Magi was made here.",
+  "witnesses": [
+   "Bede, Ecclesiastical History II.9-14, III.1-3.",
+   "The Whitby Life of Gregory (c. 710); the Franks Casket."
+  ],
+  "timeline": [
+   {
+    "when": "c. 604",
+    "year": 604,
+    "text": "Æthelfrith unites Bernicia and Deira."
+   },
+   {
+    "when": "627",
+    "year": 627,
+    "text": "Edwin is baptised at York."
+   },
+   {
+    "when": "633",
+    "year": 633,
+    "text": "Edwin falls at Hatfield; his successors turn back to the old gods for a year."
+   },
+   {
+    "when": "634",
+    "year": 634,
+    "text": "Oswald wins at Heavenfield."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.45,
+      55.78
+     ],
+     [
+      -3.39,
+      55.99
+     ],
+     [
+      -3.02,
+      55.95
+     ],
+     [
+      -2.82,
+      56.06
+     ],
+     [
+      -2.64,
+      56.06
+     ],
+     [
+      -2.58,
+      56.0
+     ],
+     [
+      -2.14,
+      55.91
+     ],
+     [
+      -1.82,
+      55.63
+     ],
+     [
+      -1.63,
+      55.59
+     ],
+     [
+      -1.52,
+      55.16
+     ],
+     [
+      -1.36,
+      54.96
+     ],
+     [
+      -1.28,
+      54.75
+     ],
+     [
+      -1.17,
+      54.7
+     ],
+     [
+      -1.19,
+      54.63
+     ],
+     [
+      -0.79,
+      54.56
+     ],
+     [
+      -0.53,
+      54.46
+     ],
+     [
+      -0.37,
+      54.25
+     ],
+     [
+      -0.08,
+      54.11
+     ],
+     [
+      -0.22,
+      54.02
+     ],
+     [
+      -0.14,
+      53.89
+     ],
+     [
+      -0.31,
+      53.74
+     ],
+     [
+      -0.51,
+      53.65
+     ],
+     [
+      -0.89,
+      53.77
+     ],
+     [
+      -1.14,
+      53.74
+     ],
+     [
+      -1.36,
+      53.97
+     ],
+     [
+      -1.63,
+      53.98
+     ],
+     [
+      -2.17,
+      54.2
+     ],
+     [
+      -2.26,
+      54.3
+     ],
+     [
+      -2.16,
+      54.43
+     ],
+     [
+      -2.25,
+      54.4
+     ],
+     [
+      -2.55,
+      54.83
+     ],
+     [
+      -3.29,
+      55.41
+     ]
+    ],
+    [
+     [
+      -3.35,
+      56.03
+     ],
+     [
+      -3.14,
+      56.11
+     ],
+     [
+      -3.14,
+      56.11
+     ],
+     [
+      -3.18,
+      56.06
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Northumbrians is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Northumbrians is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Deirans and the Bernicians.",
+   "rite": "The rites that are recorded stand on the pages of the peoples beneath this one, such as the Deirans and the Bernicians."
+  },
+  "covers": [
+   "deirans",
+   "bernicians"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    550,
+    700
+   ],
+   "recorded": "731",
+   "sources": [
+    "bede HE II.13"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "North 1997",
+    "Page 1995"
+   ],
+   "id": "nm-sparrow",
+   "name": "The sparrow in the hall",
+   "kind": "cosmos",
+   "forms": [
+    "passer ('a sparrow')"
+   ],
+   "line": "One of Edwin's nobles likened the life of man to a sparrow's flight through the lighted hall, from winter into winter.",
+   "text": "Bede gives the speech. 'The present life of man on earth, O king, seems to me, in comparison with that time which is unknown to us, like this. You sit at supper in winter with your ealdormen and thegns. The fire is burning on the hearth in the middle and the hall is warm, while outside the storms of winter rain and snow are raging. A sparrow flies swiftly through the hall. It enters at one door and quickly flies out through the other. For the time it is inside, the storm of winter cannot touch it. But after the briefest moment of calm it flits from your sight, out of the winter and back into the winter again. So this life of man appears for a little while. Of what went before, or what is to follow, we know nothing.' The old religion, as this nobleman knew it, gave strength for life in the hall and spoke little of what lay outside.",
+   "quotes": [
+    {
+     "src": "bede",
+     "at": "HE II.13",
+     "lang": "Latin",
+     "orig": "Ita haec vita hominum ad modicum apparet; quid autem sequatur, quidve praecesserit, prorsus ignoramus",
+     "en": "So this life of men appears for a little while; but of what follows, or what went before, we are wholly ignorant",
+     "checked": false
+    }
+   ],
+   "links": [
+    "de-coifi",
+    "de-goodmanham",
+    "ao-wyrd"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    550,
+    700
+   ],
+   "recorded": "c. 710",
+   "sources": [
+    "vitae Whitby Life of Gregory 15"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "North 1997",
+    "Page 1995"
+   ],
+   "id": "nm-crow",
+   "name": "The crow that croaked at Edwin",
+   "kind": "tale",
+   "forms": [
+    "cornix ('a crow')"
+   ],
+   "line": "As King Edwin walked to church a crow called with an evil omen, and the bishop had it shot to show that it could not foresee its own death.",
+   "text": "The Life of Pope Gregory written at Whitby about 710 tells it. Edwin and his court, still under instruction, were hurrying from the hall to the church when a crow 'sang with an evil omen' from an unlucky quarter of the sky. The whole royal company stopped in the street in amazement and turned to listen, as if the new song in the church were worth nothing. Bishop Paulinus said to a servant, 'Shoot an arrow into the bird.' It was done, and he had bird and arrow brought into the hall and showed the unbaptised that a creature which could not foretell its own death could tell men nothing. Tacitus says that the Germans questioned the calls and flight of birds, and the Northumbrian court of 627 still stood still for a crow.",
+   "links": [
+    "gm-horse-omens",
+    "vr-bird-omen",
+    "gm-lots"
+   ]
+  }
+ ]
+}

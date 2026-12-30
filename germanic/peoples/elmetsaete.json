@@ -1,0 +1,95 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "elmetsaete",
+  "order": 149,
+  "name": "Elmetsæte",
+  "native": "Elmedsætna",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 53.8,
+   "lon": -1.45
+  },
+  "years": [
+   617,
+   800
+  ],
+  "forms": [
+   "Elmed sætna (Tribal Hidage), 'the dwellers in Elmet'",
+   "Elmet, Elfed (the British kingdom)"
+  ],
+  "span": "From the English conquest of Elmet about 617 to the eighth century",
+  "lands": "The country between the Wharfe and the Don, round Leeds and Sherburn in Elmet.",
+  "summary": "Elmet was a British kingdom that outlasted its neighbours in the wooded hills west of York. Edwin of Northumbria drove out its last king, Ceretic, about 617. The Tribal Hidage gives the 'dwellers in Elmet' six hundred hides. Bede tells that the heathen who killed Edwin burnt his royal hall and church at Campodonum, that later kings built a new hall in the district of Loidis, the country of Leeds, and that the altar saved from the fire was kept in a monastery in the wood of Elmet. Its people were Christian Britons under new English lords, and no heathen place is named among them.",
+  "witnesses": [
+   "Bede, Ecclesiastical History II.14.",
+   "The Tribal Hidage.",
+   "Historia Brittonum 63."
+  ],
+  "timeline": [
+   {
+    "when": "c. 617",
+    "year": 617,
+    "text": "Edwin takes Elmet and drives out King Ceretic."
+   }
+  ],
+  "absences": {
+   "god": "Elmet was a Christian British kingdom before the English took it, and no god of an older time is named there.",
+   "festival": "No feast of an older time is recorded from Elmet, which was a Christian British kingdom before the English took it.",
+   "site": "No holy place of an older time is named in Elmet.",
+   "rite": "No rite of an older time is recorded from Elmet.",
+   "lore": "No tale of an older time is recorded from Elmet."
+  },
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.22,
+      53.74
+     ],
+     [
+      -1.28,
+      53.52
+     ],
+     [
+      -1.39,
+      53.44
+     ],
+     [
+      -1.6,
+      53.54
+     ],
+     [
+      -2.0,
+      53.59
+     ],
+     [
+      -2.23,
+      54.13
+     ],
+     [
+      -2.1,
+      54.17
+     ],
+     [
+      -1.63,
+      53.98
+     ],
+     [
+      -1.36,
+      53.97
+     ],
+     [
+      -1.27,
+      53.89
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,123 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "marcomanni",
+  "order": 43,
+  "name": "Marcomanni",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 49.9,
+   "lon": 14.4
+  },
+  "years": [
+   -70,
+   480
+  ],
+  "forms": [
+   "Marcomanni (Caesar, Tacitus)",
+   "Markomannoi (Strabo)"
+  ],
+  "span": "From Ariovistus's army in 58 BCE to the fifth century",
+  "lands": "First the Main, then from about 8 BCE the Bohemian basin, 'Boihaemum', which they took from the Celtic Boii.",
+  "summary": "The Marcomanni, 'the men of the border', were led into Bohemia by Maroboduus, who had grown up at Rome and built a kingdom with a standing army that Tiberius thought more dangerous than Pyrrhus. From 166 to 180 they fought Marcus Aurelius in the wars that bear their name. About 396 their queen Fritigil heard of Ambrose of Milan from a traveller, wrote to him and persuaded her husband to make peace with Rome and accept the faith. A row of runes known from manuscripts of the ninth century is called Marcomannic after them, though it was put together by scholars of that time. Their worship is not described.",
+  "witnesses": [
+   "Tacitus, Germania 42; Annals II.44-46, 62-63; Velleius Paterculus II.108-110.",
+   "Cassius Dio LXXI-LXXII; Paulinus, Life of Ambrose 36."
+  ],
+  "timeline": [
+   {
+    "when": "c. 8 BCE",
+    "year": -8,
+    "text": "Maroboduus leads the people into Bohemia."
+   },
+   {
+    "when": "19 CE",
+    "year": 19,
+    "text": "Maroboduus is driven out and goes into exile at Ravenna."
+   },
+   {
+    "when": "c. 37",
+    "year": 37,
+    "text": "Maroboduus dies in exile at Ravenna."
+   },
+   {
+    "when": "166-180",
+    "year": 173,
+    "text": "The Marcomannic wars."
+   },
+   {
+    "when": "c. 396",
+    "year": 396,
+    "text": "Queen Fritigil writes to Ambrose."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      13.92,
+      48.42
+     ],
+     [
+      13.71,
+      49.49
+     ],
+     [
+      12.88,
+      49.95
+     ],
+     [
+      13.29,
+      50.92
+     ],
+     [
+      13.54,
+      51.21
+     ],
+     [
+      14.41,
+      51.16
+     ],
+     [
+      15.02,
+      50.34
+     ],
+     [
+      16.11,
+      50.09
+     ],
+     [
+      16.3,
+      49.94
+     ],
+     [
+      16.2,
+      49.66
+     ],
+     [
+      15.72,
+      49.26
+     ],
+     [
+      15.21,
+      49.16
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Marcomanni is named in the sources. The gods of their kin are told on the page of the Suebi.",
+   "festival": "No feast of the Marcomanni is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Marcomanni is named in the sources.",
+   "rite": "No rite of the Marcomanni is described in the sources. The rites of their kin are told on the page of the Suebi.",
+   "lore": "No old account of how the Marcomanni pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

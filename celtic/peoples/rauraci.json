@@ -1,0 +1,223 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "rauraci",
+  "order": 30,
+  "name": "Rauraci",
+  "native": "Rauraci",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 47.5,
+   "lon": 7.6
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "god": "Sucellus has an altar at Augst, told under Sacred Sites, and the healing god of the Grienmatt was called Apollo and Aesculapius.",
+   "festival": "No feast of the Rauraci has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Rauraci has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Rauraci; Raurici (Caesar)",
+   "Colonia Raurica (Augst)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "The bend of the Rhine at Basel, with the Birs valley and the northern Jura.",
+  "summary": "The Rauraci were neighbours of the Helvetii and marched with them in 58 BCE. Their old town stood on the cathedral hill of Basel, and in 44 BCE a Roman colony was planted among them at Augst. On the hills above the Rhine their sanctuaries stayed in use through the Roman age.",
+  "witnesses": [
+   "Caesar, Gallic War I.5 and 29.",
+   "Excavations at Basel and Augst."
+  ],
+  "timeline": [
+   {
+    "when": "58 BCE",
+    "year": -58,
+    "text": "The Rauraci burn their homes and march with the Helvetii."
+   },
+   {
+    "when": "44 BCE",
+    "year": -44,
+    "text": "Munatius Plancus founds the colony of Raurica."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.73,
+      47.33
+     ],
+     [
+      7.57,
+      47.31
+     ],
+     [
+      7.51,
+      47.32
+     ],
+     [
+      7.45,
+      47.34
+     ],
+     [
+      7.42,
+      47.34
+     ],
+     [
+      7.37,
+      47.34
+     ],
+     [
+      7.22,
+      47.39
+     ],
+     [
+      7.18,
+      47.43
+     ],
+     [
+      7.15,
+      47.49
+     ],
+     [
+      7.13,
+      47.57
+     ],
+     [
+      7.12,
+      47.82
+     ],
+     [
+      7.1,
+      47.9
+     ],
+     [
+      7.13,
+      47.93
+     ],
+     [
+      7.19,
+      47.97
+     ],
+     [
+      7.29,
+      48.02
+     ],
+     [
+      7.41,
+      48.07
+     ],
+     [
+      7.5,
+      48.07
+     ],
+     [
+      7.57,
+      48.03
+     ],
+     [
+      7.6,
+      47.94
+     ],
+     [
+      7.6,
+      47.7
+     ],
+     [
+      7.61,
+      47.6
+     ],
+     [
+      8.08,
+      47.6
+     ],
+     [
+      8.11,
+      47.59
+     ],
+     [
+      8.12,
+      47.58
+     ],
+     [
+      8.12,
+      47.55
+     ],
+     [
+      8.11,
+      47.46
+     ],
+     [
+      7.86,
+      47.37
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "archaeology: Augst"
+   ],
+   "scholarship": [
+    "Drack and Fellmann 1988"
+   ],
+   "place": {
+    "name": "Schönbühl at Augst",
+    "lat": 47.533,
+    "lon": 7.718,
+    "exact": true
+   },
+   "id": "rc-schonbuhl",
+   "name": "The hill of temples at Augst",
+   "line": "A hilltop crowded with small square shrines before a great temple replaced them.",
+   "text": "On the Schönbühl hill at Augst a cluster of small square temples of the Gaulish kind stood within a walled court in the first years of the colony. About 70 CE they were cleared for a great podium temple facing the theatre. Other native shrines went on in the country round. On the Flühweghalde a goddess with a horn of plenty and a tub was honoured, and at the spring of the Grienmatt the sick left offerings to a healing god.",
+   "short": "Augst",
+   "links": []
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: Augst"
+   ],
+   "scholarship": [
+    "Drack and Fellmann 1988"
+   ],
+   "place": {
+    "name": "Augst",
+    "lat": 47.533,
+    "lon": 7.718,
+    "exact": true
+   },
+   "id": "rc-sucellus",
+   "name": "The altar of Sucellus at Augst",
+   "line": "One of the few stones that give the hammer god his name.",
+   "text": "An altar from Augst, set up in honour of the imperial house, names Sucellus. The god with the long-handled hammer and the pot is carved all over eastern Gaul, yet his name stands on only a handful of stones. This is one of them.",
+   "links": [
+    "gl-sucellus",
+    "gl-sirona"
+   ],
+   "short": "Augst"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "eburones",
+  "order": 5,
+  "name": "Eburones",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Germani on the left bank of the Rhine",
+  "centre": {
+   "lat": 50.75,
+   "lon": 5.6
+  },
+  "years": [
+   -100,
+   -50
+  ],
+  "forms": [
+   "Eburones (Caesar)"
+  ],
+  "span": "From before Caesar to their destruction in 53-51 BCE",
+  "lands": "Between the Meuse and the Rhine, in the later Limburg and the northern Ardennes.",
+  "summary": "The Eburones were the largest of the peoples whom Caesar calls Germani on the Gaulish side of the Rhine. In the winter of 54 BCE their kings Ambiorix and Catuvolcus destroyed a legion and a half, and Caesar in revenge gave the people over to be wiped out. Their name is usually taken from the yew, eburos, and it was with yew that the old king Catuvolcus ended his life. Their land was given to the Tungri.",
+  "witnesses": [
+   "Julius Caesar, Gallic War V.24-37, VI.29-43, VIII.24-25."
+  ],
+  "timeline": [
+   {
+    "when": "54 BCE",
+    "year": -54,
+    "text": "Ambiorix destroys the legions of Sabinus and Cotta."
+   },
+   {
+    "when": "53-51 BCE",
+    "year": -53,
+    "text": "Caesar lays the country waste."
+   }
+  ],
+  "territory": {
+   "around": -55,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.54,
+      51.27
+     ],
+     [
+      6.42,
+      51.06
+     ],
+     [
+      6.71,
+      50.84
+     ],
+     [
+      6.72,
+      50.69
+     ],
+     [
+      6.59,
+      50.55
+     ],
+     [
+      6.16,
+      50.44
+     ],
+     [
+      5.32,
+      50.58
+     ],
+     [
+      5.04,
+      50.79
+     ],
+     [
+      4.98,
+      51.09
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Eburones is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Eburones is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Eburones is named in the sources.",
+   "rite": "No rite of the Eburones is described in the sources. The rites of their kin are told on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    -100,
+    -50
+   ],
+   "recorded": "c. 51 BCE",
+   "sources": [
+    "caesar VI.31"
+   ],
+   "scholarship": [
+    "Roymans 2004"
+   ],
+   "id": "eb-catuvolcus",
+   "name": "The death of Catuvolcus by the yew",
+   "kind": "tale",
+   "forms": [
+    "taxo se exanimavit ('he took his life with yew'; Caesar)"
+   ],
+   "line": "The old king, unable to fight or flee, cursed his fellow king and died by the tree from which his people is held to be named.",
+   "text": "Catuvolcus was king of half the Eburones and had joined the plan of Ambiorix. When the Romans came back he was worn out with age and could bear neither war nor flight. He called down every curse on Ambiorix, who had begun it, and killed himself with yew, 'of which there is great plenty in Gaul and Germany', Caesar adds. The yew is evergreen and poisonous in leaf and seed, and in later belief it is the tree of death and of long life. The people are held to have borne its name. An old king who gives himself to the holy tree of his tribe when it is lost dies as a king should.",
+   "links": [
+    "gm-groves"
+   ]
+  }
+ ]
+}

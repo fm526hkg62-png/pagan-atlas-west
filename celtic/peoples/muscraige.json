@@ -1,0 +1,237 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "muscraige",
+  "order": 257,
+  "name": "Múscraige",
+  "native": "Múscraige",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 51.95,
+   "lon": -8.95
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "lore": "The finding of Cashel, in which their king's swineherd saw the vision, is told with Mumu.",
+   "site": "The grave and well of Saint Gobnait at Ballyvourney are told under Mysteries and Rites.",
+   "god": "No god or spirit of the Múscraige has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Irish.",
+   "festival": "No feast of the Múscraige has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish."
+  },
+  "forms": [
+   "Múscraige; Múscraige Mittine, Múscraige Tíre (their branches)"
+  ],
+  "span": "From the fifth century to the twelfth",
+  "lands": "Scattered lands across Munster. The largest was Múscraige Mittine on the upper Lee, the later Muskerry in Cork.",
+  "summary": "The Múscraige were an old people of the Érainn who served the kings of Cashel as their chief vassals. They claimed descent from Cairbre Músc. In the tale of the finding of Cashel one of the two swineherds was the king of Múscraige's man. In their western land the grave, well and figure of Saint Gobnait drew pilgrims.",
+  "witnesses": [
+   "The Finding of Cashel.",
+   "The Book of Rights.",
+   "The genealogies of the Múscraige."
+  ],
+  "timeline": [
+   {
+    "when": "c. 400",
+    "year": 400,
+    "text": "A swineherd of the king of Múscraige sees the vision of Cashel in the legend."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -8.6,
+      51.67
+     ],
+     [
+      -8.64,
+      51.7
+     ],
+     [
+      -8.69,
+      51.73
+     ],
+     [
+      -8.75,
+      51.75
+     ],
+     [
+      -8.82,
+      51.76
+     ],
+     [
+      -8.94,
+      51.77
+     ],
+     [
+      -9.07,
+      51.74
+     ],
+     [
+      -9.12,
+      51.76
+     ],
+     [
+      -9.27,
+      51.78
+     ],
+     [
+      -9.3,
+      51.8
+     ],
+     [
+      -9.31,
+      51.84
+     ],
+     [
+      -9.28,
+      51.89
+     ],
+     [
+      -9.18,
+      52.03
+     ],
+     [
+      -9.13,
+      52.11
+     ],
+     [
+      -9.12,
+      52.19
+     ],
+     [
+      -9.11,
+      52.21
+     ],
+     [
+      -9.1,
+      52.22
+     ],
+     [
+      -8.84,
+      52.2
+     ],
+     [
+      -8.8,
+      52.21
+     ],
+     [
+      -8.77,
+      52.23
+     ],
+     [
+      -8.75,
+      52.23
+     ],
+     [
+      -8.59,
+      52.16
+     ],
+     [
+      -8.5,
+      52.11
+     ],
+     [
+      -8.49,
+      52.09
+     ],
+     [
+      -8.48,
+      52.07
+     ],
+     [
+      -8.36,
+      51.95
+     ],
+     [
+      -8.31,
+      51.89
+     ],
+     [
+      -8.43,
+      51.88
+     ],
+     [
+      -8.33,
+      51.86
+     ],
+     [
+      -8.3,
+      51.77
+     ],
+     [
+      -8.48,
+      51.68
+     ],
+     [
+      -8.49,
+      51.7
+     ],
+     [
+      -8.51,
+      51.71
+     ],
+     [
+      -8.56,
+      51.71
+     ],
+     [
+      -8.5,
+      51.69
+     ],
+     [
+      -8.53,
+      51.61
+     ],
+     [
+      -8.56,
+      51.62
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "17th-20th century",
+   "sources": [
+    "irishfolk",
+    "archaeology: Ballyvourney"
+   ],
+   "scholarship": [
+    "Harrington 2002",
+    "Danaher 1972"
+   ],
+   "place": {
+    "name": "Ballyvourney",
+    "lat": 51.938,
+    "lon": -9.17,
+    "exact": true
+   },
+   "id": "uq-gobnait",
+   "name": "Saint Gobnait of Ballyvourney",
+   "forms": [
+    "Gobnait"
+   ],
+   "when": "The eleventh of February",
+   "short": "Saint Gobnait",
+   "line": "Rounds at the grave and well of the patron of bees.",
+   "text": "At Ballyvourney people make rounds at the grave, the well and the round hut of Gobnait, patron of bees, who drove off cattle raiders by loosing her hives on them. Under the hut the workings of iron smiths were found, and her name is kin to the word for a smith. On her day, the eleventh of February, ribbons are measured against her wooden figure of the thirteenth century and kept for cures.",
+   "links": [
+    "ir-wells",
+    "ir-goibniu"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2096 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "anglo-saxons",
+  "order": 101,
+  "name": "Anglo-Saxons and English",
+  "native": "Angelcynn",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 52.3,
+   "lon": -1.2
+  },
+  "years": [
+   430,
+   1950
+  ],
+  "forms": [
+   "Angli, Saxones, Angli Saxones (Latin)",
+   "Angelcynn, Engle (Old English)",
+   "the English"
+  ],
+  "span": "From the settlement of Britain in the fifth century to the folk record of the nineteenth and twentieth centuries",
+  "lands": "Lowland Britain from the Channel to the Firth of Forth, east of the Severn, the Welsh hills and the Pennine moors.",
+  "summary": "Angles, Saxons and Jutes crossed the North Sea in the fifth century and brought their gods with them. For some two hundred years the English were heathen. They named hills and groves for Woden, Thunor and Tiw, raised mounds over kings laid in ships, and kept a calendar whose year began on the Night of the Mothers. Rome sent Augustine to Kent in 597, Sussex was baptised in the 680s, and the Isle of Wight, the last heathen land, in 686. Bede, born in 673, set down the old months and two goddesses, Eostre and Hretha. The names of the week, the charms against elf-shot and flying venom, and the poem of Beowulf carried the old world into Christian England. Each kingdom and each small people named in the Tribal Hidage has its page beneath this one, and this page also holds the later folk belief of the English countryside.",
+  "witnesses": [
+   "Bede, Ecclesiastical History (731) and The Reckoning of Time 15 (725).",
+   "Gregory the Great, letters to Mellitus and to King Æthelberht (601).",
+   "Laws of Wihtred (695); Penitential of Theodore (c. 700); Aldhelm, Letters.",
+   "Place names in charters; cemeteries of the fifth to seventh centuries.",
+   "Old English charms, Beowulf, the Rune Poem, Maxims.",
+   "English folk collections of the seventeenth to twentieth centuries."
+  ],
+  "timeline": [
+   {
+    "when": "c. 430-450",
+    "year": 440,
+    "text": "Angles, Saxons and Jutes begin to settle in Britain."
+   },
+   {
+    "when": "597",
+    "year": 597,
+    "text": "Augustine lands in Kent."
+   },
+   {
+    "when": "c. 625",
+    "year": 625,
+    "text": "The ship burial at Sutton Hoo."
+   },
+   {
+    "when": "655",
+    "year": 655,
+    "text": "Penda of Mercia, the last great heathen king, falls at the Winwæd."
+   },
+   {
+    "when": "686",
+    "year": 686,
+    "text": "The Isle of Wight, the last heathen land, is conquered and baptised."
+   },
+   {
+    "when": "725",
+    "year": 725,
+    "text": "Bede records the old English months."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.45,
+      55.78
+     ],
+     [
+      -3.39,
+      55.99
+     ],
+     [
+      -3.02,
+      55.95
+     ],
+     [
+      -2.82,
+      56.06
+     ],
+     [
+      -2.64,
+      56.06
+     ],
+     [
+      -2.58,
+      56.0
+     ],
+     [
+      -2.14,
+      55.91
+     ],
+     [
+      -1.82,
+      55.63
+     ],
+     [
+      -1.63,
+      55.59
+     ],
+     [
+      -1.52,
+      55.16
+     ],
+     [
+      -1.36,
+      54.96
+     ],
+     [
+      -1.28,
+      54.75
+     ],
+     [
+      -1.17,
+      54.7
+     ],
+     [
+      -1.18,
+      54.63
+     ],
+     [
+      -0.79,
+      54.56
+     ],
+     [
+      -0.53,
+      54.46
+     ],
+     [
+      -0.37,
+      54.25
+     ],
+     [
+      -0.08,
+      54.11
+     ],
+     [
+      -0.21,
+      54.0
+     ],
+     [
+      0.15,
+      53.61
+     ],
+     [
+      0.14,
+      53.58
+     ],
+     [
+      0.06,
+      53.64
+     ],
+     [
+      -0.22,
+      53.65
+     ],
+     [
+      0.17,
+      53.46
+     ],
+     [
+      0.36,
+      53.19
+     ],
+     [
+      0.3,
+      53.17
+     ],
+     [
+      0.31,
+      53.08
+     ],
+     [
+      0.04,
+      52.89
+     ],
+     [
+      0.37,
+      52.77
+     ],
+     [
+      0.52,
+      52.96
+     ],
+     [
+      0.97,
+      52.97
+     ],
+     [
+      1.4,
+      52.89
+     ],
+     [
+      1.7,
+      52.73
+     ],
+     [
+      1.77,
+      52.49
+     ],
+     [
+      1.63,
+      52.27
+     ],
+     [
+      1.59,
+      52.09
+     ],
+     [
+      1.47,
+      52.06
+     ],
+     [
+      1.33,
+      51.94
+     ],
+     [
+      1.29,
+      51.96
+     ],
+     [
+      1.22,
+      51.89
+     ],
+     [
+      1.29,
+      51.86
+     ],
+     [
+      1.15,
+      51.78
+     ],
+     [
+      0.97,
+      51.83
+     ],
+     [
+      0.87,
+      51.74
+     ],
+     [
+      0.95,
+      51.73
+     ],
+     [
+      0.92,
+      51.64
+     ],
+     [
+      0.95,
+      51.62
+     ],
+     [
+      0.82,
+      51.54
+     ],
+     [
+      0.66,
+      51.52
+     ],
+     [
+      0.72,
+      51.45
+     ],
+     [
+      0.6,
+      51.41
+     ],
+     [
+      0.74,
+      51.36
+     ],
+     [
+      0.84,
+      51.43
+     ],
+     [
+      0.95,
+      51.37
+     ],
+     [
+      1.45,
+      51.38
+     ],
+     [
+      1.38,
+      51.33
+     ],
+     [
+      1.38,
+      51.15
+     ],
+     [
+      1.07,
+      51.06
+     ],
+     [
+      0.98,
+      50.98
+     ],
+     [
+      0.98,
+      50.92
+     ],
+     [
+      0.76,
+      50.93
+     ],
+     [
+      0.29,
+      50.76
+     ],
+     [
+      -0.21,
+      50.83
+     ],
+     [
+      -0.75,
+      50.78
+     ],
+     [
+      -0.79,
+      50.73
+     ],
+     [
+      -0.91,
+      50.78
+     ],
+     [
+      -0.89,
+      50.81
+     ],
+     [
+      -0.93,
+      50.84
+     ],
+     [
+      -1.02,
+      50.84
+     ],
+     [
+      -1.06,
+      50.78
+     ],
+     [
+      -1.14,
+      50.84
+     ],
+     [
+      -1.14,
+      50.78
+     ],
+     [
+      -1.31,
+      50.84
+     ],
+     [
+      -1.35,
+      50.77
+     ],
+     [
+      -1.11,
+      50.67
+     ],
+     [
+      -1.17,
+      50.6
+     ],
+     [
+      -1.28,
+      50.58
+     ],
+     [
+      -1.49,
+      50.67
+     ],
+     [
+      -1.57,
+      50.66
+     ],
+     [
+      -1.41,
+      50.73
+     ],
+     [
+      -1.41,
+      50.77
+     ],
+     [
+      -1.56,
+      50.72
+     ],
+     [
+      -1.7,
+      50.74
+     ],
+     [
+      -1.64,
+      51.02
+     ],
+     [
+      -1.77,
+      51.28
+     ],
+     [
+      -1.74,
+      51.55
+     ],
+     [
+      -2.14,
+      51.48
+     ],
+     [
+      -2.21,
+      51.16
+     ],
+     [
+      -2.28,
+      51.11
+     ],
+     [
+      -2.45,
+      51.19
+     ],
+     [
+      -2.69,
+      51.52
+     ],
+     [
+      -2.62,
+      51.62
+     ],
+     [
+      -2.68,
+      51.61
+     ],
+     [
+      -2.67,
+      51.65
+     ],
+     [
+      -3.04,
+      52.1
+     ],
+     [
+      -3.1,
+      52.51
+     ],
+     [
+      -3.03,
+      52.54
+     ],
+     [
+      -3.1,
+      52.66
+     ],
+     [
+      -3.1,
+      52.88
+     ],
+     [
+      -3.05,
+      53.11
+     ],
+     [
+      -2.89,
+      53.16
+     ],
+     [
+      -3.01,
+      53.27
+     ],
+     [
+      -2.2,
+      53.27
+     ],
+     [
+      -2.11,
+      53.32
+     ],
+     [
+      -2.04,
+      53.48
+     ],
+     [
+      -1.94,
+      53.56
+     ],
+     [
+      -1.6,
+      53.54
+     ],
+     [
+      -1.3,
+      53.33
+     ],
+     [
+      -0.93,
+      53.29
+     ],
+     [
+      -0.87,
+      53.47
+     ],
+     [
+      -0.68,
+      53.69
+     ],
+     [
+      -0.89,
+      53.77
+     ],
+     [
+      -1.14,
+      53.74
+     ],
+     [
+      -1.36,
+      53.97
+     ],
+     [
+      -1.63,
+      53.98
+     ],
+     [
+      -2.17,
+      54.2
+     ],
+     [
+      -2.26,
+      54.3
+     ],
+     [
+      -2.2,
+      54.4
+     ],
+     [
+      -2.25,
+      54.4
+     ],
+     [
+      -2.55,
+      54.83
+     ],
+     [
+      -3.29,
+      55.41
+     ]
+    ],
+    [
+     [
+      1.57,
+      50.64
+     ],
+     [
+      1.58,
+      50.87
+     ],
+     [
+      1.73,
+      50.94
+     ],
+     [
+      1.73,
+      50.94
+     ]
+    ],
+    [
+     [
+      -3.35,
+      56.03
+     ],
+     [
+      -3.14,
+      56.11
+     ],
+     [
+      -3.14,
+      56.11
+     ],
+     [
+      -3.18,
+      56.06
+     ]
+    ]
+   ]
+  },
+  "covers": [
+   "cantware",
+   "wihtware",
+   "meonware",
+   "south-saxons",
+   "haestingas",
+   "suthrige",
+   "east-saxons",
+   "middle-saxons",
+   "west-saxons",
+   "cilternsaete",
+   "east-angles",
+   "gyrwe",
+   "spalda",
+   "sweordora",
+   "gifla",
+   "hicca",
+   "middle-angles",
+   "mercians",
+   "tomsaete",
+   "pecsaete",
+   "wreocensaete",
+   "magonsaete",
+   "hwicce",
+   "arosaete",
+   "lindsey",
+   "northumbrians",
+   "elmetsaete",
+   "haethfeldland",
+   "faerpingas",
+   "wixna",
+   "hidage-peoples",
+   "dorsaete",
+   "sumorsaete",
+   "wilsaete",
+   "defnas"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "7th-11th century",
+   "sources": [
+    "bede",
+    "charters",
+    "oepoetry"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Stenton 1971",
+    "Gelling 1978",
+    "North 1997",
+    "Simek 1993",
+    "Hutton 1991"
+   ],
+   "id": "ao-woden",
+   "name": "Woden",
+   "forms": [
+    "Woden (Old English)",
+    "Grim ('the masked one', a byname in Grimsdyke, Grimsbury)",
+    "Wednesday, Wodnesdæg"
+   ],
+   "line": "The god from whom nearly every English royal house traced its line, lord of the war band, of charms and of the great earthworks.",
+   "text": "Bede writes of Hengest and Horsa that 'they were the sons of Wihtgils, son of Witta, son of Wecta, son of Woden, from whose stock the royal families of many provinces trace their descent.' The pedigrees of Kent, Wessex, Mercia, Deira, Bernicia, East Anglia and Lindsey all go up to him. His name is on the land at Woodnesborough and Wormshill in Kent, Wednesbury and Wednesfield in Staffordshire, Wensley in Derbyshire, and in the Wansdyke and Woden's Barrow in Wiltshire. The Nine Herbs Charm tells how 'Woden took nine glory-twigs and struck the adder so that it flew into nine parts.' The Maxims set him against the Christian God. 'Woden made idols, the Almighty made glory, the wide heavens.' Æthelweard, an English nobleman writing about 980, says the heathen Danes and Northmen still sacrifice to him.",
+   "quotes": [
+    {
+     "src": "oecharms",
+     "at": "Nine Herbs Charm (Lacnunga)",
+     "lang": "Old English",
+     "orig": "ða genam Woden VIIII wuldortanas, sloh ða þa næddran þæt heo on VIIII tofleah",
+     "en": "then Woden took nine glory-twigs and struck the adder so that it flew apart into nine",
+     "checked": false
+    }
+   ],
+   "links": [
+    "gm-wodan",
+    "ws-wansdyke",
+    "cw-woodnesborough",
+    "mb-wednesbury",
+    "ao-nine-herbs",
+    "ao-pedigrees"
+   ],
+   "contested": "Grim in the names of dykes is usually taken for Woden's byname, though Grim was also a man's name and later a name for the devil. The descent of the kings from him is firmly recorded, and his worship is shown by the place names."
+  },
+  {
+   "cat": "god",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "7th-11th century",
+   "sources": [
+    "bede",
+    "charters",
+    "oepoetry"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Stenton 1971",
+    "Gelling 1978",
+    "North 1997",
+    "Simek 1993",
+    "Hutton 1991"
+   ],
+   "id": "ao-thunor",
+   "name": "Thunor",
+   "forms": [
+    "Þunor (Old English, 'thunder')",
+    "Thursday, Þunresdæg"
+   ],
+   "line": "The thunder god, honoured most by the Saxons and Jutes of the south, whose name clings to groves and clearings.",
+   "text": "His places lie thick in Essex, Sussex, Surrey, Hampshire and Kent and are almost unknown in the Anglian north. Thundersley and Thunderley in Essex, Thunderfield and Thursley in Surrey, Thundridge in Hertfordshire and several lost names in charters join his name to leah, a wood or clearing in a wood. He was served in groves. A charter of Wessex names Thunresfeld, his open land, and the bounds of Droxford in Hampshire run by 'Thunor's clearing'. Graves of the Kentish people hold small hammers and women's pendants with the swastika, which is also stamped on cremation urns of the Angles. The Kentish legend of the royal steward Thunor, swallowed by the earth on Thanet, keeps the name. A Christian dialogue of the tenth century says that the thunder threshes the devil with a fiery axe.",
+   "links": [
+    "gm-donar",
+    "et-thundersley",
+    "ut-thursley",
+    "cw-thunor",
+    "ax-vow"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "7th-11th century",
+   "sources": [
+    "bede",
+    "charters",
+    "oepoetry"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Stenton 1971",
+    "Gelling 1978",
+    "North 1997",
+    "Simek 1993",
+    "Hutton 1991"
+   ],
+   "id": "ao-tiw",
+   "name": "Tiw",
+   "forms": [
+    "Tiw, Tig (Old English)",
+    "Tir (the rune name)",
+    "Tuesday, Tiwesdæg"
+   ],
+   "line": "The old god of the sky, of war and of faith kept, whose rune was cut on weapons and urns.",
+   "text": "The Old English glossaries give Tiig for the Roman Mars. His places are few and sure. Tysoe in Warwickshire is 'Tiw's hill spur', and below it a great horse was cut in the red earth. Tuesley in Surrey is his wood. Tislea in Hampshire and Tyesmere in Worcestershire are lost names of the charters. The rune named for him, an arrow pointing up, is the one most often scratched on spear blades, sword pommels and cremation urns. The Rune Poem says of it, 'Tir is a certain sign, it keeps faith well with princes, it is ever on its course above the mists of night, it never fails.' The poet made the god a guiding star, and kept the god's quality of trust.",
+   "links": [
+    "gm-tiu",
+    "hw-tysoe",
+    "ut-tuesley",
+    "al-ziu",
+    "ao-runes"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "7th-11th century",
+   "sources": [
+    "bede",
+    "charters",
+    "oepoetry"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Stenton 1971",
+    "Gelling 1978",
+    "North 1997",
+    "Simek 1993",
+    "Hutton 1991"
+   ],
+   "id": "ao-frig",
+   "name": "Frig",
+   "forms": [
+    "Frig, Fricg (Old English)",
+    "Friday, Frigedæg"
+   ],
+   "line": "The goddess whose name is the old word for love, remembered in Friday and in a few place names.",
+   "text": "The sixth day is hers in every Germanic tongue, matched with the Roman Venus. The Old English word frigu means love. Place names that have been claimed for her are Freefolk in Hampshire, written Frigefolc in Domesday Book, Frobury and Froyle in the same county, and Fretherne in Gloucestershire. In the Lombard tale and the Merseburg charm she is Woden's wife. English folk custom forbade spinning and many other tasks on Friday, and held the day lucky for a wedding in some shires and unlucky in others.",
+   "contested": "The place names are not certain, since each can be explained from an ordinary word. The weekday name proves the goddess was known.",
+   "links": [
+    "gm-frija",
+    "la-godan",
+    "gm-week"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "7th-11th century",
+   "sources": [
+    "bede",
+    "charters",
+    "oepoetry"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Stenton 1971",
+    "Gelling 1978",
+    "North 1997",
+    "Simek 1993",
+    "Hutton 1991"
+   ],
+   "id": "ao-eostre",
+   "name": "Eostre",
+   "forms": [
+    "Eostre (Bede); Eastre (West Saxon)",
+    "Eosturmonath (her month)",
+    "Ostara (the German form of the name, given by Jacob Grimm)",
+    "Easter"
+   ],
+   "line": "The goddess of the spring month, from whom the English named the feast of the Resurrection.",
+   "text": "Bede explains the old months one by one. 'Eosturmonath, which is now interpreted as the paschal month, formerly had its name from a goddess of theirs who was called Eostre, and for whom they kept feasts in that month. They now call the paschal season by her name, naming the joys of the new observance by the accustomed word of the old.' The name is the same word as the Greek Eos, the Latin Aurora and the Indian Ushas, the goddess of dawn of the oldest poetry. Votive stones of the Rhineland are set to the Matronae Austriahenae, Mothers of an eastern name. The English and the Germans alone call the feast by the name of the goddess's month.",
+   "quotes": [
+    {
+     "src": "bede",
+     "at": "De temporum ratione 15",
+     "lang": "Latin",
+     "orig": "Eosturmonath, qui nunc paschalis mensis interpretatur, quondam a dea illorum quae Eostre vocabatur, et cui in illo festa celebrabant, nomen habuit",
+     "en": "Eosturmonath, which is now interpreted as the paschal month, once had its name from a goddess of theirs who was called Eostre, and for whom they celebrated feasts in it",
+     "checked": false
+    }
+   ],
+   "contested": "Some scholars have thought that Bede inferred the goddess from the month name. The Rhineland Mothers of like name and the age of the word speak for her, and Bede was born while the old religion was within memory.",
+   "links": [
+    "ga-easter-water",
+    "ub-austriahenae",
+    "ao-months",
+    "ao-hretha"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "725",
+   "sources": [
+    "bede De temporum ratione 15"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Stenton 1971",
+    "Gelling 1978",
+    "North 1997",
+    "Simek 1993",
+    "Hutton 1991"
+   ],
+   "id": "ao-hretha",
+   "name": "Hretha",
+   "forms": [
+    "Hreda, Rheda (Bede)",
+    "Hredmonath (her month)"
+   ],
+   "line": "The goddess to whom the English sacrificed in the month of March.",
+   "text": "Bede says only this. 'Hredmonath is named from their goddess Hreda, to whom they sacrificed in it.' The name may mean the glorious or the victorious one, from hreth, or the swift. March is the month in which the campaigning season opened and in which the Romans honoured Mars. Nothing else is told of her, and nothing has been found to add. She stands with Eostre as one of two goddesses of the spring whose months came one after the other.",
+   "links": [
+    "ao-eostre",
+    "ao-months"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "8th-10th century",
+   "sources": [
+    "oepoetry 67-70"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Stenton 1971",
+    "Gelling 1978",
+    "North 1997",
+    "Simek 1993",
+    "Hutton 1991"
+   ],
+   "id": "ao-ing",
+   "name": "Ing",
+   "forms": [
+    "Ing (the rune name)",
+    "Ingui (in the Bernician pedigree)",
+    "Ingwine ('friends of Ing', a name of the Danes in Beowulf)"
+   ],
+   "line": "The god who was first seen among the East Danes and went away over the wave with his wagon after him.",
+   "text": "The Old English Rune Poem has a verse for the rune ng. 'Ing was first among the East Danes seen by men, until he afterwards went eastward over the wave. His wagon ran after. So the Heardingas named the hero.' It is the only verse about him in any language. The wagon is that of the god who travels the land, as Nerthus did among the Angles' forefathers. Tacitus knew the Ingvaeones, the peoples by the ocean, sprung from a son of Mannus. The kings of Bernicia set Ingui in their pedigree, and in the north the god Frey bears the name Yngvi and fathers the kings of the Swedes.",
+   "links": [
+    "gm-ing",
+    "nt-nerthus",
+    "nt-procession",
+    "gm-mannus"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "7th-11th century",
+   "sources": [
+    "oecharms III; Lacnunga",
+    "oepoetry Beowulf 112"
+   ],
+   "scholarship": [
+    "Hall 2007",
+    "Jolly 1996"
+   ],
+   "id": "ao-elves",
+   "name": "The elves",
+   "forms": [
+    "ælf, plural ylfe; ælfen (the female)",
+    "dunælfen, wuduælfen, wæterælfen, sæælfen (elves of hill, wood, water and sea, in glossaries)",
+    "Ælfred, Ælfric, Ælfgifu (names)"
+   ],
+   "line": "A fair and dangerous people of hill and wood, whose friendship was wished on children in their names and whose shot brought sudden pain.",
+   "text": "The English gave their children names that call on the elves, Ælfred 'elf counsel', Ælfwine 'elf friend', Ælfgifu 'elf gift'. The word ælfsciene, 'fair as an elf', is used in the poems for the most beautiful women. Glossators used ælfen for the nymphs of Latin books and divided them by hill, wood, field, water and sea. The medical books treat elf sickness, elf sogoða and the water-elf disease, and bid the healer go on a Thursday evening at sunset to where elecampane grows, sing over it, stick his knife into it and leave it there, and come back at dawn to dig up plant and knife together and lay them under the altar. Beowulf counts elves with giants and the walking dead among the kin of Cain, the monk's view of them. Their arrowheads, the flints of the Stone Age, were picked up in the fields and worn as charms into the nineteenth century.",
+   "links": [
+    "gm-elves",
+    "ao-elf-shot",
+    "ga-alp",
+    "ao-fairies"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "7th-11th century",
+   "sources": [
+    "oepoetry Beowulf 455, 572; Maxims II; The Wanderer"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Stenton 1971",
+    "Gelling 1978",
+    "North 1997",
+    "Simek 1993",
+    "Hutton 1991"
+   ],
+   "id": "ao-wyrd",
+   "name": "Wyrd",
+   "forms": [
+    "wyrd ('what comes to pass'); wyrde (plural, glossing the Parcae); metod ('the measurer')",
+    "the weird sisters (the later English name)"
+   ],
+   "line": "The power that brings each thing to its end, spoken of in the poems as a weaver and as the strongest of all.",
+   "text": "The word is the same as the northern Urd, the name of the first of the three Norns. English glossators wrote wyrde for the Roman Fates. The poems speak of it often. 'Wyrd goes ever as it must', says Beowulf before his fight. 'Wyrd often saves an undoomed man when his courage holds.' The Maxims say, 'The powers of Christ are great; wyrd is strongest.' A riddle and a poem speak of what 'the wyrds wove'. The Seafarer and the Wanderer end in the thought that all the wealth of earth stands under its hand. Christian poets made it the working of providence and kept the word. Chaucer has 'the Wirdes, that we clepen Destine', and from the fifteenth century the Scottish chroniclers call the fates the three 'weird sisters'.",
+   "links": [
+    "gm-wurd",
+    "ga-three-maidens",
+    "ax-heliand"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "7th-11th century",
+   "sources": [
+    "oepoetry Beowulf; Maxims II 26-27, 42-43",
+    "charters"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Stenton 1971",
+    "Gelling 1978",
+    "North 1997",
+    "Simek 1993",
+    "Hutton 1991"
+   ],
+   "id": "ao-giants",
+   "name": "Giants, the thyrs and the dragon",
+   "forms": [
+    "eoten, ent, þyrs, gigant; draca, wyrm; nicor (water monster)",
+    "enta geweorc ('the work of giants', said of Roman ruins)"
+   ],
+   "line": "The old builders and haunters of the waste places, the troll of the fen and the dragon on his mound.",
+   "text": "The Maxims place each being where it belongs. 'The thyrs shall dwell in the fen, alone in the land. The dragon shall be on the barrow, old, proud of his treasures.' Stone cities and Roman walls are called the work of giants in the poems. Grendel in Beowulf is called eoten and thyrs, a walker of the marches who cannot bear the sound of the harp in the hall, and his mother lives under a mere into which the hunted stag will not leap. The dragon has guarded a hoard in a stone barrow for three hundred years and flies burning by night when a cup is stolen. Place names keep them, Thursford and Tusmore for the thyrs, Drakelow, 'dragon's mound', in several shires, and Grendel's mere and Grendel's pit in charters of Wiltshire and Worcestershire.",
+   "links": [
+    "gm-giants",
+    "ao-beowulf"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "725",
+   "sources": [
+    "bede De temporum ratione 15"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Hutton 1996",
+    "North 1997",
+    "Wallis 1999"
+   ],
+   "place": {
+    "name": "The English kingdoms",
+    "lat": 52.5,
+    "lon": -1.0,
+    "exact": false
+   },
+   "id": "ao-modraniht",
+   "name": "The Night of the Mothers",
+   "forms": [
+    "Modranect, Modraniht (Bede)"
+   ],
+   "line": "The night that began the heathen English year, at midwinter, kept with ceremonies through the whole night.",
+   "when": "The night of the twenty-fourth to the twenty-fifth of December in Bede's reckoning, the old midwinter",
+   "text": "Bede writes, 'They began the year from the eighth day before the kalends of January, when we now celebrate the birth of the Lord. And that very night which is now most holy to us they then called by the heathen word Modranect, that is, the night of the mothers, on account, as we suspect, of the ceremonies which they performed in it, keeping watch all night.' The Mothers are held to be the same who receive some hundreds of altars on the Rhine, givers of children and of plenty, three seated women with fruit in their laps. Among the northerners the dísir had their sacrifice at the winter nights. The English opened their year by watching through the night with them.",
+   "quotes": [
+    {
+     "src": "bede",
+     "at": "De temporum ratione 15",
+     "lang": "Latin",
+     "orig": "Et ipsam noctem nunc nobis sacrosanctam, tunc gentili vocabulo Modranect, id est matrum noctem, appellabant, ob causam, ut suspicamur, ceremoniarum quas in ea pervigiles agebant",
+     "en": "And that very night now most sacred to us they then called by the heathen word Modranect, that is, night of the mothers, by reason, as we suspect, of the ceremonies which they performed in it, watching all night",
+     "checked": false
+    }
+   ],
+   "links": [
+    "gm-mothers",
+    "gm-yule",
+    "ub-aufaniae",
+    "ga-twelve-nights",
+    "ao-months"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "725",
+   "sources": [
+    "bede De temporum ratione 15"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Hutton 1996",
+    "North 1997",
+    "Wallis 1999"
+   ],
+   "place": {
+    "name": "The English kingdoms",
+    "lat": 52.5,
+    "lon": -1.0,
+    "exact": false
+   },
+   "id": "ao-months",
+   "name": "The year of the heathen English",
+   "forms": [
+    "Giuli; Solmonath; Hredmonath; Eosturmonath; Thrimilci; Litha; Weodmonath; Halegmonath; Winterfilleth; Blodmonath"
+   ],
+   "line": "Twelve moons named for what was done in them, with a thirteenth added in some years, and two seasons only, winter and summer.",
+   "when": "The whole year; winter began at the full moon of Winterfilleth, in October",
+   "text": "Bede gives them all. The two months on either side of midwinter were both Giuli, Yule, 'from the turning of the sun to lengthen the day'. February was Solmonath, 'which can be called the month of cakes, which they offered in it to their gods'. March and April were the months of Hretha and Eostre. May was Thrimilci, because the cows were milked three times a day. June and July were both Litha, 'gentle' or 'navigable'. In a year of thirteen moons a third Litha was added. August was Weodmonath, the month of weeds, and September Halegmonath, 'the month of sacred rites'. October was Winterfilleth, the winter full moon. 'Blodmonath is the month of immolations, because in it they dedicated to their gods the cattle that were to be slaughtered.' Bede ends with thanks that the people now offer praise instead of beasts.",
+   "quotes": [
+    {
+     "src": "bede",
+     "at": "De temporum ratione 15",
+     "lang": "Latin",
+     "orig": "Blodmonath mensis immolationum, quod in eo pecora quae occisuri erant diis suis voverent",
+     "en": "Blodmonath is the month of immolations, because in it they vowed to their gods the cattle which they were about to slaughter",
+     "checked": false
+    }
+   ],
+   "links": [
+    "ao-modraniht",
+    "ao-eostre",
+    "ao-hretha",
+    "gm-yule",
+    "ao-cakes"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    430,
+    700
+   ],
+   "recorded": "725; early 11th century",
+   "sources": [
+    "bede De temporum ratione 15",
+    "oecharms Æcerbot"
+   ],
+   "scholarship": [
+    "Jolly 1996",
+    "Hutton 1996",
+    "North 1997"
+   ],
+   "place": {
+    "name": "The English kingdoms",
+    "lat": 52.5,
+    "lon": -1.0,
+    "exact": false
+   },
+   "id": "ao-cakes",
+   "name": "The cakes of Solmonath and the charm of the fields",
+   "forms": [
+    "Solmonath; Æcerbot ('field remedy')",
+    "Erce, Erce, Erce, eorþan modor (the charm)"
+   ],
+   "line": "In late winter cakes were offered to the gods, and a long charm for barren land, which calls on the mother of earth, lays a loaf in the first furrow.",
+   "when": "Solmonath is February; the charm names no month and was said before the first ploughing",
+   "text": "The charm called Æcerbot fills a day. Before dawn four sods are cut from the four sides of the field. Oil, honey, yeast, milk of every beast, and a piece of every tree and herb of the land are laid on them, and they are taken to church for four masses and returned before sunset. The ploughman turns to the east, bows nine times and prays to heaven and earth. Unknown seed bought from beggars is set on the plough, incense, fennel, hallowed soap and salt are bored into the beam, and he says, 'Erce, Erce, Erce, mother of earth, may the all-ruler, the eternal lord, grant you fields growing and thriving.' As the first furrow is cut he says, 'Hail to thee, earth, mother of men, be thou growing in God's embrace, filled with food for the use of men.' Then a loaf of every kind of meal, kneaded with milk and holy water, is laid under the first furrow. Bede's month of cakes and this loaf may be one custom.",
+   "quotes": [
+    {
+     "src": "oecharms",
+     "at": "Æcerbot (London, BL Cotton Caligula A.vii)",
+     "lang": "Old English",
+     "orig": "Hal wes þu, folde, fira modor, beo þu growende on godes fæþme, fodre gefylled firum to nytte",
+     "en": "Hail to thee, earth, mother of men; be thou growing in God's embrace, filled with food for the use of men",
+     "checked": false
+    }
+   ],
+   "links": [
+    "nt-nerthus",
+    "ao-months",
+    "ao-plough-monday"
+   ],
+   "short": "The cakes of Solmonath"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    430,
+    750
+   ],
+   "recorded": "601-731",
+   "sources": [
+    "gregorygreat Letter to Mellitus",
+    "bede HE I.30"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Blair 2005",
+    "Carver 2010",
+    "Hutton 1991"
+   ],
+   "place": {
+    "name": "The English kingdoms",
+    "lat": 52.3,
+    "lon": -0.8,
+    "exact": false
+   },
+   "id": "ao-gregory",
+   "name": "The temples, the oxen and the booths of boughs",
+   "forms": [
+    "fana idolorum ('the shrines of the idols'); hearg, weoh, ealh (Old English words for a holy place)"
+   ],
+   "line": "Pope Gregory told the mission to keep the English temples, replace the idols with altars and let the people go on killing oxen and feasting in huts of branches about them.",
+   "text": "In July 601 Gregory wrote to Abbot Mellitus on his way to England. 'The shrines of the idols among that people should by no means be destroyed, but the idols that are in them should be destroyed. Let water be blessed and sprinkled in these shrines, let altars be built and relics placed there.' The people will come more readily to the places they are used to. 'And because they are accustomed to slaughter many oxen in sacrifice to demons, some solemnity should be put in place of this. On the day of dedication or the feasts of the holy martyrs they may make themselves huts from the branches of trees around the churches that have been changed from shrines, and celebrate the solemnity with religious feasting.' The letter shows the old worship in a sentence each, a building with images, the offering of cattle, and a feast under leaf shelters.",
+   "quotes": [
+    {
+     "src": "gregorygreat",
+     "at": "Letter to Mellitus (in Bede, HE I.30)",
+     "lang": "Latin",
+     "orig": "Et quia boves solent in sacrificio daemonum multos occidere, debet eis etiam hac de re aliqua sollemnitas immutari",
+     "en": "And because they are accustomed to kill many oxen in sacrifice to demons, some solemnity ought to be given them in exchange for this",
+     "checked": false
+    }
+   ],
+   "links": [
+    "md-harrow",
+    "bf-yeavering",
+    "de-goodmanham",
+    "ao-months"
+   ],
+   "short": "Temples, oxen and booths"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    430,
+    750
+   ],
+   "recorded": "excavated 19th-21st century",
+   "sources": [
+    "archaeology: Spong Hill, Loveden Hill, Taplow, Sutton Hoo",
+    "oepoetry Beowulf 3137-3182"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Blair 2005",
+    "Carver 2010",
+    "Hutton 1991"
+   ],
+   "place": {
+    "name": "The English kingdoms",
+    "lat": 52.3,
+    "lon": -0.8,
+    "exact": false
+   },
+   "id": "ao-burial",
+   "name": "Mound, ship and pyre",
+   "forms": [
+    "hlæw, beorg (a burial mound); bæl (the pyre)"
+   ],
+   "line": "The Angles burnt their dead and buried the ashes in stamped urns, the Saxons and Jutes laid them clothed in the earth, and kings were given mounds, chambers and ships.",
+   "text": "At Spong Hill in Norfolk more than two thousand urns stood in one field, and at Loveden Hill in Lincolnshire more than seventeen hundred. The pots are stamped with swastikas, runes and running beasts, and hold the burnt bones with melted beads, combs, gaming pieces and the bones of horses, dogs and sheep burnt with the dead. One lid from Spong Hill is a seated figure with its head in its hands. In the south and in Kent the dead lie in rows, women with their brooches, keys and crystal balls, men with spear and shield. Between about 550 and 675 great mounds appear, at Taplow, Sutton Hoo, Snape, Prittlewell, Asthall and Benty Grange. Beowulf ends with such a funeral. The Geats build a pyre hung with helmets and shields, a woman sings the lament, and they raise a barrow on the headland in ten days, and twelve riders circle it singing the king's praise.",
+   "links": [
+    "gm-burial",
+    "en-sutton-hoo",
+    "en-snape",
+    "et-prittlewell",
+    "pe-benty-grange",
+    "aa-tournai"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    430,
+    750
+   ],
+   "recorded": "c. 700-1020",
+   "sources": [
+    "lawcodes Wihtred 12-13; II Cnut 5",
+    "penitentials Penitential of Theodore I.15"
+   ],
+   "scholarship": [
+    "Wilson 1992",
+    "Blair 2005",
+    "Carver 2010",
+    "Hutton 1991"
+   ],
+   "place": {
+    "name": "The English kingdoms",
+    "lat": 52.3,
+    "lon": -0.8,
+    "exact": false
+   },
+   "id": "ao-theodore",
+   "name": "What the first English church forbade",
+   "forms": [
+    "Penitential of Theodore; Laws of Wihtred; the legatine council of 786"
+   ],
+   "line": "Sacrifice to devils, eating offered food, burning grain in a house where someone has died, and putting a daughter on the roof or in the oven to cure a fever.",
+   "text": "The rules given out under Archbishop Theodore, who died in 690, set a year of penance for small sacrifices to demons and ten years for great ones. 'He who burns grain where a man has died, for the health of the living and of the house, shall do penance for five years. If a woman places her daughter on the roof or in an oven to cure a fever, seven years.' King Wihtred of Kent in 695 fined a man who offered to devils without his wife's knowledge all his goods, and both if both did it. The papal legates of 786 complained that the English still slit the nostrils of their horses, docked their tails, ate horse flesh, cast lots to settle disputes and tattooed themselves 'after the rite of the pagans'. Archbishop Wulfstan and King Cnut, after the Danish settlement, forbade the worship of 'sun or moon, fire or flood, wells or stones or any kind of forest tree'.",
+   "links": [
+    "ga-corrector",
+    "ax-indiculus",
+    "gm-lots"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    430,
+    750
+   ],
+   "recorded": "c. 1000",
+   "sources": [
+    "oecharms Wið færstice (Lacnunga)"
+   ],
+   "scholarship": [
+    "Hall 2007",
+    "Jolly 1996"
+   ],
+   "place": {
+    "name": "The English kingdoms",
+    "lat": 52.3,
+    "lon": -0.8,
+    "exact": false
+   },
+   "id": "ao-elf-shot",
+   "name": "Elf-shot and flying venom",
+   "forms": [
+    "ylfa gescot, esa gescot, hægtessan gescot ('shot of elves, of gods, of hags'); Wið færstice ('against a sudden stitch')"
+   ],
+   "line": "A charm draws out the little spear that mighty women, elves or the old gods have shot into a person or a beast.",
+   "text": "The charm against a sudden stitch boils feverfew, red nettle and plantain in butter, and the healer speaks over it. 'Loud were they, lo, loud, when they rode over the mound, they were fierce when they rode over the land. Shield yourself now, that you may survive this attack. Out, little spear, if you are in here! I stood under linden, under a light shield, where the mighty women made ready their strength and sent screaming spears.' He names a smith who forged a little knife and six smiths who wrought slaughter-spears. 'If it were shot of gods, or shot of elves, or shot of hags, now I will help you. Fly away to the mountain top. Be whole.' The word for gods is esa, the Old English form of the northern Æsir. As a word in a sentence it survives only here, but it is the first part of the names Oswald, Oswiu and Osric, and the name of a rune. A horse or cow struck down suddenly was 'elf-shot' in English and Scottish farming speech until the last century.",
+   "quotes": [
+    {
+     "src": "oecharms",
+     "at": "Wið færstice (Lacnunga)",
+     "lang": "Old English",
+     "orig": "gif hit wære esa gescot oððe hit wære ylfa gescot oððe hit wære hægtessan gescot, nu ic wille ðin helpan",
+     "en": "if it were shot of gods, or it were shot of elves, or it were shot of hags, now I will help you",
+     "checked": false
+    }
+   ],
+   "links": [
+    "ao-elves",
+    "gm-elves",
+    "gm-idisi",
+    "gt-ansis",
+    "ga-alp"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    430,
+    750
+   ],
+   "recorded": "c. 1000",
+   "sources": [
+    "oecharms Nine Herbs Charm (Lacnunga)"
+   ],
+   "scholarship": [
+    "Jolly 1996",
+    "North 1997"
+   ],
+   "place": {
+    "name": "The English kingdoms",
+    "lat": 52.3,
+    "lon": -0.8,
+    "exact": false
+   },
+   "id": "ao-nine-herbs",
+   "name": "The Nine Herbs Charm",
+   "forms": [
+    "mucgwyrt (mugwort), wegbrade (plantain), stune (lamb's cress), stiðe (nettle), attorlaðe (a herb against poison, not surely known), mægðe (mayweed), wergulu (crab apple), fille (chervil) and finule (fennel); the pulp of an apple goes into the salve"
+   ],
+   "line": "A sung charm that calls nine plants by name, reminds each of its deeds and sets them against nine poisons and nine flying sicknesses.",
+   "text": "The healer addresses the plants as persons. 'Remember, Mugwort, what you made known, what you set in order at Regenmeld. Una you are called, oldest of herbs. You have power against three and against thirty, against poison and against flying sickness, against the loathsome one that travels through the land.' Plantain is 'mother of herbs, open from the east, mighty within', over whom carts creaked and queens rode. Then comes the serpent, and Woden with his nine glory-twigs. The poisons are named by colour, red, white, purple, yellow, green, and by direction, blown from east, north and west. The herbs are pounded with old soap and apple juice, and the charm is sung three times over each herb, into the patient's mouth, into both ears and over the wound before the salve is laid on.",
+   "links": [
+    "ao-woden",
+    "ga-blessings",
+    "gm-merseburg"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    430,
+    750
+   ],
+   "recorded": "10th-11th century",
+   "sources": [
+    "oecharms Metrical Charms 3, 5, 8, 11"
+   ],
+   "scholarship": [
+    "Jolly 1996",
+    "Hall 2007"
+   ],
+   "place": {
+    "name": "The English kingdoms",
+    "lat": 52.3,
+    "lon": -0.8,
+    "exact": false
+   },
+   "id": "ao-other-charms",
+   "name": "Charms for the swarm, the stolen cattle and the journey",
+   "forms": [
+    "Wið ymbe ('for a swarm of bees'); sigewif ('victory women'); Wið dweorh ('against a dwarf')"
+   ],
+   "line": "Earth thrown over swarming bees with the words 'Settle, victory women', and other spoken remedies of the same family.",
+   "text": "For a swarm the keeper takes earth, throws it with his right hand under his right foot and says, 'I catch it under foot, I have found it. Lo, earth has power against all creatures.' When the bees rise he throws gravel over them. 'Settle, victory women, sink to earth. Never fly wild to the wood. Be as mindful of my good as every man is of food and home.' To call bees victory women is to give them the name of the battle maids. The charm against a dwarf, the spirit of a fever that rides the sleeper, writes seven names on wafers and tells how a creature came walking in with his bridle in his hand and said you were his horse. For stolen cattle the owner sings to the four quarters. The journey charm draws a circle of protection with a staff.",
+   "links": [
+    "gm-idisi",
+    "gm-dwarfs",
+    "ga-blessings"
+   ],
+   "short": "Charms for swarm, cattle and journey"
+  },
+  {
+   "cat": "rite",
+   "years": [
+    430,
+    750
+   ],
+   "recorded": "5th-9th century",
+   "sources": [
+    "runic",
+    "bede HE IV.22"
+   ],
+   "scholarship": [
+    "Page 1999",
+    "Wilson 1992"
+   ],
+   "place": {
+    "name": "The English kingdoms",
+    "lat": 52.3,
+    "lon": -0.8,
+    "exact": false
+   },
+   "id": "ao-runes",
+   "name": "Runes on urns, weapons and rings",
+   "forms": [
+    "futhorc (the English rune row of twenty-eight and later more letters)",
+    "alu (a word of blessing); ærcriufltcriuriþon (the ring charm)"
+   ],
+   "line": "The English widened the old rune row and cut it on swords, brooches, urns and finger rings for luck and against bleeding.",
+   "text": "The oldest English runes are on a roe deer's ankle bone from a cremation urn at Caistor by Norwich, of the early fifth century. Urns from Spong Hill are stamped with the word alu, the blessing of the bracteates. A sword pommel from Kent and spear blades carry the rune of Tiw. Three gold and agate rings of the ninth century, from Bramham Moor, Kingmoor and Linstock, bear the same string of sounds, a charm for staunching blood that is also found written in the medical book called Bald's Leechbook. Bede tells of a prisoner whose chains fell off, and whose captor asked whether he had 'loosening letters' about him, 'such as stories tell of'.",
+   "links": [
+    "gm-runes",
+    "ao-tiw",
+    "al-pforzen"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    430,
+    1100
+   ],
+   "recorded": "8th-11th century",
+   "sources": [
+    "asc 547, 552, 855",
+    "bede HE I.15",
+    "oepoetry Beowulf 1-52"
+   ],
+   "scholarship": [
+    "North 1997",
+    "Wilson 1992",
+    "Stenton 1971"
+   ],
+   "id": "ao-pedigrees",
+   "name": "The kings descended from Woden",
+   "kind": "tale",
+   "forms": [
+    "Woden; Bældæg, Wecta, Casere, Wihtlæg, Winta, Seaxnet (the sons and forefathers)",
+    "Sceaf, Scyld, Beow, Geat (the names above Woden)"
+   ],
+   "line": "Every royal house whose pedigree survives, but one, traced its fathers back to Woden, and later scribes carried the line above him to Sceaf, the child who came over the sea in a boat.",
+   "text": "The Anglian collection of pedigrees, written down about 800, begins each line with the reigning king and ends 'son of Woden'. Wessex and Bernicia come through Bældæg, Kent through Wægdæg in this collection and through Wecta in Bede, Mercia through Wihtlæg, Deira through Wægdæg, East Anglia through Casere, Lindsey through Winta. Essex alone goes to Seaxnet. The Chronicle and Asser carry the West Saxon line further up through Geat, 'whom the heathen long worshipped as a god', to Scyld and Sceaf. Æthelweard, about 980, tells that Sceaf came as a small child in a boat to an island of the ocean, with weapons about him, and was made king. William of Malmesbury in the twelfth century has him asleep with a sheaf of corn at his head in a boat without oars. Beowulf opens with the same story told of Scyld, and with his last journey back to sea in a ship loaded with treasure.",
+   "links": [
+    "ao-woden",
+    "et-seaxnet",
+    "gt-ansis",
+    "gm-mannus",
+    "ao-beowulf"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    430,
+    1100
+   ],
+   "recorded": "c. 1000",
+   "sources": [
+    "oepoetry Beowulf"
+   ],
+   "scholarship": [
+    "North 1997",
+    "Wilson 1992",
+    "Stenton 1971"
+   ],
+   "id": "ao-beowulf",
+   "name": "Beowulf",
+   "kind": "tale",
+   "forms": [
+    "Beowulf; Grendel; Heorot (the hall); Wiglaf"
+   ],
+   "line": "The one long poem of the old English that survives on the heroes of the heathen north, about a hero of the Geats who kills a troll of the fen and its mother and dies fighting a dragon.",
+   "text": "The poem was written down about the year 1000 and made earlier, by a Christian who looked back with love on the heathen north. Its people name none of the old gods, and often thank the one God. They cast omens before the voyage, burn their dead with their arms and bury gold in the mound. When Grendel haunts the hall the Danes 'at times offered sacrifices at heathen shrines' and prayed for help. The boar stands on the helmets to guard the men's lives. A sword carries runes and the story of the flood that drowned the giants. The poet tells of Scyld's ship funeral, of Wayland's work, of Sigemund the dragon slayer, and of a hoard on which a curse was laid by the princes who buried it. The helmet and the hall of the poem came out of the ground at Sutton Hoo and Yeavering.",
+   "links": [
+    "ao-giants",
+    "ao-burial",
+    "en-sutton-hoo",
+    "pe-benty-grange",
+    "ao-weland",
+    "ao-pedigrees"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    430,
+    1100
+   ],
+   "recorded": "c. 700; 955",
+   "sources": [
+    "oepoetry Deor 1-13; Waldere",
+    "charters S 564",
+    "archaeology: the Franks Casket"
+   ],
+   "scholarship": [
+    "North 1997",
+    "Wilson 1992",
+    "Stenton 1971"
+   ],
+   "id": "ao-weland",
+   "name": "Weland the smith",
+   "kind": "tale",
+   "forms": [
+    "Weland, Welund (Old English); Wayland",
+    "Welandes smiððe (charter of 955)"
+   ],
+   "line": "The smith of the gods and heroes, hamstrung by a king, who took his revenge and flew away, and who shoes horses at a stone tomb on the Berkshire downs.",
+   "text": "The poem Deor begins with him. 'Weland knew exile among snakes; the strong-minded man suffered hardship, after Nithhad laid fetters on him, supple sinew bonds on the better man.' The whalebone casket made in Northumbria about 700 shows him at his forge, holding with tongs the skull of the king's son over the anvil and handing the cup made from it to the king's daughter, while his brother catches birds for the wings. Beowulf's mail coat is 'Weland's work'. A charter of 955 names the chambered tomb beside the Ridgeway 'Weland's smithy'. The story told there into the nineteenth century was that a traveller whose horse had cast a shoe need only leave it by the stones with a coin and go out of sight, and would find it shod.",
+   "place": {
+    "name": "Wayland's Smithy, near Ashbury",
+    "lat": 51.5667,
+    "lon": -1.596,
+    "exact": true
+   },
+   "links": [
+    "ga-heroes",
+    "al-pforzen"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    430,
+    1100
+   ],
+   "recorded": "8th-11th century",
+   "sources": [
+    "bede HE IV.24",
+    "oepoetry Cædmon's Hymn; Rune Poem; The Wanderer"
+   ],
+   "scholarship": [
+    "North 1997",
+    "Wilson 1992",
+    "Stenton 1971"
+   ],
+   "id": "ao-middangeard",
+   "name": "Middle earth and the ends of the world",
+   "kind": "cosmos",
+   "forms": [
+    "middangeard; eorþan sceatas ('the corners of earth'); neorxnawang (paradise, an untranslated old word); hel"
+   ],
+   "line": "The poets kept the old names for the world of men, the place of bliss and the house of the dead.",
+   "text": "Cædmon, the cowherd of Whitby who received the gift of song in a dream about 670, sang that the Lord first made heaven as a roof and then middangeard, the middle enclosure, for men. The word is the same as the Gothic midjungards and the northern Midgard. For paradise the English had neorxnawang, a word whose first part no one can now explain, the 'field' of something forgotten. Hel kept its name. The earth has corners and is ringed by sea, and beyond the sea lie the lands of monsters. The Rune Poem speaks of the sun as the hope of seamen and of the day as 'sent by the Lord, beloved of men, the glorious light of the measurer'. The Wanderer sees the end, when 'all this frame of earth shall stand empty'.",
+   "links": [
+    "gm-middle-earth",
+    "ax-heliand",
+    "ga-muspilli"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "12th-19th century",
+   "sources": [
+    "englishfolk",
+    "medieval"
+   ],
+   "scholarship": [
+    "Briggs 1976",
+    "Hutton 1996",
+    "Westwood & Simpson 2005",
+    "Purkiss 2000"
+   ],
+   "id": "ao-fairies",
+   "name": "The fairies, Puck and the hob",
+   "forms": [
+    "elves, fairies, pharisees (Sussex), pixies (the West Country), the Good Neighbours; Puck, pouke (Old English puca); hob, hobthrush, brownie, boggart; Robin Goodfellow"
+   ],
+   "line": "The elves of later England, who dance in rings, lend and borrow, change children, and send one of their number to work in the farmhouse for a bowl of cream.",
+   "text": "The Old English ælf and puca lived on in the speech of every shire. Gervase of Tilbury, about 1211, describes the Portunes of England, small old men in patched coats who warm themselves at the farm fire by night and roast frogs, and who work faster than any man. Ralph of Coggeshall tells of the green children who came out of the earth at Woolpit. The fairies dance where the grass grows in dark rings. They borrow a peel to bake and pay with a cake. A midwife fetched to them touches her eye with their ointment and sees them at market ever after until they blind it. The hob or brownie threshes for a dish of cream and is driven off by the gift of a coat. A Yorkshire hob left with the words, 'Ha! a cap and a hood, Hob'll never do mair good.' Puck leads night walkers into the bog. People turned a coat inside out to break the spell.",
+   "links": [
+    "ao-elves",
+    "ga-kobold",
+    "dh-kabouter",
+    "ga-changeling"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "12th-19th century",
+   "sources": [
+    "asc Peterborough 1127",
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Briggs 1976",
+    "Hutton 1996",
+    "Westwood & Simpson 2005",
+    "Purkiss 2000"
+   ],
+   "id": "ao-black-dog",
+   "name": "Black Shuck and the hell hounds",
+   "forms": [
+    "Shuck, Old Shock (East Anglia; Old English scucca, 'demon'); Barguest, Padfoot, Skriker (the north); Gabriel Hounds, Gabble Ratchets; Yeth Hounds, Wish Hounds (Devon)"
+   ],
+   "line": "A great black dog with eyes like saucers that walks the old roads and churchyards, and a pack that hunts through the sky and foretells death.",
+   "text": "In Norfolk and Suffolk Shuck pads along the coast paths and green lanes, silent, as big as a calf, with one or two burning eyes. To meet him means a death within the year, though he has also walked beside lone women to guard them. On the fourth of August 1577, a pamphlet of that year tells, a black dog burst into the church of Bungay in a thunderstorm and killed two people at prayer, and the same day into Blythburgh, where scorch marks on the door are shown as his. In the north the Gabriel Hounds are heard yelping overhead at night. Wordsworth knew them. On Dartmoor the Wish Hounds run with a dark huntsman, and Wistman's Wood is their kennel. The Peterborough Chronicle reports the first English sight of the hunt in 1127. 'The huntsmen were black and huge and hideous, and their hounds were all black, with wide eyes, and loathsome, and they rode on black horses and black goats.' The monks heard their horns all through Lent.",
+   "quotes": [
+    {
+     "src": "asc",
+     "at": "Peterborough Chronicle (E), 1127",
+     "lang": "Old English",
+     "orig": "Ða huntes wæron swarte and micele and ladlice, and here hundes ealle swarte and bradegede and ladlice, and hi ridone on swarte hors and on swarte bucces",
+     "en": "The huntsmen were black and huge and loathsome, and their hounds all black and broad-eyed and loathsome, and they rode on black horses and on black he-goats",
+     "checked": false
+    }
+   ],
+   "links": [
+    "ga-wild-hunt",
+    "ao-herne"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "12th-19th century",
+   "sources": [
+    "medieval Walter Map, De nugis curialium I.11",
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Briggs 1976",
+    "Hutton 1996",
+    "Westwood & Simpson 2005",
+    "Purkiss 2000"
+   ],
+   "id": "ao-herne",
+   "name": "Herla, Herne and Wild Edric",
+   "forms": [
+    "King Herla and the Herlething (Walter Map, c. 1190); Herne the Hunter (Windsor); Wild Edric (Shropshire)"
+   ],
+   "line": "An old king who cannot dismount, a horned ghost at an oak, and a Saxon lord who rides before every war.",
+   "text": "Walter Map tells that Herla, king of the oldest Britons, went to the wedding of a dwarf king in a cave, and was given a small hound to carry, with the warning that no one should dismount before the dog leapt down. He came out to find that two hundred years had passed and the Saxons held the land. Those who dismounted fell to dust. The dog has not yet leapt, and Herla rides on with his company, last seen in the first year of Henry II plunging into the Wye. Shakespeare, in 1597, has Herne the Hunter, once a keeper, walk round an oak in Windsor Forest at midnight in winter with great ragged horns and shake a chain. Nothing older is known of him. Jacob Grimm first counted him among the leaders of the Wild Hunt, and a novel of 1843 gave him most of his later legend. In Shropshire Wild Edric, who held out against the Normans and married a fairy wife, lies under the Stiperstones lead mines with his men and rides out when war is coming. He was seen before the Crimean War.",
+   "links": [
+    "ga-wild-hunt",
+    "ao-black-dog",
+    "th-kyffhaeuser"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "13th-19th century",
+   "sources": [
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Hutton 1996",
+    "Roud 2006"
+   ],
+   "place": {
+    "name": "The English shires",
+    "lat": 52.4,
+    "lon": -1.2,
+    "exact": false
+   },
+   "id": "ao-wassail",
+   "name": "Wassailing the apple trees",
+   "forms": [
+    "wassail (Old English wes hal, 'be whole'); apple howling (Sussex and Surrey)"
+   ],
+   "line": "On Twelfth Night the people of the cider counties went into the orchard, poured cider on the roots of the best tree, hung toast in its branches and fired guns through it.",
+   "when": "The eve of Twelfth Night, the fifth of January, or of old Twelfth Night, the seventeenth",
+   "text": "It is first recorded at Fordwich in Kent in 1585 and was general in Devon, Somerset, Herefordshire and Sussex. The farmer and his men carried a pail of cider with roasted apples to the orchard after dark. They drank to the oldest tree, threw cider over it, set a piece of toast soaked in cider in a fork for the robins, and sang. 'Here's to thee, old apple tree, whence thou mayst bud and whence thou mayst blow, and whence thou mayst bear apples enow. Hats full, caps full, bushel, bushel sacks full, and my pockets full too.' Then they shouted, beat kettles and shot into the branches. In Herefordshire twelve small fires and one large were lit in the wheat field the same night. The greeting wes hal is the one with which, in the old story, Hengest's daughter offered the cup to the British king.",
+   "links": [
+    "ga-twelve-nights",
+    "cw-hengest",
+    "ao-plough-monday"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "13th-19th century",
+   "sources": [
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Hutton 1996",
+    "Roud 2006"
+   ],
+   "place": {
+    "name": "The English shires",
+    "lat": 52.4,
+    "lon": -1.2,
+    "exact": false
+   },
+   "id": "ao-plough-monday",
+   "name": "Plough Monday",
+   "forms": [
+    "Plough Monday; plough stots, plough jags, plough bullocks, plough witches; the plough light"
+   ],
+   "line": "On the first Monday after Twelfth Day the young ploughmen dragged a decorated plough from door to door, and ploughed up the dunghill of any house that gave nothing.",
+   "when": "The first Monday after the sixth of January",
+   "text": "From the fifteenth century the ploughmen of eastern England kept a candle burning in the church, the plough light, paid for by what they gathered. They went out in white shirts hung with ribbons, with blackened faces, yoked to a plough, with a man dressed as an old woman called the Bessy and a fool in skins with a tail. They danced with swords in Yorkshire and acted a play in Lincolnshire in which a man is killed and brought back to life. On the day before, in some parishes, a plough was blessed in church. The work of the year began again that morning, and a ploughman who got his whip or his plough stick to the hearth before the maid had her kettle on won a cock for Shrovetide.",
+   "links": [
+    "ao-cakes",
+    "ga-fastnacht"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "13th-19th century",
+   "sources": [
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Hutton 1996",
+    "Roud 2006"
+   ],
+   "place": {
+    "name": "The English shires",
+    "lat": 52.4,
+    "lon": -1.2,
+    "exact": false
+   },
+   "id": "ao-may-day",
+   "name": "May Day",
+   "forms": [
+    "Maying; the maypole; Jack in the Green; the Padstow 'Obby 'Oss; the Garland"
+   ],
+   "line": "Before dawn on the first of May the young went to the woods and came home with branches of hawthorn and birch, and the parish raised a pole and danced.",
+   "when": "The first of May, and its eve",
+   "text": "Bishop Grosseteste of Lincoln complained about 1240 of priests who joined in 'games which they call the bringing in of May'. Every parish had its pole. Philip Stubbes described in 1583 how men, women and children spent the night in the woods and returned with 'their May pole, which they bring home with great veneration', drawn by twenty or forty yoke of oxen, each with a nosegay on its horns, the pole wound with flowers and painted. Parliament ordered all maypoles down in 1644, and they went up again in 1660. Girls washed their faces in May dew. Children carried garlands with a doll inside from house to house. In London the sweeps danced round Jack in the Green, a man inside a cone of leaves. At Padstow the Hobby Horse, a black hooped monster, dances through the town all day, sinks to the ground and rises again.",
+   "links": [
+    "ga-walpurgis"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "recorded": "13th-19th century",
+   "sources": [
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Hutton 1996",
+    "Roud 2006"
+   ],
+   "place": {
+    "name": "The English shires",
+    "lat": 52.4,
+    "lon": -1.2,
+    "exact": false
+   },
+   "id": "ao-harvest",
+   "name": "The last sheaf",
+   "forms": [
+    "the neck (Devon and Cornwall), the mare (Hertfordshire, Shropshire), the kern baby (Northumberland), the maiden, the old wife; harvest home, mell supper"
+   ],
+   "line": "The last standing corn was cut with ceremony, plaited into a figure, cried aloud over the fields and kept in the farmhouse until the next harvest.",
+   "when": "The end of the corn harvest, in August or September",
+   "text": "In Devon the oldest reaper gathered the best ears of the last patch and plaited them into the neck. The men stood round him in a ring. He bent to the ground and they all bowed their hats to the earth, then rose slowly and cried in a long harmony, 'The neck!' three times, and then 'Wee yen, way yen!' One ran with it to the farmhouse, where a maid waited at the door with a pail of water to drench him if she could. In Shropshire the reapers threw their sickles at the last stand to 'cut the gander's neck', and then 'cried the mare' to the farmers who were not done. In the north the last sheaf was dressed as a woman in white, the kern baby, and carried home on a pole with music. The figure hung over the kitchen table for the year and was given to the best cow or ploughed in at the first furrow.",
+   "links": [
+    "ga-corn-spirits",
+    "ax-wode",
+    "ao-cakes"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    450,
+    700
+   ],
+   "recorded": "charters and place names from the 7th century",
+   "sources": [
+    "charters names",
+    "bede HE II.13"
+   ],
+   "scholarship": [
+    "Gelling 1978",
+    "Wilson 1992",
+    "Semple 2013"
+   ],
+   "place": {
+    "name": "Harrow on the Hill",
+    "lat": 51.572,
+    "lon": -0.336,
+    "exact": true
+   },
+   "id": "ao-hearg",
+   "name": "Hearg and weoh, the two words for a holy place",
+   "forms": [
+    "hearg ('a shrine on a height'; Harrow, Peper Harow, Harrowden)",
+    "weoh, wig ('a shrine, a holy thing'; Weedon, Weeford, Wye, Wyham, Weoley)",
+    "ealh ('a temple'); bed, wigbed ('altar')"
+   ],
+   "line": "The English had two words for a place of worship, and some forty places still bear them.",
+   "text": "A hearg stood on high ground and belonged to a people. Harrow on the Hill was 'the hearg of the Gumenings', and the Besingas had theirs in Surrey. Such places are few, far apart and set on hills that can be seen for miles. A weoh was smaller and more common, and many lie beside a Roman road or a ford, where travellers passed, as at Weeford and the Weedons. Other names join a god to a grove or a mound: Thunor's leah at Thundersley and Thursley, Woden's barrow, Tiw's grove at Tuesley. Bede describes one shrine from the inside, at Goodmanham, with its enclosures and images, and excavation has shown another at Yeavering. No English holy place is described by a heathen, and each stands on the page of the people in whose land it lay.",
+   "links": [
+    "md-harrow",
+    "ut-peper-harow",
+    "mg-weedon",
+    "ts-weeford",
+    "et-thundersley",
+    "ut-thursley",
+    "de-goodmanham",
+    "bf-yeavering",
+    "hw-tysoe"
+   ],
+   "short": "Hearg and weoh"
+  },
+  {
+   "recorded": "10th-11th century",
+   "cat": "god",
+   "years": [
+    450,
+    1100
+   ],
+   "sources": [
+    "oecharms"
+   ],
+   "scholarship": [
+    "Hall 2007",
+    "North 1997",
+    "Jolly 1996"
+   ],
+   "id": "ao-erce",
+   "name": "Erce, mother of earth",
+   "forms": [
+    "Erce, eorþan modor ('Erce, mother of earth')",
+    "Folde, fira modor ('Earth, mother of men')"
+   ],
+   "line": "The power called on three times in the charm for barren fields, with a prayer to the earth as mother of men.",
+   "text": "The Field Remedy, written down about the year 1000, has the ploughman cry before the first furrow, 'Erce, Erce, Erce, mother of earth'. The whole charm is told in the entry on the cakes of Solmonath and the charm of the fields. Tacitus tells of peoples of the same coast, the Angles among them, who worshipped Nerthus, 'that is, Mother Earth'.",
+   "contested": "Erce is found nowhere else. It may be a name of the earth goddess, a word of praise meaning 'the true one', or a cry whose sense was already lost when the charm was written.",
+   "links": [
+    "ao-cakes"
+   ]
+  },
+  {
+   "recorded": "8th-11th century",
+   "cat": "god",
+   "years": [
+    450,
+    1100
+   ],
+   "sources": [
+    "oecharms"
+   ],
+   "scholarship": [
+    "Hall 2007",
+    "North 1997",
+    "Jolly 1996"
+   ],
+   "id": "ao-waelcyrge",
+   "name": "Wælcyrge and hægtesse",
+   "forms": [
+    "wælcyrge ('chooser of the slain')",
+    "hægtesse, hægtis ('hag, witch')",
+    "mihtigan wif ('the mighty women')"
+   ],
+   "line": "The 'choosers of the slain' and the riding women whose spears cause sudden pain.",
+   "text": "Glossaries of the eighth to eleventh centuries use wælcyrge to explain the Roman Furies, Bellona the war goddess and the Gorgon. The word is the same as the Norse valkyrja, and it shows that the English knew women who chose the dead of battle. Archbishop Wulfstan in 1014 lists 'witches and wælcyrian' among the sinners of England. The mighty women of the charm 'Against a Sudden Stitch', who ride over the mound and send screaming spears, are of the same kind. The charm speaks of the shot of the hægtesse, the hag, and is told in the entry on elf-shot.",
+   "links": [
+    "ao-elf-shot",
+    "ao-elves"
+   ]
+  },
+  {
+   "recorded": "9th-11th century",
+   "cat": "god",
+   "years": [
+    450,
+    1100
+   ],
+   "sources": [
+    "oecharms"
+   ],
+   "scholarship": [
+    "Hall 2007",
+    "North 1997",
+    "Jolly 1996"
+   ],
+   "id": "ao-maere",
+   "name": "The mare and the dwarf",
+   "forms": [
+    "mære, mare (the night-rider, as in 'nightmare')",
+    "dweorh ('dwarf', also a word for fever)"
+   ],
+   "line": "The being that rides a sleeper by night, and the dwarf that brings fever and is charmed away.",
+   "text": "The mære sits on the sleeper's chest and rides him. Leechbooks give salves 'against elf-kind and night-walkers', and a remedy 'if a mare ride a man', made of lupin, garlic, betony and incense bound in a fawn's skin. The dweorh of the charms is a sickness, a fever with shaking. The remedy 'Against a Dwarf' writes the names of the Seven Sleepers on wafers and sings a verse in which a creature 'came walking in' and laid its reins on the sick man as on a horse, until its sister swore that it should harm him no more. The Germans called the same rider the Alp or Mahr.",
+   "links": [
+    "ga-alp",
+    "gm-dwarfs"
+   ]
+  },
+  {
+   "recorded": "8th-11th century; folk record 19th century",
+   "cat": "god",
+   "years": [
+    450,
+    1100
+   ],
+   "sources": [
+    "oepoetry Beowulf 422, 575, 1427",
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Briggs 1976",
+    "Westwood & Simpson 2005"
+   ],
+   "id": "ao-nicor",
+   "name": "Nicors and the women of the water",
+   "forms": [
+    "nicor (Old English, 'water monster')",
+    "Peg Powler (the Tees); Jenny Greenteeth (Lancashire); Grindylow; Nelly Longarms"
+   ],
+   "line": "The monsters of sea and mere in the old poems, and the green hags of pond and river who pull children under.",
+   "text": "Beowulf kills nine nicors in the sea on a winter night, and nicors lie on the slopes of Grendel's mere, where his mother, 'the she-wolf of the water', has her hall under the flood. The word is the same as the German Nix and the Scandinavian näck. In later England each dangerous water had its woman. Peg Powler of the Tees has green hair, and the foam on the river is her suds. Jenny Greenteeth lies under the duckweed of Lancashire ponds and drags down children who come too near. The river Ribble's spirit claimed a life every seven years.",
+   "links": [
+    "ga-nix",
+    "ao-beowulf"
+   ]
+  },
+  {
+   "cat": "lore",
+   "kind": "tale",
+   "years": [
+    450,
+    1100
+   ],
+   "recorded": "9th-10th century",
+   "sources": [
+    "pedigrees West Saxon royal line",
+    "oepoetry Beowulf 1-52; Widsith"
+   ],
+   "scholarship": [
+    "North 1997",
+    "Turville-Petre 1957"
+   ],
+   "id": "ao-geat",
+   "name": "Geat and Beow, the fathers beyond Woden",
+   "forms": [
+    "Geat, Geata; Geot",
+    "Beaw, Beow, Beowa ('barley'); Sceaf ('sheaf'); Scyld ('shield')"
+   ],
+   "line": "The names that stand above Woden in the kings' pedigrees, among them one 'whom the heathen long worshipped as a god'.",
+   "text": "When the West Saxon pedigree was carried back beyond Woden, it reached Geat. Asser, the biographer of King Alfred, writes of him, 'whom the heathen long worshipped as a god', and the Welsh History of the Britons, of about 830, which puts him among the forefathers of Hengest and Horsa, says that he was, 'as they say, the son of a god'. His name is that of the Geats and Goths, whose own first father Jordanes calls Gapt. Above him, still further back, stand Beow, Scyld and Sceaf, barley, shield and sheaf, the founders of a people as corn and defence. Beowulf opens with Scyld Scefing, who came over the sea as a child and was given back to it in a ship laden with treasure. In a Wiltshire charter of 931 a 'Beowa's enclosure' lies near a 'Grendel's mere'.",
+   "links": [
+    "ao-pedigrees",
+    "ao-beowulf",
+    "ao-woden"
+   ],
+   "short": "Geat and Beow"
+  },
+  {
+   "recorded": "1686; folk record 19th-20th century",
+   "place": {
+    "name": "Abbots Bromley",
+    "lat": 52.818,
+    "lon": -1.882,
+    "exact": true
+   },
+   "cat": "festival",
+   "years": [
+    1000,
+    1950
+   ],
+   "sources": [
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Hutton 1996",
+    "Roud 2006"
+   ],
+   "id": "ao-horn-dance",
+   "name": "The Horn Dance of Abbots Bromley",
+   "forms": [
+    "the Horn Dance; the Hobby Horse dance (1686)"
+   ],
+   "when": "Wakes Monday, early in September",
+   "line": "Six men carrying great reindeer antlers dance through a Staffordshire parish with a hobby horse, a bowman, a fool and a man dressed as a woman.",
+   "text": "The horns hang in the church through the year. At eight in the morning they are taken down, and the dancers go a round of some ten miles from farm to farm, three with white horns and three with dark, meeting and backing in two lines as if to fight. With them go the hobby horse snapping its jaws, Maid Marian with a ladle for money, the fool, and a boy who twangs a bow. Robert Plot described the dance in 1686 as a Christmas custom. One antler has been dated by its carbon to the eleventh century. They are reindeer horns, and reindeer had long gone from Britain, so the set was brought from the north.",
+   "contested": "The dance is first recorded in 1686, and the hobby horse in 1532. The age of the antlers has led many to think the custom older than the Conquest. Others hold that old horns were put to use in a dance of the later Middle Ages.",
+   "links": [
+    "cw-hoodening"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    1500,
+    1900
+   ],
+   "recorded": "from 1608; folk record 19th century",
+   "sources": [
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Roud 2006",
+    "Westwood & Simpson 2005"
+   ],
+   "place": {
+    "name": "Yorkshire and the north",
+    "lat": 54.0,
+    "lon": -1.2,
+    "exact": false
+   },
+   "id": "ao-porch-watch",
+   "name": "The church porch watch",
+   "forms": [
+    "porch watching; St Mark's Eve watch"
+   ],
+   "line": "On Saint Mark's Eve a watcher in the church porch saw the wraiths of all who would die in the parish that year go into the church.",
+   "text": "The watcher sat fasting in the porch from eleven until one, on the eve of the twenty-fifth of April, for three years running. In the third year the shapes of those who were to die came up the path in the order of their deaths and passed in at the door. Those who would be sick and recover looked in and turned back. A watcher who fell asleep would die himself, and one who saw his own shape knew his time. In Yorkshire and Lincolnshire certain men and women were known to keep the watch, and neighbours feared them. In the north the same night was used to sift ashes on the hearth and look for a footprint in the morning.",
+   "links": [
+    "ao-fairies"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1700,
+    1950
+   ],
+   "recorded": "from 1735; described 1807",
+   "sources": [
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Hutton 1996",
+    "Roud 2006"
+   ],
+   "place": {
+    "name": "Thanet and east Kent",
+    "lat": 51.36,
+    "lon": 1.33,
+    "exact": false
+   },
+   "id": "cw-hoodening",
+   "name": "The hooden horse",
+   "forms": [
+    "hoodening; the Hooden Horse"
+   ],
+   "when": "Christmas Eve and the days before",
+   "line": "At Christmas farm men of east Kent took round a wooden horse head on a pole, with snapping jaws, carried by a man hidden under a sack.",
+   "text": "The horse's head was carved of wood and set on a pole about four feet long. Its lower jaw worked on a hinge by a string, and it was studded with nails for teeth. A ploughman, stooping under a dark cloth, was the horse. With him went a waggoner who led him with a whip, a rider who tried to mount, a man dressed as a woman called Mollie with a broom, and musicians. They went from house to house, the horse gnashed and reared at the door, and they were given beer and money. The custom is recorded only in the east of Kent, the land of Hengest and Horsa, whose names both mean a horse.",
+   "contested": "The first record is of 1735. Writers of the nineteenth century derived the name from Woden and the custom from a heathen horse rite. Later study sees it as one of the animal disguises of the Christmas season, like the Welsh Mari Lwyd, and takes the name from the hood.",
+   "links": [
+    "cw-hengest"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1300,
+    1950
+   ],
+   "recorded": "from 1758; a tradition of 1349",
+   "place": {
+    "name": "Tissington",
+    "lat": 53.068,
+    "lon": -1.739,
+    "exact": true
+   },
+   "sources": [
+    "englishfolk"
+   ],
+   "scholarship": [
+    "Hutton 1996",
+    "Roud 2006"
+   ],
+   "id": "pe-well-dressing",
+   "name": "The dressing of the wells",
+   "forms": [
+    "well dressing; well flowering"
+   ],
+   "when": "Ascension Day at Tissington; through the summer in other villages",
+   "line": "In the villages of the Peak the wells are decked each year with pictures made of flower petals pressed into clay.",
+   "text": "A wooden frame is soaked in the pond for days and filled with wet clay. Into the clay the villagers press petals, moss, bark, berries and seeds, one by one, until a picture stands several feet high, most often a scene from the Bible. The frames are set up over the wells, and the clergy go from one to the next to bless the water. Tissington has five wells and holds that it began the custom, in thanks for water that stayed pure in the Black Death of 1349 or flowing in the drought of 1615. A visitor of 1758 saw the springs there adorned with garlands.",
+   "contested": "The records begin in the eighteenth century and the pictures of petals in the nineteenth. Many have seen in the custom a blessing of springs older than the Church, which forbade such honour again and again in the early Middle Ages. It cannot be traced back so far.",
+   "links": []
+  }
+ ]
+}

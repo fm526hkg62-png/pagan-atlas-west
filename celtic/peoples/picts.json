@@ -1,0 +1,306 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "picts",
+  "order": 17,
+  "name": "Picts",
+  "native": "Picti; Cruithni",
+  "family": "Celtic",
+  "branch": "Pictish",
+  "centre": {
+   "lat": 57.0,
+   "lon": -3.4
+  },
+  "years": [
+   297,
+   900
+  ],
+  "absences": {
+   "god": "No god of the Picts is named. Adomnán says that their druids boasted of their gods as stronger than the god of the Christians, and that a well was worshipped as a god.",
+   "festival": "No feast of the Picts has an entry of its own. See the other headings of this page.",
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as Fortriu, Cé and Circinn."
+  },
+  "forms": [
+   "Picti (Latin, from 297)",
+   "Cruithni (Irish)",
+   "Prydyn (Welsh)",
+   "Pehtas (English)"
+  ],
+  "span": "From their first naming in 297 to the union with the Gaels under the house of Cináed mac Ailpín about 843-900",
+  "lands": "Scotland north of the Forth, with Orkney, Shetland and the Western Isles north of Ardnamurchan.",
+  "summary": "The Picts were the peoples of northern Britain who had never been under Rome. A Roman orator first names them in 297. Their own records are a list of kings and some two hundred stones carved with a set of symbols that no one can now read. Their language was a sister of British. Bede says that when the kingship was in doubt they chose their king from the mother's line. Columba met their king Bridei near Inverness about 565 and contended there with the king's druid. Legend divided their country among seven sons of the first king, Cruithne, and each of those seven provinces has a page here.",
+  "witnesses": [
+   "The Latin Panegyric of 297; Ammianus Marcellinus XXVII.8.",
+   "Adomnán, Life of Columba I.33, I.37, II.11, 27, 32-35, 42.",
+   "Bede, Ecclesiastical History I.1, III.4, V.21.",
+   "The Pictish king list.",
+   "The symbol stones."
+  ],
+  "timeline": [
+   {
+    "when": "297",
+    "year": 297,
+    "text": "The Picts are first named."
+   },
+   {
+    "when": "367",
+    "year": 367,
+    "text": "Picts, Scots and Saxons attack Roman Britain together."
+   },
+   {
+    "when": "c. 565",
+    "year": 565,
+    "text": "Columba visits King Bridei son of Maelchon."
+   },
+   {
+    "when": "685",
+    "year": 685,
+    "text": "The Picts defeat the Northumbrians at Nechtansmere."
+   },
+   {
+    "when": "c. 710",
+    "year": 710,
+    "text": "King Nechtan adopts the Roman Easter."
+   },
+   {
+    "when": "839",
+    "year": 839,
+    "text": "The Pictish royal house falls in battle against the Vikings."
+   },
+   {
+    "when": "c. 900",
+    "year": 900,
+    "text": "The kingdom is called Alba."
+   }
+  ],
+  "territory": {
+   "around": 700,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "covers": [
+   "fortriu",
+   "ce",
+   "circinn",
+   "fib",
+   "fotla",
+   "cait",
+   "fidach",
+   "orcs"
+  ],
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    900
+   ],
+   "recorded": "5th-9th century",
+   "scholarship": [
+    "Henderson and Henderson 2004",
+    "Forsyth 1997",
+    "Fraser 2009",
+    "Woolf 2007"
+   ],
+   "id": "pi-symbols",
+   "name": "The symbols of the Picts",
+   "kind": "object",
+   "sources": [
+    "pictish: some 200 symbol stones",
+    "archaeology: silver chains and plaques"
+   ],
+   "line": "A fixed set of some forty signs cut on stones, silver and cave walls.",
+   "text": "Some two hundred stones in the north and east of Scotland carry symbols from a set of about forty. There are animals drawn with a sure curving line, the bull, boar, wolf, stag, eagle, goose, salmon and serpent, and a strange swimming creature with a long snout. There are objects, a mirror and comb, a cauldron, a hammer and anvil. And there are abstract signs: the crescent crossed by a bent rod like a broken arrow, the double disc with a Z-shaped rod, the notched rectangle. They come most often in pairs. The earliest are on rough boulders of the fifth and sixth centuries, and they continue beside the cross on Christian slabs. Most scholars now read the pairs as names. The beasts are those the peoples of the north held sacred.",
+   "contested": "The meaning of the symbols is unknown. They have been read as personal names, marks of lineage and rank, memorials of marriage alliances and signs of gods.",
+   "links": [
+    "ft-burghead",
+    "el-rhynie"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    900
+   ],
+   "recorded": "c. 390-829",
+   "scholarship": [
+    "Henderson and Henderson 2004",
+    "Forsyth 1997",
+    "Fraser 2009",
+    "Woolf 2007"
+   ],
+   "id": "pi-name",
+   "name": "The painted people",
+   "kind": "tale",
+   "sources": [
+    "bede: I.1",
+    "nennius: 12",
+    "ammianus: XXVII.8.5",
+    "lateauthors: Third Consulship of Honorius 54, The Gothic War 416-418, and Isidore, Etymologies XIX.23.7"
+   ],
+   "line": "Why the peoples of the north were called Picts, and what they called themselves.",
+   "text": "Picti is Latin for 'painted'. The poet Claudian speaks of 'the Pict whose name is no falsehood' and of soldiers who 'read the figures tattooed with iron on the dying Pict'. Isidore says they took their name from designs pricked into the skin with needles and the juice of plants. The Irish called them Cruithni and the Welsh Prydyn, both from Pritani, 'the people of the forms', the oldest name of all the inhabitants of Britain. What had been true of every Briton when Caesar came was still true of the free north four centuries later, and the animals of the symbol stones may be the forms they wore.",
+   "links": [
+    "bi-woad"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    700,
+    1000
+   ],
+   "recorded": "9th-10th century",
+   "scholarship": [
+    "Henderson and Henderson 2004",
+    "Forsyth 1997",
+    "Fraser 2009",
+    "Woolf 2007"
+   ],
+   "id": "pi-cruithne",
+   "name": "Cruithne and his seven sons",
+   "forms": [
+    "Cruithne",
+    "Fib",
+    "Fidach",
+    "Fotla",
+    "Fortrenn",
+    "Cait",
+    "Cé",
+    "Circinn"
+   ],
+   "kind": "tale",
+   "sources": [
+    "pictish: the Pictish king list (Poppleton manuscript, 14th century, from lists of the 9th-10th)",
+    "lebor: Bretnach (11th century)"
+   ],
+   "line": "The first king of the Picts divided the land among seven sons, whose names are its provinces.",
+   "text": "The list of the kings of the Picts opens with Cruithne son of Cinge, 'father of the Picts dwelling in this island', who reigned a hundred years. 'He had seven sons. These are their names: Fib, Fidach, Floclaid, Fortrenn, Got, Ce, Circinn.' An old verse says, 'Seven children of Cruithne divided Alba into seven divisions: Cait, Cé, Círig, a warlike clan, Fib, Fidach, Fotla, Fortrenn. And the name of each man is on his land.' Six of the seven can be placed: Fib is Fife, Fotla is in Atholl, Cait in Caithness, Cé in Aberdeenshire, Fortriu on the Moray Firth and Circinn in Angus and the Mearns. A people explained its provinces as brothers.",
+   "links": [
+    "ft-name"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    900
+   ],
+   "recorded": "5th-9th century",
+   "scholarship": [
+    "Henderson and Henderson 2004",
+    "Forsyth 1997",
+    "Fraser 2009",
+    "Woolf 2007"
+   ],
+   "id": "pi-mothers",
+   "name": "Kings by the mother's line",
+   "kind": "tale",
+   "sources": [
+    "bede: I.1"
+   ],
+   "line": "The Picts took wives from the Irish on condition that kingship should pass through women.",
+   "text": "Bede tells that the Picts came by sea from Scythia in a few longships and were sent on by the Irish to settle the north of Britain. 'As they had no wives, the Picts asked the Irish for some, and these consented on one condition: that when the matter came into doubt they should choose their king from the female royal line rather than the male. And this custom is known to be kept among the Picts to this day.' In the king list no king before the end of the eighth century is followed by his own son. Brothers succeed, and sons of fathers from outside. The right to rule ran through the mothers, as the Irish said the land itself was a woman who chose her king.",
+   "contested": "Some historians now doubt that Pictish succession was matrilineal and see in the list a rotation among several kindreds.",
+   "links": [
+    "ir-sovereignty"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    550,
+    600
+   ],
+   "recorded": "c. 700, of c. 565",
+   "sources": [
+    "adomnan: I.37, II.11, 32-34"
+   ],
+   "scholarship": [
+    "Sharpe 1995",
+    "Fraser 2009"
+   ],
+   "place": {
+    "name": "The fortress of King Bridei near the river Ness",
+    "lat": 57.477,
+    "lon": -4.225,
+    "exact": false
+   },
+   "id": "pi-broichan",
+   "name": "Broichan the druid",
+   "forms": [
+    "Broichan",
+    "magus"
+   ],
+   "line": "The king's foster father and druid, who raised wind and darkness against the saint.",
+   "text": "At the court of King Bridei Columba met the druid Broichan, who had reared the king. Broichan held an Irish slave girl and would not free her until an angel shattered the glass cup in his hand and he lay near death. He was healed by a white pebble from the river Ness that floated in the water he drank. Still he told the saint, 'You will not be able to sail, for I can make the wind contrary and bring down a dark mist.' On the day Loch Ness lay under a storm and a great mist, and Columba put out against the wind. Other druids tried to stop the monks from singing vespers outside the fortress. The king kept his druid at his side as counsellor, healer and master of the weather.",
+   "links": [
+    "ir-druids",
+    "bi-druids"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    550,
+    600
+   ],
+   "recorded": "c. 700, of c. 565",
+   "sources": [
+    "adomnan: II.11"
+   ],
+   "scholarship": [
+    "Sharpe 1995",
+    "Fraser 2009"
+   ],
+   "place": {
+    "name": "A well in the province of the Picts; the place is not known",
+    "lat": 57.35,
+    "lon": -4.45,
+    "exact": false
+   },
+   "id": "pi-well",
+   "name": "The well that was worshipped as a god",
+   "line": "A spring that struck with leprosy or blindness those who touched it, and was honoured out of fear.",
+   "text": "'While the blessed man was staying some days in the province of the Picts he heard of a well famous among that heathen people, which the foolish men, their senses blinded by the devil, worshipped as a god. Those who drank from it or washed their hands or feet in it on purpose were struck by the devil's art, God permitting, and went home leprous or half blind or weak or with some other infirmity.' The druids rejoiced when Columba went to it. He blessed the water, drank and washed, and from that day it healed. A spring with power to harm was honoured as a god, and the saint turned it into a holy well.",
+   "links": [
+    "ct-waters",
+    "rj-coventina"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    550,
+    600
+   ],
+   "recorded": "c. 700, of c. 565",
+   "sources": [
+    "adomnan: II.27"
+   ],
+   "scholarship": [
+    "Sharpe 1995",
+    "Fraser 2009"
+   ],
+   "place": {
+    "name": "The river Ness",
+    "lat": 57.455,
+    "lon": -4.25,
+    "exact": false
+   },
+   "id": "pi-beast",
+   "name": "The beast of the river Ness",
+   "kind": "tale",
+   "line": "A water beast that had killed a swimmer and was turned back by the saint's word.",
+   "text": "Columba came to the river Ness and found people burying a man whom a water beast had seized and savaged as he swam. He told one of his companions to swim across and fetch a boat. The beast, lying on the river bed, felt the water stir, rose and rushed at the swimmer with a great roar and open mouth. Columba raised his hand, made the sign of the cross and said, 'Go no further. Do not touch the man. Go back at once.' The beast fled 'as if pulled back with ropes'. The heathen who watched gave glory to the god of the Christians. Rivers and lochs of the Highlands kept their water horses and water bulls in story until modern times.",
+   "links": [
+    "so-each-uisge"
+   ],
+   "short": "River Ness"
+  }
+ ]
+}

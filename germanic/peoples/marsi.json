@@ -1,0 +1,185 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "marsi",
+  "order": 28,
+  "name": "Marsi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Weser-Rhine Germanic",
+  "centre": {
+   "lat": 51.45,
+   "lon": 7.9
+  },
+  "years": [
+   -20,
+   100
+  ],
+  "forms": [
+   "Marsi (Strabo, Tacitus)"
+  ],
+  "span": "From the time of Augustus to the wars of Germanicus",
+  "lands": "Between the upper Ruhr and the Lippe, inland from the Rhine.",
+  "summary": "The Marsi are named in the old songs as one of the true and ancient peoples sprung from the god. They withdrew from the Rhine into the interior to escape Rome, and they held one of the lost eagles of Varus. In the autumn of 14 CE Germanicus fell on them on the night of a festival, when they lay drunk and unguarded, and levelled their most famous holy place, which they called the temple of Tamfana. It is one of the few Germanic sanctuaries of the first century that are called by name.",
+  "witnesses": [
+   "Tacitus, Germania 2; Annals I.50-51, 56; II.25.",
+   "Strabo VII.1.3."
+  ],
+  "timeline": [
+   {
+    "when": "14 CE",
+    "year": 14,
+    "text": "Germanicus attacks the Marsi at their autumn feast and destroys the temple of Tamfana."
+   },
+   {
+    "when": "16",
+    "year": 16,
+    "text": "Their chief Mallovendus betrays the hiding place of the eagle."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.93,
+      51.76
+     ],
+     [
+      8.2,
+      51.51
+     ],
+     [
+      8.27,
+      51.27
+     ],
+     [
+      7.97,
+      50.91
+     ],
+     [
+      7.63,
+      51.23
+     ],
+     [
+      7.75,
+      51.63
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "rite": "No rite of the Marsi is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Marsi pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    -20,
+    100
+   ],
+   "recorded": "c. 115 CE",
+   "sources": [
+    "tacitusann I.51"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956",
+    "Rives 1999"
+   ],
+   "id": "mr-tamfana-dea",
+   "name": "Tamfana",
+   "forms": [
+    "Tamfana, Tanfana (Tacitus)"
+   ],
+   "line": "The goddess of the chief sanctuary of the Marsi, perhaps honoured with a feast in autumn.",
+   "text": "Tacitus gives only the name, in the phrase 'what they called the temple of Tamfana'. Her temple was famous among several tribes. On the night Germanicus struck, the Marsi were keeping a feast. It fell late in the year, after the harvest, for he marched when the legions' summer was over and the nights were bright with stars. If that feast was hers, at the season when cattle are slaughtered and stores are full, she was a giver of plenty. Her name has been explained from a word for a meal or offering, as in the Old Norse tafn, and from a word for fullness.",
+   "links": [
+    "mr-tamfana",
+    "mr-feast",
+    "nt-nerthus"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -20,
+    14
+   ],
+   "recorded": "c. 115 CE",
+   "sources": [
+    "tacitusann I.50-51"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Rives 1999"
+   ],
+   "id": "mr-tamfana",
+   "name": "The temple of Tamfana",
+   "forms": [
+    "templum quod Tamfanae vocabant (Tacitus)"
+   ],
+   "line": "The most renowned holy place of the tribes between Rhine and Weser, levelled to the ground by Germanicus in 14 CE.",
+   "text": "Germanicus divided his army into four columns and wasted fifty miles of country with fire and sword. 'Neither sex nor age found pity. Things profane and sacred alike, and the temple most famous among those peoples, which they called Tamfana's, were levelled to the ground.' Tacitus uses the word templum, which may mean a building or simply a hallowed precinct. The Bructeri, Tubantes and Usipetes rose at once to avenge it, which shows that the place was holy to more peoples than the Marsi. Its site is unknown.",
+   "quotes": [
+    {
+     "src": "tacitusann",
+     "at": "I.51",
+     "lang": "Latin",
+     "orig": "profana simul et sacra et celeberrimum illis gentibus templum quod Tamfanae vocabant solo aequantur",
+     "en": "things profane and sacred alike, and the temple most renowned among those peoples, which they called Tamfana's, are levelled to the ground",
+     "checked": false
+    }
+   ],
+   "place": {
+    "name": "Between the Lippe and the Ruhr; the spot is not known",
+    "lat": 51.4,
+    "lon": 7.6,
+    "exact": false
+   },
+   "links": [
+    "mr-tamfana-dea",
+    "mr-feast"
+   ]
+  },
+  {
+   "cat": "festival",
+   "years": [
+    -20,
+    14
+   ],
+   "recorded": "c. 115 CE",
+   "sources": [
+    "tacitusann I.50"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Rives 1999"
+   ],
+   "place": {
+    "name": "The land of the Marsi",
+    "lat": 51.45,
+    "lon": 7.9,
+    "exact": false
+   },
+   "id": "mr-feast",
+   "name": "The autumn feast of the Marsi",
+   "forms": [
+    "festa nox, sollemnibus epulis ludicra ('a festal night, merry with solemn banquets')"
+   ],
+   "line": "A night of feasting and games in autumn, kept without guards as in deep peace.",
+   "when": "Autumn, about the end of September or October",
+   "text": "The scouts of Germanicus reported that the coming night was a feast among the Germans, kept with solemn banquets and play. The Romans found them stretched on their beds and round the tables, with no watch set, 'and it was not so much peace as the slack and careless ease of men drunk'. The feast may have belonged to the goddess of the great sanctuary, which stood in the same country. Tacitus does not join the two. It is one of the oldest witnesses to the autumn feast of the Germanic year, which the northern peoples called the winter nights and the English kept as the 'blood month' of slaughter and offering.",
+   "links": [
+    "mr-tamfana-dea",
+    "mr-tamfana",
+    "ao-months"
+   ]
+  }
+ ]
+}

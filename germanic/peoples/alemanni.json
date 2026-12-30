@@ -1,0 +1,463 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "alemanni",
+  "order": 91,
+  "name": "Alemanni",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Elbe Germanic",
+  "centre": {
+   "lat": 48.3,
+   "lon": 8.9
+  },
+  "years": [
+   289,
+   1950
+  ],
+  "forms": [
+   "Alamanni, Alemanni (from 289)",
+   "Suebi, Suavi (their other name; hence Schwaben, Swabia)"
+  ],
+  "span": "From their first sure mention in 289 to the folk record of the nineteenth and twentieth centuries",
+  "lands": "The land between the upper Rhine, Lake Constance and the Lech, and from the fifth century Alsace and northern Switzerland.",
+  "summary": "The Alemanni, 'all the men', formed in the third century from Suebic war bands who took the Roman land between Rhine and Danube. The Greek historian Agathias wrote about 570 that they honour certain trees, the streams of rivers, hills and ravines, and offer horses and cattle to them by cutting off their heads. In 610 the Irish monks Columbanus and Gallus found them at Bregenz gathered round a great vat of beer for Woden, and the Lives of Gallus tell of three gilded images in a chapel there. Their own runic writing names Wodan and Wigiþonar on a brooch from Nordendorf. A gloss calls them Cyuuari, which is read as the people of Ziu, and to this day they call Tuesday Zischtig, Ziu's day. The Swabian and Alemannic carnival, with its wooden masks, is the best known custom of the country.",
+  "witnesses": [
+   "Agathias, Histories I.7 (c. 570); Ammianus Marcellinus XIV.10, XVI.12.",
+   "Jonas of Bobbio, Life of Columbanus I.27 (c. 640); the Lives of Gallus.",
+   "Runic inscriptions of the sixth and seventh centuries; Pactus and Lex Alamannorum.",
+   "The German collectors of the nineteenth century."
+  ],
+  "timeline": [
+   {
+    "when": "289",
+    "year": 289,
+    "text": "The Alemanni are first named."
+   },
+   {
+    "when": "357",
+    "year": 357,
+    "text": "Julian defeats seven kings at Strasbourg."
+   },
+   {
+    "when": "c. 506",
+    "year": 506,
+    "text": "The Franks subdue the Alemanni."
+   },
+   {
+    "when": "610",
+    "year": 610,
+    "text": "Columbanus and Gallus preach at Tuggen and Bregenz."
+   }
+  ],
+  "absences": {
+   "lore": "The tales and pictures of the world that are recorded stand on the page of the Juthungi, one of the peoples beneath this one."
+  },
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      8.93,
+      47.4
+     ],
+     [
+      8.67,
+      47.74
+     ],
+     [
+      8.37,
+      47.78
+     ],
+     [
+      8.01,
+      47.63
+     ],
+     [
+      7.6,
+      47.87
+     ],
+     [
+      7.66,
+      48.24
+     ],
+     [
+      8.02,
+      48.39
+     ],
+     [
+      7.91,
+      49.04
+     ],
+     [
+      8.13,
+      49.11
+     ],
+     [
+      8.66,
+      48.95
+     ],
+     [
+      9.49,
+      48.95
+     ],
+     [
+      9.86,
+      49.32
+     ],
+     [
+      10.46,
+      49.47
+     ],
+     [
+      11.06,
+      48.57
+     ],
+     [
+      11.08,
+      48.07
+     ],
+     [
+      10.67,
+      47.59
+     ],
+     [
+      10.03,
+      47.1
+     ],
+     [
+      9.69,
+      47.19
+     ],
+     [
+      9.43,
+      47.63
+     ]
+    ]
+   ]
+  },
+  "covers": [
+   "juthungi",
+   "bucinobantes",
+   "lentienses",
+   "brisgavi",
+   "raetovarii"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    250,
+    750
+   ],
+   "recorded": "6th-9th century",
+   "sources": [
+    "runic",
+    "ohg"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Düwel 2008",
+    "de Vries 1956"
+   ],
+   "id": "al-ziu",
+   "name": "Ziu",
+   "forms": [
+    "Ziu, Zio (Old High German)",
+    "Cyuuari ('Ziu's people', a gloss on the Swabians)",
+    "Ciesburc (a gloss for Augsburg); Zischtig, Zistig (Tuesday)"
+   ],
+   "line": "The old sky god, lord of war and the assembly, whom the Swabians honoured above others.",
+   "text": "A Wessobrunn manuscript of the ninth century explains the Swabians as Cyuuari, worshippers or men of Ziu, and another gloss names Augsburg Ciesburc, his town. He is Tiu, the god the Romans called Mars, and the Semnones' Ruler of All. The Alemanni were Suebi who had come from the Elbe, and they brought the high god of the Semnones' grove with them. The Alemannic dialects alone kept his name for the third day of the week, Zischtig, where their Bavarian neighbours say Ertag.",
+   "contested": "The gloss Cyuuari has also been read as a miscopying of Raetiuuari, 'dwellers in Raetia'. The weekday name and the Suebic descent of the Alemanni support the reading 'people of Ziu'.",
+   "links": [
+    "gm-tiu",
+    "ee-regnator",
+    "bd-ertag",
+    "gm-week"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    250,
+    750
+   ],
+   "recorded": "c. 640",
+   "sources": [
+    "vitae Jonas's Life of Columbanus I.27"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Düwel 2008",
+    "de Vries 1956"
+   ],
+   "id": "al-woden-beer",
+   "name": "Wodan and the vat of beer",
+   "forms": [
+    "Vodano, quem Mercurium vocant alii (Jonas)"
+   ],
+   "line": "Columbanus came on a crowd sitting round a great vessel of beer that they meant to offer to Wodan.",
+   "text": "Jonas of Bobbio tells it of the country of the Suebi. The saint found people about to make a heathen offering. They had set in their midst a large vessel that they call a cupa, holding about twenty measures, filled with beer. He asked what they meant to do with it. 'They said they wished to sacrifice to their god Wodan, whom others call Mercury.' He breathed on the vat, and it burst with a crack and the beer ran out. It is the plainest account of the form of the offering. The drink was brewed in common and hallowed to the god, and the people drank it together in his honour, as the northerners drank the toast of Odin at their feasts.",
+   "quotes": [
+    {
+     "src": "vitae",
+     "at": "Jonas, Vita Columbani I.27",
+     "lang": "Latin",
+     "orig": "Illi aiunt se Deo suo Vodano nomine, quem Mercurium, ut alii aiunt, autumant, velle litare",
+     "en": "They say that they wish to make offering to their god, Wodan by name, whom, as others say, they hold to be Mercury",
+     "checked": false
+    }
+   ],
+   "links": [
+    "gm-wodan",
+    "al-bregenz",
+    "gm-yule"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    550,
+    650
+   ],
+   "recorded": "found 1843",
+   "sources": [
+    "runic: Nordendorf I"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Düwel 2008",
+    "de Vries 1956"
+   ],
+   "id": "al-nordendorf",
+   "name": "The gods of the Nordendorf brooch",
+   "forms": [
+    "logaþore wodan wigiþonar (the runes)"
+   ],
+   "line": "A silver brooch from a woman's grave names Wodan and Wigiþonar, 'battle Thor' or 'hallowing Thor', with a third name, Logaþore.",
+   "text": "The brooch was found in 1843 in a cemetery of the sixth and seventh centuries at Nordendorf north of Augsburg. On the back of the head plate three lines of runes read logaþore, wodan, wigiþonar, and beside them, in another hand, a man's and a woman's names with the word for a gift or a wish. It is the only place where the two great gods are written together in the runes of the southern Germans. Wigiþonar joins Thor's name to the word for battle or to that for hallowing, as Danish rune stones ask Thor to hallow the runes.",
+   "contested": "Logaþore has been read as a third god, compared with the northern Lodur or Loki, making a triad. Others read it as 'deceivers' or 'sorcerers' and take the line as a Christian rejection of the two gods. The first reading suits a gift given for luck.",
+   "place": {
+    "name": "Nordendorf",
+    "lat": 48.6,
+    "lon": 10.83,
+    "exact": false
+   },
+   "links": [
+    "gm-wodan",
+    "gm-donar",
+    "gm-runes",
+    "al-pforzen"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    250,
+    750
+   ],
+   "recorded": "7th-9th century",
+   "sources": [
+    "vitae Gallus"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Flint 1991"
+   ],
+   "id": "al-bregenz",
+   "name": "The three images at Bregenz",
+   "forms": [
+    "Brigantium; the church of Saint Aurelia"
+   ],
+   "line": "In a ruined church by Lake Constance three images of gilded bronze were fixed to the wall, and the people offered to them as the old gods and guardians of the place.",
+   "text": "The Lives of Gallus tell that Columbanus and his monks came in 610 to Bregenz, a Roman town in ruins. In the chapel of Saint Aurelia they found three bronze images, gilded, fastened to the wall. The people worshipped them and said, 'These are the old gods and the ancient guardians of this place, by whose help we and ours have lasted to this day.' At the feast of the temple a great crowd came. Gallus, who knew the speech of the country, preached to them, then took the images, broke them on the stones and threw them into the lake. Some were converted, and others complained to the duke that the strangers were spoiling the hunting. By night Gallus heard the spirit of the mountain call to the spirit of the lake to rise and help him drive the strangers out.",
+   "place": {
+    "name": "Bregenz, the upper town",
+    "lat": 47.503,
+    "lon": 9.749,
+    "exact": false
+   },
+   "links": [
+    "al-woden-beer",
+    "ww-tuggen",
+    "gm-mothers"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    250,
+    750
+   ],
+   "recorded": "excavated 1967-1984",
+   "sources": [
+    "archaeology: Runder Berg"
+   ],
+   "scholarship": [
+    "Christlein 1978"
+   ],
+   "id": "al-runder-berg",
+   "name": "The Runder Berg",
+   "forms": [
+    "Runder Berg bei Urach"
+   ],
+   "line": "A steep hill fort of Alemannic chiefs of the fourth and fifth centuries, the best explored seat of their lords, with hoards of weapons and tools left in the ground.",
+   "text": "The round hill above the Erms valley carried the hall and workshops of a ruling family from about 300 to about 500. Smiths, bronze casters and glass workers served it. Among the finds are hoards placed in pits on the plateau and the slope, sets of tools, weapons and fittings laid down together and left. The excavators took them for goods hidden in a time of danger and never fetched again, and some have asked whether a few were gifts to the powers under the ground. The fort was destroyed about the time the Franks broke the Alemannic kings.",
+   "place": {
+    "name": "Runder Berg, Bad Urach",
+    "lat": 48.497,
+    "lon": 9.37,
+    "exact": true
+   },
+   "links": [
+    "gm-groves"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    250,
+    750
+   ],
+   "recorded": "c. 570",
+   "sources": [
+    "agathias I.7"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "Flint 1991"
+   ],
+   "place": {
+    "name": "Alemannia between Rhine and Lech",
+    "lat": 48.2,
+    "lon": 9.0,
+    "exact": false
+   },
+   "id": "al-agathias",
+   "name": "The worship of trees, rivers and hills",
+   "forms": [
+    "dendra te gar tina hilaskontai kai rheithra potamon kai lophous kai pharangas (Agathias)"
+   ],
+   "line": "The Alemanni honoured trees, running water, hills and gorges, and offered horses and cattle by cutting off their heads.",
+   "text": "Agathias writes of the Alemanni in the army that invaded Italy in 553. 'They propitiate certain trees and the streams of rivers and hills and ravines, and to these, as if doing holy deeds, they sacrifice horses and cattle and countless other animals by cutting off their heads.' He adds that contact with the Franks is drawing the wiser among them away from it. Their soothsayers forbade their leader to give battle on a certain day. The heads of horses, set on poles or laid in pits, are found at their settlements, and the Life of Gallus tells of the spirits of mountain and lake.",
+   "quotes": [
+    {
+     "src": "agathias",
+     "at": "I.7",
+     "lang": "Greek",
+     "orig": "δένδρα τε γάρ τινα ἱλάσκονται καὶ ῥεῖθρα ποταμῶν καὶ λόφους καὶ φάραγγας, καὶ τούτοις ὥσπερ ὅσια δρῶντες ἵππους τε καὶ βόας καὶ ἄλλα ἄττα μυρία καρατομοῦντες ἐπιθειάζουσιν",
+     "en": "for they propitiate certain trees and streams of rivers and hills and ravines, and to these, as though doing holy things, they offer horses and cattle and countless other creatures, cutting off their heads",
+     "checked": false
+    }
+   ],
+   "links": [
+    "gm-groves",
+    "gm-horse-omens",
+    "al-bregenz"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    250,
+    750
+   ],
+   "recorded": "found 1992",
+   "sources": [
+    "runic: Pforzen buckle"
+   ],
+   "scholarship": [
+    "Düwel 2008"
+   ],
+   "place": {
+    "name": "Pforzen",
+    "lat": 47.93,
+    "lon": 10.61,
+    "exact": false
+   },
+   "id": "al-pforzen",
+   "name": "The runes of Pforzen",
+   "forms": [
+    "aigil andi aïlrun ltahu gasokun (the buckle)"
+   ],
+   "line": "A silver belt buckle of the sixth century carries a line of verse about Aigil and Ailrun, the archer and his wife of the old hero tale.",
+   "text": "The buckle lay in a warrior's grave at Pforzen in the Allgäu, found in 1992. Its runes form an alliterating long line, the oldest in any German dialect. 'Aigil and Ailrun fought at the Ilz', or 'condemned the stag', as others read it. Egil is the master archer, brother of Wayland the smith, and Ölrun is his swan-maiden wife in the northern poem of Wayland. The English whalebone casket shows the same archer defending his house. A man of the Alemanni wore a line of their story on his belt, perhaps as a charm for the fight. An ivory ring from the same cemetery has runes too.",
+   "links": [
+    "gm-runes",
+    "al-nordendorf",
+    "ao-weland"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    720
+   ],
+   "recorded": "excavated 19th-20th century",
+   "sources": [
+    "archaeology: Oberflacht, Lauchheim, Niederstotzingen"
+   ],
+   "scholarship": [
+    "Christlein 1978"
+   ],
+   "place": {
+    "name": "Oberflacht",
+    "lat": 48.02,
+    "lon": 8.73,
+    "exact": false
+   },
+   "id": "al-gold-crosses",
+   "name": "Gold-leaf crosses and the amulets of the dead",
+   "forms": [
+    "Goldblattkreuze"
+   ],
+   "line": "In the seventh century the Alemanni sewed crosses of thin gold on the shroud, and laid them in graves beside bear's teeth, cowries and rune-cut brooches.",
+   "text": "The row-grave cemeteries of the Alemanni hold the dead in their best clothes with weapons or jewellery, food and drink. From about 600 small crosses cut from gold foil lie on the face or breast, made only for burial. The same graves hold pierced teeth of bear and boar, eagle claws, crystal balls in silver slings, capsules with herbs and seashells from the Red Sea. On some brooches women had wishes cut in runes. At Oberflacht, where wet ground kept the wood, the dead lay in oak trunks carved along the lid with a two-headed serpent, with candlesticks, a lyre and hazel rods. The new sign was added to the old protections.",
+   "links": [
+    "gm-burial",
+    "gm-runes"
+   ],
+   "short": "Gold-leaf crosses"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1200,
+    1950
+   ],
+   "recorded": "from the 15th century",
+   "sources": [
+    "germanfolk"
+   ],
+   "scholarship": [
+    "Mezger 1991",
+    "Grimm 1835"
+   ],
+   "id": "al-fasnet",
+   "name": "The Swabian and Alemannic Fasnet",
+   "forms": [
+    "Fasnet, Fasnacht; Narrensprung ('the fools' leap'); Schemen, Larven (the wooden masks)"
+   ],
+   "line": "Before Lent the towns of the Black Forest and upper Neckar fill with leaping figures in carved wooden masks, wild men and bell-hung fools.",
+   "when": "From the Thursday before Ash Wednesday to Shrove Tuesday; at Basel in the week after",
+   "text": "At Rottweil the fools come through the Black Gate at eight on Monday morning and leap through the town to the sound of the bells they carry. Each town has its own fixed figures, handed down in the families, with limewood masks, some smooth and smiling, some toothed and hairy. Straw bears, wild men in moss or fir cones and white fools with whips go round. They crack whips, rattle, scold the townspeople for the year's follies and throw nuts and sausages. On the Sunday after, the Funkensonntag, the fire is lit and burning discs are struck into the dark. The feast is recorded from the late Middle Ages as the last revel before the fast, and its wooden masks from the seventeenth and eighteenth centuries. The witches with brooms who now run in most towns are young. The first was made at Offenburg in 1933.",
+   "place": {
+    "name": "Rottweil",
+    "lat": 48.168,
+    "lon": 8.628,
+    "exact": false
+   },
+   "links": [
+    "ga-fastnacht",
+    "ga-spark-sunday",
+    "bd-perchten-run"
+   ],
+   "contested": "Writers of the nineteenth and early twentieth centuries saw in the masks a heathen driving out of winter. Werner Mezger and others have shown that the feast grew from the Church's own year, as the fools' time before Lent. The discs of fire on the Sunday after are recorded far earlier, at Lorsch in 1090."
+  }
+ ]
+}

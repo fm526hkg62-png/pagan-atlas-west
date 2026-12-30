@@ -1,0 +1,127 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "rhos",
+  "order": 283,
+  "name": "Rhos",
+  "native": "Rhos",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 53.27,
+   "lon": -3.72
+  },
+  "years": [
+   450,
+   1300
+  ],
+  "absences": {
+   "site": "Ffynnon Elian, the cursing well, is told under Mysteries and Rites.",
+   "god": "No god or spirit of Rhos has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Welsh.",
+   "festival": "No feast of Rhos has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Welsh.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Welsh."
+  },
+  "forms": [
+   "Rhos",
+   "Dineirth (its fort)"
+  ],
+  "span": "From the fifth century to the thirteenth",
+  "lands": "The coast between the Conwy and the Clwyd.",
+  "summary": "Rhos was a small kingdom of north Wales, later a part of Gwynedd. Its king Cynlas is the Cuneglasus whom Gildas calls 'tawny butcher' and 'driver of the chariot of the Bear's Stronghold'. In it lies Ffynnon Elian, the cursing well.",
+  "witnesses": [
+   "Gildas, The Ruin of Britain 32.",
+   "The Harleian genealogies."
+  ],
+  "timeline": [
+   {
+    "when": "c. 540",
+    "year": 540,
+    "text": "Gildas rebukes Cynlas of Rhos."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.76,
+      53.05
+     ],
+     [
+      -3.8,
+      53.06
+     ],
+     [
+      -3.97,
+      53.26
+     ],
+     [
+      -3.83,
+      53.29
+     ],
+     [
+      -3.88,
+      53.34
+     ],
+     [
+      -3.77,
+      53.32
+     ],
+     [
+      -3.72,
+      53.29
+     ],
+     [
+      -3.63,
+      53.29
+     ],
+     [
+      -3.65,
+      53.17
+     ],
+     [
+      -3.65,
+      53.1
+     ],
+     [
+      -3.68,
+      53.07
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    500,
+    1830
+   ],
+   "recorded": "18th-19th century",
+   "sources": [
+    "welshfolk"
+   ],
+   "scholarship": [
+    "Jones 1954",
+    "Owen 1959"
+   ],
+   "place": {
+    "name": "Ffynnon Elian at Llanelian-yn-Rhos",
+    "lat": 53.283,
+    "lon": -3.708,
+    "exact": true
+   },
+   "id": "hg-elian",
+   "name": "Ffynnon Elian, the cursing well",
+   "short": "Ffynnon Elian",
+   "line": "A well where a name was put in the water to bring harm.",
+   "text": "Ffynnon Elian sprang up where the saint prayed for water. In the eighteenth century it became the most feared well in Wales. To curse an enemy one paid the keeper, who wrote the name in a book, scratched the initials on a slate and dropped it in the water with a pin. To be 'put in the well' made people ill with fear, and they paid again to have their names drawn out. The last keeper was sent to prison in 1831.",
+   "links": [
+    "wh-wells"
+   ]
+  }
+ ]
+}

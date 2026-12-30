@@ -1,0 +1,117 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "meirionnydd",
+  "order": 284,
+  "name": "Meirionnydd",
+  "native": "Meirionnydd",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 52.7,
+   "lon": -3.95
+  },
+  "years": [
+   450,
+   1300
+  ],
+  "absences": {
+   "lore": "The chair of the giant Idris is told at the head of this page.",
+   "god": "No god or spirit peculiar to Meirionnydd is told here. The gods of their kin are told on the page of the Welsh.",
+   "festival": "No feast peculiar to Meirionnydd is told here. The year of their kin is told on the page of the Welsh.",
+   "site": "No holy place in the land of Meirionnydd is told here.",
+   "rite": "No rite peculiar to Meirionnydd is told here. The rites of their kin are told on the page of the Welsh."
+  },
+  "forms": [
+   "Meirionnydd"
+  ],
+  "span": "From the fifth century to the thirteenth",
+  "lands": "The coast and mountains between the Mawddach and the Dyfi, under Cader Idris.",
+  "summary": "Meirionnydd was a small kingdom named for Meirion, grandson of Cunedda. Above it stands Cader Idris, the chair of the giant Idris, where one who sleeps the night wakes a poet or a madman. North of the Mawddach, in Ardudwy, which was joined to it only after 1283, lay Mur Castell, the court of Lleu in the Fourth Branch.",
+  "witnesses": [
+   "The Harleian genealogies.",
+   "The Fourth Branch of the Mabinogi."
+  ],
+  "timeline": [
+   {
+    "when": "c. 450",
+    "year": 450,
+    "text": "Meirion receives his land in the legend."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.87,
+      52.58
+     ],
+     [
+      -4.07,
+      52.59
+     ],
+     [
+      -4.08,
+      52.6
+     ],
+     [
+      -4.12,
+      52.62
+     ],
+     [
+      -4.06,
+      52.7
+     ],
+     [
+      -3.99,
+      52.73
+     ],
+     [
+      -4.05,
+      52.72
+     ],
+     [
+      -4.08,
+      52.75
+     ],
+     [
+      -4.0,
+      52.82
+     ],
+     [
+      -3.99,
+      52.83
+     ],
+     [
+      -3.98,
+      52.82
+     ],
+     [
+      -3.92,
+      52.73
+     ],
+     [
+      -3.82,
+      52.67
+     ],
+     [
+      -3.82,
+      52.66
+     ],
+     [
+      -3.83,
+      52.61
+     ],
+     [
+      -3.84,
+      52.6
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

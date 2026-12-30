@@ -1,0 +1,634 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "ubii",
+  "order": 11,
+  "name": "Ubii",
+  "native": "",
+  "family": "Germanic",
+  "branch": "Weser-Rhine Germanic",
+  "centre": {
+   "lat": 50.85,
+   "lon": 6.75
+  },
+  "years": [
+   -60,
+   450
+  ],
+  "forms": [
+   "Ubii (Caesar, Tacitus)",
+   "Agrippinenses (their name after 50 CE, from the colony of Cologne)"
+  ],
+  "span": "From Caesar's first meeting with them in 55 BCE to the Frankish capture of Cologne in the fifth century",
+  "lands": "First the right bank of the Rhine between the Lahn and the Sieg. From about 19 BCE the left bank from the Ahr to the Erft and beyond, round Cologne, Bonn and the northern Eifel.",
+  "summary": "The Ubii were the first Germanic people to become friends of Rome. Agrippa brought them over the Rhine, and their town, with the altar where the tribes of Germany were to honour Rome and Augustus, became Cologne. Yet the stones they set up show how firmly they held to powers of their own. In the fields and villages round Bonn, Zülpich and Jülich stand the altars of the Matrons, three seated women with fruit in their laps, each group named for a clan or a place in the people's own tongue. About five hundred and fifty such stones come from their land, more than from all the rest of the Roman world. The Ubii are the people among whom the Mothers of the Germanic peoples can be seen face to face.",
+  "witnesses": [
+   "Julius Caesar, Gallic War IV.3, 16; VI.9-10 (c. 51 BCE).",
+   "Tacitus, Germania 28; Annals I.39, 57; Histories IV.28, 63-65.",
+   "About 550 votive altars of the Matrons from the Rhineland (c. 70-260 CE).",
+   "Excavations at Bonn Minster (1928-1930), Pesch (1913-1918), Nettersheim (1909, 1976) and Morken-Harff (1958)."
+  ],
+  "timeline": [
+   {
+    "when": "55 BCE",
+    "year": -55,
+    "text": "The Ubii ask Caesar for help against the Suebi."
+   },
+   {
+    "when": "c. 19 BCE",
+    "year": -19,
+    "text": "Agrippa settles them on the left bank of the Rhine."
+   },
+   {
+    "when": "9 CE",
+    "year": 9,
+    "text": "Segimundus of the Cherusci, priest at the Altar of the Ubii, tears off his fillets and joins Arminius."
+   },
+   {
+    "when": "50",
+    "year": 50,
+    "text": "Their town becomes the colony of Agrippina."
+   },
+   {
+    "when": "164",
+    "year": 164,
+    "text": "The oldest dated altar of the Aufanian Matrons is set up at Bonn."
+   },
+   {
+    "when": "c. 260",
+    "year": 260,
+    "text": "The dedications to the Matrons cease."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      7.23,
+      50.54
+     ],
+     [
+      6.99,
+      50.44
+     ],
+     [
+      6.24,
+      50.33
+     ],
+     [
+      6.4,
+      50.97
+     ],
+     [
+      6.38,
+      51.11
+     ],
+     [
+      6.42,
+      51.22
+     ],
+     [
+      6.56,
+      51.33
+     ],
+     [
+      6.69,
+      51.33
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Ubii is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Ubii pictured the world has come down. What their kin told is on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    70,
+    300
+   ],
+   "recorded": "c. 70-260 CE",
+   "sources": [
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998",
+    "Shaw 2011",
+    "Simek 1993"
+   ],
+   "id": "ub-aufaniae",
+   "name": "The Aufanian Matrons",
+   "forms": [
+    "Matronae Aufaniae",
+    "Aufaniae domesticae ('of the home')"
+   ],
+   "line": "The best known of the Rhineland Mothers, three ladies honoured at Bonn and in the Eifel by officers, councillors and their wives.",
+   "text": "Some ninety stones name the Aufaniae. The finest were found in 1928 under Bonn Minster, where they had been built into a late Roman chapel. The altar of Quintus Vettius Severus, treasurer of Cologne, dated to the year 164, shows the three seated in a shrine under a shell. The outer two wear the great round bonnet of the married women of the Ubii, and the middle one is a girl with loose hair held by a band. All three hold baskets of fruit. On the sides and back are a tree with a snake wound round it, a nest of birds, a goat, and servants bringing a pig, a bowl of fruit and incense. The legate of the First Legion, the wife of a governor and plain soldiers all paid their vows to them 'willingly and deservedly'. Their second home was the hill shrine of Nettersheim in the Eifel. The name is taken to mean 'the generous ancestresses' or to come from a word for a remote fen.",
+   "links": [
+    "gm-mothers",
+    "ub-matronae-bonn",
+    "ub-nettersheim",
+    "ub-vacallinehae",
+    "ub-curia"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    70,
+    300
+   ],
+   "recorded": "c. 70-260 CE",
+   "sources": [
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998",
+    "Shaw 2011",
+    "Simek 1993"
+   ],
+   "id": "ub-vacallinehae",
+   "name": "The Vacallinehan Matrons",
+   "forms": [
+    "Matronae Vacallinehae, Vacalinehae, Vocallinehae"
+   ],
+   "line": "The Mothers of a clan of the northern Eifel, whose woodland temple at Pesch received hundreds of altars.",
+   "text": "More than a hundred and sixty altars to the Vacallinehae, whole or in pieces, were found at one place, the temple precinct in the forest near Pesch. Many were given by soldiers of the Thirtieth Legion from Xanten, who must have been sons of the district. The ending of the name, -nehae, is the mark of the Germanic matron names, and the stem has been set beside the river Waal, Vacalus in Tacitus, or a clan called the Vacalli. One stone shows a single Mother with a loaf in her hand, and loaves appear on others, so that bread was their particular gift.",
+   "links": [
+    "gm-mothers",
+    "ub-pesch",
+    "ub-aufaniae"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    70,
+    300
+   ],
+   "recorded": "c. 70-260 CE",
+   "sources": [
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998",
+    "Shaw 2011",
+    "Simek 1993"
+   ],
+   "id": "ub-austriahenae",
+   "name": "The Austriahenan Matrons",
+   "forms": [
+    "Matronae Austriahenae, Austriatium"
+   ],
+   "line": "The Mothers of the Austriates, a kindred on the Erft, known from one great find.",
+   "text": "In 1958, before an opencast mine swallowed the village of Morken-Harff, over three hundred broken altars and stones were dug from the fill of a late Roman fort ditch. Nearly all were given to the Matronae Austriahenae. The name holds the word for east and dawn, the same that stands in the name of the goddess Eostre of the English and in Austria. The givers were people of the district, among them a decurion of Cologne. The stones had stood in a shrine nearby that was pulled down in the fourth century.",
+   "links": [
+    "gm-mothers",
+    "ub-morken",
+    "ao-eostre"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    70,
+    300
+   ],
+   "recorded": "c. 70-260 CE",
+   "sources": [
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998",
+    "Shaw 2011",
+    "Simek 1993"
+   ],
+   "id": "ub-gabiae",
+   "name": "The Gabiae and the givers of all",
+   "forms": [
+    "Matronae Gabiae; Iunones Gabiae",
+    "Matronae Alagabiae ('the all-givers')",
+    "Dea Garmangabis (at Lanchester in Britain)"
+   ],
+   "line": "Mothers whose name is simply the Germanic word for giving.",
+   "text": "A group of altars from Rövenich near Zülpich and from Cologne and Bonn name the Gabiae, sometimes as Matrons and sometimes as Junos, the Roman word for the guardian spirits of women. Gabiae means 'the givers'. A stone from Bürgel on the Rhine calls them Alagabiae, the givers of all, with the same prefix as in the Old English word for 'all'. Suebic soldiers serving at Lanchester on the northern frontier of Britain honoured a goddess Garmangabis, 'the ready giver'. The north kept the same thought in the name of Gefjon and in Gefn, a name of Freyja.",
+   "links": [
+    "gm-mothers",
+    "ub-aufaniae",
+    "uu-suebae"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    70,
+    300
+   ],
+   "recorded": "c. 70-260 CE",
+   "sources": [
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998",
+    "Shaw 2011",
+    "Simek 1993"
+   ],
+   "id": "ub-hamavehae",
+   "name": "The other named Mothers of the Ubian land",
+   "forms": [
+    "Matronae Vesuniahenae, Veteranehae, Etrahenae, Gesahenae, Fachinehae, Albiahenae, Saitchamiae, Octocannae, Mahlinehae, Rumanehae, Textumeihae"
+   ],
+   "line": "Some seventy to eighty groups of Mothers are named on the stones, most of them known from a single village.",
+   "text": "Each settlement and kindred seems to have had its own three. The Vesuniahenae had a shrine at Vettweiss, the Veteranehae at Embken, the Albiahenae at Elvenich, which still bears their name, the Fachinehae at Zingsheim, the Octocannae near Krefeld. The Etrahenae and Gesahenae share stones at Rödingen. The Saitchamiae hold the word for magic, seiðr in the north, and may be 'those who turn sorcery away'. The Textumeihae are 'those of the right hand' or of the south. Some names belong to peoples: the Hamavehae are held to be the Mothers of the Chamavi, and a Cologne stone honours 'my Suebian Mothers'. All are shown and addressed in the same way, and the givers bear Roman names but call the goddesses by words of their own speech.",
+   "links": [
+    "gm-mothers",
+    "cm-hamavehae",
+    "uu-suebae",
+    "ub-aufaniae"
+   ],
+   "short": "Other Mothers of the Ubii"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -10,
+    400
+   ],
+   "recorded": "excavated 20th century",
+   "sources": [
+    "archaeology: matron sanctuaries of the Rhineland",
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998",
+    "Horn 1987"
+   ],
+   "id": "ub-matronae-bonn",
+   "name": "The Matron altars under Bonn Minster",
+   "forms": [
+    "Bonna; vicus Bonnensis"
+   ],
+   "line": "Thirty-six altars of the Aufanian Matrons, reused in a chapel over the graves of the martyrs of Bonn.",
+   "text": "Under the crossing of the minster of Bonn the excavators of 1928 to 1930 found a small late Roman hall for meals at the graves of the dead, built about 400. Its walls and benches were made of older stones, among them thirty-six altars to the Aufaniae, a few to Mercury Gebrinius and other gods. They are the best carved of all Matron stones, the gifts of high officers and of town councillors of Cologne from 164 to about 250. The shrine from which they were taken stood near at hand, in the settlement beside the legionary fortress. The stones are in the Rheinisches Landesmuseum in Bonn.",
+   "place": {
+    "name": "Bonn Minster",
+    "lat": 50.7335,
+    "lon": 7.0995,
+    "exact": true
+   },
+   "links": [
+    "ub-aufaniae",
+    "gm-mothers"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -10,
+    400
+   ],
+   "recorded": "excavated 20th century",
+   "sources": [
+    "archaeology: matron sanctuaries of the Rhineland",
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998",
+    "Horn 1987"
+   ],
+   "id": "ub-pesch",
+   "name": "The temple precinct of Pesch",
+   "forms": [
+    "Heidentempel ('the heathens' temple'), Nöthen-Pesch"
+   ],
+   "line": "A walled sanctuary in the Eifel forest with a temple, a pillared hall and a court for gatherings, sacred to the Vacallinehae.",
+   "text": "On a wooded spur above the Wespelbach the foundations still stand knee-high. The place was used from the first century to about 400 and rebuilt three times. In its last form it had a square temple with a walk round it, a long hall with two rows of pillars like a small basilica, an open court with a holy tree or post at the centre, a well and a second shrine. The hall is taken for the meeting house of the clan that kept the cult. Hundreds of pieces of altars to the Vacallinehae lay about, with a statue of Jupiter and an image of Cybele. Coins run to the end of the fourth century, and the altars were then smashed on purpose.",
+   "place": {
+    "name": "Pesch near Bad Münstereifel, the Addig hill",
+    "lat": 50.538,
+    "lon": 6.705,
+    "exact": true
+   },
+   "links": [
+    "ub-vacallinehae",
+    "ub-curia",
+    "ub-nettersheim"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -10,
+    400
+   ],
+   "recorded": "excavated 20th century",
+   "sources": [
+    "archaeology: matron sanctuaries of the Rhineland",
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998",
+    "Horn 1987"
+   ],
+   "id": "ub-nettersheim",
+   "name": "The Görresburg at Nettersheim",
+   "forms": [
+    "Görresburg; vicus Marcomagus"
+   ],
+   "line": "A hilltop shrine of the Aufanian Matrons above the Roman road from Cologne to Trier.",
+   "text": "Above the Urft at Nettersheim a walled yard holds three small square shrines. The altars found there were set up by beneficiarii, soldiers detached from the legions to police the road station below, between about 196 and 227. Copies of the stones stand in the open on the old foundations, and people leave flowers, coins and candles before them now as they did then.",
+   "place": {
+    "name": "Görresburg, Nettersheim",
+    "lat": 50.487,
+    "lon": 6.628,
+    "exact": true
+   },
+   "links": [
+    "ub-aufaniae",
+    "ub-pesch"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -10,
+    400
+   ],
+   "recorded": "excavated 20th century",
+   "sources": [
+    "archaeology: matron sanctuaries of the Rhineland",
+    "inscriptions CIL XIII"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998",
+    "Horn 1987"
+   ],
+   "id": "ub-morken",
+   "name": "Morken-Harff",
+   "forms": [
+    "Morken-Harff (a village removed for the lignite mine in the 1970s)"
+   ],
+   "line": "The find place of the altars of the Austriahenae, now dug away.",
+   "text": "The ditch of a small late Roman strongpoint on the Erft had been filled with the wreck of a shrine, some three hundred stones in all. The shrine itself was not found. The whole landscape, with the village, its castle and its church, has since gone into the Garzweiler mine. The stones are in the museum at Bonn.",
+   "place": {
+    "name": "Former Morken-Harff, near Bedburg",
+    "lat": 51.0,
+    "lon": 6.53,
+    "exact": false
+   },
+   "links": [
+    "ub-austriahenae"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -10,
+    400
+   ],
+   "recorded": "c. 115 CE",
+   "sources": [
+    "tacitusann I.39",
+    "tacitusann I.57"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998",
+    "Horn 1987"
+   ],
+   "id": "ub-ara",
+   "name": "The Altar of the Ubii",
+   "forms": [
+    "Ara Ubiorum; oppidum Ubiorum"
+   ],
+   "line": "The altar of Rome and Augustus in the town of the Ubii, meant as the holy centre of a Roman Germany.",
+   "text": "About the turn of the era an altar was set up in the chief town of the Ubii at which the leading men of the conquered tribes were to serve as priests, as the Gauls did at Lyon. The town was named from it. In 9 CE the priest of the year was Segimundus, son of the Cheruscan chief Segestes. When the news of the rising came he tore the priest's bands from his head and fled to his people. The altar is thought to have stood near the Rhine front of the later colony, but it has not been found.",
+   "place": {
+    "name": "Cologne, the old town by the Rhine",
+    "lat": 50.938,
+    "lon": 6.959,
+    "exact": false
+   },
+   "links": [
+    "ce-arminius"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    70,
+    300
+   ],
+   "recorded": "c. 70-260 CE",
+   "sources": [
+    "inscriptions CIL XIII",
+    "archaeology: reliefs of the Matron altars"
+   ],
+   "scholarship": [
+    "Rüger 1987",
+    "Derks 1998"
+   ],
+   "place": {
+    "name": "The land of the Ubii between Bonn, Zülpich and Jülich",
+    "lat": 50.75,
+    "lon": 6.7,
+    "exact": false
+   },
+   "id": "ub-curia",
+   "name": "The vow and the gathering of the kindred",
+   "forms": [
+    "votum solvit libens merito ('paid the vow willingly and deservedly')",
+    "ex imperio ipsarum ('at their own command')",
+    "curia (the cult fellowship)"
+   ],
+   "line": "Altars were promised in need and set up when the Mothers had kept their side, often at their bidding in a dream.",
+   "text": "Nearly every stone ends with the formula of a vow fulfilled. Many add that the gift was made 'at the command of the goddesses themselves', which means a dream or a sign. The reliefs show what was done. A man in a cloak pours incense on a small altar, a boy holds the box, a piper plays, a pig is led up, and women in the great bonnets walk in procession with baskets. Fruit, bread and pork were the offerings. Several stones name a curia, a fellowship of men of one kindred who kept the cult, held their meals in a hall such as that of Pesch and bore the same name as their Mothers. The women of the family are shown in the dress of the goddesses, so that the three ladies look like the grandmothers of the house raised to heaven.",
+   "links": [
+    "ub-aufaniae",
+    "ub-pesch",
+    "gm-mothers"
+   ],
+   "short": "The gathering of the kindred"
+  },
+  {
+   "recorded": "altar of 187 CE",
+   "cat": "god",
+   "years": [
+    50,
+    300
+   ],
+   "sources": [
+    "inscriptions CIL XIII 8185"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956",
+    "Rüger 1987"
+   ],
+   "id": "ub-hariasa",
+   "name": "Hariasa",
+   "forms": [
+    "Dea Hariasa"
+   ],
+   "line": "A goddess named on one altar at Cologne, whose name may hold the word for an army.",
+   "text": "The stone was set up at Cologne in the year 187 by a man who had made a vow to the goddess Hariasa. Nothing else is said of her. Her name is usually explained from harja-, 'army, host', the same word that stands in the tribe of the Harii and in Herian, a name of Odin. A valkyrie of the northern poems is called Herja, 'the harrier'. She may have been a goddess of war or of the host. Others explain the name as 'the one with much hair'. The stone itself is lost.",
+   "links": [
+    "gm-idisi"
+   ]
+  },
+  {
+   "recorded": "altar of the 2nd-3rd century",
+   "cat": "god",
+   "years": [
+    50,
+    300
+   ],
+   "sources": [
+    "inscriptions CIL XIII 8512"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956",
+    "Rüger 1987"
+   ],
+   "id": "ub-requalivahanus",
+   "name": "Requalivahanus",
+   "forms": [
+    "Deus Requalivahanus"
+   ],
+   "line": "A god of the dark, named on one altar from Blatzheim west of Cologne.",
+   "text": "An altar found at Blatzheim in the country of the Ubii is given 'to the god Requalivahanus' by a man named Quintus Aprianus Fructus, in payment of a vow. The first part of the name is the Germanic word for darkness, Gothic riqis, Old Norse røkkr, the word that stands in Ragnarök. The second part may mean 'the one who lives' or 'the one who hides'. He was a power of darkness or of the underworld, called on in a village of the Rhineland in Roman times. No image is carved on the stone.",
+   "links": []
+  },
+  {
+   "recorded": "altar of 201 CE",
+   "cat": "god",
+   "years": [
+    50,
+    300
+   ],
+   "sources": [
+    "inscriptions CIL XIII 8161"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956",
+    "Rüger 1987"
+   ],
+   "id": "ub-aveha",
+   "name": "Aveha and Hellivesa",
+   "forms": [
+    "Ahueccaniae Aveha et Hellivesa"
+   ],
+   "line": "Two goddesses named together on an altar from Gleuel near Cologne.",
+   "text": "The altar was set up in the year 201 at Gleuel to 'the Ahueccaniae, Aveha and Hellivesa'. The first word names the pair, and it seems to hold ahwo, 'water', so they were spirits of a spring or stream. Aveha may mean 'she of the water' and Hellivesa has been explained from a word for wisdom or for a rock. Pairs of goddesses are known elsewhere on the Rhine, and here both members have names of their own.",
+   "links": []
+  },
+  {
+   "recorded": "altars of the 2nd-3rd century",
+   "cat": "god",
+   "years": [
+    50,
+    300
+   ],
+   "sources": [
+    "inscriptions CIL XIII 7781; 7859; finds under Bonn minster"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956",
+    "Rüger 1987"
+   ],
+   "id": "ub-mercury-names",
+   "name": "Mercury Gebrinius and the local names of Mercury",
+   "forms": [
+    "Mercurius Gebrinius (Bonn); Mercurius Channini (Blankenheim); Mercurius Leudisio (Derichsweiler); Mercurius Hranno (Hemmerich)"
+   ],
+   "line": "Mercury, the god the Germani honoured most, bears on the altars of the Ubii a row of bynames in their own speech.",
+   "text": "Under the minster of Bonn, beside the stones of the Aufanian Mothers, ten altars to Mercurius Gebrinius came to light in 1928 to 1930. The god is shown in Roman form with his purse and staff, a goat and a cock beside him. Elsewhere in the country single stones name Mercury of the Channini, a kindred or district, Mercury Leudisio, perhaps 'of the people', and Mercury Hranno, a name found again in Norse as Hrani, the name Odin takes when he comes to King Hrolf disguised as a farmer. Tacitus says that Mercury is the god to whom the Germani pay most honour. On these stones the people of one tribe give the god of trade and travel the names by which their own districts knew him.",
+   "contested": "Whether each byname hides Wodan, or a local god of a district who was only likened to Mercury, cannot be decided from the stones. Hranno is the strongest case for Wodan. Gebrinius has no agreed explanation.",
+   "links": [
+    "gm-wodan",
+    "ub-matronae-bonn"
+   ],
+   "short": "Mercury Gebrinius"
+  },
+  {
+   "recorded": "altars of the 2nd-3rd century",
+   "cat": "god",
+   "years": [
+    50,
+    300
+   ],
+   "sources": [
+    "inscriptions"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956",
+    "Rüger 1987"
+   ],
+   "id": "ub-mother-names",
+   "name": "The many names of the Mothers",
+   "forms": [
+    "Matronae Alaferhuiae; Nersihenae; Renahenae; Vatviae; Gavadiae; Aserecinehae and many more"
+   ],
+   "line": "Some seventy to eighty groups of Mothers are named on the stones of the Ubian country, most of them with Germanic names of kindreds, places and rivers.",
+   "text": "Besides the great companies honoured at Bonn, Pesch and Nettersheim, the stones name small groups known from one village each. The Alaferhuiae were 'of all the oak woods' or 'of all life'. The Nersihenae belong to the river Niers and the Renahenae to the Rhine. Many others bear the name of a kindred or a settlement with the ending -henae or -nehae. Each farmstead community had its own three ladies, to whom it owed children, cattle and harvest, and whom it thanked on stone when it could afford one.",
+   "links": [
+    "gm-mothers",
+    "ub-hamavehae",
+    "ub-gabiae"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    50,
+    250
+   ],
+   "recorded": "altars of the 1st-3rd century",
+   "sources": [
+    "inscriptions CIL XIII 7691-7720"
+   ],
+   "scholarship": [
+    "Simek 1993",
+    "de Vries 1956"
+   ],
+   "place": {
+    "name": "The Brohl valley quarries",
+    "lat": 50.47,
+    "lon": 7.3,
+    "exact": false
+   },
+   "id": "ub-saxanus",
+   "name": "Hercules Saxanus",
+   "forms": [
+    "Hercules Saxanus, Saxsanus ('of the rock')"
+   ],
+   "line": "The Hercules of the stone quarries, to whom soldiers cutting tufa in the Brohl valley set up altars in the rock.",
+   "text": "In the valley of the Brohl, which runs down from the Eifel to the Rhine below Andernach, detachments of the Rhine legions and fleet quarried tufa in the first and second centuries. They carved more than twenty altars to Hercules Saxanus into the quarry faces, and others stand at Norroy on the Moselle. The byname is Latin, from saxum, a rock. The men came from many parts of the empire. On the lower Rhine the Batavi had a Hercules of their own, called Magusanus, and Jacob Grimm thought that the god of the hammer stood behind this one too.",
+   "contested": "Grimm took Saxanus for Donar, the god of the rock-splitting hammer. Most scholars now read the name as plain Latin and the cult as that of soldiers at dangerous work.",
+   "links": [
+    "bv-magusanus",
+    "gm-donar"
+   ]
+  }
+ ]
+}

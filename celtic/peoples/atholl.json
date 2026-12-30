@@ -1,0 +1,145 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "atholl",
+  "order": 290,
+  "name": "Atholl",
+  "native": "Athall",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 56.75,
+   "lon": -3.9
+  },
+  "years": [
+   900,
+   1950
+  ],
+  "absences": {
+   "god": "Schiehallion, the fairy hill of the Caledonians, is told with Fotla.",
+   "festival": "No feast peculiar to Atholl is told here. The year of their kin is told on the page of the Gaels of Scotland.",
+   "site": "No holy place in the land of Atholl is told here.",
+   "rite": "No rite peculiar to Atholl is told here. The rites of their kin are told on the page of the Gaels of Scotland.",
+   "lore": "No tale or picture of the world peculiar to Atholl is told here. What their kin told is on the page of the Gaels of Scotland."
+  },
+  "forms": [
+   "Athfhotla; Atholl"
+  ],
+  "span": "From the eighth century to modern times",
+  "lands": "The upper valleys of the Tay, the Tummel and the Garry.",
+  "summary": "Atholl keeps the name Athfotla, which the Gaels gave it and which means 'the new Fótla', the new Ireland. It had a Pictish king in 739 and was an earldom of Gaelic Scotland afterwards. Its mountain Schiehallion, the fairy hill of the Caledonians, is told on the page of Fotla, and Gaelic custom was strong in its glens into the nineteenth century.",
+  "witnesses": [
+   "Annals of Ulster 739.",
+   "The Old Statistical Account."
+  ],
+  "timeline": [
+   {
+    "when": "739",
+    "year": 739,
+    "text": "Talorcan, king of Atholl, is drowned by Óengus."
+   }
+  ],
+  "territory": {
+   "around": 1100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -4.29,
+      56.88
+     ],
+     [
+      -4.18,
+      56.93
+     ],
+     [
+      -4.04,
+      56.95
+     ],
+     [
+      -3.86,
+      56.95
+     ],
+     [
+      -3.72,
+      56.94
+     ],
+     [
+      -3.6,
+      56.9
+     ],
+     [
+      -3.51,
+      56.86
+     ],
+     [
+      -3.44,
+      56.79
+     ],
+     [
+      -3.41,
+      56.73
+     ],
+     [
+      -3.41,
+      56.68
+     ],
+     [
+      -3.44,
+      56.62
+     ],
+     [
+      -3.51,
+      56.58
+     ],
+     [
+      -3.59,
+      56.54
+     ],
+     [
+      -3.7,
+      56.51
+     ],
+     [
+      -3.83,
+      56.5
+     ],
+     [
+      -3.98,
+      56.5
+     ],
+     [
+      -4.11,
+      56.51
+     ],
+     [
+      -4.31,
+      56.54
+     ],
+     [
+      -4.39,
+      56.56
+     ],
+     [
+      -4.43,
+      56.6
+     ],
+     [
+      -4.44,
+      56.66
+     ],
+     [
+      -4.42,
+      56.73
+     ],
+     [
+      -4.38,
+      56.82
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

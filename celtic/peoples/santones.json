@@ -1,0 +1,338 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "santones",
+  "order": 37,
+  "name": "Santones",
+  "native": "Santones",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 45.75,
+   "lon": -0.63
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "god": "The carved god and goddess of Saintes are told under Sacred Sites.",
+   "festival": "No feast of the Santones has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Santones has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "forms": [
+   "Santones; Santoni (Caesar)",
+   "Mediolanum Santonum (Saintes)"
+  ],
+  "span": "From the first century BCE to the fourth century",
+  "lands": "The Saintonge, between the Charente and the Gironde, on the Atlantic.",
+  "summary": "It was to the land of the Santones that the Helvetii meant to migrate in 58 BCE. Their city of Saintes was the first capital of Roman Aquitaine. A stone found there shows a god and goddess enthroned with a cross-legged figure, and on the Gironde stood one of the great sanctuaries of the west.",
+  "witnesses": [
+   "Caesar, Gallic War I.10, III.11.",
+   "Strabo IV.2.1.",
+   "The reliefs of Saintes and the sanctuary of Barzan."
+  ],
+  "timeline": [
+   {
+    "when": "18-19 CE",
+    "year": 18,
+    "text": "A Santon nobleman, priest of Rome at Lyon, builds the arch of Germanicus at Saintes."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.72,
+      45.31
+     ],
+     [
+      -0.73,
+      45.35
+     ],
+     [
+      -0.76,
+      45.38
+     ],
+     [
+      -0.8,
+      45.48
+     ],
+     [
+      -1.25,
+      45.71
+     ],
+     [
+      -1.23,
+      45.79
+     ],
+     [
+      -1.16,
+      45.81
+     ],
+     [
+      -0.99,
+      45.72
+     ],
+     [
+      -1.15,
+      45.87
+     ],
+     [
+      -1.07,
+      45.9
+     ],
+     [
+      -1.11,
+      46.02
+     ],
+     [
+      -1.05,
+      46.04
+     ],
+     [
+      -1.21,
+      46.17
+     ],
+     [
+      -1.11,
+      46.3
+     ],
+     [
+      -1.21,
+      46.29
+     ],
+     [
+      -1.05,
+      46.4
+     ],
+     [
+      -0.96,
+      46.44
+     ],
+     [
+      -0.89,
+      46.46
+     ],
+     [
+      -0.82,
+      46.46
+     ],
+     [
+      -0.71,
+      46.4
+     ],
+     [
+      -0.66,
+      46.37
+     ],
+     [
+      -0.57,
+      46.27
+     ],
+     [
+      -0.53,
+      46.24
+     ],
+     [
+      -0.37,
+      46.15
+     ],
+     [
+      -0.33,
+      46.11
+     ],
+     [
+      -0.25,
+      46.02
+     ],
+     [
+      -0.2,
+      45.98
+     ],
+     [
+      -0.14,
+      45.97
+     ],
+     [
+      -0.06,
+      45.97
+     ],
+     [
+      0.04,
+      45.98
+     ],
+     [
+      0.12,
+      45.98
+     ],
+     [
+      0.2,
+      45.98
+     ],
+     [
+      0.28,
+      45.96
+     ],
+     [
+      0.35,
+      45.93
+     ],
+     [
+      0.41,
+      45.9
+     ],
+     [
+      0.45,
+      45.86
+     ],
+     [
+      0.47,
+      45.81
+     ],
+     [
+      0.49,
+      45.76
+     ],
+     [
+      0.47,
+      45.71
+     ],
+     [
+      0.42,
+      45.64
+     ],
+     [
+      0.33,
+      45.57
+     ],
+     [
+      0.22,
+      45.49
+     ],
+     [
+      0.14,
+      45.42
+     ],
+     [
+      0.08,
+      45.34
+     ],
+     [
+      0.06,
+      45.25
+     ],
+     [
+      0.08,
+      45.16
+     ],
+     [
+      0.05,
+      45.11
+     ],
+     [
+      -0.01,
+      45.08
+     ],
+     [
+      -0.1,
+      45.08
+     ],
+     [
+      -0.23,
+      45.11
+     ],
+     [
+      -0.34,
+      45.14
+     ],
+     [
+      -0.43,
+      45.18
+     ],
+     [
+      -0.49,
+      45.23
+     ],
+     [
+      -0.54,
+      45.29
+     ],
+     [
+      -0.59,
+      45.32
+     ],
+     [
+      -0.64,
+      45.33
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    300
+   ],
+   "recorded": "1st century BCE-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "sh-relief",
+   "name": "The seated gods of Saintes",
+   "place": {
+    "name": "Saintes",
+    "lat": 45.746,
+    "lon": -0.633,
+    "exact": false
+   },
+   "sources": [
+    "archaeology: Saintes"
+   ],
+   "line": "A two-sided stone with a god cross-legged, holding a torc and a purse.",
+   "text": "A block found at Saintes is carved on both faces. On one a god sits cross-legged on a low seat holding a torc in his right hand and a purse in his left, and beside him is a goddess with a horn of plenty and a small female figure. On the other face a god squats cross-legged above two bulls' heads, with a standing figure at each side. The pose, the torc and the bulls are those of Cernunnos, here without antlers, as lord of wealth with his consort.",
+   "links": [
+    "gl-cernunnos",
+    "ct-torc"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -100,
+    300
+   ],
+   "recorded": "1st century BCE-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "sh-barzan",
+   "name": "The sanctuary of Le Fâ at Barzan",
+   "forms": [
+    "Novioregum"
+   ],
+   "place": {
+    "name": "Le Fâ at Barzan on the Gironde",
+    "lat": 45.535,
+    "lon": -0.868,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Barzan"
+   ],
+   "line": "A round temple on a height above the estuary, built over an older enclosure.",
+   "text": "On a headland above the Gironde stood a round temple thirty-six metres across on a high platform, with a porch toward the east. It replaced a square shrine and a ditched enclosure of the time before the conquest, in which offerings of weapons had been made. Round it grew a port town with baths, a theatre and warehouses. The god is not named. The name Le Fâ comes from the Latin fanum, a shrine, which the place has kept since antiquity.",
+   "short": "Barzan",
+   "links": []
+  }
+ ]
+}

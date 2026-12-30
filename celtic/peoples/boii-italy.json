@@ -1,0 +1,291 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "boii-italy",
+  "order": 104,
+  "name": "Boii of Italy",
+  "native": "Boii",
+  "family": "Celtic",
+  "branch": "Cisalpine Gaulish",
+  "centre": {
+   "lat": 44.6,
+   "lon": 11.2
+  },
+  "years": [
+   -400,
+   -190
+  ],
+  "absences": {
+   "festival": "Livy speaks of festivals at which libations were poured from the skull of Postumius, who had been chosen consul. No name or date of them is given.",
+   "god": "No god or spirit of the Boii of Italy has an entry of its own. What is known of their gods stands under the other headings of this page.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls of Italy."
+  },
+  "forms": [
+   "Boii (Polybius, Livy)",
+   "Bononia (Bologna)"
+  ],
+  "span": "From the settlement of the fourth century BCE to their defeat in 191 BCE",
+  "lands": "Emilia south of the Po, from Parma to the Adriatic, with the Etruscan city of Felsina, which they renamed Bononia.",
+  "summary": "The Boii crossed the Poenine pass, Livy says, found the land north of the Po taken, and passed the river on rafts to drive out Etruscans and Umbrians. They lived in 112 districts and held out against Rome longer than any other people of the plain. In 216 BCE they destroyed a Roman army in the forest of Litana and carried the consul's head to their holiest temple. After 191 Rome took half their land, and Strabo says the rest of the people went back over the Alps.",
+  "witnesses": [
+   "Polybius II.17-35.",
+   "Livy V.35, XXIII.24, XXXVI.38-40.",
+   "The cemeteries of Bologna and Monte Bibele."
+  ],
+  "timeline": [
+   {
+    "when": "c. 390 BCE",
+    "year": -390,
+    "text": "The Boii take Felsina."
+   },
+   {
+    "when": "216 BCE",
+    "year": -216,
+    "text": "The consul-elect Postumius is destroyed in the forest of Litana."
+   },
+   {
+    "when": "191 BCE",
+    "year": -191,
+    "text": "Scipio Nasica defeats the Boii and triumphs over them."
+   }
+  ],
+  "territory": {
+   "around": -300,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      12.06,
+      44.2
+     ],
+     [
+      12.08,
+      44.12
+     ],
+     [
+      12.08,
+      44.04
+     ],
+     [
+      12.04,
+      43.93
+     ],
+     [
+      12.02,
+      43.89
+     ],
+     [
+      11.87,
+      43.94
+     ],
+     [
+      11.29,
+      44.1
+     ],
+     [
+      10.69,
+      44.25
+     ],
+     [
+      10.29,
+      44.36
+     ],
+     [
+      10.23,
+      44.42
+     ],
+     [
+      10.19,
+      44.51
+     ],
+     [
+      10.16,
+      44.64
+     ],
+     [
+      10.17,
+      44.93
+     ],
+     [
+      10.18,
+      45.02
+     ],
+     [
+      10.19,
+      45.07
+     ],
+     [
+      10.23,
+      45.09
+     ],
+     [
+      10.31,
+      45.1
+     ],
+     [
+      10.37,
+      45.11
+     ],
+     [
+      10.43,
+      45.1
+     ],
+     [
+      10.48,
+      45.07
+     ],
+     [
+      10.53,
+      45.02
+     ],
+     [
+      10.58,
+      44.95
+     ],
+     [
+      10.65,
+      44.91
+     ],
+     [
+      10.73,
+      44.89
+     ],
+     [
+      10.84,
+      44.89
+     ],
+     [
+      11.12,
+      44.98
+     ],
+     [
+      11.19,
+      45.01
+     ],
+     [
+      11.22,
+      45.01
+     ],
+     [
+      11.26,
+      44.98
+     ],
+     [
+      11.29,
+      44.92
+     ],
+     [
+      11.34,
+      44.84
+     ],
+     [
+      11.43,
+      44.72
+     ],
+     [
+      11.47,
+      44.67
+     ],
+     [
+      11.52,
+      44.63
+     ],
+     [
+      11.56,
+      44.61
+     ],
+     [
+      11.6,
+      44.59
+     ],
+     [
+      11.64,
+      44.59
+     ],
+     [
+      11.71,
+      44.6
+     ],
+     [
+      11.78,
+      44.59
+     ],
+     [
+      11.81,
+      44.57
+     ],
+     [
+      11.85,
+      44.54
+     ],
+     [
+      11.95,
+      44.4
+     ],
+     [
+      12.02,
+      44.29
+     ]
+    ]
+   ]
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "rite",
+   "years": [
+    -216,
+    -216
+   ],
+   "recorded": "c. 20 BCE",
+   "sources": [
+    "livy: XXIII.24"
+   ],
+   "scholarship": [
+    "Kruta 2000",
+    "Armit 2012"
+   ],
+   "place": {
+    "name": "The forest of Litana in Emilia",
+    "lat": 44.55,
+    "lon": 10.9,
+    "exact": false
+   },
+   "id": "by-postumius",
+   "name": "The skull of the consul",
+   "line": "A Roman general's head, cleaned, gilded and used as the sacred cup of the temple.",
+   "text": "Lucius Postumius marched into a great forest the Gauls called Litana, 'the broad'. The Boii had cut the trees along the road so that they stood but would fall at a push, and brought them down on the column. 'There Postumius fell, fighting with all his strength not to be taken. The Boii carried the spoils of his body and his severed head in triumph to the temple that is most holy among them. Then, the head being cleaned out, as is their custom, they covered the skull with gold, and it served them as a sacred vessel to pour libations at their festivals, and as a drinking cup for the priest and the keepers of the temple.' Livy's account is the fullest description of the honoured head in use.",
+   "links": [
+    "ct-heads",
+    "sx-entremont"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -400,
+    -200
+   ],
+   "recorded": "4th-3rd century BCE",
+   "sources": [
+    "archaeology: Monte Bibele, Monte Tamburino"
+   ],
+   "scholarship": [
+    "Vitali 1992"
+   ],
+   "place": {
+    "name": "Monte Bibele in the Apennines",
+    "lat": 44.27,
+    "lon": 11.375,
+    "exact": true
+   },
+   "id": "by-bibele",
+   "name": "Monte Bibele",
+   "line": "A mountain village where Gauls and Etruscans lived together, with a holy pool on the summit.",
+   "text": "On Monte Bibele, south of Bologna, a village of terraced houses was lived in from about 400 to 200 BCE. Its cemetery holds 170 graves. The men lie with Gaulish swords, spears and helmets, the women beside them have Etruscan names scratched on their cups. On the summit a small pool received bronze figures of worshippers and hundreds of tiny pots through the same years. The newcomers married into the people of the country and brought their gifts to its old holy place.",
+   "links": []
+  }
+ ]
+}

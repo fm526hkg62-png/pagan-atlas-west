@@ -1,0 +1,289 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "bituriges-vivisci",
+  "order": 35,
+  "name": "Bituriges Vivisci",
+  "native": "Bituriges Vivisci",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.9,
+   "lon": -0.6
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "absences": {
+   "god": "Divona and Tutela of Bordeaux are told under Sacred Sites.",
+   "festival": "No feast of the Bituriges Vivisci has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Bituriges Vivisci has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls."
+  },
+  "forms": [
+   "Bituriges Vivisci (Strabo, Pliny)",
+   "Burdigala (Bordeaux)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "The estuary of the Gironde, with their harbour at Bordeaux.",
+  "summary": "The Vivisci were a branch of the Bituriges settled among the Aquitani, 'the only people of another race among them', Strabo says. Their port of Bordeaux grew rich on the trade in tin and wine. In the fourth century its professor and poet Ausonius still knew the Celtic name of the city's fountain and the families who claimed descent from druids.",
+  "witnesses": [
+   "Strabo IV.2.1.",
+   "Ausonius, Order of Famous Cities 20 and Professors 4 and 10.",
+   "Inscriptions of Bordeaux."
+  ],
+  "timeline": [
+   {
+    "when": "c. 385",
+    "year": 385,
+    "text": "Ausonius writes of the druid families among the teachers of Bordeaux."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -1.13,
+      44.67
+     ],
+     [
+      -1.04,
+      44.67
+     ],
+     [
+      -1.17,
+      44.78
+     ],
+     [
+      -1.23,
+      44.69
+     ],
+     [
+      -1.25,
+      44.69
+     ],
+     [
+      -1.14,
+      45.49
+     ],
+     [
+      -1.09,
+      45.57
+     ],
+     [
+      -0.77,
+      45.33
+     ],
+     [
+      -0.72,
+      45.13
+     ],
+     [
+      -0.53,
+      44.89
+     ],
+     [
+      -0.6,
+      45.02
+     ],
+     [
+      -0.49,
+      45.0
+     ],
+     [
+      -0.66,
+      45.1
+     ],
+     [
+      -0.76,
+      45.38
+     ],
+     [
+      -0.73,
+      45.35
+     ],
+     [
+      -0.72,
+      45.31
+     ],
+     [
+      -0.64,
+      45.33
+     ],
+     [
+      -0.59,
+      45.32
+     ],
+     [
+      -0.54,
+      45.29
+     ],
+     [
+      -0.49,
+      45.23
+     ],
+     [
+      -0.43,
+      45.18
+     ],
+     [
+      -0.34,
+      45.14
+     ],
+     [
+      -0.23,
+      45.11
+     ],
+     [
+      0.0,
+      45.05
+     ],
+     [
+      0.07,
+      45.02
+     ],
+     [
+      0.12,
+      44.99
+     ],
+     [
+      0.14,
+      44.96
+     ],
+     [
+      0.13,
+      44.92
+     ],
+     [
+      0.11,
+      44.87
+     ],
+     [
+      0.06,
+      44.8
+     ],
+     [
+      -0.06,
+      44.65
+     ],
+     [
+      -0.14,
+      44.52
+     ],
+     [
+      -0.17,
+      44.48
+     ],
+     [
+      -0.2,
+      44.44
+     ],
+     [
+      -0.23,
+      44.43
+     ],
+     [
+      -0.26,
+      44.43
+     ],
+     [
+      -0.59,
+      44.6
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "c. 385; inscriptions 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Etienne 1962"
+   ],
+   "place": {
+    "name": "Bordeaux",
+    "lat": 44.84,
+    "lon": -0.573,
+    "exact": false
+   },
+   "id": "bm-divona",
+   "name": "The fountain Divona at Bordeaux",
+   "sources": [
+    "ausonius: Order of Famous Cities 20.29-34"
+   ],
+   "line": "The city's spring, praised by Ausonius under its Celtic name.",
+   "text": "'Hail, fountain of source unknown, holy, gracious, unfailing, crystal clear, sea green, deep, murmuring, shady and unsullied. Hail, guardian spirit of our city, of whom we may drink health-giving draughts, named by the Celts Divona, a fountain added to the roll of the gods.' So Ausonius closes his praise of Bordeaux. The spring fed the city through twelve mouths. A Christian poet and consul of the fourth century still greeted it as a goddess.",
+   "links": [
+    "ck-divona"
+   ],
+   "short": "Bordeaux"
+  },
+  {
+   "cat": "site",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "c. 385; inscriptions 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Etienne 1962"
+   ],
+   "place": {
+    "name": "Bordeaux",
+    "lat": 44.84,
+    "lon": -0.573,
+    "exact": false
+   },
+   "id": "bm-tutela",
+   "name": "The Pillars of Tutela",
+   "forms": [
+    "Tutela"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 566-590",
+    "archaeology: Piliers de Tutelle"
+   ],
+   "line": "The great sanctuary of the guardian goddess of Bordeaux.",
+   "text": "Until 1677 a colonnade of twenty-four tall columns crowned with carved figures stood in Bordeaux, known as the Pillars of Tutelle. It was the court of the temple of Tutela, the guardian of the city. Altars from the city are dedicated to her, to Sirona, and by a merchant from Britain to 'the guardian goddess Boudiga', the Victorious, in thanks for a safe voyage from York in the year 237.",
+   "links": [
+    "gl-sirona",
+    "ie-andraste"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    300,
+    400
+   ],
+   "recorded": "c. 385",
+   "sources": [
+    "ausonius: 4.7-14, 10.22-30"
+   ],
+   "scholarship": [
+    "Piggott 1968",
+    "Etienne 1962"
+   ],
+   "id": "bm-druid-families",
+   "name": "The druid families of the schools",
+   "kind": "tale",
+   "line": "Professors of Bordeaux who traced their line to the druids of Bayeux and the temple of Belenus.",
+   "text": "Ausonius wrote verses in memory of his teachers. Of Attius Patera he says, 'You were sprung from the stock of the druids of Bayeux, if report does not lie, and drew your sacred line from the temple of Belenus. From that come your names: you are Patera, for so the initiates call the servants of Apollo. Your father and brother were named from Phoebus, and your son from Delphi.' Of another, Phoebicius, 'who had been keeper of the temple of Belenus and got no profit by it', he says that he too came of the druid stock of Armorica. Three centuries after the ban, descent from druids was a thing to be proud of in the schools of Gaul.",
+   "links": [
+    "gl-belenus",
+    "bq-belenus",
+    "gl-ban"
+   ]
+  }
+ ]
+}

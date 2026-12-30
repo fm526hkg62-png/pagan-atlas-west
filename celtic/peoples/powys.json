@@ -1,0 +1,326 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "powys",
+  "order": 176,
+  "name": "Powys",
+  "native": "Powys",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 52.65,
+   "lon": -3.3
+  },
+  "years": [
+   450,
+   1300
+  ],
+  "forms": [
+   "Powys (Welsh, from Latin pagenses, 'the country people')",
+   "Pengwern (its lost eastern court)"
+  ],
+  "span": "From the fifth century to the thirteenth",
+  "lands": "The east of mid-Wales and the borderland: the upper Severn and Dee, Montgomeryshire, and once the Shropshire plain.",
+  "summary": "Powys was the kingdom of the central borderland, heir of the Roman-age Cornovii, 'the paradise of Wales' in an old poem. Its kings claimed descent from Vortigern, blessed by Saint Germanus, and from the emperor Magnus Maximus, as the pillar of King Eliseg declares. Its poets lamented the loss of the Shropshire lowlands in the stanzas of Heledd. In a remote valley of the Berwyn the hare had sanctuary under Saint Melangell.",
+  "witnesses": [
+   "The Pillar of Eliseg.",
+   "The stanzas of Llywarch Hen and Heledd.",
+   "The Life of Saint Melangell.",
+   "Nennius 32-35."
+  ],
+  "timeline": [
+   {
+    "when": "c. 616",
+    "year": 616,
+    "text": "King Selyf falls at Chester."
+   },
+   {
+    "when": "c. 650",
+    "year": 650,
+    "text": "The lowland court of Pengwern is lost."
+   },
+   {
+    "when": "c. 850",
+    "year": 850,
+    "text": "The Pillar of Eliseg is set up by King Cyngen."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -3.48,
+      52.55
+     ],
+     [
+      -3.5,
+      52.57
+     ],
+     [
+      -3.65,
+      52.44
+     ],
+     [
+      -3.71,
+      52.42
+     ],
+     [
+      -3.75,
+      52.43
+     ],
+     [
+      -3.79,
+      52.46
+     ],
+     [
+      -3.83,
+      52.55
+     ],
+     [
+      -3.83,
+      52.59
+     ],
+     [
+      -3.81,
+      52.65
+     ],
+     [
+      -3.76,
+      52.73
+     ],
+     [
+      -3.74,
+      52.74
+     ],
+     [
+      -3.71,
+      52.75
+     ],
+     [
+      -3.68,
+      52.75
+     ],
+     [
+      -3.64,
+      52.74
+     ],
+     [
+      -3.61,
+      52.75
+     ],
+     [
+      -3.58,
+      52.79
+     ],
+     [
+      -3.54,
+      52.84
+     ],
+     [
+      -3.52,
+      52.92
+     ],
+     [
+      -3.49,
+      52.97
+     ],
+     [
+      -3.46,
+      53.01
+     ],
+     [
+      -3.44,
+      53.02
+     ],
+     [
+      -3.39,
+      53.0
+     ],
+     [
+      -3.36,
+      53.0
+     ],
+     [
+      -3.24,
+      53.07
+     ],
+     [
+      -3.17,
+      53.11
+     ],
+     [
+      -3.1,
+      53.13
+     ],
+     [
+      -3.01,
+      53.14
+     ],
+     [
+      -2.99,
+      53.14
+     ],
+     [
+      -2.97,
+      53.13
+     ],
+     [
+      -2.96,
+      53.11
+     ],
+     [
+      -2.95,
+      53.07
+     ],
+     [
+      -2.96,
+      52.94
+     ],
+     [
+      -2.97,
+      52.91
+     ],
+     [
+      -3.08,
+      52.65
+     ],
+     [
+      -3.08,
+      52.61
+     ],
+     [
+      -3.08,
+      52.55
+     ],
+     [
+      -3.06,
+      52.49
+     ],
+     [
+      -3.02,
+      52.35
+     ],
+     [
+      -3.01,
+      52.27
+     ],
+     [
+      -3.02,
+      52.24
+     ],
+     [
+      -3.05,
+      52.23
+     ],
+     [
+      -3.09,
+      52.22
+     ],
+     [
+      -3.15,
+      52.22
+     ],
+     [
+      -3.35,
+      52.25
+     ],
+     [
+      -3.36,
+      52.27
+     ],
+     [
+      -3.37,
+      52.29
+     ],
+     [
+      -3.34,
+      52.37
+     ],
+     [
+      -3.33,
+      52.39
+     ],
+     [
+      -3.34,
+      52.41
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of Powys has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Welsh.",
+   "festival": "No feast of Powys has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Welsh.",
+   "rite": "No rite of Powys has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Welsh."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    600,
+    1950
+   ],
+   "recorded": "15th-19th century",
+   "sources": [
+    "welshfolk: Historia Divae Monacellae"
+   ],
+   "scholarship": [
+    "Pryce 1994",
+    "Owen 1959"
+   ],
+   "place": {
+    "name": "Pennant Melangell",
+    "lat": 52.826,
+    "lon": -3.449,
+    "exact": true
+   },
+   "id": "pf-melangell",
+   "name": "Pennant Melangell and the hares",
+   "forms": [
+    "Melangell",
+    "Monacella",
+    "ŵyn bach Melangell"
+   ],
+   "short": "Pennant Melangell",
+   "line": "A valley sanctuary where no hare might be killed, round the shrine of the woman who sheltered one.",
+   "text": "In 604, the Life says, Brochfael, prince of Powys, was hunting at Pennant when his hounds chased a hare into a bramble thicket. He found there a young woman at prayer with the hare under the hem of her robe, facing the dogs boldly. The huntsman raised his horn and it stuck to his lips. She was Melangell, a king's daughter of Ireland, who had lived there fifteen years without seeing a man's face. The prince gave her the valley as a perpetual refuge. Hares were called 'Melangell's little lambs', and into the nineteenth century no one in the parish would kill one. If someone cried 'God and Melangell be with you' after a hunted hare it was sure to escape. Caesar wrote that the Britons held it unlawful to eat the hare. Her Romanesque shrine stands in a round churchyard ringed with ancient yews.",
+   "links": [
+    "bi-taboo",
+    "ie-andraste"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    800,
+    900
+   ],
+   "recorded": "c. 850",
+   "sources": [
+    "welshstones: Pillar of Eliseg",
+    "nennius: 32-35, 47-48"
+   ],
+   "scholarship": [
+    "Edwards 2009",
+    "Charles-Edwards 2013"
+   ],
+   "place": {
+    "name": "The Pillar of Eliseg near Llangollen",
+    "lat": 52.991,
+    "lon": -3.189,
+    "exact": true
+   },
+   "id": "pf-eliseg",
+   "name": "The Pillar of Eliseg",
+   "kind": "tale",
+   "line": "A king's stone on an ancient burial mound, tracing his house to an emperor and a saint's blessing.",
+   "text": "King Cyngen of Powys set up a tall stone cross on a Bronze Age cairn in the valley near Llangollen, in honour of his great-grandfather Eliseg, who 'recovered the inheritance of Powys from the power of the English with fire and sword'. The long inscription, now worn away and known from a copy of 1696, carried the line back to 'Britu, son of Vortigern, whom Germanus blessed, and whom Sevira bore to him, daughter of Maximus the king, who killed the king of the Romans'. A royal kindred proclaimed its origins on the grave mound of the ancient dead, as Irish kings were made on theirs.",
+   "links": [
+    "ok-carnfree"
+   ]
+  }
+ ]
+}

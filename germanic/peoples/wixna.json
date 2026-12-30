@@ -1,0 +1,68 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "wixna",
+  "order": 152,
+  "name": "East and West Wixna",
+  "native": "Wixna",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 52.62,
+   "lon": 0.1
+  },
+  "years": [
+   600,
+   800
+  ],
+  "forms": [
+   "East Wixna, West Wixna (Tribal Hidage)"
+  ],
+  "span": "Named in the seventh or eighth century",
+  "lands": "The fen edge, perhaps on the rivers Wissey and Nene round Wisbech.",
+  "summary": "The Tribal Hidage lists the East Wixna with three hundred hides and the West Wixna with six hundred. They stand in the list among the small peoples of the fens, between the Gyrwe and the Spalda, and the river Wissey and the town of Wisbech may keep their name. They lived on islands of clay in the marsh. Saint Guthlac, who settled in the same fens at Crowland about 700, was troubled at night by demons that spoke the British tongue. No more is recorded of the Wixna.",
+  "witnesses": [
+   "The Tribal Hidage."
+  ],
+  "timeline": [
+   {
+    "when": "7th or 8th century",
+    "year": 680,
+    "text": "The Tribal Hidage counts the two peoples of the Wixna. Its date is disputed."
+   }
+  ],
+  "territory": {
+   "around": 680,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.02,
+      52.67
+     ],
+     [
+      0.21,
+      52.74
+     ],
+     [
+      0.28,
+      52.58
+     ],
+     [
+      -0.01,
+      52.61
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Wixna is named in the sources. The gods of their kin are told on the page of the Anglo-Saxons and English.",
+   "festival": "No feast of the Wixna is described in the sources. The year of their kin is told on the page of the Anglo-Saxons and English.",
+   "site": "No holy place of the Wixna is named in the sources. Holy places of their kin are told on the page of the Anglo-Saxons and English.",
+   "rite": "No rite of the Wixna is described in the sources. The rites of their kin are told on the page of the Anglo-Saxons and English.",
+   "lore": "No old account of how the Wixna pictured the world has come down. What their kin told is on the page of the Anglo-Saxons and English."
+  }
+ },
+ "entries": []
+}

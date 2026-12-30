@@ -1,0 +1,167 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "luigne",
+  "order": 275,
+  "name": "Luigne",
+  "native": "Luigne",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 54.05,
+   "lon": -8.7
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "absences": {
+   "god": "Lug, on whose name theirs is held to be built, is told with the gods of the Irish.",
+   "festival": "No feast of the Luigne has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish.",
+   "rite": "No rite of the Luigne has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Irish."
+  },
+  "forms": [
+   "Luigne; Luigne Connacht"
+  ],
+  "span": "From the fifth century to the twelfth",
+  "lands": "The south of Sligo, in the barony of Leyny that keeps their name, with the district of Corann.",
+  "summary": "The Luigne, with the Gailenga, claimed descent from Tadg son of Cian, who won land from Cormac mac Airt. Their name is often held to be built on that of the god Lug. In their country stands Keshcorran, the hill of caves where Cormac was reared by a wolf.",
+  "witnesses": [
+   "The Battle of Crinna.",
+   "The genealogies."
+  ],
+  "timeline": [
+   {
+    "when": "c. 250",
+    "year": 250,
+    "text": "Tadg son of Cian wins his land in the legend."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -8.38,
+      53.93
+     ],
+     [
+      -8.48,
+      53.87
+     ],
+     [
+      -8.51,
+      53.85
+     ],
+     [
+      -8.53,
+      53.85
+     ],
+     [
+      -8.76,
+      53.88
+     ],
+     [
+      -8.81,
+      53.91
+     ],
+     [
+      -8.84,
+      53.94
+     ],
+     [
+      -8.87,
+      54.02
+     ],
+     [
+      -8.92,
+      54.12
+     ],
+     [
+      -8.93,
+      54.16
+     ],
+     [
+      -8.94,
+      54.2
+     ],
+     [
+      -8.93,
+      54.28
+     ],
+     [
+      -8.75,
+      54.27
+     ],
+     [
+      -8.54,
+      54.13
+     ],
+     [
+      -8.5,
+      54.12
+     ],
+     [
+      -8.43,
+      54.15
+     ],
+     [
+      -8.4,
+      54.14
+     ],
+     [
+      -8.38,
+      54.12
+     ],
+     [
+      -8.38,
+      54.08
+     ],
+     [
+      -8.38,
+      53.94
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    100,
+    1950
+   ],
+   "recorded": "9th-20th century",
+   "sources": [
+    "kingtales: Birth of Cormac",
+    "fenian: Hostel of Keshcorran",
+    "irishfolk"
+   ],
+   "scholarship": [
+    "MacNeill 1962",
+    "Ó hÓgáin 2006"
+   ],
+   "place": {
+    "name": "The caves of Keshcorran",
+    "lat": 54.058,
+    "lon": -8.45,
+    "exact": true
+   },
+   "id": "gq-keshcorran",
+   "name": "The caves of Keshcorran",
+   "forms": [
+    "Céis Chorainn"
+   ],
+   "line": "The caves where a wolf reared a king and three hags bound Finn.",
+   "text": "High on the side of Keshcorran in Sligo seventeen caves open in a white cliff. The child Cormac mac Airt was carried off by a she-wolf and reared in one of them with her cubs. Three hags of the síd sat at the mouth of another, winding enchanted yarn against the sun, and Finn and his men who passed through it lost their strength and were bound, until Goll came and freed them. People gathered at the foot of the caves on the last Sunday of July, the old harvest feast.",
+   "links": [
+    "ir-lugnasad",
+    "ir-finn"
+   ]
+  }
+ ]
+}

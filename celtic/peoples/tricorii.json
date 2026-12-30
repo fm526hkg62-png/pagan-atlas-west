@@ -1,0 +1,154 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "tricorii",
+  "order": 238,
+  "name": "Tricorii",
+  "native": "Tricorii",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 44.85,
+   "lon": 5.9
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Tricorii"
+  ],
+  "span": "Third century BCE to the Roman age",
+  "lands": "The valley of the Drac south of Grenoble.",
+  "summary": "The Tricorii, 'the three hosts', lived on the Drac. Livy says that Hannibal, on his way to the Alps in 218 BCE, passed along the border of the Vocontii into the land of the Tricorii. Strabo sets them above the Vocontii, toward the Medulli.",
+  "witnesses": [
+   "Livy XXI.31.",
+   "Strabo, Geography IV.1.11, IV.6.5.",
+   "Pliny, Natural History III.34."
+  ],
+  "timeline": [
+   {
+    "when": "218 BCE",
+    "year": -218,
+    "text": "Hannibal marches through the land of the Tricorii."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      6.32,
+      44.84
+     ],
+     [
+      6.22,
+      44.72
+     ],
+     [
+      6.1,
+      44.69
+     ],
+     [
+      5.95,
+      44.6
+     ],
+     [
+      5.87,
+      44.6
+     ],
+     [
+      5.77,
+      44.58
+     ],
+     [
+      5.73,
+      44.58
+     ],
+     [
+      5.7,
+      44.6
+     ],
+     [
+      5.67,
+      44.63
+     ],
+     [
+      5.61,
+      44.77
+     ],
+     [
+      5.55,
+      44.93
+     ],
+     [
+      5.55,
+      44.96
+     ],
+     [
+      5.58,
+      44.98
+     ],
+     [
+      5.61,
+      45.0
+     ],
+     [
+      5.71,
+      45.03
+     ],
+     [
+      5.75,
+      45.03
+     ],
+     [
+      5.78,
+      45.02
+     ],
+     [
+      5.83,
+      44.98
+     ],
+     [
+      5.88,
+      44.98
+     ],
+     [
+      5.93,
+      44.98
+     ],
+     [
+      5.95,
+      44.97
+     ],
+     [
+      5.99,
+      44.93
+     ],
+     [
+      6.01,
+      44.92
+     ],
+     [
+      6.09,
+      44.92
+     ],
+     [
+      6.18,
+      44.9
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Tricorii is told here. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast peculiar to the Tricorii is told here. The year of their kin is told on the page of the Gauls.",
+   "site": "No holy place in the land of the Tricorii is told here.",
+   "rite": "No rite peculiar to the Tricorii is told here. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world peculiar to the Tricorii is told here. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": []
+}

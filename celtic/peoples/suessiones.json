@@ -1,0 +1,216 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "suessiones",
+  "order": 67,
+  "name": "Suessiones",
+  "native": "Suessiones",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 49.35,
+   "lon": 3.35
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Suessiones (Caesar)",
+   "Noviodunum; Augusta Suessionum (Soissons)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "The Aisne below the Remi and the forest of Compiègne.",
+  "summary": "The Suessiones were brothers of the Remi and shared their law. Their king Diviciacus, within living memory of Caesar, had been the most powerful man in Gaul and had ruled in Britain as well, and under King Galba they brought fifty thousand men against Rome. Their name lives in Soissons. In the forest on their western border stood a sanctuary with a theatre and baths.",
+  "witnesses": [
+   "Caesar, Gallic War II.3-4, 12-13.",
+   "Excavations at Champlieu."
+  ],
+  "timeline": [
+   {
+    "when": "c. 80 BCE",
+    "year": -80,
+    "text": "Diviciacus of the Suessiones holds power on both sides of the Channel."
+   },
+   {
+    "when": "57 BCE",
+    "year": -57,
+    "text": "Noviodunum surrenders to Caesar."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      3.14,
+      49.35
+     ],
+     [
+      3.09,
+      49.42
+     ],
+     [
+      3.07,
+      49.43
+     ],
+     [
+      3.05,
+      49.41
+     ],
+     [
+      3.02,
+      49.38
+     ],
+     [
+      2.93,
+      49.25
+     ],
+     [
+      2.84,
+      49.17
+     ],
+     [
+      2.77,
+      49.29
+     ],
+     [
+      2.76,
+      49.34
+     ],
+     [
+      2.77,
+      49.38
+     ],
+     [
+      2.79,
+      49.42
+     ],
+     [
+      2.88,
+      49.5
+     ],
+     [
+      2.93,
+      49.52
+     ],
+     [
+      2.97,
+      49.53
+     ],
+     [
+      3.0,
+      49.52
+     ],
+     [
+      3.06,
+      49.53
+     ],
+     [
+      3.14,
+      49.58
+     ],
+     [
+      3.24,
+      49.61
+     ],
+     [
+      3.69,
+      49.64
+     ],
+     [
+      3.73,
+      49.63
+     ],
+     [
+      3.73,
+      49.62
+     ],
+     [
+      3.74,
+      49.5
+     ],
+     [
+      3.79,
+      49.0
+     ],
+     [
+      3.77,
+      48.95
+     ],
+     [
+      3.72,
+      48.92
+     ],
+     [
+      3.64,
+      48.89
+     ],
+     [
+      3.46,
+      48.86
+     ],
+     [
+      3.4,
+      48.86
+     ],
+     [
+      3.37,
+      48.87
+     ],
+     [
+      3.35,
+      48.93
+     ],
+     [
+      3.31,
+      49.13
+     ],
+     [
+      3.3,
+      49.18
+     ],
+     [
+      3.24,
+      49.25
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Suessiones has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Gauls.",
+   "festival": "No feast of the Suessiones has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Suessiones has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    400
+   ],
+   "recorded": "1st century BCE-4th century",
+   "sources": [
+    "archaeology: Champlieu"
+   ],
+   "scholarship": [
+    "Fauduet 1993"
+   ],
+   "place": {
+    "name": "Champlieu in the forest of Compiègne",
+    "lat": 49.31,
+    "lon": 2.853,
+    "exact": true
+   },
+   "id": "sy-champlieu",
+   "name": "The sanctuary of Champlieu",
+   "line": "A temple, theatre and baths on a Roman road at the forest edge.",
+   "text": "At Champlieu, where the road from Senlis to Soissons crosses the plateau, a square temple with carved walls stood over older shrines of wood, with a theatre for three thousand and a bath house beside it. The carvings show Apollo, Prometheus, and scenes of the Greek myths in a local hand. The place served the country people of three bordering peoples as a meeting ground and market. The god is not named.",
+   "links": []
+  }
+ ]
+}

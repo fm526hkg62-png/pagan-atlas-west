@@ -1,0 +1,179 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "corcu-baiscinn",
+  "order": 259,
+  "name": "Corcu Baiscinn",
+  "native": "Corcu Baiscinn",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 52.65,
+   "lon": -9.5
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "forms": [
+   "Corcu Baiscinn"
+  ],
+  "span": "From the fifth century to the twelfth",
+  "lands": "The south-west of Clare between the Shannon mouth and the Atlantic.",
+  "summary": "The Corcu Baiscinn held the long peninsula north of the mouth of the Shannon. They were of the Érainn and claimed descent from Cairbre Baschaín. Their saint was Senán of Scattery Island, who drove a monster from it.",
+  "witnesses": [
+   "The Lives of Senán.",
+   "Annals of Inisfallen.",
+   "The genealogies."
+  ],
+  "timeline": [
+   {
+    "when": "c. 540",
+    "year": 540,
+    "text": "Senán founds his church on Scattery Island."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -9.35,
+      53.07
+     ],
+     [
+      -9.26,
+      52.89
+     ],
+     [
+      -9.22,
+      52.81
+     ],
+     [
+      -9.21,
+      52.79
+     ],
+     [
+      -9.14,
+      52.75
+     ],
+     [
+      -9.05,
+      52.7
+     ],
+     [
+      -9.1,
+      52.66
+     ],
+     [
+      -9.21,
+      52.64
+     ],
+     [
+      -9.24,
+      52.62
+     ],
+     [
+      -9.27,
+      52.62
+     ],
+     [
+      -9.31,
+      52.62
+     ],
+     [
+      -9.28,
+      52.64
+     ],
+     [
+      -9.41,
+      52.62
+     ],
+     [
+      -9.45,
+      52.62
+     ],
+     [
+      -9.58,
+      52.67
+     ],
+     [
+      -9.55,
+      52.64
+     ],
+     [
+      -9.61,
+      52.62
+     ],
+     [
+      -9.66,
+      52.61
+     ],
+     [
+      -9.71,
+      52.58
+     ],
+     [
+      -9.94,
+      52.56
+     ],
+     [
+      -9.5,
+      52.75
+     ],
+     [
+      -9.35,
+      52.93
+     ],
+     [
+      -9.48,
+      52.94
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Corcu Baiscinn has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Irish.",
+   "festival": "No feast of the Corcu Baiscinn has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish.",
+   "site": "No holy place of the Corcu Baiscinn has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page. Holy places of their kin are told on the page of the Irish.",
+   "rite": "No rite of the Corcu Baiscinn has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Irish."
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    500,
+    1200
+   ],
+   "recorded": "10th-14th century",
+   "sources": [
+    "cogitosus"
+   ],
+   "scholarship": [
+    "Harrington 2002"
+   ],
+   "place": {
+    "name": "Scattery Island",
+    "lat": 52.612,
+    "lon": -9.517,
+    "exact": true
+   },
+   "id": "ot-cata",
+   "name": "The Cata of Scattery Island",
+   "forms": [
+    "Cata",
+    "Inis Cathaig"
+   ],
+   "kind": "tale",
+   "line": "The monster that held the island before the saint.",
+   "text": "Scattery Island in the mouth of the Shannon is Inis Cathaig, 'the island of the Cata'. The Cata was a monster with a horse's mane, eyes like fire, a whale's tail and iron nails that struck sparks from the rocks. An angel led Senán to the hill of the island, and he made the sign of the cross and sent the beast to a dark lake of the mountains. No woman might land on his island. Boatmen carried a pebble from it against shipwreck, and new boats were sailed sunwise round it.",
+   "links": [
+    "so-deiseil"
+   ],
+   "short": "Scattery Island"
+  }
+ ]
+}

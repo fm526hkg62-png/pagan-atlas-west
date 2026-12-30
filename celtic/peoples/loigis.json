@@ -1,0 +1,145 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "loigis",
+  "order": 268,
+  "name": "Loígis",
+  "native": "Loígis",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 53.0,
+   "lon": -7.3
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "forms": [
+   "Loígis"
+  ],
+  "span": "From the fifth century to the twelfth",
+  "lands": "The county of Laois, which keeps their name.",
+  "summary": "The Loígis were a subject people of Leinster who held the western march. They claimed descent from Lugaid Loígsech, of the line of Conall Cernach of the Ulaid, and were given their land for driving the men of Munster out of Leinster. Their rock was Dunamase.",
+  "witnesses": [
+   "The genealogies of the Laigin.",
+   "Annals of Ulster."
+  ],
+  "timeline": [
+   {
+    "when": "c. 150",
+    "year": 150,
+    "text": "Lugaid Loígsech wins the land in the legend."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -7.28,
+      52.81
+     ],
+     [
+      -7.34,
+      52.83
+     ],
+     [
+      -7.36,
+      52.83
+     ],
+     [
+      -7.38,
+      52.84
+     ],
+     [
+      -7.39,
+      52.85
+     ],
+     [
+      -7.47,
+      52.99
+     ],
+     [
+      -7.54,
+      53.09
+     ],
+     [
+      -7.55,
+      53.12
+     ],
+     [
+      -7.55,
+      53.14
+     ],
+     [
+      -7.54,
+      53.15
+     ],
+     [
+      -7.49,
+      53.16
+     ],
+     [
+      -7.39,
+      53.13
+     ],
+     [
+      -7.31,
+      53.12
+     ],
+     [
+      -7.25,
+      53.12
+     ],
+     [
+      -7.16,
+      53.14
+     ],
+     [
+      -7.12,
+      53.13
+     ],
+     [
+      -7.07,
+      53.09
+     ],
+     [
+      -7.03,
+      53.03
+     ],
+     [
+      -7.01,
+      52.95
+     ],
+     [
+      -7.03,
+      52.89
+     ],
+     [
+      -7.09,
+      52.77
+     ],
+     [
+      -7.11,
+      52.77
+     ],
+     [
+      -7.14,
+      52.77
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit peculiar to the Loígis is told here. The gods of their kin are told on the page of the Irish.",
+   "festival": "No feast peculiar to the Loígis is told here. The year of their kin is told on the page of the Irish.",
+   "site": "No holy place in the land of the Loígis is told here. Holy places of their kin are told on the page of the Irish.",
+   "rite": "No rite peculiar to the Loígis is told here. The rites of their kin are told on the page of the Irish.",
+   "lore": "No tale or picture of the world peculiar to the Loígis is told here. What their kin told is on the page of the Irish."
+  }
+ },
+ "entries": []
+}

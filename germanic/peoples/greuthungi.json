@@ -1,0 +1,298 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "greuthungi",
+  "order": 71,
+  "name": "Greuthungi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 48.2,
+   "lon": 33.0
+  },
+  "years": [
+   250,
+   400
+  ],
+  "forms": [
+   "Greuthungi, Grutungi (Ammianus)",
+   "Austrogoti, Ostrogothae ('the shining' or eastern Goths)"
+  ],
+  "span": "From the division of the Goths in the third century to the Hunnic conquest about 375",
+  "lands": "The steppe and forest steppe from the Dniester to the Don, north of the Black Sea.",
+  "summary": "The Greuthungi, 'the people of the sandy plains', were the eastern Goths. In the fourth century their king Ermanaric ruled, Ammianus says, wide and fertile districts and was feared by his neighbours for his many deeds of war. When the Huns came about 375 he took his own life. Jordanes tells a darker story of a woman torn apart by horses and of her brothers' revenge, and that story travelled from the Black Sea to Iceland and England as one of the oldest of all Germanic heroic tales. The later Ostrogoths of Italy descend from this people.",
+  "witnesses": [
+   "Ammianus Marcellinus XXXI.3; Jordanes, Getica 116-130."
+  ],
+  "timeline": [
+   {
+    "when": "c. 350-375",
+    "year": 360,
+    "text": "Ermanaric rules the Greuthungi."
+   },
+   {
+    "when": "c. 375",
+    "year": 375,
+    "text": "The Huns cross the Don, and Ermanaric dies."
+   }
+  ],
+  "territory": {
+   "around": 350,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      31.69,
+      49.73
+     ],
+     [
+      33.5,
+      49.92
+     ],
+     [
+      35.34,
+      49.73
+     ],
+     [
+      36.03,
+      49.48
+     ],
+     [
+      36.56,
+      49.12
+     ],
+     [
+      36.94,
+      48.67
+     ],
+     [
+      37.12,
+      48.25
+     ],
+     [
+      37.12,
+      47.85
+     ],
+     [
+      36.94,
+      47.48
+     ],
+     [
+      36.56,
+      47.12
+     ],
+     [
+      36.09,
+      46.83
+     ],
+     [
+      34.88,
+      46.38
+     ],
+     [
+      33.42,
+      46.13
+     ],
+     [
+      33.21,
+      46.13
+     ],
+     [
+      33.24,
+      46.22
+     ],
+     [
+      33.12,
+      46.14
+     ],
+     [
+      32.3,
+      46.12
+     ],
+     [
+      32.27,
+      46.2
+     ],
+     [
+      31.77,
+      46.3
+     ],
+     [
+      32.06,
+      46.39
+     ],
+     [
+      32.01,
+      46.45
+     ],
+     [
+      31.69,
+      46.43
+     ],
+     [
+      31.51,
+      46.59
+     ],
+     [
+      32.32,
+      46.46
+     ],
+     [
+      32.65,
+      46.65
+     ],
+     [
+      32.34,
+      46.56
+     ],
+     [
+      32.02,
+      46.63
+     ],
+     [
+      31.98,
+      47.01
+     ],
+     [
+      31.87,
+      47.03
+     ],
+     [
+      31.9,
+      47.09
+     ],
+     [
+      31.83,
+      47.19
+     ],
+     [
+      31.76,
+      47.22
+     ],
+     [
+      31.74,
+      47.26
+     ],
+     [
+      31.73,
+      47.22
+     ],
+     [
+      31.87,
+      47.09
+     ],
+     [
+      31.84,
+      47.01
+     ],
+     [
+      31.97,
+      46.94
+     ],
+     [
+      31.86,
+      46.81
+     ],
+     [
+      31.9,
+      46.65
+     ],
+     [
+      31.49,
+      46.63
+     ],
+     [
+      31.62,
+      46.81
+     ],
+     [
+      31.44,
+      46.8
+     ],
+     [
+      31.51,
+      46.72
+     ],
+     [
+      31.42,
+      46.63
+     ],
+     [
+      30.8,
+      46.56
+     ],
+     [
+      30.78,
+      46.43
+     ],
+     [
+      30.05,
+      46.86
+     ],
+     [
+      29.56,
+      47.41
+     ],
+     [
+      29.23,
+      48.08
+     ],
+     [
+      29.3,
+      48.42
+     ],
+     [
+      29.6,
+      48.77
+     ],
+     [
+      30.12,
+      49.12
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Greuthungi is named in the sources. The gods of their kin are told on the page of the Goths.",
+   "festival": "No feast of the Greuthungi is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Greuthungi is named in the sources.",
+   "rite": "No rite of the Greuthungi is described in the sources. The rites of their kin are told on the page of the Germanic peoples."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    350,
+    1000
+   ],
+   "recorded": "c. 390; c. 551",
+   "sources": [
+    "ammianus XXXI.3.1-2",
+    "jordanes 129-130"
+   ],
+   "scholarship": [
+    "Wolfram 1988",
+    "Simek 1993",
+    "Heather 1991"
+   ],
+   "id": "gh-ermanaric",
+   "name": "Ermanaric and the revenge for Sunilda",
+   "kind": "tale",
+   "forms": [
+    "Ermenrichus (Ammianus), Hermanaricus (Jordanes)",
+    "Eormenric (Old English), Jörmunrekkr (Old Norse)",
+    "Sunilda, Sarus and Ammius; Svanhildr, Sörli and Hamðir"
+   ],
+   "line": "The great king had a woman bound to wild horses and torn apart, and her brothers wounded him in revenge.",
+   "text": "Ammianus, writing within twenty years, says that Ermanaric was shaken by the sudden storm of the Huns and, after trying long to stand firm, 'put an end to the fear of great dangers by a voluntary death'. Jordanes gives the Gothic telling. A chief of the Rosomoni deserted him, and the king in fury had the man's wife, Sunilda, tied to wild horses and pulled apart. Her brothers Sarus and Ammius avenged her and drove a sword into his side. Sick from the wound and from the news of the Huns, he died at a hundred and ten. In the Old Norse lay of Hamðir, one of the oldest in the Edda, the brothers hew off the king's hands and feet and are stoned to death, because iron will not bite them. Old English poets knew Eormenric as the 'wolfish' king, and the tale was told in Germany into the sixteenth century.",
+   "links": [
+    "bn-nibelungs",
+    "gt-ansis"
+   ]
+  }
+ ]
+}

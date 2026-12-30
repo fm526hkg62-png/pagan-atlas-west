@@ -1,0 +1,122 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "dithmarsians",
+  "order": 88,
+  "name": "Dithmarsians",
+  "native": "Thiadmariska",
+  "family": "Germanic",
+  "branch": "North Sea Germanic",
+  "centre": {
+   "lat": 54.15,
+   "lon": 9.1
+  },
+  "years": [
+   700,
+   1950
+  ],
+  "forms": [
+   "Tedmarsgoi (Adam of Bremen)",
+   "Thiatmaresgaho; Dithmarschen"
+  ],
+  "span": "From their first mention in the ninth century to the folk record of the nineteenth century",
+  "lands": "The marsh and sand ridge between the mouths of the Elbe and the Eider.",
+  "summary": "The Dithmarsians were the Saxons of the North Sea marshes beyond the Elbe. They became a republic of free farmers, governed by their kindreds, and in 1500 they destroyed a royal Danish army at Hemmingstedt. Their mother church was at Meldorf. Their country is one of the richest in the legends that Karl Müllenhoff, himself a Dithmarsian, gathered in 1845, of the wild hunter Wode, of the underground people in the mounds and of the changeling. The Brutkamp stone at Albersdorf, a great capstone on its supports, was held to be a place of offering.",
+  "witnesses": [
+   "Adam of Bremen II.17 (c. 1075).",
+   "Neocorus, Chronicle of Dithmarschen (c. 1600); Müllenhoff, Legends of Schleswig-Holstein and Lauenburg (1845)."
+  ],
+  "timeline": [
+   {
+    "when": "c. 820",
+    "year": 820,
+    "text": "A church stands at Meldorf."
+   },
+   {
+    "when": "1500",
+    "year": 1500,
+    "text": "The Dithmarsian farmers win at Hemmingstedt."
+   }
+  ],
+  "absences": {
+   "site": "No holy place of the Dithmarsians is named in the early sources. The Brutkamp stone at Albersdorf was held in later times to be a place of offering.",
+   "festival": "No feast of the Dithmarsians is described in the sources. The year of their kin is told on the page of the Saxons.",
+   "rite": "No rite of the Dithmarsians is described in the sources. The rites of their kin are told on the page of the Saxons.",
+   "lore": "No old account of how the Dithmarsians pictured the world has come down. What their kin told is on the page of the Saxons."
+  },
+  "territory": {
+   "around": 900,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      9.39,
+      53.97
+     ],
+     [
+      9.29,
+      53.88
+     ],
+     [
+      8.95,
+      53.91
+     ],
+     [
+      8.83,
+      54.04
+     ],
+     [
+      9.02,
+      54.1
+     ],
+     [
+      8.81,
+      54.18
+     ],
+     [
+      8.96,
+      54.32
+     ],
+     [
+      8.6,
+      54.34
+     ],
+     [
+      9.31,
+      54.3
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    800,
+    1900
+   ],
+   "recorded": "1845",
+   "sources": [
+    "germanfolk Müllenhoff 1845"
+   ],
+   "scholarship": [
+    "Grimm 1835"
+   ],
+   "id": "di-underground",
+   "name": "The underground people",
+   "forms": [
+    "de Ünnererdschen; Unnerbörstes; Dwarge"
+   ],
+   "line": "Small people who live in the burial mounds of the Geest, bake and brew there, borrow from the farm and take unbaptised children.",
+   "text": "Every mound on the Dithmarschen sand ridge had its people. On certain nights the mound stood open on glowing pillars and those inside could be seen dancing. They borrowed a brewing vat or a baking trough and brought it back with a loaf or a jug of beer in it, which must be accepted without thanks. They needed human midwives and paid them with shavings that turned to gold. A child left alone before baptism might be changed for one of theirs, old and wizened, who betrayed himself by speaking when he saw beer brewed in an eggshell. They left the country when the church bells grew too many, ferried over the Eider in a single night.",
+   "links": [
+    "gm-dwarfs",
+    "dh-kabouter",
+    "ga-zwerge",
+    "ga-changeling"
+   ]
+  }
+ ]
+}

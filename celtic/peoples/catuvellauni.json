@@ -1,0 +1,391 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "catuvellauni",
+  "order": 138,
+  "name": "Catuvellauni",
+  "native": "Catuvellauni",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 51.85,
+   "lon": -0.4
+  },
+  "years": [
+   -100,
+   450
+  ],
+  "forms": [
+   "Catuvellauni (Cassius Dio, Ptolemy)",
+   "Verulamium (St Albans)"
+  ],
+  "span": "From the first century BCE to the fifth century",
+  "lands": "Hertfordshire, Bedfordshire and the country north of the Thames to the Nene.",
+  "summary": "The Catuvellauni, 'the battle-excelling', are held to be the people of Cassivellaunus, who led the Britons against Caesar. Under Tasciovanus and Cunobelinus they took the Trinovantes into their kingdom and ruled most of the south-east. The sons of Cunobelinus, Caratacus and Togodumnus, met the Roman invasion. At Verulamium a king of the conquest years was honoured as a hero for two centuries, and a goddess unknown before 2002 has come to light on their northern border.",
+  "witnesses": [
+   "Caesar, Gallic War V.11, 18-22.",
+   "Cassius Dio LX.20.",
+   "Excavations at St Albans; the Ashwell hoard."
+  ],
+  "timeline": [
+   {
+    "when": "54 BCE",
+    "year": -54,
+    "text": "Cassivellaunus resists Caesar."
+   },
+   {
+    "when": "43 CE",
+    "year": 43,
+    "text": "Caratacus and Togodumnus are defeated on the Medway."
+   },
+   {
+    "when": "60",
+    "year": 60,
+    "text": "Verulamium is burned by Boudica."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -0.23,
+      51.27
+     ],
+     [
+      -0.28,
+      51.29
+     ],
+     [
+      -0.32,
+      51.32
+     ],
+     [
+      -0.39,
+      51.42
+     ],
+     [
+      -0.68,
+      51.64
+     ],
+     [
+      -0.79,
+      51.71
+     ],
+     [
+      -0.82,
+      51.72
+     ],
+     [
+      -0.86,
+      51.75
+     ],
+     [
+      -1.15,
+      52.04
+     ],
+     [
+      -1.22,
+      52.14
+     ],
+     [
+      -1.24,
+      52.22
+     ],
+     [
+      -1.22,
+      52.28
+     ],
+     [
+      -1.15,
+      52.31
+     ],
+     [
+      -1.07,
+      52.33
+     ],
+     [
+      -0.98,
+      52.34
+     ],
+     [
+      -0.89,
+      52.33
+     ],
+     [
+      -0.78,
+      52.32
+     ],
+     [
+      -0.69,
+      52.32
+     ],
+     [
+      -0.62,
+      52.34
+     ],
+     [
+      -0.57,
+      52.38
+     ],
+     [
+      -0.48,
+      52.52
+     ],
+     [
+      -0.46,
+      52.56
+     ],
+     [
+      -0.42,
+      52.58
+     ],
+     [
+      -0.35,
+      52.61
+     ],
+     [
+      -0.12,
+      52.66
+     ],
+     [
+      -0.02,
+      52.67
+     ],
+     [
+      0.06,
+      52.67
+     ],
+     [
+      0.11,
+      52.65
+     ],
+     [
+      0.16,
+      52.59
+     ],
+     [
+      0.23,
+      52.38
+     ],
+     [
+      0.29,
+      52.27
+     ],
+     [
+      0.34,
+      52.22
+     ],
+     [
+      0.36,
+      52.17
+     ],
+     [
+      0.38,
+      52.14
+     ],
+     [
+      0.38,
+      52.1
+     ],
+     [
+      0.36,
+      52.07
+     ],
+     [
+      0.33,
+      52.04
+     ],
+     [
+      0.18,
+      51.95
+     ],
+     [
+      0.07,
+      51.9
+     ],
+     [
+      0.01,
+      51.84
+     ],
+     [
+      -0.02,
+      51.78
+     ],
+     [
+      -0.01,
+      51.72
+     ],
+     [
+      0.05,
+      51.65
+     ],
+     [
+      0.08,
+      51.58
+     ],
+     [
+      0.09,
+      51.51
+     ],
+     [
+      0.08,
+      51.43
+     ],
+     [
+      0.05,
+      51.35
+     ],
+     [
+      0.0,
+      51.29
+     ],
+     [
+      -0.05,
+      51.26
+     ],
+     [
+      -0.11,
+      51.24
+     ],
+     [
+      -0.18,
+      51.25
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Catuvellauni has an entry of its own. See the other headings of this page.",
+   "rite": "No rite of the Catuvellauni has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Britons.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Britons."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    40,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "archaeology: Folly Lane, St Albans"
+   ],
+   "scholarship": [
+    "Niblett 1999"
+   ],
+   "place": {
+    "name": "Folly Lane at St Albans",
+    "lat": 51.757,
+    "lon": -0.345,
+    "exact": true
+   },
+   "id": "uc-folly-lane",
+   "name": "The king's pyre at Folly Lane",
+   "line": "A ruler of the conquest years burned in state, and honoured afterwards in a temple on the spot.",
+   "text": "About the year 55 a man of the highest rank died at Verulamium. His body lay in state in a timber chamber sunk in the ground within a two-hectare enclosure, with a feast set round it. Then it was burned on a pyre with a chariot, ivory furniture, a tunic of mail and silver, the chamber was broken up and a little of the ash buried beside it. Later a temple was built over the pyre, and a road led from it to the forum and to a bath house by the river where face-pots and human skulls were laid in pits. He is held to have been a client king of his people, whose name is not known, and they treated him as their protecting hero.",
+   "links": [
+    "gl-funeral",
+    "ed-cottius"
+   ],
+   "short": "Folly Lane"
+  },
+  {
+   "cat": "god",
+   "years": [
+    100,
+    400
+   ],
+   "recorded": "2nd-4th century",
+   "sources": [
+    "inscriptions: the Ashwell hoard (British Museum 2003,0901)"
+   ],
+   "scholarship": [
+    "Jackson and Burleigh 2018"
+   ],
+   "place": {
+    "name": "Ashwell End in Hertfordshire",
+    "lat": 52.049,
+    "lon": -0.158,
+    "exact": true
+   },
+   "id": "uc-senuna",
+   "name": "Senuna",
+   "forms": [
+    "Dea Senuna"
+   ],
+   "line": "A goddess of a spring at the source of the Rhee, found again in 2002.",
+   "text": "In 2002 a man with a metal detector found twenty-seven objects of gold and silver near Ashwell: jewellery, a silver figure of a woman and twenty votive plaques shaped like leaves. The plaques show Minerva, but the words punched on them name another: 'to the goddess Senuna'. One was given by a woman, Lucilia, another by a man named Cariatia. Excavation showed an open-air place of feasting by the springs that feed the river Rhee. Her name may mean 'the old one'. She had been forgotten for sixteen hundred years.",
+   "links": [
+    "dc-sulis"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    43,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "sources": [
+    "inscriptions: RIB 2432.4 Godmanchester"
+   ],
+   "scholarship": [
+    "Green 1986"
+   ],
+   "place": {
+    "name": "Godmanchester",
+    "lat": 52.318,
+    "lon": -0.173,
+    "exact": true
+   },
+   "id": "uc-abandinus",
+   "name": "Abandinus",
+   "forms": [
+    "Abandinus"
+   ],
+   "line": "A god known from one bronze feather.",
+   "text": "A small bronze feather from Godmanchester was given 'to the god Abandinus' by Vatiaucus, 'from his own money'. A shrine stood beside the inn of the Roman town, with a well in its yard. The god may be the spirit of the river Ouse.",
+   "links": [
+    "ct-waters"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    100,
+    300
+   ],
+   "recorded": "2nd-3rd century",
+   "sources": [
+    "inscriptions: RIB 218-220 Barkway"
+   ],
+   "scholarship": [
+    "Green 1986",
+    "Tomlin 2002"
+   ],
+   "place": {
+    "name": "Barkway",
+    "lat": 52.0,
+    "lon": 0.02,
+    "exact": false
+   },
+   "id": "uc-barkway",
+   "name": "The silver leaves of Barkway",
+   "forms": [
+    "Mars Alator",
+    "Mars Toutatis"
+   ],
+   "line": "A temple's silver, given to Mars Toutatis and Mars Alator.",
+   "text": "In 1743 a hoard of temple silver was found at Barkway in Hertfordshire: seven leaf-shaped plaques of silver, a bronze Mars and a handle. One plaque is given to Mars Toutatis and another to Mars Alator. Alator is named again on an altar at South Shields. The name may mean 'the huntsman' or 'he who nourishes'.",
+   "links": [
+    "bi-toutatis"
+   ],
+   "short": "Barkway"
+  }
+ ]
+}

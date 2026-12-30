@@ -1,0 +1,303 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "osraige",
+  "order": 199,
+  "name": "Osraige",
+  "native": "Osraige",
+  "family": "Celtic",
+  "branch": "Goidelic",
+  "centre": {
+   "lat": 52.7,
+   "lon": -7.35
+  },
+  "years": [
+   400,
+   1200
+  ],
+  "forms": [
+   "Osraige (Old Irish, 'the deer people')",
+   "Ossory",
+   "Dál mBirn"
+  ],
+  "span": "From the fifth century to the Norman conquest",
+  "lands": "The valley of the Nore, between the Barrow and the Suir, in Kilkenny and west Laois.",
+  "summary": "The Osraige are 'the people of the deer', os. Their kingdom lay between Leinster and Munster and belonged now to one and now to the other. Their king Cerball mac Dúnlainge was the strongest ruler in Ireland in the ninth century and appears as an ancestor in the Icelandic sagas. A widespread tradition held that certain of the people of Ossory left their human bodies and went abroad as wolves.",
+  "witnesses": [
+   "The annals.",
+   "Gerald of Wales, Topography of Ireland II.19.",
+   "The Irish version of Nennius; the Norse King's Mirror."
+  ],
+  "timeline": [
+   {
+    "when": "847-888",
+    "year": 847,
+    "text": "Cerball mac Dúnlainge rules."
+   },
+   {
+    "when": "1169",
+    "year": 1169,
+    "text": "The Normans enter Ossory."
+   }
+  ],
+  "territory": {
+   "around": 800,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -7.4,
+      52.51
+     ],
+     [
+      -7.54,
+      52.63
+     ],
+     [
+      -7.58,
+      52.67
+     ],
+     [
+      -7.58,
+      52.69
+     ],
+     [
+      -7.61,
+      52.8
+     ],
+     [
+      -7.62,
+      52.84
+     ],
+     [
+      -7.62,
+      52.89
+     ],
+     [
+      -7.61,
+      52.99
+     ],
+     [
+      -7.62,
+      53.02
+     ],
+     [
+      -7.65,
+      53.04
+     ],
+     [
+      -7.7,
+      53.03
+     ],
+     [
+      -7.77,
+      53.01
+     ],
+     [
+      -7.88,
+      52.98
+     ],
+     [
+      -7.92,
+      52.98
+     ],
+     [
+      -7.94,
+      52.99
+     ],
+     [
+      -7.96,
+      53.0
+     ],
+     [
+      -7.96,
+      53.02
+     ],
+     [
+      -7.95,
+      53.04
+     ],
+     [
+      -7.91,
+      53.09
+     ],
+     [
+      -7.85,
+      53.14
+     ],
+     [
+      -7.82,
+      53.16
+     ],
+     [
+      -7.78,
+      53.17
+     ],
+     [
+      -7.74,
+      53.17
+     ],
+     [
+      -7.69,
+      53.16
+     ],
+     [
+      -7.57,
+      53.12
+     ],
+     [
+      -7.47,
+      52.99
+     ],
+     [
+      -7.41,
+      52.88
+     ],
+     [
+      -7.38,
+      52.84
+     ],
+     [
+      -7.36,
+      52.83
+     ],
+     [
+      -7.31,
+      52.82
+     ],
+     [
+      -7.23,
+      52.8
+     ],
+     [
+      -7.18,
+      52.78
+     ],
+     [
+      -7.12,
+      52.74
+     ],
+     [
+      -7.11,
+      52.72
+     ],
+     [
+      -7.11,
+      52.7
+     ],
+     [
+      -7.08,
+      52.65
+     ],
+     [
+      -6.95,
+      52.46
+     ],
+     [
+      -6.89,
+      52.37
+     ],
+     [
+      -6.87,
+      52.28
+     ],
+     [
+      -6.87,
+      52.19
+     ],
+     [
+      -6.9,
+      52.18
+     ],
+     [
+      -6.91,
+      52.18
+     ],
+     [
+      -7.0,
+      52.29
+     ],
+     [
+      -6.96,
+      52.2
+     ],
+     [
+      -7.06,
+      52.25
+     ],
+     [
+      -7.35,
+      52.45
+     ],
+     [
+      -7.38,
+      52.48
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Osraige has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Irish.",
+   "festival": "No feast of the Osraige has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Irish.",
+   "site": "No holy place of the Osraige has an entry of its own under this heading. The places where they honoured their gods are named under the other headings of this page. Holy places of their kin are told on the page of the Irish."
+  }
+ },
+ "entries": [
+  {
+   "cat": "lore",
+   "years": [
+    400,
+    1200
+   ],
+   "recorded": "11th-13th century",
+   "sources": [
+    "giraldus: II.19",
+    "nennius: the Irish Nennius, Wonders of Ireland"
+   ],
+   "scholarship": [
+    "Carey 2002",
+    "Bynum 1998"
+   ],
+   "id": "oi-wolves",
+   "name": "The wolf people of Ossory",
+   "forms": [
+    "Laignech Fáelad",
+    "conoel"
+   ],
+   "kind": "tale",
+   "line": "Descendants of Laignech the Wolfish, who pass into the shape of wolves, leaving their bodies at home.",
+   "text": "The Irish book of wonders says, 'The descendants of the wolf are in Ossory. They pass into the forms of wolves whenever they please and kill cattle. They leave their own bodies behind, and they tell their families not to move them, for if they are moved they can never come back into them.' Their ancestor was Laignech Fáelad, 'the wolfish'. Gerald of Wales tells that about 1182 a priest travelling to Meath was spoken to in the wood by a wolf, who said that two of the people of Ossory, a man and a woman, must every seven years put off human form and live as wolves, and asked him to give the last rites to his dying mate. He folded back her wolf skin and showed the old woman beneath. In the sagas young warriors of the fían 'go wolfing'.",
+   "links": [
+    "ir-finn"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    450,
+    1950
+   ],
+   "recorded": "9th-12th century and later",
+   "sources": [
+    "cogitosus"
+   ],
+   "scholarship": [
+    "Harrington 2002"
+   ],
+   "place": {
+    "name": "Seir Kieran",
+    "lat": 53.07,
+    "lon": -7.79,
+    "exact": false
+   },
+   "id": "oi-saigir",
+   "name": "The fire of Saigir",
+   "line": "A fire lit at Easter that was to burn all the year.",
+   "text": "Ciarán of Saigir, called the first saint born in Ireland, kept a fire lit at Easter that was to burn all the year. In his Life a boy put it out by night, and no fire could be had until the saint prayed and it fell from heaven. A holy bush, a well and a stone at Seir Kieran were visited on the fifth of March with rounds and rags. It is the same undying fire as that of Brigit at Kildare.",
+   "links": [
+    "ly-kildare"
+   ]
+  }
+ ]
+}

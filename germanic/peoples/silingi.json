@@ -1,0 +1,127 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "germanic",
+ "people": {
+  "id": "silingi",
+  "order": 62,
+  "name": "Silingi",
+  "native": "",
+  "family": "Germanic",
+  "branch": "East Germanic",
+  "centre": {
+   "lat": 51.0,
+   "lon": 16.6
+  },
+  "years": [
+   100,
+   420
+  ],
+  "forms": [
+   "Silingai (Ptolemy)",
+   "Vandali Silingi (Hydatius)"
+  ],
+  "span": "From the second century to their destruction in Spain in 418",
+  "lands": "Silesia, on the upper Oder, round the mountain Ślęża.",
+  "summary": "The Silingi were the branch of the Vandals that stayed longest north of the mountains. Many scholars hold that Silesia and its holy mountain Ślęża keep their name, passed on to the Slavs who came after. They crossed the Rhine in 406 and were given Baetica in Spain, where the Visigoths destroyed them in 418. The mountain and what was honoured on it are told on the page of the Ślężanie in the Slavic part of the Atlas.",
+  "witnesses": [
+   "Ptolemy, Geography II.11; Hydatius, Chronicle under 411 and 418."
+  ],
+  "timeline": [
+   {
+    "when": "411",
+    "year": 411,
+    "text": "The Silingi receive Baetica by lot."
+   },
+   {
+    "when": "418",
+    "year": 418,
+    "text": "The Visigoths destroy them."
+   }
+  ],
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      16.43,
+      49.95
+     ],
+     [
+      16.17,
+      50.12
+     ],
+     [
+      16.05,
+      50.81
+     ],
+     [
+      16.42,
+      51.12
+     ],
+     [
+      16.36,
+      51.74
+     ],
+     [
+      16.48,
+      51.91
+     ],
+     [
+      16.82,
+      51.93
+     ],
+     [
+      17.96,
+      51.26
+     ],
+     [
+      18.32,
+      50.89
+     ],
+     [
+      18.29,
+      50.44
+     ],
+     [
+      17.75,
+      49.8
+     ],
+     [
+      17.39,
+      50.01
+     ],
+     [
+      17.17,
+      50.83
+     ],
+     [
+      16.81,
+      50.98
+     ],
+     [
+      16.73,
+      50.81
+     ],
+     [
+      16.82,
+      50.16
+     ],
+     [
+      16.69,
+      49.98
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of the Silingi is named in the sources. The gods of their kin are told on the page of the Germanic peoples.",
+   "festival": "No feast of the Silingi is described in the sources. The year of their kin is told on the page of the Germanic peoples.",
+   "site": "No holy place of the Silingi is named in the sources.",
+   "rite": "No rite of the Silingi is described in the sources. The rites of their kin are told on the page of the Germanic peoples.",
+   "lore": "No old account of how the Silingi pictured the world has come down. What their kin told is on the page of the Vandals."
+  },
+  "earlier": true
+ },
+ "entries": []
+}

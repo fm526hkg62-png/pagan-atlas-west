@@ -1,0 +1,592 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "upper-brittany",
+  "order": 211,
+  "name": "Upper Brittany",
+  "native": "Breizh-Uhel",
+  "family": "Celtic",
+  "branch": "Brittonic",
+  "centre": {
+   "lat": 48.15,
+   "lon": -2.0
+  },
+  "years": [
+   450,
+   1950
+  ],
+  "forms": [
+   "Breizh-Uhel (Breton)",
+   "Haute-Bretagne",
+   "Pays gallo (the country of Gallo, its Romance speech)"
+  ],
+  "span": "From the Breton conquest of Rennes and Nantes in the ninth century to the beliefs recorded up to 1950",
+  "lands": "The eastern half of Brittany: the countries of Rennes, Nantes, Saint-Malo, Dol and Saint-Brieuc, with the forest of Paimpont.",
+  "summary": "Upper Brittany is the eastern part of the duchy, old land of the Redones, Namnetes and Coriosolites, where Breton was never the common speech or gave way early to Gallo. Paul Sébillot, born there, gathered its tales of fairies in the sea caves, of Gargantua and of the dolmens the fairies built. At its heart lies the forest of Paimpont, the Brocéliande of the romances, with the spring of Barenton that makes rain, and on its northern edge the rock of Mont Dol, where the archangel fought the devil.",
+  "witnesses": [
+   "Wace, Roman de Rou, about 1170.",
+   "Chrétien de Troyes, Yvain.",
+   "The Usages of the forest of Brécilien, 1467.",
+   "Paul Sébillot, Traditions of Upper Brittany, 1882."
+  ],
+  "timeline": [
+   {
+    "when": "851",
+    "year": 851,
+    "text": "Rennes and Nantes are ceded to the Bretons."
+   },
+   {
+    "when": "c. 1170",
+    "year": 1170,
+    "text": "Wace visits the spring of Barenton."
+   },
+   {
+    "when": "1467",
+    "year": 1467,
+    "text": "The Usages of Brécilien record the rain rite."
+   }
+  ],
+  "territory": {
+   "around": 1500,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      -2.49,
+      47.49
+     ],
+     [
+      -2.36,
+      47.51
+     ],
+     [
+      -2.49,
+      47.51
+     ],
+     [
+      -2.55,
+      47.83
+     ],
+     [
+      -2.65,
+      47.94
+     ],
+     [
+      -2.7,
+      48.03
+     ],
+     [
+      -2.75,
+      48.17
+     ],
+     [
+      -2.75,
+      48.21
+     ],
+     [
+      -2.78,
+      48.24
+     ],
+     [
+      -2.85,
+      48.31
+     ],
+     [
+      -2.88,
+      48.35
+     ],
+     [
+      -2.88,
+      48.39
+     ],
+     [
+      -2.87,
+      48.43
+     ],
+     [
+      -2.84,
+      48.48
+     ],
+     [
+      -2.8,
+      48.51
+     ],
+     [
+      -2.72,
+      48.56
+     ],
+     [
+      -2.71,
+      48.56
+     ],
+     [
+      -2.73,
+      48.53
+     ],
+     [
+      -2.68,
+      48.51
+     ],
+     [
+      -2.68,
+      48.54
+     ],
+     [
+      -2.62,
+      48.54
+     ],
+     [
+      -2.46,
+      48.64
+     ],
+     [
+      -2.49,
+      48.65
+     ],
+     [
+      -2.39,
+      48.65
+     ],
+     [
+      -2.32,
+      48.7
+     ],
+     [
+      -2.28,
+      48.67
+     ],
+     [
+      -2.33,
+      48.63
+     ],
+     [
+      -2.25,
+      48.65
+     ],
+     [
+      -2.21,
+      48.58
+     ],
+     [
+      -2.19,
+      48.62
+     ],
+     [
+      -2.17,
+      48.58
+     ],
+     [
+      -2.16,
+      48.61
+     ],
+     [
+      -2.12,
+      48.61
+     ],
+     [
+      -2.14,
+      48.64
+     ],
+     [
+      -2.05,
+      48.65
+     ],
+     [
+      -2.0,
+      48.59
+     ],
+     [
+      -1.98,
+      48.51
+     ],
+     [
+      -1.94,
+      48.53
+     ],
+     [
+      -1.98,
+      48.59
+     ],
+     [
+      -1.95,
+      48.58
+     ],
+     [
+      -2.03,
+      48.64
+     ],
+     [
+      -1.95,
+      48.7
+     ],
+     [
+      -1.84,
+      48.71
+     ],
+     [
+      -1.86,
+      48.64
+     ],
+     [
+      -1.8,
+      48.62
+     ],
+     [
+      -1.36,
+      48.64
+     ],
+     [
+      -1.15,
+      48.56
+     ],
+     [
+      -1.08,
+      48.5
+     ],
+     [
+      -1.02,
+      48.42
+     ],
+     [
+      -1.0,
+      48.32
+     ],
+     [
+      -1.0,
+      47.94
+     ],
+     [
+      -1.02,
+      47.86
+     ],
+     [
+      -1.06,
+      47.76
+     ],
+     [
+      -1.11,
+      47.71
+     ],
+     [
+      -1.2,
+      47.68
+     ],
+     [
+      -1.33,
+      47.67
+     ],
+     [
+      -1.6,
+      47.66
+     ],
+     [
+      -1.68,
+      47.66
+     ],
+     [
+      -1.72,
+      47.64
+     ],
+     [
+      -1.75,
+      47.57
+     ],
+     [
+      -1.82,
+      47.4
+     ],
+     [
+      -1.86,
+      47.34
+     ],
+     [
+      -1.89,
+      47.31
+     ],
+     [
+      -1.92,
+      47.33
+     ],
+     [
+      -1.98,
+      47.33
+     ],
+     [
+      -2.01,
+      47.34
+     ],
+     [
+      -2.13,
+      47.33
+     ],
+     [
+      -2.17,
+      47.31
+     ],
+     [
+      -2.2,
+      47.29
+     ],
+     [
+      -2.28,
+      47.25
+     ],
+     [
+      -2.37,
+      47.29
+     ],
+     [
+      -2.45,
+      47.27
+     ],
+     [
+      -2.54,
+      47.3
+     ],
+     [
+      -2.44,
+      47.31
+     ],
+     [
+      -2.48,
+      47.35
+     ],
+     [
+      -2.5,
+      47.32
+     ],
+     [
+      -2.51,
+      47.36
+     ],
+     [
+      -2.56,
+      47.38
+     ],
+     [
+      -2.48,
+      47.42
+     ],
+     [
+      -2.44,
+      47.4
+     ],
+     [
+      -2.39,
+      47.42
+     ],
+     [
+      -2.45,
+      47.43
+     ],
+     [
+      -2.44,
+      47.44
+     ],
+     [
+      -2.48,
+      47.46
+     ]
+    ],
+    [
+     [
+      -2.25,
+      46.96
+     ],
+     [
+      -2.3,
+      47.03
+     ],
+     [
+      -2.2,
+      47.02
+     ],
+     [
+      -2.2,
+      47.0
+     ],
+     [
+      -2.24,
+      46.96
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "god": "No god or spirit of Upper Brittany has an entry of its own. What is known of their gods stands under the other headings of this page. The gods of their kin are told on the page of the Bretons.",
+   "festival": "No feast of Upper Brittany has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Bretons.",
+   "rite": "No rite of Upper Brittany has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Bretons."
+  }
+ },
+ "entries": [
+  {
+   "cat": "site",
+   "years": [
+    800,
+    1950
+   ],
+   "recorded": "12th-20th century",
+   "sources": [
+    "wace: III, 6373-6398, and Chrétien, Yvain",
+    "lebraz: the Usages of Brécilien, 1467"
+   ],
+   "scholarship": [
+    "Sébillot 1904",
+    "Bellamy 1896"
+   ],
+   "place": {
+    "name": "The spring of Barenton in the forest of Paimpont",
+    "lat": 48.04,
+    "lon": -2.247,
+    "exact": true
+   },
+   "id": "up-barenton",
+   "name": "The spring of Barenton",
+   "forms": [
+    "Barenton",
+    "Bérenton",
+    "Belenton"
+   ],
+   "line": "A cold spring that boils, where water poured on the stone brings thunder and rain.",
+   "text": "'The spring of Barenton rises beside a stone slab. Hunters used to go there in the great heat and draw water with their horns and wet the top of the stone, and so they used to have rain. There one used to see fairies, if the Bretons tell the truth, and many other marvels. I went there in search of marvels. I saw the forest and I saw the land. I looked for marvels and I found none. A fool I came back, a fool I went.' So Wace, about 1170. Chrétien makes it the adventure of Yvain: water poured from a golden basin on an emerald slab brings a storm that strips the forest, then a flock of singing birds, then the armed guardian of the spring. The forest custom of 1467 says the lord of Montfort may make rain in this way. In drought the parishes went in procession, as late as 1835 and 1925, and the priest dipped the cross. The water bubbles when a pin is dropped in: 'Laugh, spring of Barenton, and I will give you a pin.'",
+   "links": [
+    "bb-fountains",
+    "ct-waters",
+    "gl-belenus"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1100,
+    1950
+   ],
+   "recorded": "12th-19th century",
+   "sources": [
+    "wace: the Vulgate Merlin",
+    "lebraz"
+   ],
+   "scholarship": [
+    "Bellamy 1896",
+    "Sébillot 1904"
+   ],
+   "place": {
+    "name": "The Valley of No Return in the forest of Paimpont",
+    "lat": 48.0,
+    "lon": -2.285,
+    "exact": false
+   },
+   "id": "up-merlin",
+   "name": "Merlin and Viviane in Brocéliande",
+   "forms": [
+    "Merlin",
+    "Viviane",
+    "Brécilien"
+   ],
+   "kind": "tale",
+   "line": "The enchanter, taught love by the lady of the spring, lies shut in a prison of air in the forest.",
+   "text": "The romances say that Merlin met Viviane, a girl of twelve, at a spring in the forest of Briosque, and showed her his art: he drew a circle and filled it with knights, ladies and an orchard. For love he taught her all his spells. At last, as he slept under a hawthorn in flower, she made a ring with her veil and paced it nine times with nine enchantments, and when he woke he was in a tower without walls, 'the strongest in the world', where she visits him and which no other can find. The forest of Paimpont shows his tomb, the stones of a ruined megalithic chamber, and the Valley of No Return, where Morgan held faithless lovers. The tomb was first claimed for the forest in 1820, and the valley in the same century. The wild prophet of the Caledonian wood ended his journey in a Breton forest, held by a woman of the spring.",
+   "links": [
+    "nb-myrddin",
+    "up-barenton"
+   ],
+   "short": "Brocéliande"
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1100,
+    1950
+   ],
+   "recorded": "12th-19th century",
+   "sources": [
+    "lebraz: Sébillot, Traditions et superstitions de la Haute-Bretagne"
+   ],
+   "scholarship": [
+    "Bellamy 1896",
+    "Sébillot 1904"
+   ],
+   "place": {
+    "name": "La Roche-aux-Fées at Essé",
+    "lat": 47.936,
+    "lon": -1.405,
+    "exact": true
+   },
+   "id": "up-fairies",
+   "name": "The fairies of the caves and the fairy rocks",
+   "forms": [
+    "les fées des houles",
+    "margot-la-fée",
+    "la Roche-aux-Fées"
+   ],
+   "kind": "tale",
+   "line": "Fair women who lived in the sea caves of the north coast, and who built the great dolmens in a night.",
+   "text": "Along the cliffs of the bay of Saint-Malo and Cap Fréhel the sea caves are houles, and in each lived fairies, tall, beautiful, dressed in grey cloth, who baked bread, spun, kept cattle that grazed unseen in the villagers' fields, and paid for the damage with loaves that never grew less. They married their own men, the fétauds. Those who rubbed their eyes with the fairies' ointment could see them at the fair, and lost the eye when they said so. The old people said the fairies left 'in the century that has just ended'. Inland they were builders. La Roche-aux-Fées at Essé, a passage of forty-one blocks of purple schist, some of forty tonnes, was raised by fairies who carried the stones in their aprons, spinning as they walked. Lovers walk round it counting the stones in opposite directions at the new moon, and if their counts agree within two they will be happy.",
+   "links": [
+    "bb-korrigans",
+    "ir-cailleach",
+    "ch-giants"
+   ],
+   "short": "La Roche-aux-Fées"
+  },
+  {
+   "cat": "site",
+   "years": [
+    500,
+    1950
+   ],
+   "recorded": "12th-19th century",
+   "sources": [
+    "lebraz: Sébillot",
+    "samson"
+   ],
+   "scholarship": [
+    "Sébillot 1904"
+   ],
+   "place": {
+    "name": "Mont Dol",
+    "lat": 48.571,
+    "lon": -1.768,
+    "exact": true
+   },
+   "id": "up-mont-dol",
+   "name": "Mont Dol",
+   "line": "A granite island in the marsh where the archangel fought Satan and left his footprint.",
+   "text": "Mont Dol is a mass of granite sixty-five metres high standing alone in the marshes of Dol, once in the sea. On its summit Saint Michael fought the devil. The rocks show the devil's claw marks, the hollow where he was thrown down, 'the devil's seat', and the print of the archangel's foot as he sprang from here to his own Mount, which rises from the bay to the east. Finds on the hill include altars and offerings of Roman date, and the marsh around it was, in story, the forest of Scissy, drowned by the sea in 709. Saint Samson of Dol, who came from Wales and Cornwall, founded his monastery at its foot.",
+   "links": [
+    "ch-giants",
+    "ch-saints"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1500,
+    1950
+   ],
+   "recorded": "1883",
+   "sources": [
+    "lebraz: Sébillot, Gargantua dans les traditions populaires, 1883"
+   ],
+   "scholarship": [
+    "Sébillot 1904"
+   ],
+   "place": {
+    "name": "Fort La Latte",
+    "lat": 48.668,
+    "lon": -2.285,
+    "exact": true
+   },
+   "id": "up-gargantua",
+   "name": "Gargantua in Upper Brittany",
+   "kind": "tale",
+   "line": "The giant whose finger, tooth and shoe gravel are the stones of the coast.",
+   "text": "In the French-speaking east of Brittany the giant of the old stones is Gargantua. By Fort La Latte a standing stone is his finger, or his tooth, or his staff. The rocks off the coast are gravel that he shook from his shoe, and a hollow in the cliff is where he drank the sea. He strode from headland to headland and swallowed ships. Sébillot gathered the tales from fishermen and farmers and printed them in 1883. How much in them is older than Rabelais is not settled.",
+   "links": [
+    "ch-giants"
+   ],
+   "short": "Upper Brittany"
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "sequani",
+  "order": 27,
+  "name": "Sequani",
+  "native": "Sequani",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 47.1,
+   "lon": 6.0
+  },
+  "years": [
+   -300,
+   450
+  ],
+  "forms": [
+   "Sequani (Caesar)",
+   "Sekoanoi (Strabo)"
+  ],
+  "span": "From the second century BCE to the fourth century",
+  "lands": "Between the Saône, the Jura and the upper Rhine, with their town at Vesontio (Besançon) in a loop of the Doubs.",
+  "summary": "The Sequani were rivals of the Aedui and called Ariovistus over the Rhine to help them, to their cost. Their land of forest, salt springs and high pasture reached from the Saône to the crest of the Jura. Their gods are known from healing springs and from a holy lake in the mountains, where pieces of a second Gaulish calendar were found.",
+  "witnesses": [
+   "Caesar, Gallic War I.31-38 and VI.12.",
+   "Inscriptions of Luxeuil, Besançon, Mandeure and Villards-d'Héria."
+  ],
+  "timeline": [
+   {
+    "when": "c. 71 BCE",
+    "year": -71,
+    "text": "The Sequani call in Ariovistus against the Aedui."
+   },
+   {
+    "when": "58 BCE",
+    "year": -58,
+    "text": "Caesar occupies Vesontio."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      5.28,
+      46.7
+     ],
+     [
+      5.32,
+      46.76
+     ],
+     [
+      5.4,
+      46.84
+     ],
+     [
+      5.42,
+      46.89
+     ],
+     [
+      5.41,
+      47.35
+     ],
+     [
+      5.42,
+      47.49
+     ],
+     [
+      5.43,
+      47.59
+     ],
+     [
+      5.45,
+      47.64
+     ],
+     [
+      5.56,
+      47.68
+     ],
+     [
+      5.63,
+      47.67
+     ],
+     [
+      5.75,
+      47.62
+     ],
+     [
+      5.8,
+      47.6
+     ],
+     [
+      5.86,
+      47.6
+     ],
+     [
+      5.91,
+      47.6
+     ],
+     [
+      5.95,
+      47.62
+     ],
+     [
+      5.99,
+      47.66
+     ],
+     [
+      6.02,
+      47.71
+     ],
+     [
+      6.04,
+      47.79
+     ],
+     [
+      6.06,
+      47.88
+     ],
+     [
+      6.12,
+      47.95
+     ],
+     [
+      6.22,
+      47.99
+     ],
+     [
+      6.35,
+      48.01
+     ],
+     [
+      6.64,
+      48.0
+     ],
+     [
+      6.81,
+      47.99
+     ],
+     [
+      7.03,
+      47.96
+     ],
+     [
+      7.07,
+      47.95
+     ],
+     [
+      7.09,
+      47.94
+     ],
+     [
+      7.1,
+      47.9
+     ],
+     [
+      7.12,
+      47.82
+     ],
+     [
+      7.13,
+      47.57
+     ],
+     [
+      7.13,
+      47.48
+     ],
+     [
+      7.12,
+      47.41
+     ],
+     [
+      7.11,
+      47.35
+     ],
+     [
+      7.08,
+      47.31
+     ],
+     [
+      7.05,
+      47.27
+     ],
+     [
+      7.0,
+      47.24
+     ],
+     [
+      6.95,
+      47.21
+     ],
+     [
+      6.73,
+      47.13
+     ],
+     [
+      6.65,
+      47.13
+     ],
+     [
+      6.5,
+      47.16
+     ],
+     [
+      6.46,
+      47.16
+     ],
+     [
+      6.44,
+      47.16
+     ],
+     [
+      6.39,
+      47.09
+     ],
+     [
+      6.33,
+      46.97
+     ],
+     [
+      6.26,
+      46.87
+     ],
+     [
+      6.25,
+      46.83
+     ],
+     [
+      6.23,
+      46.78
+     ],
+     [
+      6.22,
+      46.65
+     ],
+     [
+      6.2,
+      46.59
+     ],
+     [
+      6.17,
+      46.54
+     ],
+     [
+      6.13,
+      46.51
+     ],
+     [
+      6.08,
+      46.48
+     ],
+     [
+      5.99,
+      46.41
+     ],
+     [
+      5.96,
+      46.37
+     ],
+     [
+      5.88,
+      46.23
+     ],
+     [
+      5.86,
+      46.22
+     ],
+     [
+      5.83,
+      46.21
+     ],
+     [
+      5.8,
+      46.19
+     ],
+     [
+      5.64,
+      46.03
+     ],
+     [
+      5.58,
+      45.99
+     ],
+     [
+      5.52,
+      45.99
+     ],
+     [
+      5.46,
+      46.03
+     ],
+     [
+      5.37,
+      46.17
+     ],
+     [
+      5.3,
+      46.31
+     ],
+     [
+      5.25,
+      46.44
+     ],
+     [
+      5.25,
+      46.49
+     ],
+     [
+      5.25,
+      46.53
+     ],
+     [
+      5.26,
+      46.59
+     ]
+    ]
+   ]
+  },
+  "absences": {
+   "festival": "No feast of the Sequani has an entry of its own. See the other headings of this page. The year of their kin is told on the page of the Gauls.",
+   "rite": "No rite of the Sequani has an entry of its own. See the other headings of this page. The rites of their kin are told on the page of the Gauls.",
+   "lore": "No tale or picture of the world has an entry of its own here. See the other headings of this page. What their kin told is on the page of the Gauls."
+  },
+  "earlier": true
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "sq-luxovius",
+   "name": "Luxovius and Bricta",
+   "forms": [
+    "Luxovius",
+    "Lussoius",
+    "Bricta",
+    "Brixta"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 5425-5426 Luxeuil"
+   ],
+   "place": {
+    "name": "The hot springs of Luxeuil",
+    "lat": 47.817,
+    "lon": 6.381,
+    "exact": true
+   },
+   "line": "The god of the hot springs of Luxeuil and his companion.",
+   "text": "Luxeuil takes its name from Luxovius, the god of its warm and iron-bearing springs, who is named on two altars with the goddess Bricta. His name is held to mean 'light'. Hers may be kin to the Irish word bricht, a spell, or to the name of Brigit. Wooden figures of pilgrims like those of the Seine were found in the mud of the springs. When Columbanus came in 590 to found his monastery, his biographer says, the ruined baths were still crowded with stone images 'which the pagans of old honoured with wretched worship'.",
+   "links": [
+    "lo-sequana",
+    "ir-brigit"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992"
+   ],
+   "id": "sq-segomo",
+   "name": "Mars Segomo",
+   "forms": [
+    "Segomo"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 1675 Lyon, 5340 Arinthod, 2532 Culoz"
+   ],
+   "line": "'The victorious', the Mars of the Sequani.",
+   "text": "Segomo means 'the victor'. The Sequani as a people honoured Mars Segomo at the altar of the Three Gauls in Lyon, and altars stand at Arinthod in the Jura and at Culoz on the Rhône. In Ireland a hero of the Munster pedigrees is Nia Segamain, 'champion of Segomo', and an ogham stone in County Waterford carries the name Netasegamonas. The god of a people on the Saône was known, or had a namesake, on the south coast of Ireland.",
+   "links": [
+    "ds-segomo"
+   ]
+  },
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976"
+   ],
+   "id": "sq-villards",
+   "name": "The lake of Antre and Villards-d'Héria",
+   "place": {
+    "name": "Lac d'Antre above Villards-d'Héria",
+    "lat": 46.433,
+    "lon": 5.72,
+    "exact": true
+   },
+   "sources": [
+    "inscriptions: CIL XIII 5343-5346",
+    "gaulish: RIG III",
+    "archaeology: Villards-d'Héria"
+   ],
+   "line": "A mountain lake and the sanctuary below it, where its waters come out again.",
+   "text": "The small lake of Antre lies 800 metres up in the Jura with no visible outlet. Its water sinks and rises again as the river Héria a kilometre below. A temple stood by the lake and a great sanctuary with baths over the resurgence, joined by a road. Dedications name Mars Augustus and Bellona, and the Sequani as a people set up stones there. In 1802 fragments of a bronze calendar of the same kind as that of Coligny were found near the lake. It was a holy place of the whole people, where the water was seen to go down into the earth and return.",
+   "links": [
+    "gl-coligny",
+    "ct-waters"
+   ],
+   "short": "Villards-d'Héria"
+  },
+  {
+   "cat": "site",
+   "years": [
+    -50,
+    300
+   ],
+   "recorded": "1st-3rd century",
+   "scholarship": [
+    "Duval 1976"
+   ],
+   "id": "sq-mandeure",
+   "name": "The sanctuary of Mandeure",
+   "forms": [
+    "Epomanduodurum"
+   ],
+   "place": {
+    "name": "Mandeure",
+    "lat": 47.447,
+    "lon": 6.805,
+    "exact": true
+   },
+   "sources": [
+    "archaeology: Mandeure"
+   ],
+   "line": "A sanctuary of the Doubs that drew offerings before and after the conquest.",
+   "text": "At Mandeure, in a bend of the Doubs, a round sacred enclosure 120 metres across faced a theatre that could seat some eighteen thousand. Before the Romans the place had already received coins, glass bracelets, weapons and bronze rings by the thousand. The old name of the town, Epomanduodurum, holds the word for horse, epo-. The theatre, the second largest in Gaul, shows what crowds came to the feasts.",
+   "links": []
+  },
+  {
+   "cat": "site",
+   "years": [
+    100,
+    520
+   ],
+   "recorded": "c. 520",
+   "sources": [
+    "saintslives: 120",
+    "archaeology: Izernore"
+   ],
+   "scholarship": [
+    "Fauduet 1993"
+   ],
+   "place": {
+    "name": "Izernore",
+    "lat": 46.217,
+    "lon": 5.555,
+    "exact": true
+   },
+   "id": "sq-izernore",
+   "name": "The temple of the Iron Door",
+   "forms": [
+    "Isarnodorum"
+   ],
+   "line": "A temple whose Gaulish name a monk translated.",
+   "text": "Three tall corner pillars of a great temple of about 100 CE still stand at Izernore in the southern Jura. The Life of the Fathers of the Jura, written about 520, says that the village was called in the Gaulish tongue Isarnodorum, 'that is, of the iron door', from a very strong shrine of the old superstition that stood there. It is one of the few places where an ancient writer translates a Gaulish word. Most scholars give the place to the Sequani, some to the Ambarri.",
+   "links": [
+    "sq-villards"
+   ]
+  }
+ ]
+}

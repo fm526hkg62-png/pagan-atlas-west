@@ -1,0 +1,1707 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "celtic",
+ "people": {
+  "id": "gauls",
+  "order": 4,
+  "name": "Gauls",
+  "native": "Galli; Celtae",
+  "family": "Celtic",
+  "branch": "Gaulish",
+  "centre": {
+   "lat": 47.0,
+   "lon": 2.9
+  },
+  "years": [
+   -600,
+   500
+  ],
+  "forms": [
+   "Galli (Latin)",
+   "Keltoi; Galatai (Greek)",
+   "Celtae (their own name, according to Caesar)"
+  ],
+  "span": "From the founding of Marseille about 600 BCE, when Greeks first met them, to the end of the temples in the fifth century",
+  "lands": "The country between the Rhine, the Alps, the Mediterranean, the Pyrenees and the Ocean. Caesar divides it among the Belgae north of the Seine and Marne, the Celts in the middle and the Aquitani beyond the Garonne, who were another people.",
+  "summary": "Gaul was a land of some sixty peoples, each with its council, its chief town and its gods. What bound them together was a common tongue and the order of the druids, who met once a year in the land of the Carnutes. Caesar names their chief gods under Roman names. The altars of the Roman age give the Gaulish ones, more than four hundred of them, many known from a single spring or hill. This page tells the gods, feasts and rites that the Gauls shared. Gods and holy places that belong to one people stand on that people's page.",
+  "witnesses": [
+   "Caesar, Gallic War VI.11-20.",
+   "Posidonius, in Strabo IV.4 and Diodorus V.25-32 and Athenaeus IV.",
+   "Lucan, Pharsalia I.444-462, with the Berne Scholia.",
+   "Pliny, Natural History XVI.249-251 and XXIX-XXX.",
+   "About 400 names of gods on inscriptions; the calendar of Coligny."
+  ],
+  "timeline": [
+   {
+    "when": "c. 600 BCE",
+    "year": -600,
+    "text": "Greeks from Phocaea found Marseille among the Segobrigii."
+   },
+   {
+    "when": "c. 390 BCE",
+    "year": -390,
+    "text": "Gaulish peoples cross the Alps."
+   },
+   {
+    "when": "125-121 BCE",
+    "year": -125,
+    "text": "Rome conquers the south and defeats the Arverni and Allobroges."
+   },
+   {
+    "when": "58-51 BCE",
+    "year": -58,
+    "text": "The Gallic War; Vercingetorix surrenders at Alesia in 52."
+   },
+   {
+    "when": "12 BCE",
+    "year": -12,
+    "text": "The altar of the Three Gauls is dedicated at Lyon on the first of August."
+   },
+   {
+    "when": "21 CE",
+    "year": 21,
+    "text": "The revolt of Florus and Sacrovir."
+   },
+   {
+    "when": "c. 54",
+    "year": 54,
+    "text": "Claudius abolishes the religion of the druids."
+   },
+   {
+    "when": "69-70",
+    "year": 69,
+    "text": "Druids foretell the fall of Rome when the Capitol burns."
+   },
+   {
+    "when": "c. 370-397",
+    "year": 370,
+    "text": "Martin of Tours pulls down temples and sacred trees."
+   }
+  ],
+  "territory": {
+   "around": -50,
+   "precision": "sketch",
+   "polygons": []
+  },
+  "absences": {
+   "site": "The holy places that are recorded stand on the pages of the peoples beneath this one, such as the Remi, the Suessiones and the Bellovaci."
+  },
+  "covers": [
+   "belgae",
+   "armoricans",
+   "aulerci",
+   "alpine-gauls",
+   "aedui",
+   "arverni",
+   "sequani",
+   "helvetii",
+   "tigurini",
+   "rauraci",
+   "lingones",
+   "senones",
+   "carnutes",
+   "bituriges-cubi",
+   "bituriges-vivisci",
+   "pictones",
+   "santones",
+   "lemovices",
+   "turones",
+   "parisii",
+   "meldi",
+   "tricasses",
+   "catalauni",
+   "mandubii",
+   "segusiavi",
+   "ambarri",
+   "allobroges",
+   "segovellauni",
+   "tricastini",
+   "vocontii",
+   "cavares",
+   "salluvii",
+   "volcae-arecomici",
+   "volcae-tectosages",
+   "helvii",
+   "ruteni",
+   "cadurci",
+   "gabali",
+   "vellavi",
+   "nitiobroges",
+   "petrocorii",
+   "andecavi",
+   "leuci",
+   "mediomatrici",
+   "treveri",
+   "boii-gaul",
+   "blannovii",
+   "ambivareti",
+   "eleuteti",
+   "vadicasses",
+   "atacini",
+   "tulingi",
+   "latobrigi",
+   "verbigeni",
+   "memini",
+   "vulgientes",
+   "dexivates",
+   "reii",
+   "albici",
+   "segobrigii",
+   "avatici",
+   "anatilii",
+   "anagnutes",
+   "cambolectri",
+   "ambiliati"
+  ]
+ },
+ "entries": [
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "c. 51 BCE; inscriptions 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-lugus",
+   "name": "Lugus",
+   "forms": [
+    "Lugus",
+    "Lugoves (plural)",
+    "Mercurius (Roman name)"
+   ],
+   "sources": [
+    "caesar: VI.17",
+    "inscriptions: CIL XIII 5078 Avenches, CIL II 2818 Osma",
+    "gaulish: Lugdunum and other place names"
+   ],
+   "line": "The many-skilled god whom Caesar calls Mercury, the most honoured of all.",
+   "text": "'Of the gods they worship Mercury most,' Caesar writes. 'There are very many images of him. They call him the inventor of all the arts, the guide of roads and journeys, and they hold that he has the greatest power over trade and the getting of wealth.' The Gaulish name behind this Mercury is held to be Lugus. Lyon, Laon, a fort at the mouth of the Rhine and several other places were Lugudunum, read by most scholars as 'the fort of Lugus'. A Greek writer explains the name of Lyon from lougos, 'raven'. The Lugoves, the god in plural form, are named on the capital of a column at Avenches and on a stone at Osma, given to a guild of shoemakers. In Ireland the same god is Lug of the Long Arm, master of every craft, and in Wales he is Lleu of the Skilful Hand.",
+   "contested": "No inscription joins the names Mercury and Lugus outright. The link rests on Caesar's description, the place names and the Irish and Welsh gods.",
+   "links": [
+    "ir-lug",
+    "wh-lleu",
+    "gl-lugdunum-feast",
+    "av-dumias",
+    "gl-rosmerta"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "c. 62 CE; inscriptions 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-teutates",
+   "name": "Teutates",
+   "forms": [
+    "Teutates",
+    "Toutatis",
+    "Totatis"
+   ],
+   "sources": [
+    "lucan: I.444-446",
+    "scholia: I.445",
+    "inscriptions: CIL III 5320, RIB 219, 1017"
+   ],
+   "line": "The god of the tribe, one of the three whom Lucan names.",
+   "text": "Lucan names three gods of the Gauls beyond the Alps, 'harsh Teutates', 'dread Esus' and Taranis. The name Teutates means 'he of the people', the tribe's own father and guardian. Altars in Britain, Noricum and Rome join him to Mars, and silver rings stamped TOT were worn by soldiers and farmers of eastern Britain. One commentator on Lucan writes that Teutates was appeased by plunging a man head first into a full vat until he drowned. A plate of the cauldron of Gundestrup shows a great figure doing this to a small one while warriors march by.",
+   "contested": "The commentators on Lucan disagree, one making Teutates Mercury and another Mars. Many scholars take the name as a title that each people gave to its own protector.",
+   "links": [
+    "gl-esus",
+    "gl-taranis",
+    "gl-sacrifice",
+    "bi-toutatis"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "c. 62 CE; the pillar of Paris, 14-37 CE",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-esus",
+   "name": "Esus",
+   "forms": [
+    "Esus",
+    "Hesus",
+    "Aesus"
+   ],
+   "sources": [
+    "lucan: I.445",
+    "scholia: I.445",
+    "inscriptions: CIL XIII 3026 Paris"
+   ],
+   "line": "The god who cuts the tree, honoured with victims hung from boughs.",
+   "text": "On the pillar that the boatmen of Paris set up under Tiberius, Esus is a strong man in a workman's tunic who cuts branches from a willow with a billhook. On the next face stands the bull with three cranes. A stone from Trier shows the same scene, a woodcutter at a tree in which a bull's head and three birds are seen. The commentator on Lucan says that for Esus a man was hung in a tree until his limbs came apart. Personal names such as Esunertus, 'strong through Esus', and Esugenus, 'born of Esus', show how well he was loved.",
+   "links": [
+    "pa-pillar",
+    "gl-tarvos",
+    "gl-teutates",
+    "gl-taranis"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "c. 51 BCE and c. 62 CE; inscriptions 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-taranis",
+   "name": "Taranis",
+   "forms": [
+    "Taranis",
+    "Taranus",
+    "Taranucnus",
+    "Tanarus"
+   ],
+   "sources": [
+    "lucan: I.446",
+    "scholia: I.445",
+    "inscriptions: RIG G-27 Orgon, CIL XIII 6094, RIB 452 Chester",
+    "caesar: VI.17"
+   ],
+   "line": "The Thunderer, the sky god with the wheel.",
+   "text": "Taranis is the Gaulish word for thunder, the same as Welsh taran. Caesar says that the Gauls hold Jupiter to rule the sky. Bronze and stone images show a bearded god with a wheel, and the bronze of Le Châtelet gives him a thunderbolt in the other hand. Small wheels of bronze and lead were given at shrines by the thousand. A Gaul of Orgon in Provence set up a stone 'to Taranus' in Greek letters. On the Rhine and Moselle he rides down a giant with snake legs on top of tall columns. The commentator on Lucan says that his victims were burned in a wooden trough.",
+   "links": [
+    "gl-teutates",
+    "gl-esus",
+    "gl-wheel",
+    "gl-sacrifice"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Images from the 4th century BCE; inscriptions from the 2nd or 1st century BCE to the 3rd century CE",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-cernunnos",
+   "name": "Cernunnos",
+   "forms": [
+    "Cernunnos",
+    "Carnonos",
+    "Cerunincos"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 3026 Paris",
+    "gaulish: RIG G-224 Montagnac",
+    "archaeology: Gundestrup cauldron, Reims relief, Val Camonica"
+   ],
+   "line": "The antlered god who sits cross-legged among the beasts.",
+   "text": "The name stands in full once, over a bearded head with stag's antlers hung with torcs, on the boatmen's pillar at Paris. It is Carnonos on a Gaulish text in Greek letters from Montagnac in Languedoc and as Cerunincos on a stone of Steinsel in the land of the Treveri. The figure is far older and wider. On a rock in Val Camonica, about the fourth century BCE, he stands tall with antlers and a torc on his arm. On the cauldron of Gundestrup he sits with crossed legs, a torc in one hand and a ram-headed serpent in the other, with a stag, a wolf and a bull about him. At Reims he pours a stream of coins or grain from a sack to a stag and a bull, with Apollo and Mercury at his sides. He gives wealth and has the wild creatures in his keeping.",
+   "links": [
+    "pa-pillar",
+    "re-cernunnos",
+    "ct-torc"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-epona",
+   "name": "Epona",
+   "forms": [
+    "Epona",
+    "Eponabus ('to the Eponas')"
+   ],
+   "sources": [
+    "inscriptions: more than 60, CIL XIII 2902-2903 Entrains",
+    "archaeology: about 250 images"
+   ],
+   "line": "The goddess of horses, the only Gaulish deity with a feast in the Roman calendar.",
+   "text": "Epona is 'the divine mare' or 'the horse goddess'. She rides side-saddle on a mare, often with a foal beneath, or sits between horses that feed from her lap. Her images are thickest among the Aedui, Lingones and Treveri and along the Rhine frontier, where the cavalry carried her to Britain, the Danube and Rome itself. Grooms set her picture in a shrine in the stable and crowned it with roses, as Apuleius tells. She carries fruit, a dish or a key, and on some gravestones she leads the dead. Scholars compare her with Rhiannon, who rides a horse none can overtake, and with Macha of Ulster.",
+   "links": [
+    "gl-epona-day",
+    "wh-rhiannon",
+    "ul-macha",
+    "ad-epona"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "c. 51 BCE; inscriptions 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-belenus",
+   "name": "Belenus",
+   "forms": [
+    "Belenus",
+    "Belinus",
+    "Bel"
+   ],
+   "sources": [
+    "inscriptions: CIL V 732-755 Aquileia, CIL XII 5693",
+    "ausonius: 4 and 10",
+    "gaulish: RIG G-28"
+   ],
+   "line": "The bright healer, lord of springs, whom Romans called Apollo.",
+   "text": "Belenus was honoured from the Atlantic to the head of the Adriatic. He was the patron of Aquileia, where the people saw him in the air defending the walls in the siege of 238, and of Noricum beyond it. In Gaul his name is on altars and on a gem in Greek letters, and the poet Ausonius knew a teacher at Bordeaux whose family came from the druids of Bayeux and had served the temple of Belenus. The herb henbane was called belenuntia after him. Caesar says of the Gaulish Apollo only that he drives away sickness. The name may mean 'the bright one' or 'the strong one'.",
+   "links": [
+    "bq-belenus",
+    "nd-belenus",
+    "gl-grannus"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "c. 51 BCE; inscriptions 2nd century BCE-3rd century CE",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-belisama",
+   "name": "Belisama",
+   "forms": [
+    "Belesama",
+    "Belisama"
+   ],
+   "sources": [
+    "gaulish: RIG G-153 Vaison",
+    "inscriptions: CIL XIII 8 Saint-Lizier",
+    "ptolemy: II.3.2"
+   ],
+   "line": "'The most mighty', a goddess joined with Minerva.",
+   "text": "Caesar says that Minerva 'teaches the beginnings of crafts and works'. Two inscriptions give her Gaulish name. At Vaison a man named Segomaros, a citizen of Nîmes, 'made this nemeton for Belesama', in Gaulish written with Greek letters. At Saint-Lizier in the Pyrenees she is Minerva Belisama. Ptolemy gives the name Belisama to a river mouth in north-west Britain, the Ribble or the Mersey, so that there too she was a lady of waters. A perpetual fire burned for a Minerva in Britain, Solinus writes, and the Irish Brigit, a goddess of smiths, poets and healers, had hers at Kildare.",
+   "links": [
+    "vc-belesama",
+    "ir-brigit",
+    "dc-sulis"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-sucellus",
+   "name": "Sucellus",
+   "forms": [
+    "Sucellus",
+    "Sucaelus"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 4542 Sarrebourg, CIL XII 1836 Vienne",
+    "archaeology: some 200 images"
+   ],
+   "line": "'The good striker', a bearded god with a long-shafted mallet and a little pot.",
+   "text": "Sucellus stands in a Gaulish tunic and cloak, a mallet on a tall shaft in one hand and a small jar in the other, often with a dog at his feet. His images cluster along the Rhône and Saône, in the wine country, where he carries a cask or stands among vats. At Sarrebourg he is named with his consort Nantosuelta. A bronze from Vienne sets a wheel of small mallets behind his head like rays. His mallet has been read as the cooper's tool, as the fence-maker's maul and as the weapon that gives death and life, like the club of the Irish Dagda. Some hold that he is the Dis Pater from whom, Caesar says, all Gauls claim descent.",
+   "links": [
+    "gl-nantosuelta",
+    "gl-dis-pater",
+    "ir-dagda",
+    "mm-sarrebourg"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-nantosuelta",
+   "name": "Nantosuelta",
+   "forms": [
+    "Nantosuelta"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 4542-4543 Sarrebourg"
+   ],
+   "line": "The lady with the little house on a pole and the raven.",
+   "text": "Two altars from Sarrebourg show her, and one of them gives her name. On one she stands beside Sucellus, holding a tall staff topped by a small house with a gabled roof, and a raven sits below. On the other she is alone with the house, a pot and honeycombs. Her name is held to mean 'winding stream' or 'sun-warmed valley'. The house has been read as a dovecote, a beehive and a shrine, and with it she is a keeper of the home and its plenty. The raven links her with the battle goddesses of Ireland. She is known by name only among the Mediomatrici, but unnamed pairs of the same kind stand beside Sucellus across eastern Gaul.",
+   "links": [
+    "gl-sucellus",
+    "mm-sarrebourg"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "c. 170 CE",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-ogmios",
+   "name": "Ogmios",
+   "forms": [
+    "Ogmios"
+   ],
+   "sources": [
+    "lucian: 1-6",
+    "gaulish: lead tablets of Bregenz"
+   ],
+   "line": "An aged Heracles who leads men by chains of gold and amber from his tongue.",
+   "text": "Lucian saw in Gaul a painting that puzzled him. It showed Heracles with club, bow and lion skin, but old, bald and burned dark by the sun, and he drew after him a happy crowd of men fastened by their ears with fine chains of gold and amber that ran to the tip of his tongue. A learned Gaul explained it. 'We Celts do not agree with you Greeks that Hermes is eloquence. We liken it to Heracles, because he is much the stronger,' and eloquence comes to its full strength in old age. Two lead curse tablets from Bregenz call on Ogmios. In Ireland Ogma is the strong man of the gods and the inventor of the ogham letters.",
+   "links": [
+    "ir-ogma"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-rosmerta",
+   "name": "Rosmerta",
+   "forms": [
+    "Rosmerta"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 4192-4195, 6222, 6263",
+    "archaeology: reliefs of Mannheim, Eisenberg, Shakespeare Inn at Gloucester"
+   ],
+   "line": "'The great provider', the partner of the Gaulish Mercury.",
+   "text": "Rosmerta stands beside Mercury on altars from the Loire to the Rhine and in Britain. She carries a horn of plenty and an offering dish, sometimes his own purse and staff, and in Britain a bucket and ladle. Her name holds the word smert-, 'to provide', and means 'the great provider'. The pair are most at home among the Lingones, Leuci, Mediomatrici and Treveri. A Roman god has taken a Gaulish wife, and through her the wealth he gives is the wealth of the land. She receives altars of her own as well.",
+   "links": [
+    "gl-lugus",
+    "tv-altbachtal",
+    "ec-cantismerta"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-grannus",
+   "name": "Grannus",
+   "forms": [
+    "Grannus",
+    "Apollo Grannus",
+    "Amarcolitanus"
+   ],
+   "sources": [
+    "dio: LXXVIII.15",
+    "inscriptions: CIL XIII 5942-5943 Grand, CIL XIII 7975 near Aachen, CIL III 5870-5876 Faimingen"
+   ],
+   "line": "The healer of hot springs and of the dream cure.",
+   "text": "Grannus was the Apollo of healing waters. Aachen is called Aquae Granni from the early Middle Ages, and a stone of Grannus was found near by. His greatest houses stood at Grand in the Vosges, where pilgrims slept in the hope of a dream, and at Faimingen on the Danube. Altars to him are found from Scotland to the middle Danube, and a bronze bucket with his name was carried to Sweden, to a grave at Fycklinge. When the emperor Caracalla fell ill in 213 he prayed, Cassius Dio says, to Apollo Grannus, Asclepius and Serapis, and got no help from any. His companion is Sirona.",
+   "links": [
+    "gl-sirona",
+    "lu-grand",
+    "av-granno"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-sirona",
+   "name": "Sirona",
+   "forms": [
+    "Sirona",
+    "Đirona",
+    "Thirona"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 4129 Bitburg, 4498 Sainte-Fontaine, 582 Bordeaux",
+    "archaeology: Hochscheid"
+   ],
+   "line": "'The starry one', a goddess of healing springs with serpent and eggs.",
+   "text": "Her name is formed from the Gaulish word for star. At Hochscheid, in the hills above the Moselle, she and Apollo had a spring shrine and a bath house, and her statue shows a tall woman with a diadem, a serpent coiled on her arm reaching for a bowl of three eggs. She is the partner of Grannus at many springs, and stands alone at Corseul and Bordeaux. In her are joined the night sky, the snake that sheds its skin, and water that gives health. The first letter of her name was a Gaulish sound that the stonecutters wrote with a barred D.",
+   "links": [
+    "gl-grannus",
+    "tv-hochscheid"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-borvo",
+   "name": "Borvo",
+   "forms": [
+    "Borvo",
+    "Bormo",
+    "Bormanus",
+    "Bormanicus"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 5911-5920 Bourbonne, 2805-2808 Bourbon-Lancy, CIL XII 1561 Aix-en-Diois, 2443-2444 Aix-les-Bains, 494 Aix-en-Provence"
+   ],
+   "line": "The god of springs that seethe, who gave his name to the Bourbons.",
+   "text": "Borvo is the bubbling of hot water made a god. His name lives in Bourbonne-les-Bains, Bourbon-Lancy and Bourbon-l'Archambault, and through the last in the royal house of France. At Bourbonne among the Lingones and at Bourbon-Lancy among the Aedui the sick set up altars to Borvo and Damona in thanks for cures. At Aix-en-Diois he is Bormanus with Bormana, at Aix-les-Bains Borvo alone, and at Caldas de Vizela in the land of the Callaeci Bracari the same god is Bormanicus. Romans called him Apollo.",
+   "links": [
+    "gl-damona",
+    "ad-bourbon",
+    "lo-bourbonne",
+    "rg-bormanicus"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-damona",
+   "name": "Damona",
+   "forms": [
+    "Damona"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 5911-5920, 2805-2808, 11233 Alesia",
+    "archaeology: Bourbonne-les-Bains"
+   ],
+   "line": "'The divine cow', lady of hot springs and partner of several gods.",
+   "text": "Damona shares the springs of Borvo at Bourbonne and Bourbon-Lancy. At Alesia she is the wife of Apollo Moritasgus, and at Chassenay near Arnay-le-Duc of a god named Albius (older books write Abilus). Some scholars read one of the stones of her springs as pointing to a healing sleep in the shrine, so that Damona too may have given dreams. Pieces of a statue from Alesia, a head crowned with ears of corn and a hand with a serpent wound about it, are held to be hers. Her name means 'the great cow' or 'the divine cow', and like the Irish Bóand, 'white cow', she joins cattle, a river of healing water and plenty.",
+   "links": [
+    "gl-borvo",
+    "mu-moritasgus",
+    "ir-boand"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-maponos",
+   "name": "Maponos",
+   "forms": [
+    "Maponos",
+    "Mabon"
+   ],
+   "sources": [
+    "gaulish: RIG L-100 Chamalières",
+    "inscriptions: CIL XIII 5924 Bourbonne, RIB 583, 1120-1122"
+   ],
+   "line": "'The divine son', a youthful god of music and of the hunt.",
+   "text": "Maponos is 'the great son'. In northern Britain soldiers set up altars to Apollo Maponus, one with a lyre carved on it, and a place called the Stone of Mabon still marks his meeting ground on the Solway. In Gaul he was called on at the healing spring of Chamalières, where a lead tablet begins 'I beseech the divine Maponos of the Arverni'. Welsh tradition keeps him as Mabon son of Modron, 'Son, son of Mother', who was stolen from his mother's side when three nights old and found by Arthur's men in a prison at Gloucester, one of the three exalted prisoners of Britain.",
+   "links": [
+    "av-chamalieres",
+    "wh-mabon",
+    "rl-maponus"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "2nd-1st century BCE to 3rd century CE",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-matres",
+   "name": "The Mothers",
+   "forms": [
+    "Matres",
+    "Matrae",
+    "Matrebo (Gaulish dative)",
+    "Matronae"
+   ],
+   "sources": [
+    "gaulish: RIG G-203 Nîmes, G-64 Glanum",
+    "inscriptions: CIL XIII 1758-1766 Lyon and several hundred others"
+   ],
+   "line": "Three seated ladies with fruit, bread and infants, the most widely loved of all.",
+   "text": "The Mothers are shown as three women seated side by side, with baskets of fruit, loaves, a child at the breast or a swaddled baby. Gauls of the south wrote to them in their own tongue, 'to the Mothers of Nîmes' and 'to the Mothers of Glanum'. Under Rome they are the Mothers of a town, a tribe, a household or a whole province, and soldiers took them to Britain as 'the Mothers from overseas'. The river Marne is Matrona, 'the great mother'. They guard birth, nursing, harvest and the dead. On the lower Rhine the same ladies are the Matronae of the Ubii, with hundreds of local names.",
+   "links": [
+    "ct-three",
+    "vm-nemausus",
+    "sx-glanum",
+    "bi-mothers",
+    "wh-modron"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-suleviae",
+   "name": "The Suleviae",
+   "forms": [
+    "Suleviae",
+    "Suleviae Iunones",
+    "Sulevia"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 3561, 5027 Lausanne, CIL VI 31140-31175 Rome, RIB 151, 192, 105"
+   ],
+   "line": "Kindly guardian ladies honoured by soldiers and craftsmen.",
+   "text": "The Suleviae are called on in some forty inscriptions from Gaul, the Rhineland, Britain and Rome, where the emperor's horse guards, many of them from the Rhine, set up a row of altars to them. A sculptor named Sulinus dedicated to them at Bath and again at Cirencester, where his workshop stood. They are sometimes called 'Mothers' and 'my own Suleviae' or 'the Suleviae of the household', so that each family had its own. Their name is read as 'the good guides' or 'those who rule well'.",
+   "links": [
+    "gl-matres"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "14-37 CE and later",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-smertrios",
+   "name": "Smertrios",
+   "forms": [
+    "Smertrios",
+    "Smertrius",
+    "Mars Smertrius"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 3026 Paris, 4119 Möhn, 11975"
+   ],
+   "line": "'The provider', a strong god who strikes a serpent with his club.",
+   "text": "On the Paris pillar a bearded, muscular figure raises a club against a snake that rears before him, and the letters above give the name Smert[rios]. He looked to Roman eyes like Hercules. Among the Treveri he is Mars Smertrius and shares a spring shrine at Möhn with the goddess Ancamna. His name comes from the same root as Rosmerta and means 'the provider' or 'he who looks ahead'. He is a protector who gives abundance by striking down what threatens it.",
+   "links": [
+    "pa-pillar",
+    "tv-ancamna",
+    "gl-rosmerta"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "14-37 CE and later",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-tarvos",
+   "name": "Tarvos Trigaranus",
+   "forms": [
+    "Tarvos Trigaranus"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 3026 Paris",
+    "archaeology: relief of Trier, three-horned bulls of bronze"
+   ],
+   "line": "The bull with three cranes.",
+   "text": "One face of the boatmen's pillar at Paris shows a bull standing under a tree with two cranes on his back and a third on his head. The name above means 'the bull with three cranes'. On the face beside it Esus cuts at the same tree, and the scene returns at Trier. The story that joined woodcutter, bull and birds is lost. In the Irish tales cranes are women under enchantment and bulls are the prize of wars, and some scholars see a myth of the year here, the tree felled and the bull given so that the birds return. Bronze bulls with three horns, found by the dozen in eastern Gaul, belong to the same thought.",
+   "links": [
+    "gl-esus",
+    "pa-pillar",
+    "ct-three"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "c. 51 BCE",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-dis-pater",
+   "name": "Dis Pater, the father of the Gauls",
+   "forms": [
+    "Dis Pater (Caesar's name)"
+   ],
+   "sources": [
+    "caesar: VI.18"
+   ],
+   "line": "The god of the dead from whom all Gauls said they were descended.",
+   "text": "'The Gauls all declare that they are sprung from Father Dis, and say that this has been handed down by the druids. For that reason they measure all spans of time not by the number of days but of nights. They keep birthdays and the beginnings of months and years in such a way that the day follows the night.' So Caesar. He does not give the god's Gaulish name. Sucellus with his mallet, Cernunnos the lord of wealth, and Taranis have each been proposed. In Ireland the dead go to the house of Donn, 'the dark one', the first of their ancestors to die in the island.",
+   "links": [
+    "gl-sucellus",
+    "gl-cernunnos",
+    "ir-donn",
+    "gl-nights"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-camulus",
+   "name": "Camulus",
+   "forms": [
+    "Camulus",
+    "Mars Camulus"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 3980 Arlon, 8701 Rindern, CIL VI 46 Rome",
+    "coins: of Camulodunum"
+   ],
+   "line": "A war god of the Belgae, whose name is in Camulodunum.",
+   "text": "Camulus was the Mars of the Remi and their neighbours. Citizens of Reims at Rindern on the lower Rhine built him a temple and set up a stone with an oak wreath, and at Rome a soldier of the Remi had him carved beside Arduinna, Jupiter, Mercury and Hercules. In Britain the chief town of the Trinovantes was Camulodunum, 'the fort of Camulus', now Colchester, where Cunobelinus struck his coins. A stone from Bar Hill on the Antonine Wall names him too. Irish tradition has a Cumall, father of Finn, whose name some scholars join to his.",
+   "links": [
+    "re-camulus",
+    "tz-camulodunum"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions and images, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997",
+    "Brunaux 2000"
+   ],
+   "id": "gl-artio-gods",
+   "name": "The gods in beast form",
+   "forms": [
+    "Artio (bear)",
+    "Moccus (boar)",
+    "Mullo (mule)",
+    "Damona (cow)"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 5160 Muri, 5676 Langres",
+    "archaeology: boar standards of Soulac and Neuvy"
+   ],
+   "line": "Bear, boar, stag, horse and bull as bodies and companions of the gods.",
+   "text": "The gods of Gaul keep close to animals. Artio of the Helvetii is 'the bear', and her bronze shows a woman seated before a great she-bear. Mercury Moccus of the Lingones is 'the pig', the boar that was the standard of Gaulish armies and whose bronze images were found at Neuvy-en-Sullias, one of them near life size, and at Soulac, where it was a standard for carrying. Mars Mullo may be 'the mule'. Epona is the mare and Damona the cow, Cernunnos wears the stag's antlers, and a serpent with a ram's head goes with him and with Mars. In the Irish and Welsh tales the same thought takes the form of shape-shifting: gods and heroes pass through the lives of stag, boar, salmon and eagle.",
+   "short": "Gods in beast form",
+   "links": [
+    "hb-artio",
+    "gl-epona",
+    "gl-damona",
+    "cf-neuvy"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -200,
+    100
+   ],
+   "recorded": "c. 51 BCE-77 CE",
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2006",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "The meeting place of the druids in the land of the Carnutes",
+    "lat": 47.85,
+    "lon": 1.9,
+    "exact": false
+   },
+   "id": "gl-druids",
+   "name": "The druids",
+   "forms": [
+    "druides",
+    "druidae"
+   ],
+   "sources": [
+    "caesar: VI.13-14, 16",
+    "strabo: IV.4.4",
+    "mela: III.2.18-19",
+    "ammianus: XV.9.8"
+   ],
+   "line": "The learned order of Gaul: priests, judges, teachers and keepers of the calendar.",
+   "text": "'Throughout Gaul,' Caesar writes, 'there are two classes of men of account, the druids and the knights. The druids are concerned with divine things, see to public and private sacrifices and interpret matters of religion. A great number of young men gather to them for the sake of learning.' They judged nearly all disputes, and whoever defied their ruling was banned from the sacrifices, the heaviest of penalties. They paid no tax and did not go to war. Their pupils learned a great number of verses by heart, some staying twenty years, for it was not lawful to commit the teaching to writing. One druid was chief over all, and at his death the next was chosen by merit or by vote. The teaching was thought to have been found in Britain, and those who wished to know it best went there.",
+   "links": [
+    "cf-assembly",
+    "gl-souls",
+    "gl-bards",
+    "gl-mistletoe",
+    "or-mona",
+    "ir-druids"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -200,
+    100
+   ],
+   "recorded": "c. 80 BCE-c. 390 CE",
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2006",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "Southern Gaul where Posidonius travelled",
+    "lat": 43.8,
+    "lon": 4.0,
+    "exact": false
+   },
+   "id": "gl-bards",
+   "name": "Bards and seers",
+   "forms": [
+    "bardoi",
+    "vates",
+    "ouateis",
+    "euhages"
+   ],
+   "sources": [
+    "posidonius: in Strabo IV.4.4, Diodorus V.31 and Athenaeus IV.152 (Luernius) and VI.246",
+    "ammianus: XV.9.8"
+   ],
+   "line": "The singers of praise and the diviners who stood beside the druids.",
+   "text": "'Among all the Gauls,' Strabo writes, 'three kinds of men are held in special honour: the bards, the seers and the druids. The bards are singers and poets, the seers perform the sacrifices and study nature, and the druids study nature and moral philosophy as well.' Posidonius saw bards at the feasts of chiefs, singing praise to the lyre. When the Arvernian king Luernius drove away in his chariot a bard who had come late ran beside it singing, and the king threw him a bag of gold. Diodorus says that bards and druids could step between two armies drawn up for battle and stop it, 'as if they had cast a spell over wild beasts'. The same three orders are the bard, fáith and druí of Ireland.",
+   "links": [
+    "gl-druids",
+    "ir-filid",
+    "av-luernius"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -200,
+    100
+   ],
+   "recorded": "c. 51 BCE-77 CE",
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2006",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "The oak woods of Gaul",
+    "lat": 47.3,
+    "lon": 3.5,
+    "exact": false
+   },
+   "id": "gl-mistletoe",
+   "name": "The oak and the mistletoe",
+   "sources": [
+    "pliny: XVI.249-251"
+   ],
+   "line": "The cutting of mistletoe from an oak on the sixth day of the moon.",
+   "text": "'The druids hold nothing more sacred than mistletoe and the tree on which it grows, provided it is an oak,' Pliny writes. They choose oak groves for their rites, and anything that grows on an oak they hold to be sent from heaven. Mistletoe is rare on it, and when found is gathered with great ceremony on the sixth day of the moon, 'which for them begins the months and the years'. They call it by a word that means 'healing all'. A feast is made ready under the tree and two white bulls are brought whose horns are bound for the first time. A priest in a white robe climbs the tree and cuts the mistletoe with a golden sickle, and it is caught in a white cloak. Then the bulls are sacrificed, with prayers that the god make his gift prosper. Given in drink it was held to make barren animals fertile and to be a remedy for every poison.",
+   "links": [
+    "gl-druids",
+    "gl-plants",
+    "gl-coligny"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -200,
+    100
+   ],
+   "recorded": "c. 51 BCE-77 CE",
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2006",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "The oak woods of Gaul",
+    "lat": 47.3,
+    "lon": 3.5,
+    "exact": false
+   },
+   "id": "gl-plants",
+   "name": "The gathering of sacred plants",
+   "forms": [
+    "selago",
+    "samolus",
+    "verbena"
+   ],
+   "sources": [
+    "pliny: XXIV.103-104, XXV.106"
+   ],
+   "line": "Herbs plucked with ritual care to guard people and cattle.",
+   "text": "Pliny records the rules for two plants of the druids. Selago was gathered without iron, the right hand passed through the left sleeve of the tunic as though stealing it, by a person dressed in white, with feet washed and bare, after an offering of bread and wine. It was carried in a new cloth, and the druids of Gaul taught that it guarded against all harm and that its smoke was good for the eyes. Samolus, a marsh plant, was gathered fasting with the left hand, and the gatherer must not look back or lay it anywhere but in the drinking trough, where it kept the cattle and pigs from sickness. With vervain, he adds, the Gauls cast lots and foretold the future.",
+   "links": [
+    "gl-mistletoe",
+    "gl-druids"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -200,
+    100
+   ],
+   "recorded": "c. 51 BCE-77 CE",
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2006",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "Gaul",
+    "lat": 46.8,
+    "lon": 3.0,
+    "exact": false
+   },
+   "id": "gl-sacrifice",
+   "name": "The great sacrifices",
+   "sources": [
+    "caesar: VI.16",
+    "strabo: IV.4.5",
+    "diodorus: V.31-32",
+    "scholia: I.445"
+   ],
+   "line": "Offerings of men in times of danger, in ways the ancients found fearful.",
+   "text": "'The whole nation of the Gauls is greatly given to religious observance,' Caesar writes. Those struck by grave illness or facing battle vowed a human life for their own, with the druids to perform the rite, for they held that the gods could not be satisfied unless a life was paid for a life. Some peoples had figures of huge size, their limbs woven of wicker, which were filled with living men and set on fire. Thieves and robbers were thought most pleasing to the gods, but the innocent were taken when these ran short. Strabo adds that seers read the future from the fall and the convulsions of a victim struck in the back with a sword. Rome forbade these rites, and the sanctuaries of the Belgae show that the bodies of the slain in war were given to the gods as well.",
+   "contested": "Caesar and the Greek writers had reason to paint the Gauls as savage, and some scholars doubt the wicker figure. The remains at Ribemont and Gournay show that men were killed or displayed in sanctuaries.",
+   "links": [
+    "gl-teutates",
+    "gl-taranis",
+    "ah-ribemont",
+    "bp-gournay"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -200,
+    100
+   ],
+   "recorded": "c. 51 BCE-77 CE",
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2006",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "Gaul",
+    "lat": 46.8,
+    "lon": 3.0,
+    "exact": false
+   },
+   "id": "gl-booty",
+   "name": "The spoils vowed to the god of war",
+   "sources": [
+    "caesar: VI.17",
+    "diodorus: V.27",
+    "livy: V.39"
+   ],
+   "line": "Everything taken in battle heaped in a holy place and left untouched.",
+   "text": "'When they have resolved on battle they commonly vow to Mars whatever they shall take,' Caesar writes. 'After a victory they sacrifice the captured animals and gather the rest into one place. In many states one may see mounds of such things piled up in hallowed spots. It has seldom happened that a man, in contempt of religion, has dared to hide his booty at home or to take away what was laid down, and for that crime the heaviest punishment with torture is appointed.' The great enclosure of Gournay-sur-Aronde held two thousand sacrificed weapons, bent and broken, and at Ribemont the arms lay with the bones of the men who had carried them.",
+   "links": [
+    "bp-gournay",
+    "ah-ribemont",
+    "ct-waters"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -200,
+    100
+   ],
+   "recorded": "c. 51 BCE-77 CE",
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2006",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "Gaul",
+    "lat": 46.8,
+    "lon": 3.0,
+    "exact": false
+   },
+   "id": "gl-funeral",
+   "name": "The funeral fire",
+   "sources": [
+    "caesar: VI.19",
+    "mela: III.2.19",
+    "diodorus: V.28"
+   ],
+   "line": "The dead burned with all they loved, and letters sent with them to the other world.",
+   "text": "'Their funerals are splendid and costly for the standard of the Gauls,' says Caesar. 'Everything the dead man is thought to have loved in life is put on the fire, even animals, and a little before our time the slaves and dependants known to have been dear to them were burned with them.' Diodorus adds that at funerals some threw letters written to their dead kin onto the pyre, as if the dead would read them. Mela tells that business accounts and the payment of debts were put off to the next world, and that some gladly leapt onto the pyres of their kin to live with them there. The rich graves of the Treveri and Remi, with wagons, wine jars and hearth gear for the feast, bear him out.",
+   "links": [
+    "gl-souls",
+    "tv-goeblingen",
+    "lo-testament"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -200,
+    100
+   ],
+   "recorded": "c. 51 BCE-77 CE",
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2006",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "Southern Gaul where Posidonius travelled",
+    "lat": 43.8,
+    "lon": 4.0,
+    "exact": false
+   },
+   "id": "gl-feast",
+   "name": "The feast and the hero's portion",
+   "sources": [
+    "posidonius: in Athenaeus IV.151-154",
+    "diodorus: V.28"
+   ],
+   "line": "The ordered banquet where the best man took the thigh.",
+   "text": "Posidonius describes the feasts he attended. The guests sat in a circle on wolf skins or hay, the greatest in the middle 'like the leader of a chorus', the host beside him and the rest in order of rank, with shield bearers behind and spearmen in a ring opposite. A boy carried wine round from left to right, 'the way they worship their gods, turning to the right'. In former times the bravest took the thigh piece, and if another claimed it the two stood up and fought to the death. The Irish tales of Mac Da Thó's pig and Bricriu's feast turn on the same champion's portion, a thousand years later and at the other end of the Celtic world.",
+   "links": [
+    "ul-bricriu",
+    "gl-bards"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    200,
+    300
+   ],
+   "recorded": "c. 390, of the third century",
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2006",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "Tongeren where Diocletian met the druidess",
+    "lat": 50.78,
+    "lon": 5.46,
+    "exact": false
+   },
+   "id": "gl-druidesses",
+   "name": "The druidesses of later Gaul",
+   "forms": [
+    "dryades",
+    "druias"
+   ],
+   "sources": [
+    "suetonius: Historia Augusta, Alexander Severus 60, Numerian 14, Aurelian 44",
+    "inscriptions: a lost stone of Metz"
+   ],
+   "line": "Women seers who foretold the fortunes of emperors.",
+   "text": "After the order was forbidden, the name of druid lived on with wise women. One called out in Gaulish to the emperor Alexander Severus as he set out in 235, 'Go, but do not hope for victory, and put no trust in your soldiers.' Aurelian asked the druidesses of Gaul whether the rule would stay with his descendants. Diocletian, when a young soldier among the Tungri, was told by a druidess who kept an inn that he would be emperor when he had killed the Boar, and he became so on killing the prefect Aper, whose name means boar. A stone once seen at Metz, now lost and doubted by some, named a woman Arete 'druis and priestess', who made an offering to Silvanus and the Nymphs after a dream.",
+   "links": [
+    "gl-druids",
+    "os-sena"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -27,
+    70
+   ],
+   "recorded": "c. 77-120 CE",
+   "scholarship": [
+    "Piggott 1968",
+    "Brunaux 2006",
+    "Aldhouse-Green 2010"
+   ],
+   "place": {
+    "name": "Gaul",
+    "lat": 46.8,
+    "lon": 3.0,
+    "exact": false
+   },
+   "id": "gl-ban",
+   "name": "The end of the druids of Gaul",
+   "sources": [
+    "pliny: XXX.13",
+    "suetonius: Claudius 25",
+    "tacitus: IV.54"
+   ],
+   "line": "Forbidden by Augustus to citizens, by Tiberius and by Claudius to all.",
+   "text": "Augustus forbade Roman citizens to take part in the religion of the druids. Under Tiberius, Pliny says, a decree of the senate 'did away with their druids and that kind of seers and healers', and Claudius, according to Suetonius, 'utterly abolished' it. What Rome objected to was human sacrifice and the hold of the order over the nobility, whose sons now went to the Roman schools of Autun. Yet Mela, writing under Claudius, knows druids still teaching in caves and hidden glades, and when the Capitol burned in the civil war of 69 druids sang that it was a sign of heaven's anger and that the rule of the world was passing to the peoples beyond the Alps.",
+   "links": [
+    "gl-druids",
+    "gl-druidesses",
+    "or-mona"
+   ],
+   "short": "Gaul"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    -100,
+    300
+   ],
+   "recorded": "2nd century, on the calendar of Coligny",
+   "scholarship": [
+    "Duval and Pinault 1986",
+    "Olmsted 1992",
+    "Le Roux and Guyonvarc'h 1995"
+   ],
+   "id": "gl-samonios",
+   "name": "The three nights of Samonios",
+   "forms": [
+    "trinox samoni sindiu"
+   ],
+   "sources": [
+    "gaulish: RIG III, the calendar of Coligny"
+   ],
+   "when": "The seventeenth day of the month Samonios, the first month of the year in the calendar of Coligny",
+   "place": {
+    "name": "Coligny where the calendar was found",
+    "lat": 46.383,
+    "lon": 5.345,
+    "exact": true
+   },
+   "line": "The one feast named on the bronze calendar of Coligny.",
+   "text": "Against the seventeenth day of the month Samonios the calendar of Coligny carries the words trinox samoni sindiu, 'the three nights of Samonios today'. It is the plainest note of a festival on the tablet. The days marked ivos are held to be feast days too. Many hold the month name to be the same word as Samain, the Irish feast at the first of November when the year turned, the mounds stood open and the dead were near. In Ireland too the feast ran over several days and nights. Samonios stands first on the tablet, as Samain is held to have begun the Irish year.",
+   "contested": "Scholars disagree whether Samonios fell at the start of winter, like the Irish Samain, or at midsummer, since the word can be read as 'summer'. The order of the months on the tablet allows either.",
+   "links": [
+    "gl-coligny",
+    "ir-samain",
+    "gl-nights"
+   ],
+   "short": "Samonios"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    -12,
+    300
+   ],
+   "recorded": "12 BCE onward",
+   "scholarship": [
+    "Duval and Pinault 1986",
+    "Olmsted 1992",
+    "Le Roux and Guyonvarc'h 1995"
+   ],
+   "id": "gl-lugdunum-feast",
+   "name": "The first of August at Lyon",
+   "sources": [
+    "suetonius: Claudius 2",
+    "livy: Periochae 139",
+    "strabo: IV.3.2"
+   ],
+   "when": "The first of August",
+   "place": {
+    "name": "The altar of the Three Gauls at Lyon",
+    "lat": 45.77,
+    "lon": 4.83,
+    "exact": true
+   },
+   "line": "The yearly gathering of all Gaul at the fort of Lugus.",
+   "text": "In 12 BCE Drusus called the sixty peoples of Gaul to Lugdunum, 'the fort of Lugus', where the Saône meets the Rhône, and dedicated an altar to Rome and Augustus on the first of August. An Aeduan, Gaius Julius Vercondaridubnus, was its first priest. From then on delegates of every people met there each year on that day, with sacrifices, games and contests of oratory. In Ireland the first of August was Lugnasad, the assembly of Lug, held with games at Tailtiu and Carmun. Many scholars hold that the Roman governor placed the new cult on an old feast of the god of the place, so that the Gauls came on a day they had always kept.",
+   "links": [
+    "gl-lugus",
+    "ir-lugnasad"
+   ],
+   "short": "Lyon"
+  },
+  {
+   "cat": "festival",
+   "years": [
+    1,
+    300
+   ],
+   "recorded": "1st century",
+   "scholarship": [
+    "Duval and Pinault 1986",
+    "Olmsted 1992",
+    "Le Roux and Guyonvarc'h 1995"
+   ],
+   "id": "gl-epona-day",
+   "name": "The day of Epona",
+   "sources": [
+    "inscriptions: Inscriptiones Italiae XIII.2, 234 Guidizzolo"
+   ],
+   "when": "The eighteenth of December",
+   "place": {
+    "name": "Guidizzolo near Mantua where the calendar was found",
+    "lat": 45.317,
+    "lon": 10.583,
+    "exact": true
+   },
+   "line": "A feast of the horse goddess written into a country calendar of northern Italy.",
+   "text": "A farm calendar painted on a wall at Guidizzolo, in the old land of the Cenomani north of Mantua, marks the eighteenth of December with the single word EPONAE, 'for Epona'. No other Gaulish god has a day in a Roman calendar. On it, we may suppose, the stables were garlanded and the horses, mules and donkeys rested, as Apuleius describes her little shrine decked with fresh roses. The date lies close to the winter solstice and inside the Roman feast of the Saturnalia.",
+   "links": [
+    "gl-epona"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -200,
+    200
+   ],
+   "recorded": "late 2nd century",
+   "scholarship": [
+    "Duval and Pinault 1986",
+    "Brunaux 2006",
+    "Maier 1997"
+   ],
+   "id": "gl-coligny",
+   "name": "The calendar of Coligny",
+   "kind": "object",
+   "sources": [
+    "gaulish: RIG III",
+    "archaeology: Coligny and Villards-d'Héria"
+   ],
+   "line": "A bronze tablet that sets out five years of moons and suns in Gaulish.",
+   "text": "In 1897 a field at Coligny, north of Lyon, gave up the pieces of a bronze plate a metre and a half wide, with a statue of a god. It is a calendar of five years, sixty-two months, cut in Roman letters and in the Gaulish tongue late in the second century. Each month has two halves, the second headed atenoux, 'returning night'. Months of thirty days are marked mat, 'good', and those of twenty-nine anm, 'not good', though Equos has thirty days and is marked anm. An extra month every two and a half years kept the moons in step with the sun. The names of the months, Samonios, Dumannios, Riuros, Anagantios, Ogronios, Cutios, Giamonios, Simivisonnos, Equos, Elembivios, Edrinios, Cantlos, are known only from this plate and from the pieces of a second calendar found at Villards-d'Héria. It is the reckoning that Caesar says the druids kept, written down when their order had gone.",
+   "links": [
+    "gl-samonios",
+    "gl-nights",
+    "gl-druids",
+    "sq-villards"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -200,
+    200
+   ],
+   "recorded": "1st century BCE-2nd century CE",
+   "scholarship": [
+    "Duval and Pinault 1986",
+    "Brunaux 2006",
+    "Maier 1997"
+   ],
+   "id": "gl-nights",
+   "name": "Time counted by nights",
+   "kind": "cosmos",
+   "sources": [
+    "caesar: VI.18",
+    "pliny: XVI.250",
+    "gaulish: RIG III"
+   ],
+   "line": "Night comes before day, the dark half before the light.",
+   "text": "Caesar noticed that the Gauls counted by nights and that every feast began at dusk on the eve. Pliny adds that the moon on its sixth day began their months, their years and their ages of thirty years. The calendar of Coligny bears this out. Its months run from moon to moon in two halves, and its year is in two seasons that begin with Samonios and Giamonios, as the Irish year began its dark half at Samain and its bright half at Beltaine. English 'fortnight' and Welsh wythnos, 'eight nights', for a week keep the same habit. Darkness comes first because, Caesar says, the people were children of the god of the dead.",
+   "links": [
+    "gl-dis-pater",
+    "gl-coligny",
+    "ir-samain",
+    "ir-beltaine"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -200,
+    200
+   ],
+   "recorded": "1st century BCE-2nd century CE",
+   "scholarship": [
+    "Duval and Pinault 1986",
+    "Brunaux 2006",
+    "Maier 1997"
+   ],
+   "id": "gl-souls",
+   "name": "The soul does not die",
+   "kind": "otherworld",
+   "sources": [
+    "caesar: VI.14",
+    "lucan: I.454-462",
+    "diodorus: V.28",
+    "mela: III.2.19"
+   ],
+   "line": "The teaching of the druids that the dead live on in another body and another world.",
+   "text": "'The chief thing they wish to teach,' Caesar says of the druids, 'is that souls do not perish but pass after death from one to another, and they think that this most rouses men to courage, since the fear of death is set aside.' Lucan speaks to them directly: 'You tell us that the shades do not seek the silent seats of Erebus and the pale kingdoms of Dis below. The same spirit rules the limbs in another world, and death, if what you sing is true, is the middle of a long life.' Greeks likened this to the teaching of Pythagoras. The graves say the same in their own way, with their joints of pork, wine and gaming pieces for the feast to come.",
+   "links": [
+    "gl-druids",
+    "gl-funeral",
+    "ir-tir-na-nog"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -200,
+    200
+   ],
+   "recorded": "1st century BCE-2nd century CE",
+   "scholarship": [
+    "Duval and Pinault 1986",
+    "Brunaux 2006",
+    "Maier 1997"
+   ],
+   "id": "gl-sky",
+   "name": "The sky that might fall and the end of the world",
+   "kind": "cosmos",
+   "sources": [
+    "strabo: VII.3.8, IV.4.4",
+    "livy: XL.58"
+   ],
+   "line": "The only fear of the Celts, and the druids' teaching of fire and water.",
+   "text": "When Celts from the Adriatic came to Alexander the Great in 335 BCE he asked what they feared most, hoping they would say himself. They answered that they feared nothing, unless the sky should fall on them. The Irish swore by the same thing a thousand years on: 'unless the sky with its showers of stars fall on us, or the earth break open, or the sea rise over the land'. Strabo records that the druids taught that souls and the world are indestructible, 'though at times fire and water will prevail'. The world would not end but be made new through flood and flame.",
+   "links": [
+    "gl-souls",
+    "gl-druids"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -200,
+    200
+   ],
+   "recorded": "1st century BCE-2nd century CE",
+   "scholarship": [
+    "Duval and Pinault 1986",
+    "Brunaux 2006",
+    "Maier 1997"
+   ],
+   "id": "gl-egg",
+   "name": "The serpent's egg",
+   "kind": "object",
+   "sources": [
+    "pliny: XXIX.52-54"
+   ],
+   "line": "A talisman of the druids, born of a knot of snakes.",
+   "text": "Pliny had seen one, the size of a small apple, its shell pitted like the arm of an octopus. The druids said that in summer countless snakes twine together and form the egg from the foam of their mouths. It is tossed into the air by their hissing and must be caught in a cloak before it touches the ground. The catcher must ride away at once, for the snakes follow until a river parts them. A true egg floats against the current, even when set in gold. It was prized for winning lawsuits and the favour of kings, and Claudius put to death a Roman knight of the Vocontii who carried one in his breast during a trial. In Wales, Cornwall and the Highlands glass beads called 'snake stones' were kept as charms and said to be made the same way.",
+   "links": [
+    "gl-druids",
+    "vc-egg",
+    "wh-glain"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    -200,
+    200
+   ],
+   "recorded": "1st century BCE-2nd century CE",
+   "scholarship": [
+    "Duval and Pinault 1986",
+    "Brunaux 2006",
+    "Maier 1997"
+   ],
+   "id": "gl-wheel",
+   "name": "The wheel",
+   "kind": "object",
+   "sources": [
+    "archaeology: wheel offerings of Alesia, Villeneuve-au-Châtelot and the Seine, and the Gundestrup cauldron"
+   ],
+   "line": "The sign of the sky god, given at shrines by the thousand.",
+   "text": "Small wheels with four, six or eight spokes, in gold, silver, bronze and lead, are found wherever Gauls made offerings. Seventy thousand lay in the sanctuary of Villeneuve-au-Châtelot on the Seine. Warriors wore them on helmets, as the arch at Orange shows, and they are stamped on coins beside the horse. The bearded Jupiter of Gaul leans on a wheel, and on the Gundestrup cauldron a helmeted man grips one that a god holds out. It is read as the turning sky, the sun and the rolling thunder together. Midsummer wheels of burning straw were rolled downhill in Aquitaine in the fourth century and in Germany and France until modern times.",
+   "links": [
+    "gl-taranis",
+    "tf-villeneuve"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -100,
+    100
+   ],
+   "recorded": "c. 80 BCE-77 CE",
+   "sources": [
+    "posidonius: in Athenaeus IV.152",
+    "pliny: XXVIII.25"
+   ],
+   "scholarship": [
+    "Brunaux 2000",
+    "Le Roux and Guyonvarc'h 1986"
+   ],
+   "place": {
+    "name": "Southern Gaul where Posidonius travelled",
+    "lat": 43.6,
+    "lon": 3.9,
+    "exact": false
+   },
+   "id": "gl-turning",
+   "name": "Turning to the right",
+   "line": "The Gauls honoured their gods by turning round.",
+   "text": "Posidonius says that the Gauls worship their gods by turning to the right. Pliny says that in their prayers they turn the whole body round to the left, and hold that the more devout way. Both saw the same act, a turn of the body following or meeting the sun. In Ireland and Scotland the turn sunwise, the deiseal, was kept at wells, graves and fires into modern times.",
+   "links": [
+    "so-deiseil",
+    "mu-surrender"
+   ]
+  },
+  {
+   "cat": "rite",
+   "years": [
+    -100,
+    100
+   ],
+   "recorded": "c. 44-10 BCE",
+   "sources": [
+    "diodorus: V.31",
+    "trogus: XXIV.4",
+    "cicero: I.26, I.90"
+   ],
+   "scholarship": [
+    "Brunaux 2000",
+    "Le Roux and Guyonvarc'h 1986"
+   ],
+   "place": {
+    "name": "Southern Gaul where Posidonius travelled",
+    "lat": 43.6,
+    "lon": 3.9,
+    "exact": false
+   },
+   "id": "gl-birds",
+   "name": "Reading the birds",
+   "line": "Seers who foretold from the flight and cry of birds.",
+   "text": "Diodorus says that the seers of the Gauls foretell the future from the flight and cry of birds. Justin writes that the Gauls 'are skilled in augury above all other peoples', and that birds led their host into Illyria. Cicero tells that King Deiotarus of Galatia did nothing without the birds and once turned back from a journey at the sign of an eagle. In Ireland the raven and the wren were read in the same way, as a medieval Irish list of their signs shows.",
+   "links": [
+    "gl-bards",
+    "si-ravens"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    100,
+    200
+   ],
+   "recorded": "c. 180 CE",
+   "sources": [
+    "lateauthors: Oration II.8"
+   ],
+   "scholarship": [
+    "Duval 1976"
+   ],
+   "id": "gl-oak-zeus",
+   "name": "The oak as the image of Zeus",
+   "kind": "cosmos",
+   "line": "'The Celts honour Zeus, and their image of him is a tall oak.'",
+   "text": "Maximus of Tyre, writing of the images that each people makes of the gods, says: 'The Celts honour Zeus, and the Celtic image of Zeus is a tall oak.' It agrees with what Pliny tells of the druids, who held nothing more sacred than the oak, and with the god of thunder, Taranis, whom the Romans called Jupiter.",
+   "links": [
+    "gl-taranis",
+    "gl-mistletoe"
+   ]
+  },
+  {
+   "cat": "lore",
+   "years": [
+    1,
+    400
+   ],
+   "recorded": "1st-4th century",
+   "sources": [
+    "lateauthors: epigram IX.125 of the Greek Anthology, and Julian, Letter 191"
+   ],
+   "scholarship": [
+    "Maier 1997"
+   ],
+   "place": {
+    "name": "The Rhine below Basel",
+    "lat": 47.6,
+    "lon": 7.58,
+    "exact": false
+   },
+   "id": "gl-rhine-judge",
+   "name": "The Rhine as judge of the newborn",
+   "kind": "tale",
+   "line": "The river carried away the child that was not its father's.",
+   "text": "Greek poems and the emperor Julian tell that the Celts by the Rhine laid a newborn child on a shield and set it on the river. The Rhine bore up the trueborn and carried away the child of a false bed. The river is a judge who cannot be deceived. The same is told of the Germans across the water.",
+   "links": [
+    "ct-waters"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997"
+   ],
+   "id": "gl-cissonius",
+   "name": "Mercury Cissonius and Mercury Visucius",
+   "forms": [
+    "Cissonius",
+    "Visucius",
+    "Visucia"
+   ],
+   "short": "Cissonius and Visucius",
+   "sources": [
+    "inscriptions: CIL XIII, stones of the Rhine and eastern Gaul"
+   ],
+   "line": "Two by-names of the Gaulish Mercury on many stones of the east.",
+   "text": "Caesar says that Mercury was the god the Gauls honoured most. On stones of the Rhine and of eastern Gaul he bears native names. As Cissonius he has more than a dozen dedications, from Cologne to Besançon and the Alps, and the name may mean 'the carter', the god of the roads and of trade. As Visucius, perhaps 'the knowing one' or 'he of the ravens', he stands on stones of the upper Rhine and the Moselle, and a goddess Visucia stands beside him.",
+   "links": [
+    "gl-lugus",
+    "gl-rosmerta"
+   ]
+  },
+  {
+   "cat": "god",
+   "years": [
+    -300,
+    400
+   ],
+   "recorded": "Inscriptions, 1st-3rd century",
+   "scholarship": [
+    "Duval 1976",
+    "Green 1992",
+    "Maier 1997"
+   ],
+   "id": "gl-aericura",
+   "name": "Aericura",
+   "forms": [
+    "Aericura",
+    "Erecura",
+    "Herecura"
+   ],
+   "sources": [
+    "inscriptions: CIL XIII 6322 Sulzbach and others"
+   ],
+   "line": "The lady of the underworld who sits beside Dis Pater.",
+   "text": "On a stone from Sulzbach near Karlsruhe a god with a scroll and a goddess with a basket of fruit sit side by side, named as Dis Pater and Aericura. Her name stands on other stones of the upper Rhine and the Danube and in the cemetery of Cannstatt. She is the queen of the dead and of the earth's plenty, as Proserpina was to the Romans, and gives a face to the companion of the father from whom, as Caesar says, the Gauls held that they were all descended.",
+   "links": [
+    "gl-dis-pater",
+    "gl-nantosuelta"
+   ]
+  }
+ ]
+}
